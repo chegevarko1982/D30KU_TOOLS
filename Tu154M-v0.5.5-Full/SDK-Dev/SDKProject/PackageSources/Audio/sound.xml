@@ -1038,11 +1038,14 @@
       </VolumeCurve>
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_09" FileName="t154_s_gpu_run_out" LocalVar="T154_anim_gpu_present" Continuous="true" FadeOutType="1" FadeOutTime="1.5">
-      <VolumeCurve LocalVar="T154SND_master_cut">
+      <VolumeCurve LocalVar="D30KU_DEV_GPU_ATTEN_PCT">
         <Point SimValue="0" Output="25" />
-        <Point SimValue="1" Output="0" />
+        <Point SimValue="100" Output="0" />
       </VolumeCurve>
       <Range LowerBound="0.5" UpperBound="1.5" />
+      <Requires LocalVar="T154SND_master_cut">
+        <Range LowerBound="-0.000001" UpperBound="0.000001" />
+      </Requires>
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_10" FileName="t154_s_gpu_start_out" LocalVar="T154SND_gpu_start" Continuous="false">
       <VolumeCurve LocalVar="T154SND_master_cut">

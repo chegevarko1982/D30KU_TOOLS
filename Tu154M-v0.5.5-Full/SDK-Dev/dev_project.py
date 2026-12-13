@@ -107,6 +107,8 @@ def probe(dest,action):
     if backup.exists():raise ValueError('Probe already active; restore before starting another')
     root=ET.parse(p).getroot();events=[e for e in root.iter('Sound') if e.get('WwiseEvent') in {'custom_misc_sound_09','custom_misc_sound_10','custom_misc_sound_11'} and 'gpu' in e.get('FileName','').lower()]
     if len(events)!=3 or any(not e.findall('VolumeCurve/Point') for e in events):raise ValueError('Expected three GPU events with volume curves. No changes made.')
+    if any(e.find("VolumeCurve[@LocalVar='D30KU_DEV_GPU_ATTEN_PCT']") is not None for e in events):
+        raise ValueError('LIVE-01 active. Reset live_gpu.py and restore live_xml.py before DEV-01 mute.')
     shutil.copyfile(p,backup)
     for e in events:
         for point in e.findall('VolumeCurve/Point'):point.set('Output','0')
