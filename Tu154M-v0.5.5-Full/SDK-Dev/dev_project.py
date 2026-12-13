@@ -6,6 +6,7 @@ import xml.etree.ElementTree as ET
 HERE=Path(__file__).resolve().parent
 DEFAULT=Path(r'F:\MSFS2024_ADDONS\zz-tu154m-d30ku-sound-overhaul')
 DEV='zz-tu154m-d30ku-sound-dev'
+DEV_HINT='CUSTOM_SIMOBJECTS_PATCH'
 SOUND=Path('SimObjects/Airplanes/TU154M_NATIVE/common/sound')
 PROJECT='Tu154M-Audio-Dev.xml'
 
@@ -58,7 +59,7 @@ def source_files(src):
 def definitions(dest):
     root=ET.Element('Project',Version='2',Name='Tu154M-Audio-Dev',FolderName='Packages',MetadataFolderName='PackagesMetadata',PublishingGroupFolderName='PublishingGroupsContent',PublishingGroupMetadataFolderName='PublishingGroupsMetadata')
     add(root,'OutputDirectory','.');add(root,'TemporaryOutputDirectory','_PackageInt');add(add(root,'Packages'),'Package',f'PackageDefinitions\\{DEV}.xml');add(root,'PublishingGroups');xmlwrite(dest/PROJECT,root)
-    root=ET.Element('AssetPackage',Version='0.5.5');add(root,'PackageOrderHint','SIMOBJECTS_PATCH')
+    root=ET.Element('AssetPackage',Version='0.5.5');add(root,'PackageOrderHint',DEV_HINT)
     settings=add(root,'ItemSettings');add(settings,'ContentType','MISC');add(settings,'Title','Tu154M Audio DEV');add(settings,'Manufacturer');add(settings,'Creator','D30KU Personal Sound Mod');add(settings,'Description','Local sound development snapshot of v0.5.4')
     flags=add(root,'Flags');add(flags,'VisibleInStore','false');add(flags,'CanBeReferenced','false')
     add(add(add(root,'Dependencies'),'Dependency',Version='0.1.0'),'Name','tu154m-fs-native')
@@ -91,7 +92,18 @@ def probe(dest,action):
     audio=dest/'PackageSources'/'Audio';p=plain(audio/'sound.xml');plain(dest/'IMPORT.json');backup=dest/'Baseline'/'before_gpu_probe.xml'
     if action=='restore':
         if not backup.is_file():raise ValueError('No saved probe baseline')
-        plain(backup);ET.parse(backup);os.replace(backup,p);print('PASS: original pre-probe XML restored. Build and Mount again.');return
+        plain(backup);ET.parse(backup)
+        # The SDK Copy group records timestamps in whole seconds. A rename
+        # alone preserves the backup's time, often identical to the muted XML.
+        import time
+        previous = p.stat().st_mtime_ns // 1_000_000_000
+        now = time.time()
+        if int(now) == previous:
+            time.sleep(previous + 1 - now + 0.01)
+        os.utime(backup, None)
+        os.replace(backup,p)
+        print('PASS: original pre-probe XML restored. Build and Mount again.')
+        return
     if backup.exists():raise ValueError('Probe already active; restore before starting another')
     root=ET.parse(p).getroot();events=[e for e in root.iter('Sound') if e.get('WwiseEvent') in {'custom_misc_sound_09','custom_misc_sound_10','custom_misc_sound_11'} and 'gpu' in e.get('FileName','').lower()]
     if len(events)!=3 or any(not e.findall('VolumeCurve/Point') for e in events):raise ValueError('Expected three GPU events with volume curves. No changes made.')
@@ -107,7 +119,11 @@ def probe(dest,action):
 def check(dest):
     source=dest/'PackageSources'/'Audio';n=validate_sound(source);output=dest/'Packages'/DEV;target=output/SOUND
     m=readj(output/'manifest.json');entries=readj(output/'layout.json')['content'];layout={e['path'].replace('\\','/').lower():e['size'] for e in entries}
-    if m.get('package_order_hint')!='SIMOBJECTS_PATCH':raise ValueError('Built manifest is missing SIMOBJECTS_PATCH; verify Package Order Hint in Inspector')
+    hint=ET.parse(dest/'PackageDefinitions'/f'{DEV}.xml').findtext('PackageOrderHint')
+    if hint!=DEV_HINT:
+        raise ValueError(f'DEV definition requires {DEV_HINT}, found {hint!r}')
+    if m.get('package_order_hint')!=hint:
+        raise ValueError(f"Built manifest has {m.get('package_order_hint')!r}, expected {hint}. Reopen DEV project and Build and Mount.")
     if not any(d.get('name')=='tu154m-fs-native' for d in m.get('dependencies',[])):raise ValueError('Built manifest missing aircraft dependency')
     for p in source.iterdir():
         if not p.is_file() or p.suffix.lower() not in ('.xml','.wav'):raise ValueError(f'Unexpected source file: {p}')

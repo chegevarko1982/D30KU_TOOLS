@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <AssetPackage Version="0.5.5">
-  <PackageOrderHint>SIMOBJECTS_PATCH</PackageOrderHint>
+  <PackageOrderHint>CUSTOM_SIMOBJECTS_PATCH</PackageOrderHint>
   <ItemSettings>
     <ContentType>MISC</ContentType>
     <Title>Tu154M Audio DEV</Title>

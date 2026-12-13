@@ -19,11 +19,22 @@ with tempfile.TemporaryDirectory() as t:
     dst=root/'tools'/'SDKProject';init(src,dst);assert snap()==before
     a=dst/'PackageSources'/'Audio';assert digest(a/'sound.xml')==digest(sound/'sound.xml')
     assert ET.parse(dst/'Tu154M-Audio-Dev.xml').getroot().findtext('Packages/Package').endswith(DEV+'.xml')
-    package=ET.parse(dst/'PackageDefinitions'/f'{DEV}.xml').getroot();assert package.findtext('PackageOrderHint')=='SIMOBJECTS_PATCH';assert package.findtext("AssetGroups/AssetGroup[@Name='Tu154MAudioCopy']/Type")=='Copy'
+    package=ET.parse(dst/'PackageDefinitions'/f'{DEV}.xml').getroot();assert package.findtext('PackageOrderHint')=='CUSTOM_SIMOBJECTS_PATCH';assert package.findtext("AssetGroups/AssetGroup[@Name='Tu154MAudioCopy']/Type")=='Copy'
     assert (dst/'PackageDefinitions'/DEV/'ContentInfo'/'Thumbnail.jpg').is_file()
     fail(init,src,dst);fail(init,src,src.parent/'bad')
     probe(dst,'mute');z=ET.parse(a/'sound.xml');assert all(float(p.get('Output'))==0 for e in z.iter('Sound') if 'gpu' in e.get('FileName','') for p in e.findall('VolumeCurve/Point'));assert z.find(".//Sound[@FileName='unrelated']/VolumeCurve/Point").get('Output')=='25';fail(probe,dst,'mute')
-    probe(dst,'restore');assert digest(a/'sound.xml')==digest(sound/'sound.xml');fail(probe,dst,'restore')
-    out=dst/'Packages'/DEV;shutil.copytree(src,out);check(dst);probe(dst,'mute');fail(check,dst);probe(dst,'restore');check(dst)
+    # Reproduce a cached SDK timestamp identical for backup and muted XML.
+    import os
+    stamp=1700000000
+    for f in (a/'sound.xml',dst/'Baseline'/'before_gpu_probe.xml'):
+        os.utime(f,(stamp,stamp))
+    probe(dst,'restore')
+    assert int((a/'sound.xml').stat().st_mtime)>stamp
+    assert digest(a/'sound.xml')==digest(sound/'sound.xml');fail(probe,dst,'restore')
+    out=dst/'Packages'/DEV;shutil.copytree(src,out)
+    fail(check,dst)  # Old release hint must not pass as DEV output.
+    m['package_order_hint']='CUSTOM_SIMOBJECTS_PATCH'
+    (out/'manifest.json').write_text(json.dumps(m))
+    check(dst);probe(dst,'mute');fail(check,dst);probe(dst,'restore');check(dst)
     (a/'gpu_run.wav').unlink();fail(check,dst);assert snap()==before
     print('PASS: import, source integrity, XML definitions, reversible probe, overwrite guard, library guard, mock output check, stale/missing assets rejected.')

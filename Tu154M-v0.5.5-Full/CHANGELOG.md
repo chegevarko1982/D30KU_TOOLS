@@ -1,4 +1,9 @@
 # 0.5.5 Full
+- 2026-12-13 12:56 MSK · DEV-01 complete. Baseline restored in source, SDK output and VFS. Disk check passed (1073 WAV references). User confirmed GPU operation after aircraft reload. Stable release unchanged.
+- 2026-12-13 12:53 MSK · DEV-01. Aircraft reload applied the verified GPU mute after EFB cycling alone failed. Restored source XML to baseline. Final rebuild and playback check pending.
+- 2026-12-13 12:24 MSK · DEV-01c. Refresh the XML timestamp before restore to avoid reusing the muted SDK Copy timestamp. TEST_DEV passed the equal-timestamp regression. Live rebuild pending.
+- 2026-12-13 12:17 MSK · DEV-01a/b. Rebuilt manifest confirmed CUSTOM_SIMOBJECTS_PATCH. Disk check passed (1073 WAV references). Projected XML matched DEV SHA256 with all three GPU events muted. Playback and reload tests pending.
+- 2026-12-13 12:14 MSK · DEV-01b. Changed DEV PackageOrderHint to CUSTOM_SIMOBJECTS_PATCH after observing stock XML in VFS. Updated dev_project.py and TEST_DEV.py. Synthetic tests passed. Rebuild and VFS checks pending. Rollback reference 1b7fdf3. Stable release unchanged.
 - Unified cumulative release 0.5.4 + SDK tools 0.5.5 + diagnostics 0.5.3.
 - SETUP.cmd builds the release from original aircraft and imports it automatically.
 - No changes to acoustic configuration or WAV content. Wwise deferred.
