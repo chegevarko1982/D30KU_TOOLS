@@ -3,3 +3,4 @@
 *.wav binary
 *.jpg binary
 *.zip binary
+Исходники/*.zip filter=lfs diff=lfs merge=lfs -text
