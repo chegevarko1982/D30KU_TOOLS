@@ -10,6 +10,37 @@ import live_xml as xml
 
 
 class LiveTest(unittest.TestCase):
+    def test_apu_position(self):
+        base = xml.baseline(xml.PROJECT)
+        live = xml.render(base)
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td)
+            (p/'Baseline').mkdir()
+            (p/'Baseline/sound.xml').write_bytes(base)
+            s = p/'PackageSources/Audio/sound.xml'
+            s.parent.mkdir(parents=True)
+            s.write_bytes(live)
+            xml.change(p, 'apu-position')
+            spatial = s.read_bytes()
+            self.assertEqual(xml.live_hash(p), xml.sha(spatial))
+            root = ET.fromstring(spatial)
+            for view in ('inside', 'outside'):
+                event = root.find(f".//SimVarSounds/Sound[@FileName='d30_apu_run_{view}_rpm']")
+                for axis, value in zip('XYZ', ('0','0','-13.65')):
+                    self.assertEqual(event.attrib.pop('Position'+axis), value)
+            self.assertEqual(ET.tostring(root), ET.tostring(ET.fromstring(live)))
+            for action in ('restore', 'apu-position'):
+                with self.assertRaises(ValueError):
+                    xml.change(p, action)
+            s.write_bytes(spatial+b' ')
+            with self.assertRaises(ValueError):
+                xml.live_hash(p)
+            with self.assertRaises(ValueError):
+                xml.change(p, 'apu-restore')
+            s.write_bytes(spatial)
+            xml.change(p, 'apu-restore')
+            self.assertEqual(s.read_bytes(), live)
+
     def test_patch(self):
         base = xml.baseline(xml.PROJECT)
         with tempfile.TemporaryDirectory() as td:

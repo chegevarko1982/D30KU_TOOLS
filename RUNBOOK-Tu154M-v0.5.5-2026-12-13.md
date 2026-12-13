@@ -255,6 +255,14 @@ SETUP создаёт релиз 0.5.4, затем SDK-import. Существую
 
 Справка SDK по [Requires](https://docs.flightsimulator.com/msfs2024/retail/content-configuration/sounds/sound-xml-properties/), [VolumeCurve](https://docs.flightsimulator.com/msfs2024/retail/content-configuration/sounds/wave-data-sound-properties/) и [SimConnect LVar](https://docs.flightsimulator.com/msfs2024/retail/programming-apis/simconnect/api-reference/events-and-data/simconnect_addtodatadefinition/). LocalVar на VolumeCurve использована по образцу установленного самолёта. Работа подтверждена для GPU 09 в этой сессии.
 
+### SPACE-01 · проба положения ВСУ поверх LIVE-01
+
+13.12.2026. Только DEV, из SDK-Dev. Команда `python -B live_xml.py apu-position` уже выполнена для source 825b9aeb… → 50820261… . Для обоих видов проверяем направление по [координатам источника](https://docs.flightsimulator.com/msfs2024/retail/content-configuration/sounds/wave-data-sound-properties/), без изменения затухания и кривых RPM. Сборка и смена самолёта по §4, check и сравнение SHA256 source/output/VFS обязательны. До совпадения VFS с новой версией клиент LIVE блокирует регулировку. Перезапустить старую панель, если открыта.
+
+13.12.2026 13:33 MSK. Для этой сборки хватило Build and Mount без Clean All и Stop → Start VFS Projector. Source, output и VFS совпали (50820261…), check PASS 1073. Пользователь подтвердил направление из хвостовой части в обоих видах. Баланс и затухание остаются открытыми.
+
+Откат только позиции — `python -B live_xml.py apu-restore`, затем §4 и сверка SHA 825b9aeb… . Только после этого возможен отдельный откат LIVE-01. Проверена обратимость на копии.
+
 ### Этапы
 
 | Этап | Задача | Условие перехода |

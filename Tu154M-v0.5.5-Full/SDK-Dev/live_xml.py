@@ -42,8 +42,27 @@ def baseline(project):
     return dev.plain(project/'Baseline/sound.xml').read_bytes()
 
 
+def position_apu(live):
+    # SPACE-01: longitudinal midpoint of the two APU door pivots,
+    # projected onto the aircraft centreline. Keep both RPM curves intact.
+    for view in ('inside', 'outside'):
+        marker = f'FileName="d30_apu_run_{view}_rpm"'.encode()
+        if live.count(marker) != 1:
+            raise ValueError('Unexpected APU event')
+        live = live.replace(marker, marker + b' PositionX="0" PositionY="0" PositionZ="-13.65"')
+    ET.fromstring(live)
+    return live
+
+
 def live_hash(project):
-    return sha(render(baseline(project)))
+    live = render(baseline(project))
+    source = dev.plain(project/'PackageSources/Audio/sound.xml').read_bytes()
+    if source == live:
+        return sha(live)
+    spatial = position_apu(live)
+    if source != spatial:
+        raise ValueError('Unverified LIVE source')
+    return sha(spatial)
 
 
 def change(project, action):
@@ -55,7 +74,10 @@ def change(project, action):
     source = dev.plain(project/'PackageSources/Audio/sound.xml')
     base = baseline(project)
     live = render(base)
-    before, after = {'apply': (base, live), 'restore': (live, base)}[action]
+    spatial = position_apu(live)
+    before, after = {'apply': (base, live), 'restore': (live, base),
+                     'apu-position': (live, spatial),
+                     'apu-restore': (spatial, live)}[action]
     if source.read_bytes() != before:
         raise ValueError('Source changed or action already performed')
     # Same volume, outside all SDK asset groups.
@@ -72,5 +94,5 @@ def change(project, action):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=['apply','restore'])
+    parser.add_argument('action', choices=['apply','restore','apu-position','apu-restore'])
     change(PROJECT, parser.parse_args().action)

@@ -917,7 +917,7 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_01" FileName="d30_apu_run_outside_rpm" LocalVar="T154SND_apu_ext_LP" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.5">
+    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_01" FileName="d30_apu_run_outside_rpm" PositionX="0" PositionY="0" PositionZ="-13.65" LocalVar="T154SND_apu_ext_LP" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.5">
       <Range LowerBound="0.5" UpperBound="1.5" />
       <VolumeCurve LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new">
         <Point SimValue="0" Output="0" />
@@ -948,7 +948,7 @@
         <Point SimValue="1" Output="100" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_03" FileName="d30_apu_run_inside_rpm" LocalVar="T154SND_apu_int_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.5">
+    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_03" FileName="d30_apu_run_inside_rpm" PositionX="0" PositionY="0" PositionZ="-13.65" LocalVar="T154SND_apu_int_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.5">
       <Range LowerBound="0.5" UpperBound="1.5" />
       <VolumeCurve LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new">
         <Point SimValue="0" Output="0" />
