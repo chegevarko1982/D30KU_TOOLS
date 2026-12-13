@@ -1,0 +1,200 @@
+[
+  {
+    "file": "d30_e1_left_inside_ignition.wav",
+    "source": "v0.5 original transition",
+    "duration": 7.0,
+    "rms_before": -21.92,
+    "rms_after": -29.82,
+    "peak": -17.6,
+    "note": "Trimmed supporting ignition to <=7s, 2s fade; not time-aligned to real RPM."
+  },
+  {
+    "file": "d30_e1_left_inside_shutdown.wav",
+    "source": "v0.5 original transition",
+    "duration": 45.844,
+    "rms_before": -25.5,
+    "rms_after": -27.18,
+    "peak": -11.61
+  },
+  {
+    "file": "d30_e1_left_inside_starter.wav",
+    "source": "v0.5 original transition",
+    "duration": 20.406,
+    "rms_before": -28.73,
+    "rms_after": -29.06,
+    "peak": -13.91
+  },
+  {
+    "file": "d30_e1_left_outside_ignition.wav",
+    "source": "v0.5 original transition",
+    "duration": 7.0,
+    "rms_before": -14.93,
+    "rms_after": -24.04,
+    "peak": -11.04,
+    "note": "Trimmed supporting ignition to <=7s, 2s fade; not time-aligned to real RPM."
+  },
+  {
+    "file": "d30_e1_left_outside_shutdown.wav",
+    "source": "v0.5 original transition",
+    "duration": 11.624,
+    "rms_before": -17.84,
+    "rms_after": -20.34,
+    "peak": -5.95
+  },
+  {
+    "file": "d30_e1_left_outside_starter.wav",
+    "source": "v0.5 original transition",
+    "duration": 40.572,
+    "rms_before": -17.74,
+    "rms_after": -20.46,
+    "peak": -5.49
+  },
+  {
+    "file": "d30_e2_center_inside_ignition.wav",
+    "source": "v0.5 original transition",
+    "duration": 7.0,
+    "rms_before": -21.92,
+    "rms_after": -29.82,
+    "peak": -17.6,
+    "note": "Trimmed supporting ignition to <=7s, 2s fade; not time-aligned to real RPM."
+  },
+  {
+    "file": "d30_e2_center_inside_shutdown.wav",
+    "source": "v0.5 original transition",
+    "duration": 45.844,
+    "rms_before": -25.5,
+    "rms_after": -27.18,
+    "peak": -11.61
+  },
+  {
+    "file": "d30_e2_center_inside_starter.wav",
+    "source": "v0.5 original transition",
+    "duration": 20.406,
+    "rms_before": -28.73,
+    "rms_after": -29.06,
+    "peak": -13.91
+  },
+  {
+    "file": "d30_e2_center_outside_ignition.wav",
+    "source": "v0.5 original transition",
+    "duration": 7.0,
+    "rms_before": -14.93,
+    "rms_after": -24.04,
+    "peak": -11.04,
+    "note": "Trimmed supporting ignition to <=7s, 2s fade; not time-aligned to real RPM."
+  },
+  {
+    "file": "d30_e2_center_outside_shutdown.wav",
+    "source": "v0.5 original transition",
+    "duration": 11.46,
+    "rms_before": -17.9,
+    "rms_after": -20.36,
+    "peak": -5.95
+  },
+  {
+    "file": "d30_e2_center_outside_starter.wav",
+    "source": "v0.5 original transition",
+    "duration": 40.572,
+    "rms_before": -17.74,
+    "rms_after": -20.46,
+    "peak": -5.49
+  },
+  {
+    "file": "d30_e3_right_inside_ignition.wav",
+    "source": "v0.5 original transition",
+    "duration": 7.0,
+    "rms_before": -21.92,
+    "rms_after": -29.82,
+    "peak": -17.6,
+    "note": "Trimmed supporting ignition to <=7s, 2s fade; not time-aligned to real RPM."
+  },
+  {
+    "file": "d30_e3_right_inside_shutdown.wav",
+    "source": "v0.5 original transition",
+    "duration": 45.844,
+    "rms_before": -25.5,
+    "rms_after": -27.18,
+    "peak": -11.61
+  },
+  {
+    "file": "d30_e3_right_inside_starter.wav",
+    "source": "v0.5 original transition",
+    "duration": 20.406,
+    "rms_before": -28.73,
+    "rms_after": -29.06,
+    "peak": -13.91
+  },
+  {
+    "file": "d30_e3_right_outside_ignition.wav",
+    "source": "v0.5 original transition",
+    "duration": 7.0,
+    "rms_before": -14.93,
+    "rms_after": -24.04,
+    "peak": -11.04,
+    "note": "Trimmed supporting ignition to <=7s, 2s fade; not time-aligned to real RPM."
+  },
+  {
+    "file": "d30_e3_right_outside_shutdown.wav",
+    "source": "v0.5 original transition",
+    "duration": 11.46,
+    "rms_before": -17.9,
+    "rms_after": -20.36,
+    "peak": -5.95
+  },
+  {
+    "file": "d30_e3_right_outside_starter.wav",
+    "source": "v0.5 original transition",
+    "duration": 40.572,
+    "rms_before": -17.74,
+    "rms_after": -20.46,
+    "peak": -5.49
+  },
+  {
+    "file": "d30_apu_low_inside_rpm.wav",
+    "source": "VSU_Shut.wav 3.3-5.9 sec",
+    "duration": 2.52,
+    "rms_before": -42.42,
+    "rms_after": -23.0,
+    "peak": -8.13
+  },
+  {
+    "file": "d30_apu_low_outside_rpm.wav",
+    "source": "VSU_Shut.wav 3.3-5.9 sec",
+    "duration": 2.52,
+    "rms_before": -42.42,
+    "rms_after": -19.0,
+    "peak": -4.35
+  },
+  {
+    "file": "d30_apu_spin_inside_rpm.wav",
+    "source": "VSU_Strt.wav 10.0-12.0 sec",
+    "duration": 1.92,
+    "rms_before": -31.16,
+    "rms_after": -23.0,
+    "peak": -11.01
+  },
+  {
+    "file": "d30_apu_spin_outside_rpm.wav",
+    "source": "VSU_Strt.wav 10.0-12.0 sec",
+    "duration": 1.92,
+    "rms_before": -31.16,
+    "rms_after": -19.0,
+    "peak": -7.09
+  },
+  {
+    "file": "d30_apu_run_inside_rpm.wav",
+    "source": "VSU_Act.wav 0.25-5.4 sec",
+    "duration": 5.07,
+    "rms_before": -31.62,
+    "rms_after": -23.0,
+    "peak": -9.62
+  },
+  {
+    "file": "d30_apu_run_outside_rpm.wav",
+    "source": "VSU_Act.wav 0.25-5.4 sec",
+    "duration": 5.07,
+    "rms_before": -31.62,
+    "rms_after": -19.0,
+    "peak": -5.58
+  }
+]

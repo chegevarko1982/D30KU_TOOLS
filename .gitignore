@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.user
+*.dll
+logs/
+logs.rar
+**/SDKProject/_PackageInt/
+**/SDKProject/Packages/
+**/SDKProject/PackagesMetadata/
+.env
+.env.*
+*.key
+*.pem

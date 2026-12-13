@@ -1,0 +1,9 @@
+PASS: imported 5 files, 4 WAV references. Original untouched.
+Open in DevMode: /tmp/tmp5dhlqq4s/tools/SDKProject/Tu154M-Audio-Dev.xml
+PASS: GPU probe muted three GPU events in PROJECT SOURCE ONLY. Build and Mount. Restore after test.
+PASS: original pre-probe XML restored. Build and Mount again.
+PASS: SDK output matches source (4 WAV references). This does not prove active VFS or sound playback.
+PASS: GPU probe muted three GPU events in PROJECT SOURCE ONLY. Build and Mount. Restore after test.
+PASS: original pre-probe XML restored. Build and Mount again.
+PASS: SDK output matches source (4 WAV references). This does not prove active VFS or sound playback.
+PASS: import, source integrity, XML definitions, reversible probe, overwrite guard, library guard, mock output check, stale/missing assets rejected.

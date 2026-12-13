@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetPackage Version="0.5.5">
+  <PackageOrderHint>SIMOBJECTS_PATCH</PackageOrderHint>
+  <ItemSettings>
+    <ContentType>MISC</ContentType>
+    <Title>Tu154M Audio DEV</Title>
+    <Manufacturer />
+    <Creator>D30KU Personal Sound Mod</Creator>
+    <Description>Local sound development snapshot of v0.5.4</Description>
+  </ItemSettings>
+  <Flags>
+    <VisibleInStore>false</VisibleInStore>
+    <CanBeReferenced>false</CanBeReferenced>
+  </Flags>
+  <Dependencies>
+    <Dependency Version="0.1.0">
+      <Name>tu154m-fs-native</Name>
+    </Dependency>
+  </Dependencies>
+  <AssetGroups>
+    <AssetGroup Name="ContentInfo">
+      <Type>ContentInfo</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageDefinitions\zz-tu154m-d30ku-sound-dev\ContentInfo\</AssetDir>
+      <OutputDir>ContentInfo\zz-tu154m-d30ku-sound-dev\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="Tu154MAudioCopy">
+      <Type>Copy</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Audio\</AssetDir>
+      <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\sound\</OutputDir>
+    </AssetGroup>
+  </AssetGroups>
+</AssetPackage>

@@ -1,0 +1,184 @@
+[
+  {
+    "file": "d30_e1_left_inside_engine_body_idle.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -20.31,
+    "rms_after": -20.31,
+    "peak": -7.81
+  },
+  {
+    "file": "d30_e1_left_inside_engine_body_low.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -15.39,
+    "rms_after": -15.39,
+    "peak": -4.33
+  },
+  {
+    "file": "d30_e1_left_inside_engine_body_mid.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -22.77,
+    "rms_after": -22.77,
+    "peak": -9.87
+  },
+  {
+    "file": "d30_e1_left_inside_engine_body_high.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -17.99,
+    "rms_after": -17.99,
+    "peak": -7.45
+  },
+  {
+    "file": "d30_e1_left_inside_compressor_harmonics_high.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -24.71,
+    "rms_after": -24.71,
+    "peak": -12.91
+  },
+  {
+    "file": "d30_e1_left_inside_engine_body_takeoff.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -20.78,
+    "rms_after": -20.78,
+    "peak": -10.58
+  },
+  {
+    "file": "d30_e1_left_inside_compressor_harmonics_takeoff.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -27.1,
+    "rms_after": -27.1,
+    "peak": -11.25
+  },
+  {
+    "file": "d30_e1_left_inside_low_frequency_bed.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -18.42,
+    "rms_after": -18.42,
+    "peak": -12.83
+  },
+  {
+    "file": "d30_e2_center_inside_engine_body_idle.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -20.31,
+    "rms_after": -20.31,
+    "peak": -7.81
+  },
+  {
+    "file": "d30_e2_center_inside_engine_body_low.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -15.39,
+    "rms_after": -15.39,
+    "peak": -4.33
+  },
+  {
+    "file": "d30_e2_center_inside_engine_body_mid.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -22.77,
+    "rms_after": -22.77,
+    "peak": -9.87
+  },
+  {
+    "file": "d30_e2_center_inside_engine_body_high.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -17.99,
+    "rms_after": -17.99,
+    "peak": -7.45
+  },
+  {
+    "file": "d30_e2_center_inside_compressor_harmonics_high.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -24.71,
+    "rms_after": -24.71,
+    "peak": -12.91
+  },
+  {
+    "file": "d30_e2_center_inside_engine_body_takeoff.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -20.78,
+    "rms_after": -20.78,
+    "peak": -10.58
+  },
+  {
+    "file": "d30_e2_center_inside_compressor_harmonics_takeoff.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -27.1,
+    "rms_after": -27.1,
+    "peak": -11.25
+  },
+  {
+    "file": "d30_e3_right_inside_engine_body_idle.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -20.31,
+    "rms_after": -20.31,
+    "peak": -7.81
+  },
+  {
+    "file": "d30_e3_right_inside_engine_body_low.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -15.39,
+    "rms_after": -15.39,
+    "peak": -4.33
+  },
+  {
+    "file": "d30_e3_right_inside_engine_body_mid.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -22.77,
+    "rms_after": -22.77,
+    "peak": -9.87
+  },
+  {
+    "file": "d30_e3_right_inside_engine_body_high.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -17.99,
+    "rms_after": -17.99,
+    "peak": -7.45
+  },
+  {
+    "file": "d30_e3_right_inside_compressor_harmonics_high.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -24.71,
+    "rms_after": -24.71,
+    "peak": -12.91
+  },
+  {
+    "file": "d30_e3_right_inside_engine_body_takeoff.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -20.78,
+    "rms_after": -20.78,
+    "peak": -10.58
+  },
+  {
+    "file": "d30_e3_right_inside_compressor_harmonics_takeoff.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -27.1,
+    "rms_after": -27.1,
+    "peak": -11.25
+  },
+  {
+    "file": "d30_e3_right_inside_low_frequency_bed.wav",
+    "change": "stereo to mono positional",
+    "rms_before": -18.42,
+    "rms_after": -18.42,
+    "peak": -12.83
+  },
+  {
+    "file": "d30_e1_left_outside_exhaust_turbulent_rasp.wav",
+    "change": "filtered original broadband sample, rear roughness layer",
+    "source": "XBAN2T.wav",
+    "rms_after": -15.0,
+    "peak": -2.53
+  },
+  {
+    "file": "d30_e2_center_outside_exhaust_turbulent_rasp.wav",
+    "change": "filtered original broadband sample, rear roughness layer",
+    "source": "XBBN2T.wav",
+    "rms_after": -15.0,
+    "peak": -3.5
+  },
+  {
+    "file": "d30_e3_right_outside_exhaust_turbulent_rasp.wav",
+    "change": "filtered original broadband sample, rear roughness layer",
+    "source": "XBCN2T.wav",
+    "rms_after": -15.0,
+    "peak": -3.01
+  }
+]

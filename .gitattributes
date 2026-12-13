@@ -1,0 +1,5 @@
+# Preserve byte-exact XML backups, checksums and original line endings.
+* -text
+*.wav binary
+*.jpg binary
+*.zip binary

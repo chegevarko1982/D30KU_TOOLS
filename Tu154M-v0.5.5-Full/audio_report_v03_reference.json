@@ -1,0 +1,1711 @@
+{
+  "band_edges_hz": [
+    20,
+    250,
+    800,
+    2000,
+    4000,
+    16000
+  ],
+  "reference_band_percent": {
+    "cabin_105_110": [
+      63.76,
+      5.24,
+      0.83,
+      29.53,
+      0.64
+    ],
+    "front_25_30": [
+      39.75,
+      2.57,
+      2.67,
+      53.63,
+      1.31
+    ],
+    "rear_40_45": [
+      97.44,
+      1.76,
+      0.5,
+      0.14,
+      0.01
+    ]
+  },
+  "cabin_target_fraction_2_4khz": 0.16,
+  "samples": [
+    {
+      "old": "ban20.wav",
+      "new": "d30_e1_left_inside_engine_body_idle.wav",
+      "route": "inside_body",
+      "engine": 1,
+      "original_rms_dbfs": -21.29,
+      "new_rms_dbfs": -20.31,
+      "peak_dbfs": -7.81,
+      "original_band_percent": [
+        71.45,
+        23.45,
+        4.15,
+        0.26,
+        0.68
+      ],
+      "new_band_percent": [
+        77.26,
+        18.77,
+        3.31,
+        0.19,
+        0.46
+      ],
+      "duration_sec": 7.991,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "ban21.wav",
+      "new": "d30_e1_left_inside_engine_body_low.wav",
+      "route": "inside_body",
+      "engine": 1,
+      "original_rms_dbfs": -12.9,
+      "new_rms_dbfs": -15.39,
+      "peak_dbfs": -4.31,
+      "original_band_percent": [
+        79.48,
+        15.7,
+        4.13,
+        0.4,
+        0.26
+      ],
+      "new_band_percent": [
+        83.43,
+        12.73,
+        3.34,
+        0.31,
+        0.18
+      ],
+      "duration_sec": 8.957,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "ban22.wav",
+      "new": "d30_e1_left_inside_engine_body_mid.wav",
+      "route": "inside_body",
+      "engine": 1,
+      "original_rms_dbfs": -23.43,
+      "new_rms_dbfs": -22.77,
+      "peak_dbfs": -9.49,
+      "original_band_percent": [
+        22.39,
+        38.38,
+        27.28,
+        8.85,
+        3.09
+      ],
+      "new_band_percent": [
+        26.52,
+        33.21,
+        26.65,
+        10.93,
+        2.69
+      ],
+      "duration_sec": 7.984,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "ban23.wav",
+      "new": "d30_e1_left_inside_engine_body_high.wav",
+      "route": "inside_body",
+      "engine": 1,
+      "original_rms_dbfs": -12.16,
+      "new_rms_dbfs": -17.99,
+      "peak_dbfs": -7.46,
+      "original_band_percent": [
+        73.17,
+        16.93,
+        2.99,
+        5.24,
+        1.64
+      ],
+      "new_band_percent": [
+        82.04,
+        17.52,
+        0.37,
+        0.0,
+        0.06
+      ],
+      "duration_sec": 7.984,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "ban23.wav",
+      "new": "d30_e1_left_inside_compressor_harmonics_high.wav",
+      "route": "inside_tone",
+      "engine": 1,
+      "original_rms_dbfs": -12.16,
+      "new_rms_dbfs": -24.71,
+      "peak_dbfs": -10.68,
+      "original_band_percent": [
+        73.17,
+        16.93,
+        2.99,
+        5.24,
+        1.64
+      ],
+      "new_band_percent": [
+        0.0,
+        0.0,
+        18.48,
+        64.49,
+        17.02
+      ],
+      "duration_sec": 7.984,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "ban24.wav",
+      "new": "d30_e1_left_inside_engine_body_takeoff.wav",
+      "route": "inside_body",
+      "engine": 1,
+      "original_rms_dbfs": -21.1,
+      "new_rms_dbfs": -20.78,
+      "peak_dbfs": -9.98,
+      "original_band_percent": [
+        73.27,
+        19.05,
+        0.51,
+        5.5,
+        1.63
+      ],
+      "new_band_percent": [
+        80.94,
+        18.86,
+        0.14,
+        0.01,
+        0.04
+      ],
+      "duration_sec": 7.981,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "ban24.wav",
+      "new": "d30_e1_left_inside_compressor_harmonics_takeoff.wav",
+      "route": "inside_tone",
+      "engine": 1,
+      "original_rms_dbfs": -21.1,
+      "new_rms_dbfs": -27.1,
+      "peak_dbfs": -11.56,
+      "original_band_percent": [
+        73.27,
+        19.05,
+        0.51,
+        5.5,
+        1.63
+      ],
+      "new_band_percent": [
+        0.0,
+        0.0,
+        2.3,
+        77.15,
+        20.54
+      ],
+      "duration_sec": 7.981,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban21.wav",
+      "new": "d30_e1_left_outside_compressor_whine_low.wav",
+      "route": "intake",
+      "engine": 1,
+      "original_rms_dbfs": -12.13,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -3.45,
+      "original_band_percent": [
+        14.71,
+        2.82,
+        74.2,
+        5.89,
+        2.33
+      ],
+      "new_band_percent": [
+        1.93,
+        2.64,
+        85.8,
+        7.31,
+        2.31
+      ],
+      "duration_sec": 3.336,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban22.wav",
+      "new": "d30_e1_left_outside_compressor_whine_mid.wav",
+      "route": "intake",
+      "engine": 1,
+      "original_rms_dbfs": -11.72,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -7.1,
+      "original_band_percent": [
+        0.44,
+        1.86,
+        86.46,
+        9.91,
+        1.32
+      ],
+      "new_band_percent": [
+        0.11,
+        1.3,
+        86.92,
+        10.67,
+        1.0
+      ],
+      "duration_sec": 4.145,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban23.wav",
+      "new": "d30_e1_left_outside_compressor_whine_high.wav",
+      "route": "intake",
+      "engine": 1,
+      "original_rms_dbfs": -11.65,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -3.75,
+      "original_band_percent": [
+        6.04,
+        20.35,
+        16.33,
+        44.49,
+        12.78
+      ],
+      "new_band_percent": [
+        1.78,
+        14.65,
+        19.51,
+        53.08,
+        10.97
+      ],
+      "duration_sec": 4.534,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban24.wav",
+      "new": "d30_e1_left_outside_compressor_whine_takeoff.wav",
+      "route": "intake",
+      "engine": 1,
+      "original_rms_dbfs": -10.21,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -5.67,
+      "original_band_percent": [
+        0.53,
+        2.06,
+        3.61,
+        93.68,
+        0.11
+      ],
+      "new_band_percent": [
+        0.07,
+        1.48,
+        3.41,
+        94.96,
+        0.09
+      ],
+      "duration_sec": 7.975,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "ban2tm.wav",
+      "new": "d30_e1_left_inside_low_frequency_bed.wav",
+      "route": "inside_body",
+      "engine": 1,
+      "original_rms_dbfs": -4.45,
+      "new_rms_dbfs": -18.42,
+      "peak_dbfs": -12.83,
+      "original_band_percent": [
+        68.81,
+        30.93,
+        0.2,
+        0.01,
+        0.0
+      ],
+      "new_band_percent": [
+        74.78,
+        25.05,
+        0.16,
+        0.01,
+        0.0
+      ],
+      "duration_sec": 9.992,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban2t.wav",
+      "new": "d30_e1_left_outside_exhaust_broadband_bed.wav",
+      "route": "exhaust",
+      "engine": 1,
+      "original_rms_dbfs": -9.15,
+      "new_rms_dbfs": -13.15,
+      "peak_dbfs": -2.28,
+      "original_band_percent": [
+        18.89,
+        46.97,
+        27.42,
+        6.49,
+        0.2
+      ],
+      "new_band_percent": [
+        33.07,
+        48.95,
+        16.02,
+        1.91,
+        0.04
+      ],
+      "duration_sec": 21.965,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban11.wav",
+      "new": "d30_e1_left_outside_compressor_whine_low_aux.wav",
+      "route": "intake",
+      "engine": 1,
+      "original_rms_dbfs": -17.83,
+      "new_rms_dbfs": -17.7,
+      "peak_dbfs": -5.26,
+      "original_band_percent": [
+        12.26,
+        10.34,
+        18.63,
+        53.87,
+        4.82
+      ],
+      "new_band_percent": [
+        2.01,
+        6.65,
+        22.15,
+        64.5,
+        4.69
+      ],
+      "duration_sec": 14.98,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban12.wav",
+      "new": "d30_e1_left_outside_compressor_whine_mid_aux.wav",
+      "route": "intake",
+      "engine": 1,
+      "original_rms_dbfs": -14.65,
+      "new_rms_dbfs": -15.53,
+      "peak_dbfs": -2.0,
+      "original_band_percent": [
+        23.19,
+        36.16,
+        14.63,
+        24.8,
+        1.15
+      ],
+      "new_band_percent": [
+        5.19,
+        33.62,
+        21.81,
+        37.97,
+        1.42
+      ],
+      "duration_sec": 13.985,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban13.wav",
+      "new": "d30_e1_left_outside_exhaust_roar_mid.wav",
+      "route": "exhaust",
+      "engine": 1,
+      "original_rms_dbfs": -12.56,
+      "new_rms_dbfs": -13.15,
+      "peak_dbfs": -2.58,
+      "original_band_percent": [
+        61.77,
+        35.09,
+        2.03,
+        0.26,
+        0.0
+      ],
+      "new_band_percent": [
+        74.86,
+        24.56,
+        0.46,
+        0.03,
+        0.0
+      ],
+      "duration_sec": 8.302,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban14.wav",
+      "new": "d30_e1_left_outside_exhaust_roar_high.wav",
+      "route": "exhaust",
+      "engine": 1,
+      "original_rms_dbfs": -14.11,
+      "new_rms_dbfs": -13.9,
+      "peak_dbfs": -2.75,
+      "original_band_percent": [
+        72.17,
+        14.61,
+        10.38,
+        2.76,
+        0.06
+      ],
+      "new_band_percent": [
+        89.81,
+        7.3,
+        2.54,
+        0.32,
+        0.0
+      ],
+      "duration_sec": 12.021,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "ban1strt.wav",
+      "new": "d30_e1_left_inside_starter.wav",
+      "route": "transition",
+      "engine": 1,
+      "original_rms_dbfs": -28.66,
+      "new_rms_dbfs": -28.66,
+      "peak_dbfs": -12.1,
+      "original_band_percent": [
+        47.02,
+        51.62,
+        1.05,
+        0.16,
+        0.07
+      ],
+      "new_band_percent": [
+        47.02,
+        51.62,
+        1.05,
+        0.16,
+        0.07
+      ],
+      "duration_sec": 20.406,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban1strt.wav",
+      "new": "d30_e1_left_outside_starter.wav",
+      "route": "transition",
+      "engine": 1,
+      "original_rms_dbfs": -17.08,
+      "new_rms_dbfs": -17.74,
+      "peak_dbfs": -1.5,
+      "original_band_percent": [
+        5.04,
+        13.19,
+        58.56,
+        19.0,
+        4.17
+      ],
+      "new_band_percent": [
+        5.04,
+        13.19,
+        58.56,
+        19.0,
+        4.17
+      ],
+      "duration_sec": 40.572,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "ban2strt.wav",
+      "new": "d30_e1_left_inside_ignition.wav",
+      "route": "transition",
+      "engine": 1,
+      "original_rms_dbfs": -21.87,
+      "new_rms_dbfs": -21.87,
+      "peak_dbfs": -6.06,
+      "original_band_percent": [
+        95.25,
+        3.67,
+        0.14,
+        0.05,
+        0.06
+      ],
+      "new_band_percent": [
+        95.25,
+        3.67,
+        0.14,
+        0.05,
+        0.06
+      ],
+      "duration_sec": 20.531,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban2strt.wav",
+      "new": "d30_e1_left_outside_ignition.wav",
+      "route": "transition",
+      "engine": 1,
+      "original_rms_dbfs": -13.43,
+      "new_rms_dbfs": -14.93,
+      "peak_dbfs": -1.5,
+      "original_band_percent": [
+        7.16,
+        14.42,
+        65.85,
+        7.98,
+        4.56
+      ],
+      "new_band_percent": [
+        7.16,
+        14.42,
+        65.85,
+        7.98,
+        4.56
+      ],
+      "duration_sec": 19.965,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "ban2shut.wav",
+      "new": "d30_e1_left_inside_shutdown.wav",
+      "route": "transition",
+      "engine": 1,
+      "original_rms_dbfs": -24.86,
+      "new_rms_dbfs": -24.86,
+      "peak_dbfs": -8.78,
+      "original_band_percent": [
+        92.14,
+        2.81,
+        0.17,
+        0.02,
+        0.04
+      ],
+      "new_band_percent": [
+        92.14,
+        2.81,
+        0.17,
+        0.02,
+        0.04
+      ],
+      "duration_sec": 45.844,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xban2shut.wav",
+      "new": "d30_e1_left_outside_shutdown.wav",
+      "route": "transition",
+      "engine": 1,
+      "original_rms_dbfs": -17.84,
+      "new_rms_dbfs": -17.84,
+      "peak_dbfs": -2.79,
+      "original_band_percent": [
+        2.29,
+        29.22,
+        24.01,
+        37.59,
+        6.89
+      ],
+      "new_band_percent": [
+        2.29,
+        29.22,
+        24.01,
+        37.59,
+        6.89
+      ],
+      "duration_sec": 11.624,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "bbn20.wav",
+      "new": "d30_e2_center_inside_engine_body_idle.wav",
+      "route": "inside_body",
+      "engine": 2,
+      "original_rms_dbfs": -21.29,
+      "new_rms_dbfs": -20.31,
+      "peak_dbfs": -7.81,
+      "original_band_percent": [
+        71.45,
+        23.45,
+        4.15,
+        0.26,
+        0.68
+      ],
+      "new_band_percent": [
+        77.33,
+        18.66,
+        3.34,
+        0.2,
+        0.47
+      ],
+      "duration_sec": 7.991,
+      "loop_phase_shift_samples": 83232
+    },
+    {
+      "old": "bbn21.wav",
+      "new": "d30_e2_center_inside_engine_body_low.wav",
+      "route": "inside_body",
+      "engine": 2,
+      "original_rms_dbfs": -12.9,
+      "new_rms_dbfs": -15.39,
+      "peak_dbfs": -4.31,
+      "original_band_percent": [
+        79.48,
+        15.7,
+        4.13,
+        0.4,
+        0.26
+      ],
+      "new_band_percent": [
+        83.33,
+        12.84,
+        3.33,
+        0.31,
+        0.18
+      ],
+      "duration_sec": 8.957,
+      "loop_phase_shift_samples": 93293
+    },
+    {
+      "old": "bbn22.wav",
+      "new": "d30_e2_center_inside_engine_body_mid.wav",
+      "route": "inside_body",
+      "engine": 2,
+      "original_rms_dbfs": -23.43,
+      "new_rms_dbfs": -22.77,
+      "peak_dbfs": -9.49,
+      "original_band_percent": [
+        22.39,
+        38.38,
+        27.28,
+        8.85,
+        3.09
+      ],
+      "new_band_percent": [
+        26.11,
+        33.32,
+        26.76,
+        11.08,
+        2.73
+      ],
+      "duration_sec": 7.984,
+      "loop_phase_shift_samples": 83161
+    },
+    {
+      "old": "bbn23.wav",
+      "new": "d30_e2_center_inside_engine_body_high.wav",
+      "route": "inside_body",
+      "engine": 2,
+      "original_rms_dbfs": -12.16,
+      "new_rms_dbfs": -17.99,
+      "peak_dbfs": -7.46,
+      "original_band_percent": [
+        73.17,
+        16.93,
+        2.99,
+        5.24,
+        1.64
+      ],
+      "new_band_percent": [
+        81.96,
+        17.61,
+        0.37,
+        0.0,
+        0.06
+      ],
+      "duration_sec": 7.984,
+      "loop_phase_shift_samples": 83165
+    },
+    {
+      "old": "bbn23.wav",
+      "new": "d30_e2_center_inside_compressor_harmonics_high.wav",
+      "route": "inside_tone",
+      "engine": 2,
+      "original_rms_dbfs": -12.16,
+      "new_rms_dbfs": -24.71,
+      "peak_dbfs": -10.68,
+      "original_band_percent": [
+        73.17,
+        16.93,
+        2.99,
+        5.24,
+        1.64
+      ],
+      "new_band_percent": [
+        0.0,
+        0.0,
+        18.48,
+        64.5,
+        17.02
+      ],
+      "duration_sec": 7.984,
+      "loop_phase_shift_samples": 83165
+    },
+    {
+      "old": "bbn24.wav",
+      "new": "d30_e2_center_inside_engine_body_takeoff.wav",
+      "route": "inside_body",
+      "engine": 2,
+      "original_rms_dbfs": -21.1,
+      "new_rms_dbfs": -20.78,
+      "peak_dbfs": -9.98,
+      "original_band_percent": [
+        73.27,
+        19.05,
+        0.51,
+        5.5,
+        1.63
+      ],
+      "new_band_percent": [
+        80.9,
+        18.9,
+        0.14,
+        0.01,
+        0.04
+      ],
+      "duration_sec": 7.981,
+      "loop_phase_shift_samples": 83129
+    },
+    {
+      "old": "bbn24.wav",
+      "new": "d30_e2_center_inside_compressor_harmonics_takeoff.wav",
+      "route": "inside_tone",
+      "engine": 2,
+      "original_rms_dbfs": -21.1,
+      "new_rms_dbfs": -27.1,
+      "peak_dbfs": -11.56,
+      "original_band_percent": [
+        73.27,
+        19.05,
+        0.51,
+        5.5,
+        1.63
+      ],
+      "new_band_percent": [
+        0.0,
+        0.0,
+        2.28,
+        77.3,
+        20.42
+      ],
+      "duration_sec": 7.981,
+      "loop_phase_shift_samples": 83129
+    },
+    {
+      "old": "xbbn21.wav",
+      "new": "d30_e2_center_outside_compressor_whine_low.wav",
+      "route": "intake",
+      "engine": 2,
+      "original_rms_dbfs": -12.13,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -3.45,
+      "original_band_percent": [
+        14.71,
+        2.82,
+        74.2,
+        5.89,
+        2.33
+      ],
+      "new_band_percent": [
+        1.84,
+        2.63,
+        86.04,
+        7.24,
+        2.24
+      ],
+      "duration_sec": 3.336,
+      "loop_phase_shift_samples": 34749
+    },
+    {
+      "old": "xbbn22.wav",
+      "new": "d30_e2_center_outside_compressor_whine_mid.wav",
+      "route": "intake",
+      "engine": 2,
+      "original_rms_dbfs": -11.88,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -6.93,
+      "original_band_percent": [
+        0.46,
+        1.93,
+        84.27,
+        11.87,
+        1.47
+      ],
+      "new_band_percent": [
+        0.11,
+        1.3,
+        85.01,
+        12.5,
+        1.09
+      ],
+      "duration_sec": 4.206,
+      "loop_phase_shift_samples": 43807
+    },
+    {
+      "old": "xbbn23.wav",
+      "new": "d30_e2_center_outside_compressor_whine_high.wav",
+      "route": "intake",
+      "engine": 2,
+      "original_rms_dbfs": -11.63,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -3.47,
+      "original_band_percent": [
+        6.55,
+        21.95,
+        24.93,
+        34.72,
+        11.85
+      ],
+      "new_band_percent": [
+        1.91,
+        15.8,
+        30.33,
+        41.65,
+        10.31
+      ],
+      "duration_sec": 6.265,
+      "loop_phase_shift_samples": 65255
+    },
+    {
+      "old": "xbbn24.wav",
+      "new": "d30_e2_center_outside_compressor_whine_takeoff.wav",
+      "route": "intake",
+      "engine": 2,
+      "original_rms_dbfs": -10.18,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -5.69,
+      "original_band_percent": [
+        0.54,
+        2.15,
+        3.72,
+        93.48,
+        0.11
+      ],
+      "new_band_percent": [
+        0.07,
+        1.57,
+        3.54,
+        94.73,
+        0.09
+      ],
+      "duration_sec": 8.664,
+      "loop_phase_shift_samples": 90243
+    },
+    {
+      "old": "xbbn11.wav",
+      "new": "d30_e2_center_outside_compressor_whine_low_aux.wav",
+      "route": "intake",
+      "engine": 2,
+      "original_rms_dbfs": -17.83,
+      "new_rms_dbfs": -17.7,
+      "peak_dbfs": -5.3,
+      "original_band_percent": [
+        12.34,
+        10.18,
+        18.88,
+        53.7,
+        4.84
+      ],
+      "new_band_percent": [
+        2.03,
+        6.62,
+        22.26,
+        64.39,
+        4.69
+      ],
+      "duration_sec": 14.98,
+      "loop_phase_shift_samples": 156030
+    },
+    {
+      "old": "xbbn12.wav",
+      "new": "d30_e2_center_outside_compressor_whine_mid_aux.wav",
+      "route": "intake",
+      "engine": 2,
+      "original_rms_dbfs": -13.84,
+      "new_rms_dbfs": -15.03,
+      "peak_dbfs": -1.62,
+      "original_band_percent": [
+        23.85,
+        35.28,
+        14.18,
+        25.45,
+        1.19
+      ],
+      "new_band_percent": [
+        5.16,
+        33.66,
+        21.05,
+        38.68,
+        1.45
+      ],
+      "duration_sec": 20.393,
+      "loop_phase_shift_samples": 212415
+    },
+    {
+      "old": "xbbn13.wav",
+      "new": "d30_e2_center_outside_exhaust_roar_mid.wav",
+      "route": "exhaust",
+      "engine": 2,
+      "original_rms_dbfs": -12.56,
+      "new_rms_dbfs": -13.15,
+      "peak_dbfs": -2.58,
+      "original_band_percent": [
+        61.77,
+        35.09,
+        2.03,
+        0.26,
+        0.0
+      ],
+      "new_band_percent": [
+        74.7,
+        24.72,
+        0.47,
+        0.03,
+        0.0
+      ],
+      "duration_sec": 8.302,
+      "loop_phase_shift_samples": 86472
+    },
+    {
+      "old": "xbbn14.wav",
+      "new": "d30_e2_center_outside_exhaust_roar_high.wav",
+      "route": "exhaust",
+      "engine": 2,
+      "original_rms_dbfs": -14.11,
+      "new_rms_dbfs": -13.9,
+      "peak_dbfs": -2.75,
+      "original_band_percent": [
+        72.17,
+        14.61,
+        10.38,
+        2.76,
+        0.06
+      ],
+      "new_band_percent": [
+        89.6,
+        7.49,
+        2.55,
+        0.33,
+        0.0
+      ],
+      "duration_sec": 12.021,
+      "loop_phase_shift_samples": 125211
+    },
+    {
+      "old": "bbn1strt.wav",
+      "new": "d30_e2_center_inside_starter.wav",
+      "route": "transition",
+      "engine": 2,
+      "original_rms_dbfs": -28.66,
+      "new_rms_dbfs": -28.66,
+      "peak_dbfs": -12.1,
+      "original_band_percent": [
+        47.02,
+        51.62,
+        1.05,
+        0.16,
+        0.07
+      ],
+      "new_band_percent": [
+        47.02,
+        51.62,
+        1.05,
+        0.16,
+        0.07
+      ],
+      "duration_sec": 20.406,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xbbn1strt.wav",
+      "new": "d30_e2_center_outside_starter.wav",
+      "route": "transition",
+      "engine": 2,
+      "original_rms_dbfs": -17.08,
+      "new_rms_dbfs": -17.74,
+      "peak_dbfs": -1.5,
+      "original_band_percent": [
+        5.04,
+        13.19,
+        58.56,
+        19.0,
+        4.17
+      ],
+      "new_band_percent": [
+        5.04,
+        13.19,
+        58.56,
+        19.0,
+        4.17
+      ],
+      "duration_sec": 40.572,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "bbn2strt.wav",
+      "new": "d30_e2_center_inside_ignition.wav",
+      "route": "transition",
+      "engine": 2,
+      "original_rms_dbfs": -21.87,
+      "new_rms_dbfs": -21.87,
+      "peak_dbfs": -6.06,
+      "original_band_percent": [
+        95.25,
+        3.67,
+        0.14,
+        0.05,
+        0.06
+      ],
+      "new_band_percent": [
+        95.25,
+        3.67,
+        0.14,
+        0.05,
+        0.06
+      ],
+      "duration_sec": 20.531,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xbbn2strt.wav",
+      "new": "d30_e2_center_outside_ignition.wav",
+      "route": "transition",
+      "engine": 2,
+      "original_rms_dbfs": -13.43,
+      "new_rms_dbfs": -14.93,
+      "peak_dbfs": -1.5,
+      "original_band_percent": [
+        7.16,
+        14.42,
+        65.85,
+        7.98,
+        4.56
+      ],
+      "new_band_percent": [
+        7.16,
+        14.42,
+        65.85,
+        7.98,
+        4.56
+      ],
+      "duration_sec": 19.965,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "bbn2shut.wav",
+      "new": "d30_e2_center_inside_shutdown.wav",
+      "route": "transition",
+      "engine": 2,
+      "original_rms_dbfs": -24.86,
+      "new_rms_dbfs": -24.86,
+      "peak_dbfs": -8.78,
+      "original_band_percent": [
+        92.14,
+        2.81,
+        0.17,
+        0.02,
+        0.04
+      ],
+      "new_band_percent": [
+        92.14,
+        2.81,
+        0.17,
+        0.02,
+        0.04
+      ],
+      "duration_sec": 45.844,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xbbn2shut.wav",
+      "new": "d30_e2_center_outside_shutdown.wav",
+      "route": "transition",
+      "engine": 2,
+      "original_rms_dbfs": -17.9,
+      "new_rms_dbfs": -17.9,
+      "peak_dbfs": -2.75,
+      "original_band_percent": [
+        2.33,
+        29.22,
+        23.71,
+        38.21,
+        6.53
+      ],
+      "new_band_percent": [
+        2.33,
+        29.22,
+        23.71,
+        38.21,
+        6.53
+      ],
+      "duration_sec": 11.46,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "bcn20.wav",
+      "new": "d30_e3_right_inside_engine_body_idle.wav",
+      "route": "inside_body",
+      "engine": 3,
+      "original_rms_dbfs": -21.29,
+      "new_rms_dbfs": -20.31,
+      "peak_dbfs": -7.81,
+      "original_band_percent": [
+        71.45,
+        23.45,
+        4.15,
+        0.26,
+        0.68
+      ],
+      "new_band_percent": [
+        77.62,
+        18.42,
+        3.29,
+        0.19,
+        0.46
+      ],
+      "duration_sec": 7.991,
+      "loop_phase_shift_samples": 167614
+    },
+    {
+      "old": "bcn21.wav",
+      "new": "d30_e3_right_inside_engine_body_low.wav",
+      "route": "inside_body",
+      "engine": 3,
+      "original_rms_dbfs": -12.9,
+      "new_rms_dbfs": -15.39,
+      "peak_dbfs": -4.31,
+      "original_band_percent": [
+        79.48,
+        15.7,
+        4.13,
+        0.4,
+        0.26
+      ],
+      "new_band_percent": [
+        83.64,
+        12.59,
+        3.28,
+        0.31,
+        0.17
+      ],
+      "duration_sec": 8.957,
+      "loop_phase_shift_samples": 187877
+    },
+    {
+      "old": "bcn22.wav",
+      "new": "d30_e3_right_inside_engine_body_mid.wav",
+      "route": "inside_body",
+      "engine": 3,
+      "original_rms_dbfs": -23.43,
+      "new_rms_dbfs": -22.77,
+      "peak_dbfs": -9.49,
+      "original_band_percent": [
+        22.39,
+        38.38,
+        27.28,
+        8.85,
+        3.09
+      ],
+      "new_band_percent": [
+        26.48,
+        33.31,
+        26.56,
+        10.95,
+        2.71
+      ],
+      "duration_sec": 7.984,
+      "loop_phase_shift_samples": 167473
+    },
+    {
+      "old": "bcn23.wav",
+      "new": "d30_e3_right_inside_engine_body_high.wav",
+      "route": "inside_body",
+      "engine": 3,
+      "original_rms_dbfs": -12.16,
+      "new_rms_dbfs": -17.99,
+      "peak_dbfs": -7.46,
+      "original_band_percent": [
+        73.17,
+        16.93,
+        2.99,
+        5.24,
+        1.64
+      ],
+      "new_band_percent": [
+        81.82,
+        17.74,
+        0.37,
+        0.0,
+        0.06
+      ],
+      "duration_sec": 7.984,
+      "loop_phase_shift_samples": 167479
+    },
+    {
+      "old": "bcn23.wav",
+      "new": "d30_e3_right_inside_compressor_harmonics_high.wav",
+      "route": "inside_tone",
+      "engine": 3,
+      "original_rms_dbfs": -12.16,
+      "new_rms_dbfs": -24.71,
+      "peak_dbfs": -10.68,
+      "original_band_percent": [
+        73.17,
+        16.93,
+        2.99,
+        5.24,
+        1.64
+      ],
+      "new_band_percent": [
+        0.0,
+        0.0,
+        18.44,
+        64.49,
+        17.07
+      ],
+      "duration_sec": 7.984,
+      "loop_phase_shift_samples": 167479
+    },
+    {
+      "old": "bcn24.wav",
+      "new": "d30_e3_right_inside_engine_body_takeoff.wav",
+      "route": "inside_body",
+      "engine": 3,
+      "original_rms_dbfs": -21.1,
+      "new_rms_dbfs": -20.78,
+      "peak_dbfs": -9.98,
+      "original_band_percent": [
+        73.27,
+        19.05,
+        0.51,
+        5.5,
+        1.63
+      ],
+      "new_band_percent": [
+        81.03,
+        18.77,
+        0.14,
+        0.01,
+        0.04
+      ],
+      "duration_sec": 7.981,
+      "loop_phase_shift_samples": 167407
+    },
+    {
+      "old": "bcn24.wav",
+      "new": "d30_e3_right_inside_compressor_harmonics_takeoff.wav",
+      "route": "inside_tone",
+      "engine": 3,
+      "original_rms_dbfs": -21.1,
+      "new_rms_dbfs": -27.1,
+      "peak_dbfs": -11.56,
+      "original_band_percent": [
+        73.27,
+        19.05,
+        0.51,
+        5.5,
+        1.63
+      ],
+      "new_band_percent": [
+        0.0,
+        0.0,
+        2.31,
+        77.11,
+        20.58
+      ],
+      "duration_sec": 7.981,
+      "loop_phase_shift_samples": 167407
+    },
+    {
+      "old": "xbcn21.wav",
+      "new": "d30_e3_right_outside_compressor_whine_low.wav",
+      "route": "intake",
+      "engine": 3,
+      "original_rms_dbfs": -12.13,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -3.45,
+      "original_band_percent": [
+        14.71,
+        2.82,
+        74.2,
+        5.89,
+        2.33
+      ],
+      "new_band_percent": [
+        1.95,
+        2.64,
+        85.67,
+        7.4,
+        2.34
+      ],
+      "duration_sec": 3.336,
+      "loop_phase_shift_samples": 69978
+    },
+    {
+      "old": "xbcn22.wav",
+      "new": "d30_e3_right_outside_compressor_whine_mid.wav",
+      "route": "intake",
+      "engine": 3,
+      "original_rms_dbfs": -11.88,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -6.93,
+      "original_band_percent": [
+        0.46,
+        1.93,
+        84.27,
+        11.87,
+        1.47
+      ],
+      "new_band_percent": [
+        0.11,
+        1.33,
+        85.15,
+        12.34,
+        1.07
+      ],
+      "duration_sec": 4.206,
+      "loop_phase_shift_samples": 88220
+    },
+    {
+      "old": "xbcn23.wav",
+      "new": "d30_e3_right_outside_compressor_whine_high.wav",
+      "route": "intake",
+      "engine": 3,
+      "original_rms_dbfs": -11.63,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -3.47,
+      "original_band_percent": [
+        6.55,
+        21.95,
+        24.93,
+        34.72,
+        11.85
+      ],
+      "new_band_percent": [
+        1.93,
+        15.78,
+        30.33,
+        41.69,
+        10.27
+      ],
+      "duration_sec": 6.265,
+      "loop_phase_shift_samples": 131412
+    },
+    {
+      "old": "xbcn24.wav",
+      "new": "d30_e3_right_outside_compressor_whine_takeoff.wav",
+      "route": "intake",
+      "engine": 3,
+      "original_rms_dbfs": -10.18,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -5.69,
+      "original_band_percent": [
+        0.54,
+        2.15,
+        3.72,
+        93.48,
+        0.11
+      ],
+      "new_band_percent": [
+        0.07,
+        1.58,
+        3.56,
+        94.7,
+        0.1
+      ],
+      "duration_sec": 8.664,
+      "loop_phase_shift_samples": 181735
+    },
+    {
+      "old": "bcn2tm.wav",
+      "new": "d30_e3_right_inside_low_frequency_bed.wav",
+      "route": "inside_body",
+      "engine": 3,
+      "original_rms_dbfs": -4.45,
+      "new_rms_dbfs": -18.42,
+      "peak_dbfs": -12.83,
+      "original_band_percent": [
+        68.81,
+        30.93,
+        0.2,
+        0.01,
+        0.0
+      ],
+      "new_band_percent": [
+        74.81,
+        25.01,
+        0.16,
+        0.01,
+        0.0
+      ],
+      "duration_sec": 9.992,
+      "loop_phase_shift_samples": 209592
+    },
+    {
+      "old": "xbcn2t.wav",
+      "new": "d30_e3_right_outside_exhaust_broadband_bed.wav",
+      "route": "exhaust",
+      "engine": 3,
+      "original_rms_dbfs": -9.47,
+      "new_rms_dbfs": -13.15,
+      "peak_dbfs": -2.51,
+      "original_band_percent": [
+        17.51,
+        45.26,
+        29.5,
+        7.35,
+        0.33
+      ],
+      "new_band_percent": [
+        31.51,
+        48.62,
+        17.58,
+        2.22,
+        0.06
+      ],
+      "duration_sec": 21.98,
+      "loop_phase_shift_samples": 461052
+    },
+    {
+      "old": "xbcn11.wav",
+      "new": "d30_e3_right_outside_compressor_whine_low_aux.wav",
+      "route": "intake",
+      "engine": 3,
+      "original_rms_dbfs": -13.18,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -2.66,
+      "original_band_percent": [
+        0.01,
+        0.59,
+        35.2,
+        44.91,
+        19.29
+      ],
+      "new_band_percent": [
+        0.0,
+        0.5,
+        36.67,
+        46.53,
+        16.3
+      ],
+      "duration_sec": 5.311,
+      "loop_phase_shift_samples": 111401
+    },
+    {
+      "old": "xbcn12.wav",
+      "new": "d30_e3_right_outside_compressor_whine_mid_aux.wav",
+      "route": "intake",
+      "engine": 3,
+      "original_rms_dbfs": -7.8,
+      "new_rms_dbfs": -14.89,
+      "peak_dbfs": -6.74,
+      "original_band_percent": [
+        0.54,
+        4.55,
+        85.32,
+        9.33,
+        0.25
+      ],
+      "new_band_percent": [
+        0.1,
+        3.56,
+        86.38,
+        9.76,
+        0.19
+      ],
+      "duration_sec": 5.22,
+      "loop_phase_shift_samples": 109502
+    },
+    {
+      "old": "xbcn13.wav",
+      "new": "d30_e3_right_outside_exhaust_roar_mid.wav",
+      "route": "exhaust",
+      "engine": 3,
+      "original_rms_dbfs": -10.53,
+      "new_rms_dbfs": -13.15,
+      "peak_dbfs": -3.37,
+      "original_band_percent": [
+        73.7,
+        26.29,
+        0.01,
+        0.0,
+        0.0
+      ],
+      "new_band_percent": [
+        81.22,
+        18.77,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "duration_sec": 2.63,
+      "loop_phase_shift_samples": 55174
+    },
+    {
+      "old": "xbcn14.wav",
+      "new": "d30_e3_right_outside_exhaust_roar_high.wav",
+      "route": "exhaust",
+      "engine": 3,
+      "original_rms_dbfs": -14.11,
+      "new_rms_dbfs": -13.9,
+      "peak_dbfs": -2.75,
+      "original_band_percent": [
+        72.17,
+        14.61,
+        10.38,
+        2.76,
+        0.06
+      ],
+      "new_band_percent": [
+        89.51,
+        7.54,
+        2.58,
+        0.33,
+        0.0
+      ],
+      "duration_sec": 12.021,
+      "loop_phase_shift_samples": 252153
+    },
+    {
+      "old": "bcn1strt.wav",
+      "new": "d30_e3_right_inside_starter.wav",
+      "route": "transition",
+      "engine": 3,
+      "original_rms_dbfs": -28.66,
+      "new_rms_dbfs": -28.66,
+      "peak_dbfs": -12.1,
+      "original_band_percent": [
+        47.02,
+        51.62,
+        1.05,
+        0.16,
+        0.07
+      ],
+      "new_band_percent": [
+        47.02,
+        51.62,
+        1.05,
+        0.16,
+        0.07
+      ],
+      "duration_sec": 20.406,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xbcn1strt.wav",
+      "new": "d30_e3_right_outside_starter.wav",
+      "route": "transition",
+      "engine": 3,
+      "original_rms_dbfs": -17.08,
+      "new_rms_dbfs": -17.74,
+      "peak_dbfs": -1.5,
+      "original_band_percent": [
+        5.04,
+        13.19,
+        58.56,
+        19.0,
+        4.17
+      ],
+      "new_band_percent": [
+        5.04,
+        13.19,
+        58.56,
+        19.0,
+        4.17
+      ],
+      "duration_sec": 40.572,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "bcn2strt.wav",
+      "new": "d30_e3_right_inside_ignition.wav",
+      "route": "transition",
+      "engine": 3,
+      "original_rms_dbfs": -21.87,
+      "new_rms_dbfs": -21.87,
+      "peak_dbfs": -6.06,
+      "original_band_percent": [
+        95.25,
+        3.67,
+        0.14,
+        0.05,
+        0.06
+      ],
+      "new_band_percent": [
+        95.25,
+        3.67,
+        0.14,
+        0.05,
+        0.06
+      ],
+      "duration_sec": 20.531,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xbcn2strt.wav",
+      "new": "d30_e3_right_outside_ignition.wav",
+      "route": "transition",
+      "engine": 3,
+      "original_rms_dbfs": -13.43,
+      "new_rms_dbfs": -14.93,
+      "peak_dbfs": -1.5,
+      "original_band_percent": [
+        7.16,
+        14.42,
+        65.85,
+        7.98,
+        4.56
+      ],
+      "new_band_percent": [
+        7.16,
+        14.42,
+        65.85,
+        7.98,
+        4.56
+      ],
+      "duration_sec": 19.965,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "bcn2shut.wav",
+      "new": "d30_e3_right_inside_shutdown.wav",
+      "route": "transition",
+      "engine": 3,
+      "original_rms_dbfs": -24.86,
+      "new_rms_dbfs": -24.86,
+      "peak_dbfs": -8.78,
+      "original_band_percent": [
+        92.14,
+        2.81,
+        0.17,
+        0.02,
+        0.04
+      ],
+      "new_band_percent": [
+        92.14,
+        2.81,
+        0.17,
+        0.02,
+        0.04
+      ],
+      "duration_sec": 45.844,
+      "loop_phase_shift_samples": 0
+    },
+    {
+      "old": "xbcn2shut.wav",
+      "new": "d30_e3_right_outside_shutdown.wav",
+      "route": "transition",
+      "engine": 3,
+      "original_rms_dbfs": -17.9,
+      "new_rms_dbfs": -17.9,
+      "peak_dbfs": -2.75,
+      "original_band_percent": [
+        2.33,
+        29.22,
+        23.71,
+        38.21,
+        6.53
+      ],
+      "new_band_percent": [
+        2.33,
+        29.22,
+        23.71,
+        38.21,
+        6.53
+      ],
+      "duration_sec": 11.46,
+      "loop_phase_shift_samples": 0
+    }
+  ]
+}

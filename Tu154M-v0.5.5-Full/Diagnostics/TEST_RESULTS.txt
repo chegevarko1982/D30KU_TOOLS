@@ -1,0 +1,4 @@
+PASS: packet parser, stale/missing values, unique keys. No live SimConnect test.
+PASS: XML selection, metadata, source preservation, absent package handling.
+PASS: simulated dispatch stops on NULL packet.
+Not tested: Windows DLL loading, live SimConnect transport, actual aircraft LVAR values, audio rendering and VFS order. No simulation acceptance result.

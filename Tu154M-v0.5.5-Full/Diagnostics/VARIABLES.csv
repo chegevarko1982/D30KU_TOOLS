@@ -1,0 +1,31 @@
+﻿key,SimConnect name,unit
+gpu_present,L:T154_anim_gpu_present,number
+gpu_work,L:T154_anim_gpu_work,number
+gpu_loop,L:T154SND_gpu_run_LP,number
+gpu_start,L:T154SND_gpu_start,number
+gpu_stop,L:T154SND_gpu_stop,number
+gpu_switch,L:T154_switchers_eng_gpu_on,number
+apu_int,L:T154SND_apu_int_LP,number
+apu_ext,L:T154SND_apu_ext_LP,number
+apu_rpm_custom,L:T154X_sim_custom_gauges_eng_apu_rpm_new,number
+apu_button_start,L:T154_buttons_eng_apu_start,number
+apu_button_stop,L:T154_buttons_eng_apu_stop,number
+apu_door,L:T154_anim_apu_doors,number
+master_cut,L:T154SND_master_cut,number
+eng_mix,L:T154SND_eng_mix,number
+inverter,L:T154SND_inverters_LP,number
+inverter_res,L:T154SND_inverters_res_LP,number
+air_cond,L:T154SND_air_cond_LP,number
+starter_cutout_int,L:T154SND_starter_cutout_int,number
+starter_cutout_ext,L:T154SND_starter_cutout_ext,number
+apu_rpm_sim,APU PCT RPM,percent
+external_available,EXTERNAL POWER AVAILABLE:1,bool
+external_on,EXTERNAL POWER ON:1,bool
+battery,ELECTRICAL MASTER BATTERY:1,bool
+camera,CAMERA STATE,Enum
+n2_1,TURB ENG N2:1,percent
+n2_2,TURB ENG N2:2,percent
+n2_3,TURB ENG N2:3,percent
+combustion_1,GENERAL ENG COMBUSTION:1,bool
+combustion_2,GENERAL ENG COMBUSTION:2,bool
+combustion_3,GENERAL ENG COMBUSTION:3,bool

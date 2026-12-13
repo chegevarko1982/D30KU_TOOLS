@@ -1,0 +1,103 @@
+﻿Original WAV;New WAV;Engine;Acoustic layer;RMS before dBFS;RMS after dBFS;Peak dBFS
+ban20.wav;d30_e1_left_inside_engine_body_idle.wav;1;inside_body;-21.29;-20.31;-7.81
+ban21.wav;d30_e1_left_inside_engine_body_low.wav;1;inside_body;-12.9;-15.39;-4.33
+ban22.wav;d30_e1_left_inside_engine_body_mid.wav;1;inside_body;-23.43;-22.77;-9.87
+ban23.wav;d30_e1_left_inside_engine_body_high.wav;1;inside_body;-12.16;-17.99;-7.45
+ban23.wav;d30_e1_left_inside_compressor_harmonics_high.wav;1;inside_tone;-12.16;-24.71;-12.91
+ban24.wav;d30_e1_left_inside_engine_body_takeoff.wav;1;inside_body;-21.1;-20.78;-10.58
+ban24.wav;d30_e1_left_inside_compressor_harmonics_takeoff.wav;1;inside_tone;-21.1;-27.1;-11.25
+xban21.wav;d30_e1_left_outside_compressor_whine_low.wav;1;intake;-12.13;-14.89;-3.45
+xban22.wav;d30_e1_left_outside_compressor_whine_mid.wav;1;intake;-11.72;-14.89;-7.1
+xban23.wav;d30_e1_left_outside_compressor_whine_high.wav;1;intake;-11.65;-14.89;-3.75
+xban24.wav;d30_e1_left_outside_compressor_whine_takeoff.wav;1;intake;-10.21;-14.89;-5.67
+ban2tm.wav;d30_e1_left_inside_low_frequency_bed.wav;1;inside_body;-4.45;-18.42;-12.83
+xban2t.wav;d30_e1_left_outside_exhaust_broadband_bed.wav;1;exhaust;-9.15;-13.15;-2.28
+xban11.wav;d30_e1_left_outside_compressor_whine_low_aux.wav;1;intake;-17.83;-17.7;-5.26
+xban12.wav;d30_e1_left_outside_compressor_whine_mid_aux.wav;1;intake;-14.65;-15.53;-2.0
+xban13.wav;d30_e1_left_outside_exhaust_roar_mid.wav;1;exhaust;-12.56;-13.15;-2.58
+xban14.wav;d30_e1_left_outside_exhaust_roar_high.wav;1;exhaust;-14.11;-13.9;-2.75
+ban1strt.wav;d30_e1_left_inside_starter.wav;1;transition v0.5.2;-28.73;-29.06;-13.91
+xban1strt.wav;d30_e1_left_outside_starter.wav;1;transition v0.5.2;-17.74;-20.46;-5.49
+ban2strt.wav;d30_e1_left_inside_ignition.wav;1;transition v0.5.2;-21.92;-29.82;-17.6
+xban2strt.wav;d30_e1_left_outside_ignition.wav;1;transition v0.5.2;-14.93;-24.04;-11.04
+ban2shut.wav;d30_e1_left_inside_shutdown.wav;1;transition v0.5.2;-25.5;-27.18;-11.61
+xban2shut.wav;d30_e1_left_outside_shutdown.wav;1;transition v0.5.2;-17.84;-20.34;-5.95
+bbn20.wav;d30_e2_center_inside_engine_body_idle.wav;2;inside_body;-21.29;-20.31;-7.81
+bbn21.wav;d30_e2_center_inside_engine_body_low.wav;2;inside_body;-12.9;-15.39;-4.33
+bbn22.wav;d30_e2_center_inside_engine_body_mid.wav;2;inside_body;-23.43;-22.77;-9.87
+bbn23.wav;d30_e2_center_inside_engine_body_high.wav;2;inside_body;-12.16;-17.99;-7.45
+bbn23.wav;d30_e2_center_inside_compressor_harmonics_high.wav;2;inside_tone;-12.16;-24.71;-12.91
+bbn24.wav;d30_e2_center_inside_engine_body_takeoff.wav;2;inside_body;-21.1;-20.78;-10.58
+bbn24.wav;d30_e2_center_inside_compressor_harmonics_takeoff.wav;2;inside_tone;-21.1;-27.1;-11.25
+xbbn21.wav;d30_e2_center_outside_compressor_whine_low.wav;2;intake;-12.13;-14.89;-3.45
+xbbn22.wav;d30_e2_center_outside_compressor_whine_mid.wav;2;intake;-11.88;-14.89;-6.93
+xbbn23.wav;d30_e2_center_outside_compressor_whine_high.wav;2;intake;-11.63;-14.89;-3.47
+xbbn24.wav;d30_e2_center_outside_compressor_whine_takeoff.wav;2;intake;-10.18;-14.89;-5.69
+xbbn11.wav;d30_e2_center_outside_compressor_whine_low_aux.wav;2;intake;-17.83;-17.7;-5.3
+xbbn12.wav;d30_e2_center_outside_compressor_whine_mid_aux.wav;2;intake;-13.84;-15.03;-1.62
+xbbn13.wav;d30_e2_center_outside_exhaust_roar_mid.wav;2;exhaust;-12.56;-13.15;-2.58
+xbbn14.wav;d30_e2_center_outside_exhaust_roar_high.wav;2;exhaust;-14.11;-13.9;-2.75
+bbn1strt.wav;d30_e2_center_inside_starter.wav;2;transition v0.5.2;-28.73;-29.06;-13.91
+xbbn1strt.wav;d30_e2_center_outside_starter.wav;2;transition v0.5.2;-17.74;-20.46;-5.49
+bbn2strt.wav;d30_e2_center_inside_ignition.wav;2;transition v0.5.2;-21.92;-29.82;-17.6
+xbbn2strt.wav;d30_e2_center_outside_ignition.wav;2;transition v0.5.2;-14.93;-24.04;-11.04
+bbn2shut.wav;d30_e2_center_inside_shutdown.wav;2;transition v0.5.2;-25.5;-27.18;-11.61
+xbbn2shut.wav;d30_e2_center_outside_shutdown.wav;2;transition v0.5.2;-17.9;-20.36;-5.95
+bcn20.wav;d30_e3_right_inside_engine_body_idle.wav;3;inside_body;-21.29;-20.31;-7.81
+bcn21.wav;d30_e3_right_inside_engine_body_low.wav;3;inside_body;-12.9;-15.39;-4.33
+bcn22.wav;d30_e3_right_inside_engine_body_mid.wav;3;inside_body;-23.43;-22.77;-9.87
+bcn23.wav;d30_e3_right_inside_engine_body_high.wav;3;inside_body;-12.16;-17.99;-7.45
+bcn23.wav;d30_e3_right_inside_compressor_harmonics_high.wav;3;inside_tone;-12.16;-24.71;-12.91
+bcn24.wav;d30_e3_right_inside_engine_body_takeoff.wav;3;inside_body;-21.1;-20.78;-10.58
+bcn24.wav;d30_e3_right_inside_compressor_harmonics_takeoff.wav;3;inside_tone;-21.1;-27.1;-11.25
+xbcn21.wav;d30_e3_right_outside_compressor_whine_low.wav;3;intake;-12.13;-14.89;-3.45
+xbcn22.wav;d30_e3_right_outside_compressor_whine_mid.wav;3;intake;-11.88;-14.89;-6.93
+xbcn23.wav;d30_e3_right_outside_compressor_whine_high.wav;3;intake;-11.63;-14.89;-3.47
+xbcn24.wav;d30_e3_right_outside_compressor_whine_takeoff.wav;3;intake;-10.18;-14.89;-5.69
+bcn2tm.wav;d30_e3_right_inside_low_frequency_bed.wav;3;inside_body;-4.45;-18.42;-12.83
+xbcn2t.wav;d30_e3_right_outside_exhaust_broadband_bed.wav;3;exhaust;-9.47;-13.15;-2.51
+xbcn11.wav;d30_e3_right_outside_compressor_whine_low_aux.wav;3;intake;-13.18;-14.89;-2.66
+xbcn12.wav;d30_e3_right_outside_compressor_whine_mid_aux.wav;3;intake;-7.8;-14.89;-6.74
+xbcn13.wav;d30_e3_right_outside_exhaust_roar_mid.wav;3;exhaust;-10.53;-13.15;-3.37
+xbcn14.wav;d30_e3_right_outside_exhaust_roar_high.wav;3;exhaust;-14.11;-13.9;-2.75
+bcn1strt.wav;d30_e3_right_inside_starter.wav;3;transition v0.5.2;-28.73;-29.06;-13.91
+xbcn1strt.wav;d30_e3_right_outside_starter.wav;3;transition v0.5.2;-17.74;-20.46;-5.49
+bcn2strt.wav;d30_e3_right_inside_ignition.wav;3;transition v0.5.2;-21.92;-29.82;-17.6
+xbcn2strt.wav;d30_e3_right_outside_ignition.wav;3;transition v0.5.2;-14.93;-24.04;-11.04
+bcn2shut.wav;d30_e3_right_inside_shutdown.wav;3;transition v0.5.2;-25.5;-27.18;-11.61
+xbcn2shut.wav;d30_e3_right_outside_shutdown.wav;3;transition v0.5.2;-17.9;-20.36;-5.95
+xban2t.wav;d30_e1_left_outside_exhaust_turbulent_rasp.wav;1;exhaust_rasp;;-15.0;-2.53
+xbbn2t.wav;d30_e2_center_outside_exhaust_turbulent_rasp.wav;2;exhaust_rasp;;-15.0;-3.5
+xbcn2t.wav;d30_e3_right_outside_exhaust_turbulent_rasp.wav;3;exhaust_rasp;;-15.0;-3.01
+BAN13.wav;d30_e1_left_inside_structure_resonance_mid.wav;;v05;;-24.0;-12.35
+BAN14.wav;d30_e1_left_inside_structure_resonance_high.wav;;v05;;-24.0;-12.63
+BAN25.wav;d30_e1_left_inside_engine_texture_high.wav;;v05;;-24.0;-10.79
+BAN26.wav;d30_e1_left_inside_compressor_harmonics_mid.wav;;v05;;-24.0;-12.5
+BAN28.wav;d30_e1_left_inside_structure_resonance_takeoff.wav;;v05;;-24.0;-13.62
+BBN13.wav;d30_e2_center_inside_structure_resonance_mid.wav;;v05;;-24.0;-12.35
+BBN14.wav;d30_e2_center_inside_structure_resonance_high.wav;;v05;;-24.0;-12.63
+BBN25.wav;d30_e2_center_inside_engine_texture_high.wav;;v05;;-24.0;-10.79
+BBN26.wav;d30_e2_center_inside_compressor_harmonics_mid.wav;;v05;;-24.0;-12.5
+BBN28.wav;d30_e2_center_inside_structure_resonance_takeoff.wav;;v05;;-24.0;-13.62
+BCN13.wav;d30_e3_right_inside_structure_resonance_mid.wav;;v05;;-24.0;-12.35
+BCN14.wav;d30_e3_right_inside_structure_resonance_high.wav;;v05;;-24.0;-12.63
+BCN25.wav;d30_e3_right_inside_engine_texture_high.wav;;v05;;-24.0;-10.79
+BCN26.wav;d30_e3_right_inside_compressor_harmonics_mid.wav;;v05;;-24.0;-12.5
+BCN28.wav;d30_e3_right_inside_structure_resonance_takeoff.wav;;v05;;-24.0;-13.62
+VSU_Strt.wav;d30_apu_start_inside.wav;;v05;;-25.0;-8.18
+VSU_Act.wav;d30_apu_run_inside.wav;;v05;;-26.0;-12.51
+VSU_Shut.wav;d30_apu_stop_inside.wav;;v05;;-26.0;-4.49
+154_GearDown_l.wav;d30_gear_extend_inside.wav;;v05;;-24.0;-14.22
+154_GearUp_l.wav;d30_gear_retract_inside.wav;;v05;;-24.0;-14.93
+SCV.wav;d30_cabin_air_conditioning.wav;;v05;;-28.0;-14.52
+Tumb_fix.wav;d30_cockpit_toggle_latching.wav;;v05;;-23.0;-3.59
+Tumb_no_fix.wav;d30_cockpit_toggle_momentary.wav;;v05;;-31.39;-3.0
+Galetn.wav;d30_cockpit_rotary_selector.wav;;v05;;-23.41;-3.0
+SMALL_SWITCH.wav;d30_cockpit_small_switch.wav;;v05;;-24.0;-9.87
+Kolp.wav;d30_cockpit_guard_cover.wav;;v05;;-26.37;-3.0
+VSU_Shut.wav 3.3-5.9 sec;d30_apu_low_inside_rpm.wav;APU;RPM texture;-42.42;-23.0;-8.13
+VSU_Shut.wav 3.3-5.9 sec;d30_apu_low_outside_rpm.wav;APU;RPM texture;-42.42;-19.0;-4.35
+VSU_Strt.wav 10.0-12.0 sec;d30_apu_spin_inside_rpm.wav;APU;RPM texture;-31.16;-23.0;-11.01
+VSU_Strt.wav 10.0-12.0 sec;d30_apu_spin_outside_rpm.wav;APU;RPM texture;-31.16;-19.0;-7.09
+VSU_Act.wav 0.25-5.4 sec;d30_apu_run_inside_rpm.wav;APU;RPM texture;-31.62;-23.0;-9.62
+VSU_Act.wav 0.25-5.4 sec;d30_apu_run_outside_rpm.wav;APU;RPM texture;-31.62;-19.0;-5.58

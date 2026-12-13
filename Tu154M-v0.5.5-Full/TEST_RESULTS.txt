@@ -1,0 +1,109 @@
+v0.5.5 Full — local regression tests (not MSFS runtime)
+
+PASS: 102 WAV PCM16 48kHz; SHA256 equal to latest source archive versions.
+
+Addon library detected: building next to aircraft. Enable the generated package in Addons Linker.
+Aircraft: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/tu154m-fs-native
+Target: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+New sound events: 94, replaced: 28
+New WAV: 94; original WAV retained: 6
+Source version: 0.10.0
+PASS: compatibility / XML / referenced WAV validation. No writes.
+ 
+Step 1/2: Building bundled sound release v0.5.4
+Addon library detected: building next to aircraft. Enable the generated package in Addons Linker.
+Aircraft: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/tu154m-fs-native
+Target: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+New sound events: 94, replaced: 28
+New WAV: 94; original WAV retained: 6
+Source version: 0.10.0
+PASS: package built: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+Layout entries: 101; payload: 94.0 MiB
+Original aircraft was not modified. Start MSFS 2024; check package load order if stock sounds remain.
+Step 2/2: Importing release into SDK v0.5.5
+PASS: imported 101 files, 100 WAV references. Original untouched.
+Open in DevMode: /tmp/tmp8ojpid3o/tools/SDKProject/Tu154M-Audio-Dev.xml
+PASS: full setup complete. Keep release package DISABLED in Addons Linker when using DEV.
+Open in MSFS Project Editor: /tmp/tmp8ojpid3o/tools/SDKProject/Tu154M-Audio-Dev.xml
+ 
+PASS: complete setup from stock aircraft only; release and SDK audio identical; existing workspace protected.
+Addon library detected: building next to aircraft. Enable the generated package in Addons Linker.
+Aircraft: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/tu154m-fs-native
+Target: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+New sound events: 94, replaced: 28
+New WAV: 94; original WAV retained: 6
+Source version: 0.10.0
+PASS: package built: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+Layout entries: 101; payload: 94.0 MiB
+Original aircraft was not modified. Start MSFS 2024; check package load order if stock sounds remain.
+ 
+Addon library detected: building next to aircraft. Enable the generated package in Addons Linker.
+Aircraft: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/tu154m-fs-native
+Target: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+New sound events: 2, replaced: 2
+New WAV: 2; original WAV retained: 16
+Source version: 0.10.0
+PASS: package built: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+Layout entries: 19; payload: 1.0 MiB
+Original aircraft was not modified. Start MSFS 2024; check package load order if stock sounds remain.
+ 
+Addon library detected: building next to aircraft. Enable the generated package in Addons Linker.
+Aircraft: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/tu154m-fs-native
+Target: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+New sound events: 2, replaced: 2
+New WAV: 2; original WAV retained: 16
+Source version: 0.10.0
+PASS: package built: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+Layout entries: 19; payload: 1.0 MiB
+Original aircraft was not modified. Start MSFS 2024; check package load order if stock sounds remain.
+ 
+Addon library detected: building next to aircraft. Enable the generated package in Addons Linker.
+Aircraft: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/tu154m-fs-native
+Target: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+New sound events: 0, replaced: 0
+New WAV: 0; original WAV retained: 18
+Source version: 0.10.0
+PASS: package built: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-overhaul
+Layout entries: 19; payload: 0.0 MiB
+Original aircraft was not modified. Start MSFS 2024; check package load order if stock sounds remain.
+ 
+ usage: build.py [-h] [--package PACKAGE] [--output OUTPUT] [--install]
+                [--replace] [--check] [--rpm {n1,n2}] [--whine-rpm {n1,n2}]
+                [--inside-gain INSIDE_GAIN] [--outside-gain OUTSIDE_GAIN]
+                [--rumble-gain RUMBLE_GAIN] [--tone-gain TONE_GAIN]
+                [--exhaust-gain EXHAUST_GAIN] [--keep-transitions]
+                [--stock-apu] [--apu-gain APU_GAIN] [--rasp-gain RASP_GAIN]
+                [--cabin-body-distance CABIN_BODY_DISTANCE]
+                [--cabin-tone-distance CABIN_TONE_DISTANCE] [--stock-gear]
+                [--stock-cockpit] [--stock-engines] [--apu-rpm] [--apu-native]
+                [--start-distance START_DISTANCE]
+                [--ignition-gain IGNITION_GAIN] [--new-ac] [--stock-gpu]
+                [--gpu-gain GPU_GAIN]
+build.py: error: Choose one APU mode
+
+Aircraft: /tmp/tmp8ojpid3o/MSFS2024_ADDONS/tu154m-fs-native
+Target: /tmp/tmp8ojpid3o/alternate/zz-tu154m-d30ku-sound-overhaul
+New sound events: 94, replaced: 28
+New WAV: 94; original WAV retained: 6
+Source version: 0.10.0
+PASS: package built: /tmp/tmp8ojpid3o/alternate/zz-tu154m-d30ku-sound-overhaul
+Layout entries: 101; payload: 94.0 MiB
+Original aircraft was not modified. Start MSFS 2024; check package load order if stock sounds remain.
+ 
+ ERROR: Destination is a junction/symlink. Disable or remove the link using Addons Linker first; do not overwrite it.
+
+PASS: 94 active new WAV; 67 engine cycles unchanged by this patch; two native-gated APU events; GPU presence gate; native APU fallback and stock GPU; source hashes unchanged. Synthetic regression, not runtime.
+
+PASS: imported 5 files, 4 WAV references. Original untouched.
+Open in DevMode: /tmp/tmpbon24dgw/tools/SDKProject/Tu154M-Audio-Dev.xml
+PASS: GPU probe muted three GPU events in PROJECT SOURCE ONLY. Build and Mount. Restore after test.
+PASS: original pre-probe XML restored. Build and Mount again.
+PASS: SDK output matches source (4 WAV references). This does not prove active VFS or sound playback.
+PASS: GPU probe muted three GPU events in PROJECT SOURCE ONLY. Build and Mount. Restore after test.
+PASS: original pre-probe XML restored. Build and Mount again.
+PASS: SDK output matches source (4 WAV references). This does not prove active VFS or sound playback.
+PASS: import, source integrity, XML definitions, reversible probe, overwrite guard, library guard, mock output check, stale/missing assets rejected.
+
+PASS: packet parser, stale/missing values, unique keys. No live SimConnect test.
+PASS: XML selection, metadata, source preservation, absent package handling.
+PASS: simulated dispatch stops on NULL packet.

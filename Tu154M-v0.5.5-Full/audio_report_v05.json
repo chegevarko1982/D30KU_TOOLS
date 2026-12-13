@@ -1,0 +1,272 @@
+[
+  {
+    "source": "BAN13.wav",
+    "sample": "d30_e1_left_inside_structure_resonance_mid.wav",
+    "seconds": 6.205,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -12.35,
+    "loop": true,
+    "band": [
+      30,
+      260
+    ]
+  },
+  {
+    "source": "BAN14.wav",
+    "sample": "d30_e1_left_inside_structure_resonance_high.wav",
+    "seconds": 10.926,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -12.63,
+    "loop": true,
+    "band": [
+      30,
+      260
+    ]
+  },
+  {
+    "source": "BAN25.wav",
+    "sample": "d30_e1_left_inside_engine_texture_high.wav",
+    "seconds": 5.934,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -10.79,
+    "loop": true,
+    "band": null
+  },
+  {
+    "source": "BAN26.wav",
+    "sample": "d30_e1_left_inside_compressor_harmonics_mid.wav",
+    "seconds": 7.964,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -12.5,
+    "loop": true,
+    "band": [
+      450,
+      8500
+    ]
+  },
+  {
+    "source": "BAN28.wav",
+    "sample": "d30_e1_left_inside_structure_resonance_takeoff.wav",
+    "seconds": 2.575,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -13.62,
+    "loop": true,
+    "band": [
+      30,
+      1200
+    ]
+  },
+  {
+    "source": "BBN13.wav",
+    "sample": "d30_e2_center_inside_structure_resonance_mid.wav",
+    "seconds": 6.205,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -12.35,
+    "loop": true,
+    "band": [
+      30,
+      260
+    ]
+  },
+  {
+    "source": "BBN14.wav",
+    "sample": "d30_e2_center_inside_structure_resonance_high.wav",
+    "seconds": 10.926,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -12.63,
+    "loop": true,
+    "band": [
+      30,
+      260
+    ]
+  },
+  {
+    "source": "BBN25.wav",
+    "sample": "d30_e2_center_inside_engine_texture_high.wav",
+    "seconds": 5.934,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -10.79,
+    "loop": true,
+    "band": null
+  },
+  {
+    "source": "BBN26.wav",
+    "sample": "d30_e2_center_inside_compressor_harmonics_mid.wav",
+    "seconds": 7.964,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -12.5,
+    "loop": true,
+    "band": [
+      450,
+      8500
+    ]
+  },
+  {
+    "source": "BBN28.wav",
+    "sample": "d30_e2_center_inside_structure_resonance_takeoff.wav",
+    "seconds": 2.575,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -13.62,
+    "loop": true,
+    "band": [
+      30,
+      1200
+    ]
+  },
+  {
+    "source": "BCN13.wav",
+    "sample": "d30_e3_right_inside_structure_resonance_mid.wav",
+    "seconds": 6.205,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -12.35,
+    "loop": true,
+    "band": [
+      30,
+      260
+    ]
+  },
+  {
+    "source": "BCN14.wav",
+    "sample": "d30_e3_right_inside_structure_resonance_high.wav",
+    "seconds": 10.926,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -12.63,
+    "loop": true,
+    "band": [
+      30,
+      260
+    ]
+  },
+  {
+    "source": "BCN25.wav",
+    "sample": "d30_e3_right_inside_engine_texture_high.wav",
+    "seconds": 5.934,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -10.79,
+    "loop": true,
+    "band": null
+  },
+  {
+    "source": "BCN26.wav",
+    "sample": "d30_e3_right_inside_compressor_harmonics_mid.wav",
+    "seconds": 7.964,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -12.5,
+    "loop": true,
+    "band": [
+      450,
+      8500
+    ]
+  },
+  {
+    "source": "BCN28.wav",
+    "sample": "d30_e3_right_inside_structure_resonance_takeoff.wav",
+    "seconds": 2.575,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -13.62,
+    "loop": true,
+    "band": [
+      30,
+      1200
+    ]
+  },
+  {
+    "source": "VSU_Strt.wav",
+    "sample": "d30_apu_start_inside.wav",
+    "seconds": 16.0,
+    "rms_dbfs": -25.0,
+    "peak_dbfs": -8.18,
+    "loop": false,
+    "band": null
+  },
+  {
+    "source": "VSU_Act.wav",
+    "sample": "d30_apu_run_inside.wav",
+    "seconds": 5.669,
+    "rms_dbfs": -26.0,
+    "peak_dbfs": -12.51,
+    "loop": true,
+    "band": null
+  },
+  {
+    "source": "VSU_Shut.wav",
+    "sample": "d30_apu_stop_inside.wav",
+    "seconds": 10.997,
+    "rms_dbfs": -26.0,
+    "peak_dbfs": -4.49,
+    "loop": false,
+    "band": null
+  },
+  {
+    "source": "154_GearDown_l.wav",
+    "sample": "d30_gear_extend_inside.wav",
+    "seconds": 10.637,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -14.22,
+    "loop": true,
+    "band": null
+  },
+  {
+    "source": "154_GearUp_l.wav",
+    "sample": "d30_gear_retract_inside.wav",
+    "seconds": 10.062,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -14.93,
+    "loop": true,
+    "band": null
+  },
+  {
+    "source": "SCV.wav",
+    "sample": "d30_cabin_air_conditioning.wav",
+    "seconds": 2.974,
+    "rms_dbfs": -28.0,
+    "peak_dbfs": -14.52,
+    "loop": true,
+    "band": null
+  },
+  {
+    "source": "Tumb_fix.wav",
+    "sample": "d30_cockpit_toggle_latching.wav",
+    "seconds": 0.37,
+    "rms_dbfs": -23.0,
+    "peak_dbfs": -3.59,
+    "loop": false,
+    "band": null
+  },
+  {
+    "source": "Tumb_no_fix.wav",
+    "sample": "d30_cockpit_toggle_momentary.wav",
+    "seconds": 0.322,
+    "rms_dbfs": -31.39,
+    "peak_dbfs": -3.0,
+    "loop": false,
+    "band": null
+  },
+  {
+    "source": "Galetn.wav",
+    "sample": "d30_cockpit_rotary_selector.wav",
+    "seconds": 0.352,
+    "rms_dbfs": -23.41,
+    "peak_dbfs": -3.0,
+    "loop": false,
+    "band": null
+  },
+  {
+    "source": "SMALL_SWITCH.wav",
+    "sample": "d30_cockpit_small_switch.wav",
+    "seconds": 0.058,
+    "rms_dbfs": -24.0,
+    "peak_dbfs": -9.87,
+    "loop": false,
+    "band": null
+  },
+  {
+    "source": "Kolp.wav",
+    "sample": "d30_cockpit_guard_cover.wav",
+    "seconds": 0.326,
+    "rms_dbfs": -26.37,
+    "peak_dbfs": -3.0,
+    "loop": false,
+    "band": null
+  }
+]
