@@ -953,13 +953,13 @@
       <VolumeCurve LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new">
         <Point SimValue="0" Output="0" />
         <Point SimValue="3" Output="0" />
-        <Point SimValue="7" Output="10.2" />
-        <Point SimValue="18" Output="23.8" />
-        <Point SimValue="35" Output="42.5" />
-        <Point SimValue="55" Output="57.8" />
-        <Point SimValue="80" Output="74.8" />
-        <Point SimValue="98" Output="85" />
-        <Point SimValue="120" Output="85" />
+        <Point SimValue="7" Output="2.04" />
+        <Point SimValue="18" Output="4.76" />
+        <Point SimValue="35" Output="8.5" />
+        <Point SimValue="55" Output="11.56" />
+        <Point SimValue="80" Output="14.96" />
+        <Point SimValue="98" Output="17" />
+        <Point SimValue="120" Output="17" />
       </VolumeCurve>
       <PitchCurve LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new">
         <Point SimValue="0" Output="0.25" />

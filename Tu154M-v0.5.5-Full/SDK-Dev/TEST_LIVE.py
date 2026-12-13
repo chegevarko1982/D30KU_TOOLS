@@ -10,6 +10,93 @@ import live_xml as xml
 
 
 class LiveTest(unittest.TestCase):
+    def test_mix_apu(self):
+        base = xml.baseline(xml.PROJECT)
+        spatial = xml.position_apu(xml.render(base))
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td)
+            (p/'Baseline').mkdir()
+            (p/'Baseline/sound.xml').write_bytes(base)
+            s = p/'PackageSources/Audio/sound.xml'
+            s.parent.mkdir(parents=True)
+            s.write_bytes(xml.ramp_idle(spatial))
+            with self.assertRaises(ValueError):
+                xml.change(p, 'mix-apu')
+            s.write_bytes(spatial)
+            xml.change(p, 'mix-apu')
+            self.assertEqual(xml.live_hash(p), xml.sha(s.read_bytes()))
+            expected = ET.fromstring(spatial)
+            curve = expected.find(".//Sound[@FileName='d30_apu_run_inside_rpm']/VolumeCurve")
+            levels = ['0', '0', '5.1', '11.9', '21.25', '28.9', '37.4', '42.5', '42.5']
+            for point, level in zip(curve, levels, strict=True):
+                point.set('Output', level)
+            self.assertEqual(ET.tostring(ET.fromstring(s.read_bytes())), ET.tostring(expected))
+            for action in ('ignition-mute', 'idle-ramp', 'apu-restore', 'mix-apu'):
+                with self.assertRaises(ValueError):
+                    xml.change(p, action)
+            xml.change(p, 'mix-restore')
+            self.assertEqual(s.read_bytes(), spatial)
+
+    def test_idle_probe(self):
+        base = xml.baseline(xml.PROJECT)
+        spatial = xml.position_apu(xml.render(base))
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td)
+            (p/'Baseline').mkdir()
+            (p/'Baseline/sound.xml').write_bytes(base)
+            s = p/'PackageSources/Audio/sound.xml'
+            s.parent.mkdir(parents=True)
+            s.write_bytes(xml.mute_ignition(spatial))
+            with self.assertRaises(ValueError):
+                xml.change(p, 'idle-ramp')
+            s.write_bytes(spatial)
+            xml.change(p, 'idle-ramp')
+            self.assertEqual(xml.live_hash(p), xml.sha(s.read_bytes()))
+            root = ET.fromstring(s.read_bytes())
+            curve = root.find(".//Sound[@FileName='d30_e1_left_inside_engine_body_idle']/VolumeCurve")
+            self.assertEqual(curve.get('SimVar'), 'TURB ENG N2:1')
+            self.assertEqual([(v.get('SimValue'), v.get('Output')) for v in curve[2:4]],
+                             [('22.5', '0'), ('23.5', '6.096578')])
+            del curve[2:4]
+            self.assertEqual(ET.tostring(root), ET.tostring(ET.fromstring(spatial)))
+            for action in ('ignition-mute', 'ignition-restore', 'apu-restore', 'idle-ramp'):
+                with self.assertRaises(ValueError):
+                    xml.change(p, action)
+            xml.change(p, 'idle-restore')
+            self.assertEqual(s.read_bytes(), spatial)
+
+    def test_ignition_probe(self):
+        base = xml.baseline(xml.PROJECT)
+        spatial = xml.position_apu(xml.render(base))
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td)
+            (p/'Baseline').mkdir()
+            (p/'Baseline/sound.xml').write_bytes(base)
+            s = p/'PackageSources/Audio/sound.xml'
+            s.parent.mkdir(parents=True)
+            s.write_bytes(spatial)
+            xml.change(p, 'ignition-mute')
+            probe = s.read_bytes()
+            self.assertEqual(xml.live_hash(p), xml.sha(probe))
+            root = ET.fromstring(probe)
+            event = root.find(".//EngineSoundTransitions/Sound[@FileName='d30_e1_left_inside_ignition']")
+            self.assertEqual([event.get(k) for k in ('EngineIndex','ViewPoint','StateFrom','StateTo')],
+                             ['1','Inside','Start','On'])
+            curve = event.find("VolumeCurve[@LocalVar='T154SND_master_cut']")
+            self.assertEqual([(i.get('SimValue'),i.get('Output')) for i in curve],
+                             [('0','0'),('1','0')])
+            curve[0].set('Output','35')
+            self.assertEqual(ET.tostring(root), ET.tostring(ET.fromstring(spatial)))
+            for action in ('ignition-mute', 'apu-restore', 'restore'):
+                with self.assertRaises(ValueError):
+                    xml.change(p, action)
+            s.write_bytes(probe+b' ')
+            with self.assertRaises(ValueError):
+                xml.change(p, 'ignition-restore')
+            s.write_bytes(probe)
+            xml.change(p, 'ignition-restore')
+            self.assertEqual(s.read_bytes(), spatial)
+
     def test_apu_position(self):
         base = xml.baseline(xml.PROJECT)
         live = xml.render(base)
