@@ -8,9 +8,9 @@
 
 Исходный файл: `615556__alex36917__electric-generator-ground-power-unit-gpu.wav`, SHA256 `b91de19f6ca0becda3e6a701714eac08c38cb1d15660820e49945cf2b9e0c59b`.
 
-Артефакты созданные в ChatGPT (не считать присутствующими в Git, пока не перенесены):
+Контрольные суммы SHA256 файлов контрольной точки:
 - `GPU_V3_state_samples_WAV.zip` SHA256 `a5bb4ee5b731ec456d0b5f1811fb504b5cddc3eb2abbe75b96128deeae8a1fd6`.
-- `GPU_V3_Captain_full.wav` SHA256 `7b43d8bec0fd7a55d96d21c51be73aa9f4c700e1b62b6f5eb0db10c2f1bb33a5`.
+- `GPU_V3_Captain_full.wav` SHA256 `7b43d8bec0fd7a55d96d21c51be73aa9f4c700e1b62b6f5eb0db10c2f1bb33a5`. Полная запись отсутствует в архиве контрольной точки. В каталоге доступно превью `GPU_V3_Captain_preview.mp3`.
 - `GPU_V3_idle_work_idle_320.mp3` SHA256 `afc5de4e3bdf7e850c923c0d023e32ae7916c35a9a383b8ccccf3bb5c01e22dc`.
 - `gpu_acoustic_v3.py` SHA256 `5ff89c032af0607c62302caa27c4a3dde49fbc97441802b8a12f08b28c147ebe`.
 - `GPU_V3_geometry.json` SHA256 `5bc68893f3590d561853e5faa1543e1bc01ae401e81ebcc376de267873694538`.
