@@ -5,8 +5,9 @@ import psy01 as p
 
 active=p.root/'Wwise03-R1B-Long2x'
 history=p.root/'Long2x-Rollback'
-projects={'All':active,'E1':history/'Wwise03-R1B-E1-Long2x','R1B':history/'Wwise03-R1B'}
-banks={'All':'eb85c2bef874e4212e9d946803be397e6ed89675131850155c2e1b9bc03b44a3',
+projects={'All':active,'Long2xOrig':history/'Wwise03-R1B-Long2x-Orig','E1':history/'Wwise03-R1B-E1-Long2x','R1B':history/'Wwise03-R1B'}
+banks={'All':'3c7eaf888e40bdbc394c60631c63142e61878dcacaf447f949e1e67c8473cbc7',
+       'Long2xOrig':'eb85c2bef874e4212e9d946803be397e6ed89675131850155c2e1b9bc03b44a3',
        'E1':'dd7178d90b0290887a30f92fe06c751cab7d9dd9922252e98d4aa31ef482979c',
        'R1B':'c6df24d0156308756213873266cf9fe20607370ae395341b4a155d00c716767e'}
 def expected(label):
@@ -31,8 +32,8 @@ def test():
     with tempfile.TemporaryDirectory() as td:
         folder=Path(td)/'test/Audio'
         shutil.copytree(active/'Stage',folder)
-        for label in ['E1','All','R1B','All']:switch(folder,label)
-        print('PASS All -> E1 -> All -> R1B -> All (copy)')
+        for label in ['Long2xOrig','All','E1','All','R1B','All']:switch(folder,label)
+        print('PASS All -> Long2xOrig -> All -> E1 -> All -> R1B -> All (copy)')
 def rebuild_test():
     with tempfile.TemporaryDirectory(dir=p.root) as td:
         copy=Path(td)/active.name

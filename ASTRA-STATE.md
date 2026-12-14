@@ -1,5 +1,9 @@
 # Tu154M · Двигатели · 13.12.2026 MSK
 
+14.12.2026 22:08 MSK. Пользователь принял правки Long2x (−2.0 дБ пик свиста на N2=50.5% + +4.0 дБ воспламенение и гул МГ для E1/E2/E3) — VERIFIED IN SIM. `dev_project.py check` PASS (1025 WAV), SHA256 `sound.xml` (`15649045…`, 817512 Б) и `D30KU_Tu154M.PC.PCK` (`3c7eaf88…`, 8551140 Б) совпали в DEV source, Packages и VFSProjection. Рабочий проект `Wwise03-R1B-Long2x`, откат к прежнему Long2x (`eb85c2be…`) через `python -B wwise_current.py Long2xOrig`. См. §13.
+
+14.12.2026 21:12 MSK. Long2x обновлён для всех трёх двигателей (E1/E2/E3): пик режущего свиста компрессора на N2=50.5% снижен на −2.0 дБ (с +7.3 до +5.3 дБ, плавное масштабирование положительного горба; N2 ≤ 46% и ≥ 59.5% без изменений), базовый Volume воспламенения (`d30_e{1,2,3}_*_inside_ignition`: 1→5 дБ) и гула МГ (`e{1,2,3}_in_engine_body_idle`: 1.7→5.7 дБ) поднят на +4.0 дБ. В `D30KU_Tu154M.wwu` изменены ровно 12 объектов Sound; DATA-чанк банка побайтно идентичен `81c86b9` (51 WAV не тронут). Новый PCK в DEV source и `Wwise03-R1B-Long2x/Stage`: `3c7eaf88…` (8551140 Б), XML `15649045…`, `wwise03_check.py` PASS, `wwise_current.py test` и `rebuild-test` PASS. Прежний Long2x (`eb85c2be…`) сохранён в `Long2x-Rollback/Wwise03-R1B-Long2x-Orig` (откат: `python -B wwise_current.py Long2xOrig`). Офлайн-демо: `EngineAcousticV2/Long2x-m2dB-AB.wav`, `Long2x-m2dB-E1-E2-E3.wav`, `Long2x-m2dB-graph.png`. Следующий шаг — Build and Mount, Projector Stop → Start, сверка и прослушивание в симе. См. §13.
+
 14.12.2026 20:57 MSK. Пользователь принял Long2x для всех трёх двигателей. В работе только Wwise03-R1B-Long2x. Проверки через wwise_current.py. Source All eb85c2be…, последняя проверка VFS показала E1 dd7178d9…. См. §13.
 
 14.12.2026 20:51 MSK. Long2x E1/E2/E3 в DEV source eb85c2be…, проект Wwise03-R1B-Long2x. Следующий шаг — Build and Mount, Projector Stop → Start, сверка и прослушивание. См. §13.
