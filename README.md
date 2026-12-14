@@ -25,3 +25,5 @@
 - [Инженерный промпт](AGENT-PROMPT-Tu154M.md)
 - [Журнал испытаний](TEST-FLIGHT-Tu154M.md) и [шаблон](TEST-FLIGHT-Tu154M-template.md)
 - [История изменений](Tu154M-v0.5.5-Full/CHANGELOG.md)
+
+- [GPU Acoustic V3 — принятая модель и план V4](Tu154M-v0.5.5-Full/Research/GPU-Acoustic/README.md) (оценка на слух вне симулятора; DEV не изменён).
