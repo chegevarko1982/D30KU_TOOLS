@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="145">
+	<SoundBanks>
+		<SoundBank Id="3291513147" Type="User" GUID="{B1E10031-304B-4154-8001-000000000031}" Language="SFX" Hash="{C3FFCDC9-FD3E-00B4-BEAB-E21E5C3A3A35}">
+			<ShortName>D30KU_Tu154M</ShortName>
+			<Path>D30KU_Tu154M.bnk</Path>
+			<Media>
+				<File Id="11566040" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_engine_body_low.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_engine_body_low_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="46762937" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_compressor_harmonics_mid.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_compressor_harmonics_mid_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="64542808" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_compressor_harmonics_high.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_compressor_harmonics_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="84470518" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_engine_texture_high.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_engine_texture_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="88085891" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_engine_body_takeoff.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_engine_body_takeoff_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="105441475" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_inside_whine_c1b.wav</ShortName>
+					<CachePath>SFX/d30_e1_inside_whine_c1b_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="138453361" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_compressor_harmonics_high.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_compressor_harmonics_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="166453600" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_starter.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_starter_DA3F1C7C.wem</CachePath>
+				</File>
+				<File Id="178549202" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_starter.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_starter_DA3F1C7C.wem</CachePath>
+				</File>
+				<File Id="182615158" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_low_frequency_bed.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_low_frequency_bed_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="189765527" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_engine_body_high.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_engine_body_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="247704548" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_shutdown.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_shutdown_DA3F1C7C.wem</CachePath>
+				</File>
+				<File Id="270320990" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_engine_body_takeoff.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_engine_body_takeoff_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="275038963" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_structure_resonance_high.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_structure_resonance_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="280202077" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_compressor_harmonics_high.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_compressor_harmonics_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="328297915" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_inside_whine_c1b.wav</ShortName>
+					<CachePath>SFX/d30_e2_inside_whine_c1b_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="333158681" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_structure_resonance_mid.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_structure_resonance_mid_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="373526968" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_engine_body_idle.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_engine_body_idle_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="430513931" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_structure_resonance_takeoff.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_structure_resonance_takeoff_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="432834629" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_structure_resonance_high.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_structure_resonance_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="440646733" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_engine_texture_high.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_engine_texture_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="450137925" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_compressor_harmonics_mid.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_compressor_harmonics_mid_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="515915948" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_engine_body_takeoff.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_engine_body_takeoff_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="537612861" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_engine_body_high.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_engine_body_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="552387280" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_shutdown.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_shutdown_DA3F1C7C.wem</CachePath>
+				</File>
+				<File Id="553052395" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_compressor_harmonics_takeoff.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_compressor_harmonics_takeoff_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="569928965" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_engine_body_high.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_engine_body_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="631119132" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_structure_resonance_high.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_structure_resonance_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="640016165" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_engine_body_mid.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_engine_body_mid_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="640276819" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_low_frequency_bed.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_low_frequency_bed_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="673554175" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_ignition.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_ignition_DA3F1C7C.wem</CachePath>
+				</File>
+				<File Id="684377811" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_compressor_harmonics_takeoff.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_compressor_harmonics_takeoff_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="749562917" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_inside_whine_c1b.wav</ShortName>
+					<CachePath>SFX/d30_e3_inside_whine_c1b_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="775406802" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_engine_body_idle.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_engine_body_idle_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="796221602" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_compressor_harmonics_takeoff.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_compressor_harmonics_takeoff_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="806993700" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_structure_resonance_takeoff.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_structure_resonance_takeoff_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="817157247" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_engine_texture_high.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_engine_texture_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="821289370" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_apu_run_inside_rpm.wav</ShortName>
+					<CachePath>SFX/d30_apu_run_inside_rpm_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="823578411" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_engine_body_idle.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_engine_body_idle_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="840819781" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_engine_body_low.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_engine_body_low_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="851824683" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_structure_resonance_mid.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_structure_resonance_mid_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="870572334" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_engine_body_mid.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_engine_body_mid_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="871277857" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_compressor_harmonics_mid.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_compressor_harmonics_mid_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="886951535" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_engine_body_low.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_engine_body_low_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="913345832" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_ignition.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_ignition_DA3F1C7C.wem</CachePath>
+				</File>
+				<File Id="917386584" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_shutdown.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_shutdown_DA3F1C7C.wem</CachePath>
+				</File>
+				<File Id="942412753" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e3_right_inside_engine_body_mid.wav</ShortName>
+					<CachePath>SFX/d30_e3_right_inside_engine_body_mid_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="975552134" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_starter.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_starter_DA3F1C7C.wem</CachePath>
+				</File>
+				<File Id="1002469063" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_ignition.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_ignition_DA3F1C7C.wem</CachePath>
+				</File>
+				<File Id="1049690079" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e2_center_inside_structure_resonance_takeoff.wav</ShortName>
+					<CachePath>SFX/d30_e2_center_inside_structure_resonance_takeoff_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="1068536366" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>d30_e1_left_inside_structure_resonance_mid.wav</ShortName>
+					<CachePath>SFX/d30_e1_left_inside_structure_resonance_mid_DC34B6C6.wem</CachePath>
+				</File>
+			</Media>
+			<Events>
+				<Event Id="2090797462" Name="Play_D30KU_Tu154M_apu_inside_rpm" GUID="{B1E17000-304B-4154-8001-000000000004}" MaxAttenuation="3" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="821289370"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="671944570" Name="Play_D30KU_Tu154M_e1_inside_continuous" GUID="{B1E10027-304B-4154-8001-000000000027}" MaxAttenuation="3" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="64542808"/>
+						<MediaRef Id="84470518"/>
+						<MediaRef Id="88085891"/>
+						<MediaRef Id="105441475"/>
+						<MediaRef Id="182615158"/>
+						<MediaRef Id="537612861"/>
+						<MediaRef Id="553052395"/>
+						<MediaRef Id="631119132"/>
+						<MediaRef Id="775406802"/>
+						<MediaRef Id="806993700"/>
+						<MediaRef Id="840819781"/>
+						<MediaRef Id="870572334"/>
+						<MediaRef Id="871277857"/>
+						<MediaRef Id="1068536366"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3039171729" Name="Play_D30KU_Tu154M_e2_inside_continuous" GUID="{B1E20027-304B-4154-8001-000000000027}" MaxAttenuation="3" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="11566040"/>
+						<MediaRef Id="46762937"/>
+						<MediaRef Id="138453361"/>
+						<MediaRef Id="275038963"/>
+						<MediaRef Id="328297915"/>
+						<MediaRef Id="333158681"/>
+						<MediaRef Id="373526968"/>
+						<MediaRef Id="515915948"/>
+						<MediaRef Id="569928965"/>
+						<MediaRef Id="640016165"/>
+						<MediaRef Id="684377811"/>
+						<MediaRef Id="817157247"/>
+						<MediaRef Id="1049690079"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1082469228" Name="Play_D30KU_Tu154M_e3_inside_continuous" GUID="{B1E30027-304B-4154-8001-000000000027}" MaxAttenuation="3" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="189765527"/>
+						<MediaRef Id="270320990"/>
+						<MediaRef Id="280202077"/>
+						<MediaRef Id="430513931"/>
+						<MediaRef Id="432834629"/>
+						<MediaRef Id="440646733"/>
+						<MediaRef Id="450137925"/>
+						<MediaRef Id="640276819"/>
+						<MediaRef Id="749562917"/>
+						<MediaRef Id="796221602"/>
+						<MediaRef Id="823578411"/>
+						<MediaRef Id="851824683"/>
+						<MediaRef Id="886951535"/>
+						<MediaRef Id="942412753"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2112141180" Name="Play_D30KU_Tu154M_eng1_combustion_start_inside" GUID="{B1E10023-304B-4154-8001-000000000023}" MaxAttenuation="3" DurationType="OneShot" DurationMin="11.777938" DurationMax="11.777938">
+					<MediaRefs>
+						<MediaRef Id="1002469063"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="340781386" Name="Play_D30KU_Tu154M_eng1_shutdown_inside" GUID="{B1E10025-304B-4154-8001-000000000025}" MaxAttenuation="3" DurationType="OneShot" DurationMin="46.621708" DurationMax="46.621708">
+					<MediaRefs>
+						<MediaRef Id="552387280"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2094787533" Name="Play_D30KU_Tu154M_eng1_starter_inside" GUID="{B1E10021-304B-4154-8001-000000000021}" MaxAttenuation="3" DurationType="OneShot" DurationMin="21.184208" DurationMax="21.184208">
+					<MediaRefs>
+						<MediaRef Id="975552134"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="239639827" Name="Play_D30KU_Tu154M_eng2_combustion_start_inside" GUID="{B1E20023-304B-4154-8001-000000000023}" MaxAttenuation="3" DurationType="OneShot" DurationMin="11.777938" DurationMax="11.777938">
+					<MediaRefs>
+						<MediaRef Id="673554175"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2482184153" Name="Play_D30KU_Tu154M_eng2_shutdown_inside" GUID="{B1E20025-304B-4154-8001-000000000025}" MaxAttenuation="3" DurationType="OneShot" DurationMin="46.621708" DurationMax="46.621708">
+					<MediaRefs>
+						<MediaRef Id="247704548"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2484424588" Name="Play_D30KU_Tu154M_eng2_starter_inside" GUID="{B1E20021-304B-4154-8001-000000000021}" MaxAttenuation="3" DurationType="OneShot" DurationMin="21.184208" DurationMax="21.184208">
+					<MediaRefs>
+						<MediaRef Id="178549202"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="887226278" Name="Play_D30KU_Tu154M_eng3_combustion_start_inside" GUID="{B1E30023-304B-4154-8001-000000000023}" MaxAttenuation="3" DurationType="OneShot" DurationMin="11.777938" DurationMax="11.777938">
+					<MediaRefs>
+						<MediaRef Id="913345832"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3515673872" Name="Play_D30KU_Tu154M_eng3_shutdown_inside" GUID="{B1E30025-304B-4154-8001-000000000025}" MaxAttenuation="3" DurationType="OneShot" DurationMin="46.621708" DurationMax="46.621708">
+					<MediaRefs>
+						<MediaRef Id="917386584"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2660131891" Name="Play_D30KU_Tu154M_eng3_starter_inside" GUID="{B1E30021-304B-4154-8001-000000000021}" MaxAttenuation="3" DurationType="OneShot" DurationMin="21.184208" DurationMax="21.184208">
+					<MediaRefs>
+						<MediaRef Id="166453600"/>
+					</MediaRefs>
+				</Event>
+			</Events>
+			<GameParameters>
+				<GameParameter Id="90321684" Name="SIMVAR_TURB_ENG_N2_2" GUID="{B1E20003-304B-4154-8001-000000000003}"/>
+				<GameParameter Id="90321685" Name="SIMVAR_TURB_ENG_N2_3" GUID="{B1E30003-304B-4154-8001-000000000003}"/>
+				<GameParameter Id="90321687" Name="SIMVAR_TURB_ENG_N2_1" GUID="{B1E10003-304B-4154-8001-000000000003}"/>
+				<GameParameter Id="1461956238" Name="D30KU_T154SND_ENG_MIX" GUID="{B1E10002-304B-4154-8001-000000000002}"/>
+				<GameParameter Id="1606131784" Name="D30KU_T154SND_MASTER_CUT" GUID="{B1E10005-304B-4154-8001-000000000005}"/>
+				<GameParameter Id="2121865557" Name="D30KU_APU_RPM" GUID="{B1E17000-304B-4154-8001-000000000001}"/>
+				<GameParameter Id="2297258607" Name="D30KU_T154SND_E3_INT_G" GUID="{B1E30004-304B-4154-8001-000000000004}"/>
+				<GameParameter Id="3975795626" Name="D30KU_T154SND_E2_INT_G" GUID="{B1E20004-304B-4154-8001-000000000004}"/>
+				<GameParameter Id="4214323349" Name="D30KU_T154SND_E1_INT_G" GUID="{B1E10004-304B-4154-8001-000000000004}"/>
+			</GameParameters>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{5AB31A11-99FD-7BD4-E225-46498D254291}</FileHash>
+</SoundBanksInfo>

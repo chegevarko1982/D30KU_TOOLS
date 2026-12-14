@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WwiseDocument Type="WorkUnit" ID="{B1E10001-304B-4154-8001-000000000001}" SchemaVersion="110">
+	<GameParameters>
+		<WorkUnit Name="D30KU_Tu154M" ID="{B1E10001-304B-4154-8001-000000000001}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="D30KU_T154SND_ENG_MIX" ID="{B1E10002-304B-4154-8001-000000000002}">
+					<Comment>LocalVar T154SND_eng_mix (0..1)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="1" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SIMVAR_TURB_ENG_N2_1" ID="{B1E10003-304B-4154-8001-000000000003}">
+					<Comment>TURB ENG N2:1 Percent (0..120)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="120" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="D30KU_T154SND_E1_INT_G" ID="{B1E10004-304B-4154-8001-000000000004}">
+					<Comment>LocalVar T154SND_e1_int_G (0..2)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="2" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}">
+					<Comment>LocalVar T154SND_master_cut (0..1)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="1" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SIMVAR_TURB_ENG_N2_2" ID="{B1E20003-304B-4154-8001-000000000003}">
+					<Comment>TURB ENG N2:2 Percent (0..120)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="120" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="D30KU_T154SND_E2_INT_G" ID="{B1E20004-304B-4154-8001-000000000004}">
+					<Comment>LocalVar T154SND_e2_int_G (0..2)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="2" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SIMVAR_TURB_ENG_N2_3" ID="{B1E30003-304B-4154-8001-000000000003}">
+					<Comment>TURB ENG N2:3 Percent (0..120)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="120" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="D30KU_T154SND_E3_INT_G" ID="{B1E30004-304B-4154-8001-000000000004}">
+					<Comment>LocalVar T154SND_e3_int_G (0..2)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="2" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="D30KU_APU_RPM" ID="{B1E17000-304B-4154-8001-000000000001}">
+					<Comment>T154X_sim_custom_gauges_eng_apu_rpm_new</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="120" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

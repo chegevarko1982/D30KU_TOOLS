@@ -128,7 +128,7 @@ def check(dest):
         raise ValueError(f"Built manifest has {m.get('package_order_hint')!r}, expected {hint}. Reopen DEV project and Build and Mount.")
     if not any(d.get('name')=='tu154m-fs-native' for d in m.get('dependencies',[])):raise ValueError('Built manifest missing aircraft dependency')
     for p in source.iterdir():
-        if not p.is_file() or p.suffix.lower() not in ('.xml','.wav'):raise ValueError(f'Unexpected source file: {p}')
+        if not p.is_file() or p.suffix.lower() not in ('.xml','.wav','.pck'):raise ValueError(f'Unexpected source file: {p}')
         q=target/p.name
         if layout.get((SOUND/p.name).as_posix().lower())!=p.stat().st_size or not q.is_file() or digest(p)!=digest(q):raise ValueError(f'Built file does not match source/layout: {p.name}')
     print(f'PASS: SDK output matches source ({n} WAV references). This does not prove active VFS or sound playback.')

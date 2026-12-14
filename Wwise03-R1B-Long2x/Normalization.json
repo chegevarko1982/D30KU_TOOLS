@@ -1,0 +1,2378 @@
+[
+  {
+    "name": "d30_apu_run_inside_rpm",
+    "sha_source": "ea93c3fb86a7ed6fb42f94ab693cdaedbecfbdc4abbf800e502ea41afec12340",
+    "sha_normalized": "bf18763d9739c41ef78cea55300a0eb16b89af3b5943ad794ee168b4be67ff1e",
+    "mode": "rms",
+    "gain_db": 4.999996813342108,
+    "before": [
+      -22.999996813342108,
+      -22.86616664451506,
+      -9.623650758433847
+    ],
+    "after": [
+      -17.999998016360067,
+      -17.86616703940688,
+      -4.623543102039853
+    ]
+  },
+  {
+    "name": "d30_e1_left_inside_compressor_harmonics_high",
+    "sha_source": "672dd605e4634f99a7c78c3b1773a633fa5adbef8fc968d51ebeb1142ebf3da5",
+    "sha_normalized": "100200f82af71493bb223ef22dcc571e452c831faf2b4ddc75a828c6d687e817",
+    "mode": "rms",
+    "gain_db": 6.710661951686706,
+    "before": [
+      -24.710661951686706,
+      -24.505016176687302,
+      -12.909118696759522
+    ],
+    "after": [
+      -17.99999763400365,
+      -17.794353099000812,
+      -6.198415677958336
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_compressor_harmonics_high",
+      "sha_source": "672dd605e4634f99a7c78c3b1773a633fa5adbef8fc968d51ebeb1142ebf3da5",
+      "sha_normalized": "a7b07b1e59714a07dab99efce82fcb471093274912e3ed73b6f8ec0cf1750773",
+      "mode": "rms",
+      "gain_db": 6.710661951686706,
+      "before": [
+        -24.710661951686706,
+        -24.505016176687302,
+        -12.909118696759522
+      ],
+      "after": [
+        -17.99999763400365,
+        -17.794353099000812,
+        -6.198415677958336
+      ]
+    },
+    "r1b_peak": 0.5141701831363941
+  },
+  {
+    "name": "d30_e1_left_inside_compressor_harmonics_mid",
+    "sha_source": "76c3f93d938eb01ac7bf3cda65a2c12dde3568907973b6600a82fe054958f3be",
+    "sha_normalized": "5db04bd5be47bf04150876e6032fb1a6b96a0b54cf41489ba817bdd0c8e77a65",
+    "mode": "rms",
+    "gain_db": 6.000264334367216,
+    "before": [
+      -24.000264334367216,
+      -23.70983231606717,
+      -12.497225345084612
+    ],
+    "after": [
+      -18.000000754708786,
+      -17.709568066973052,
+      -6.496762742922259
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_compressor_harmonics_mid",
+      "sha_source": "76c3f93d938eb01ac7bf3cda65a2c12dde3568907973b6600a82fe054958f3be",
+      "sha_normalized": "b254b4a7e20033481dd08b29e8badb2365e13d461793b06b6bf545174f911043",
+      "mode": "rms",
+      "gain_db": 6.000264334367216,
+      "before": [
+        -24.000264334367216,
+        -23.70983231606717,
+        -12.497225345084612
+      ],
+      "after": [
+        -18.000000754708786,
+        -17.709568066973052,
+        -6.496762742922259
+      ]
+    },
+    "r1b_peak": 0.4781307698591546
+  },
+  {
+    "name": "d30_e1_left_inside_compressor_harmonics_takeoff",
+    "sha_source": "450fe13b5640d7be12565769c2296969b9fed82b357e1e6fb4c89db4a0604717",
+    "sha_normalized": "04a016c76c54a9e6e781c06bc08200fbd954b45570c7dbce33927f414483fadc",
+    "mode": "rms",
+    "gain_db": 9.105023129382559,
+    "before": [
+      -27.10502312938256,
+      -26.76416909999492,
+      -11.252181565680326
+    ],
+    "after": [
+      -17.99999999023811,
+      -17.6591446024744,
+      -2.1472535629305276
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_compressor_harmonics_takeoff",
+      "sha_source": "450fe13b5640d7be12565769c2296969b9fed82b357e1e6fb4c89db4a0604717",
+      "sha_normalized": "7dda18c371d290354346dc47f6c8243c8cbe704a01d4292273e3dc8023181cf1",
+      "mode": "rms",
+      "gain_db": 9.105023129382559,
+      "before": [
+        -27.10502312938256,
+        -26.76416909999492,
+        -11.252181565680326
+      ],
+      "after": [
+        -17.99999999023811,
+        -17.6591446024744,
+        -2.1472535629305276
+      ]
+    },
+    "r1b_peak": 0.7793450033182103
+  },
+  {
+    "name": "d30_e1_left_inside_engine_body_high",
+    "sha_source": "a841b14fc91b2a563691d46daf5d05e5d9369ca83d5d96aa4eae88990bca0e6c",
+    "sha_normalized": "b1d258885d0b667ab0714466740539a4b1b8d7e667a01e7b4439a7b36a7241d5",
+    "mode": "rms",
+    "gain_db": -0.006309683323404869,
+    "before": [
+      -17.993690316676595,
+      -17.776923659053256,
+      -7.449327600738005
+    ],
+    "after": [
+      -17.99999703633052,
+      -17.78323027147828,
+      -7.4555791409805705
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_engine_body_high",
+      "sha_source": "a841b14fc91b2a563691d46daf5d05e5d9369ca83d5d96aa4eae88990bca0e6c",
+      "sha_normalized": "3e2f543352958a98e104151deea7994c17c84ca91edd19fd2be4b415f6e8fd7b",
+      "mode": "rms",
+      "gain_db": -0.006309683323404869,
+      "before": [
+        -17.993690316676595,
+        -17.776923659053256,
+        -7.449327600738005
+      ],
+      "after": [
+        -17.99999703633052,
+        -17.78323027147828,
+        -7.4555791409805705
+      ]
+    },
+    "r1b_peak": 0.42589842066835487
+  },
+  {
+    "name": "d30_e1_left_inside_engine_body_idle",
+    "sha_source": "f3e9e14ee9eda94f1410bf1fb5aa35d8345f7de06e34f6e7ad63a971f311a9e8",
+    "sha_normalized": "faf6638611671c6f0941c6955adec80a7e97d21265ed1a9d963191e16dac5acc",
+    "mode": "rms",
+    "gain_db": 2.3074495202808727,
+    "before": [
+      -20.307449520280873,
+      -19.266927229108877,
+      -7.810441116983697
+    ],
+    "after": [
+      -18.000000037128952,
+      -16.95948064808872,
+      -5.503007059140109
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_engine_body_idle",
+      "sha_source": "f3e9e14ee9eda94f1410bf1fb5aa35d8345f7de06e34f6e7ad63a971f311a9e8",
+      "sha_normalized": "da7ee10e2f5f7edee288074815549805b12f731b121395a81c3785232891858a",
+      "mode": "rms",
+      "gain_db": 2.3074495202808727,
+      "before": [
+        -20.307449520280873,
+        -19.266927229108877,
+        -7.810441116983697
+      ],
+      "after": [
+        -18.000000037128952,
+        -16.95948064808872,
+        -5.503007059140109
+      ]
+    },
+    "r1b_peak": 0.5613146463310965
+  },
+  {
+    "name": "d30_e1_left_inside_engine_body_low",
+    "sha_source": "21fcf7c8edb8e644c6e86db7a489440e572361a49037c9ac927437c8c93f9e5a",
+    "sha_normalized": "3197d5ed759abdcaeab7fa67f5415903d07562b2d094c73a9d00b81358bc5c0a",
+    "mode": "rms",
+    "gain_db": -2.608713222254451,
+    "before": [
+      -15.391286777745549,
+      -14.76754939281606,
+      -4.326701027183622
+    ],
+    "after": [
+      -17.999998743058725,
+      -17.376260027938905,
+      -6.9355141078527645
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_engine_body_low",
+      "sha_source": "21fcf7c8edb8e644c6e86db7a489440e572361a49037c9ac927437c8c93f9e5a",
+      "sha_normalized": "c6a4d878fa30e3dd015507a400606bf107c4770c399d750610a55c5be0383a39",
+      "mode": "rms",
+      "gain_db": -2.608713222254451,
+      "before": [
+        -15.391286777745549,
+        -14.76754939281606,
+        -4.326701027183622
+      ],
+      "after": [
+        -17.999998743058725,
+        -17.376260027938905,
+        -6.9355141078527645
+      ]
+    },
+    "r1b_peak": 0.4518203951069041
+  },
+  {
+    "name": "d30_e1_left_inside_engine_body_mid",
+    "sha_source": "636cbf454ef36ea68e0b3318e1747fef44892077289743cd04de3c7e351b7f06",
+    "sha_normalized": "05b0fa9e42ba2334022d74746bfd3962ed84ffe4556b274cc13c37b5bb60eeaf",
+    "mode": "rms",
+    "gain_db": 4.768213213555335,
+    "before": [
+      -22.768213213555335,
+      -22.528460372483316,
+      -9.869509596993156
+    ],
+    "after": [
+      -17.999999955124167,
+      -17.760248597712696,
+      -5.101368947342131
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_engine_body_mid",
+      "sha_source": "636cbf454ef36ea68e0b3318e1747fef44892077289743cd04de3c7e351b7f06",
+      "sha_normalized": "b4c8cccd78950da86288bf5b4f4676aba5e95248a717fdb8e6d708464a933aaf",
+      "mode": "rms",
+      "gain_db": 4.768213213555335,
+      "before": [
+        -22.768213213555335,
+        -22.528460372483316,
+        -9.869509596993156
+      ],
+      "after": [
+        -17.999999955124167,
+        -17.760248597712696,
+        -5.101368947342131
+      ]
+    },
+    "r1b_peak": 0.5875347595776126
+  },
+  {
+    "name": "d30_e1_left_inside_engine_body_takeoff",
+    "sha_source": "c05799662bce6b6322409d7b9030521c4ce4a56841202f007ebe9ed2399ea89b",
+    "sha_normalized": "6fc42a79690b3629ae7b7417bd94fe2b91d09de1956dfd9d8539d00588ab30d5",
+    "mode": "rms",
+    "gain_db": 2.7838960311060816,
+    "before": [
+      -20.78389603110608,
+      -20.514405211801012,
+      -10.58252315817905
+    ],
+    "after": [
+      -18.0000030707146,
+      -17.730513282732346,
+      -7.79872278111206
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_engine_body_takeoff",
+      "sha_source": "c05799662bce6b6322409d7b9030521c4ce4a56841202f007ebe9ed2399ea89b",
+      "sha_normalized": "30e4f2d8823d928eb4a4765e7dbb3fcf4c289fbbacf95ca965465387b2dceedf",
+      "mode": "rms",
+      "gain_db": 2.7838960311060816,
+      "before": [
+        -20.78389603110608,
+        -20.514405211801012,
+        -10.58252315817905
+      ],
+      "after": [
+        -18.0000030707146,
+        -17.730513282732346,
+        -7.79872278111206
+      ]
+    },
+    "r1b_peak": 0.4044249620094436
+  },
+  {
+    "name": "d30_e1_left_inside_engine_texture_high",
+    "sha_source": "dee0e9742ca56614f7d66be4c186956af68e9f564193cb5713d59d8820b56aed",
+    "sha_normalized": "db2041bcd35aa3b8169ebda2f5dc9cdcbdfa23493492fa92ad45fcee53636cdd",
+    "mode": "rms",
+    "gain_db": 6.000269451442094,
+    "before": [
+      -24.000269451442094,
+      -23.570361298881142,
+      -10.787504066796881
+    ],
+    "after": [
+      -17.999998442315015,
+      -17.570090109840162,
+      -4.787118864010012
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_engine_texture_high",
+      "sha_source": "dee0e9742ca56614f7d66be4c186956af68e9f564193cb5713d59d8820b56aed",
+      "sha_normalized": "e0391f3a263baccac9aa5e9250d1e84c43e2d328d1d3a271c0dc3ea8faa9b1ad",
+      "mode": "rms",
+      "gain_db": 6.000269451442094,
+      "before": [
+        -24.000269451442094,
+        -23.570361298881142,
+        -10.787504066796881
+      ],
+      "after": [
+        -17.999998442315015,
+        -17.570090109840162,
+        -4.787118864010012
+      ]
+    },
+    "r1b_peak": 0.5684121534322842
+  },
+  {
+    "name": "d30_e1_left_inside_ignition",
+    "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+    "sha_normalized": "79fc027acf78c2c21ae79d5233a27bac8ec199a0ba505a93953ee0b8ccac26ba",
+    "mode": "active90",
+    "gain_db": 9.01163694047769,
+    "before": [
+      -29.815044664653566,
+      -27.01163694047769,
+      -17.597313372969758
+    ],
+    "after": [
+      -21.063892224987764,
+      -17.999999717258817,
+      -8.919336820502132
+    ],
+    "pre_eq": {
+      "name": "d30_e1_left_inside_ignition",
+      "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+      "mode": "active90",
+      "gain_db": 9.01163694047769,
+      "before": [
+        -29.815044664653566,
+        -27.01163694047769,
+        -17.597313372969758
+      ],
+      "after": [
+        -20.80340582366111,
+        -17.999998372444537,
+        -8.58536260619937
+      ]
+    },
+    "bells_hz_q_db": [
+      [
+        105,
+        0.85,
+        -2
+      ],
+      [
+        315,
+        1.1,
+        2
+      ],
+      [
+        750,
+        0.8,
+        2
+      ]
+    ],
+    "trim_db": -0.7218199423449434,
+    "pre_d1": {
+      "name": "d30_e1_left_inside_ignition",
+      "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "sha_normalized": "f137300da0c76e7248bd02c622cf3d98cc34577c759990865ad1c80ec97d7084",
+      "mode": "active90",
+      "gain_db": 9.01163694047769,
+      "before": [
+        -29.815044664653566,
+        -27.01163694047769,
+        -17.597313372969758
+      ],
+      "after": [
+        -21.063892224987764,
+        -17.999999717258817,
+        -8.919336820502132
+      ],
+      "pre_eq": {
+        "name": "d30_e1_left_inside_ignition",
+        "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+        "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+        "mode": "active90",
+        "gain_db": 9.01163694047769,
+        "before": [
+          -29.815044664653566,
+          -27.01163694047769,
+          -17.597313372969758
+        ],
+        "after": [
+          -20.80340582366111,
+          -17.999998372444537,
+          -8.58536260619937
+        ]
+      },
+      "bells_hz_q_db": [
+        [
+          105,
+          0.85,
+          -2
+        ],
+        [
+          315,
+          1.1,
+          2
+        ],
+        [
+          750,
+          0.8,
+          2
+        ]
+      ],
+      "trim_db": -0.7218199423449434
+    },
+    "d1_seconds": 11.0,
+    "d1_peak": 0.46718474687781014,
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_ignition",
+      "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "sha_normalized": "4e194f6dd3a96ca8eec218ee35d4d64b69d81de2e69d088db59af080a3c83738",
+      "mode": "active90",
+      "gain_db": 9.01163694047769,
+      "before": [
+        -29.815044664653566,
+        -27.01163694047769,
+        -17.597313372969758
+      ],
+      "after": [
+        -21.063892224987764,
+        -17.999999717258817,
+        -8.919336820502132
+      ],
+      "pre_eq": {
+        "name": "d30_e1_left_inside_ignition",
+        "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+        "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+        "mode": "active90",
+        "gain_db": 9.01163694047769,
+        "before": [
+          -29.815044664653566,
+          -27.01163694047769,
+          -17.597313372969758
+        ],
+        "after": [
+          -20.80340582366111,
+          -17.999998372444537,
+          -8.58536260619937
+        ]
+      },
+      "bells_hz_q_db": [
+        [
+          105,
+          0.85,
+          -2
+        ],
+        [
+          315,
+          1.1,
+          2
+        ],
+        [
+          750,
+          0.8,
+          2
+        ]
+      ],
+      "trim_db": -0.7218199423449434,
+      "pre_d1": {
+        "name": "d30_e1_left_inside_ignition",
+        "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+        "sha_normalized": "f137300da0c76e7248bd02c622cf3d98cc34577c759990865ad1c80ec97d7084",
+        "mode": "active90",
+        "gain_db": 9.01163694047769,
+        "before": [
+          -29.815044664653566,
+          -27.01163694047769,
+          -17.597313372969758
+        ],
+        "after": [
+          -21.063892224987764,
+          -17.999999717258817,
+          -8.919336820502132
+        ],
+        "pre_eq": {
+          "name": "d30_e1_left_inside_ignition",
+          "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+          "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+          "mode": "active90",
+          "gain_db": 9.01163694047769,
+          "before": [
+            -29.815044664653566,
+            -27.01163694047769,
+            -17.597313372969758
+          ],
+          "after": [
+            -20.80340582366111,
+            -17.999998372444537,
+            -8.58536260619937
+          ]
+        },
+        "bells_hz_q_db": [
+          [
+            105,
+            0.85,
+            -2
+          ],
+          [
+            315,
+            1.1,
+            2
+          ],
+          [
+            750,
+            0.8,
+            2
+          ]
+        ],
+        "trim_db": -0.7218199423449434
+      },
+      "d1_seconds": 11.0,
+      "d1_peak": 0.46718474687781014
+    },
+    "r1b_peak": 0.4625214748194859
+  },
+  {
+    "name": "d30_e1_left_inside_low_frequency_bed",
+    "sha_source": "f1f8a874df23b3ba2f5eff1ade1f73b2ed252a2d146098336c1742da85d1f1df",
+    "sha_normalized": "1fe18de79f0cee8dceadd521bb27058d776398d474f7669104a803556cb0ee3f",
+    "mode": "rms",
+    "gain_db": 0.4163751657334309,
+    "before": [
+      -18.41637516573343,
+      -18.081127686487903,
+      -12.830966741905133
+    ],
+    "after": [
+      -17.999998555719266,
+      -17.664748691391935,
+      -12.414925647009758
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_low_frequency_bed",
+      "sha_source": "f1f8a874df23b3ba2f5eff1ade1f73b2ed252a2d146098336c1742da85d1f1df",
+      "sha_normalized": "da659cdfa2b4878c20facb623355e5dcce159179e5e0865f39d3ed4951aad318",
+      "mode": "rms",
+      "gain_db": 0.4163751657334309,
+      "before": [
+        -18.41637516573343,
+        -18.081127686487903,
+        -12.830966741905133
+      ],
+      "after": [
+        -17.999998555719266,
+        -17.664748691391935,
+        -12.414925647009758
+      ]
+    },
+    "r1b_peak": 0.3047847014768851
+  },
+  {
+    "name": "d30_e1_left_inside_shutdown",
+    "sha_source": "8c6df726eec0fcf4b69b15a251a79bea36c53397104c3279d9cfecd3453a8389",
+    "sha_normalized": "ee2128e91b62867658958541b7fe553672ae92806f13f5bf0f3c8287735aa89e",
+    "mode": "active90",
+    "gain_db": 6.09781144887652,
+    "before": [
+      -27.183109843963585,
+      -24.09781144887652,
+      -11.608935670121262
+    ],
+    "after": [
+      -21.085283166590557,
+      -17.999983881164937,
+      -5.511002355655002
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_shutdown",
+      "sha_source": "8c6df726eec0fcf4b69b15a251a79bea36c53397104c3279d9cfecd3453a8389",
+      "sha_normalized": "8a512b2956171476cd3710e7f0e7c61b3c55128b8b90a11ec5f8eea3aee06e2e",
+      "mode": "active90",
+      "gain_db": 6.09781144887652,
+      "before": [
+        -27.183109843963585,
+        -24.09781144887652,
+        -11.608935670121262
+      ],
+      "after": [
+        -21.085283166590557,
+        -17.999983881164937,
+        -5.511002355655002
+      ]
+    },
+    "r1b_peak": 0.49343902854512495
+  },
+  {
+    "name": "d30_e1_left_inside_starter",
+    "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+    "sha_normalized": "53a9540db56cf835303bb24ea8ddc9675a2ddf7d5a55a19474637e805e106b21",
+    "mode": "active90",
+    "gain_db": 9.32343873613014,
+    "before": [
+      -29.055047507896635,
+      -27.32343873613014,
+      -13.912857407379239
+    ],
+    "after": [
+      -19.81814806604524,
+      -17.99999627242575,
+      -4.875883252148844
+    ],
+    "pre_eq": {
+      "name": "d30_e1_left_inside_starter",
+      "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+      "sha_normalized": "35051878df65f6e0130d8b23edc0dd99219a194150bc7a254c882cd21f9647af",
+      "mode": "active90",
+      "gain_db": 9.32343873613014,
+      "before": [
+        -29.055047507896635,
+        -27.32343873613014,
+        -13.912857407379239
+      ],
+      "after": [
+        -19.73160815229935,
+        -17.999999345487442,
+        -4.589305849449378
+      ]
+    },
+    "bells_hz_q_db": [
+      [
+        205,
+        1,
+        -2
+      ],
+      [
+        510,
+        0.85,
+        3
+      ]
+    ],
+    "trim_db": -0.1464808215668576,
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_starter",
+      "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+      "sha_normalized": "3595949386d524952673c8b6806a10699fdfcba2c3a71e5bd25eae0d8f1c35fb",
+      "mode": "active90",
+      "gain_db": 9.32343873613014,
+      "before": [
+        -29.055047507896635,
+        -27.32343873613014,
+        -13.912857407379239
+      ],
+      "after": [
+        -19.81814806604524,
+        -17.99999627242575,
+        -4.875883252148844
+      ],
+      "pre_eq": {
+        "name": "d30_e1_left_inside_starter",
+        "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+        "sha_normalized": "35051878df65f6e0130d8b23edc0dd99219a194150bc7a254c882cd21f9647af",
+        "mode": "active90",
+        "gain_db": 9.32343873613014,
+        "before": [
+          -29.055047507896635,
+          -27.32343873613014,
+          -13.912857407379239
+        ],
+        "after": [
+          -19.73160815229935,
+          -17.999999345487442,
+          -4.589305849449378
+        ]
+      },
+      "bells_hz_q_db": [
+        [
+          205,
+          1,
+          -2
+        ],
+        [
+          510,
+          0.85,
+          3
+        ]
+      ],
+      "trim_db": -0.1464808215668576
+    },
+    "r1b_peak": 0.6126985500552239
+  },
+  {
+    "name": "d30_e1_left_inside_structure_resonance_high",
+    "sha_source": "819fc8e8ac187b4a98c995f892c30c6630d205616eea589a2976f0f9ac668790",
+    "sha_normalized": "b361031e65ce2ea62999fa0470130714f26588d8a0f5bc8fbe6d081fbda8388d",
+    "mode": "rms",
+    "gain_db": 6.000266543487431,
+    "before": [
+      -24.00026654348743,
+      -22.927312551222798,
+      -12.626691458960984
+    ],
+    "after": [
+      -17.999999007426975,
+      -16.92704860382252,
+      -6.626531614400935
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_structure_resonance_high",
+      "sha_source": "819fc8e8ac187b4a98c995f892c30c6630d205616eea589a2976f0f9ac668790",
+      "sha_normalized": "a58dda6fcbb1339ad8d48c246e66a7907dd608a066f02a9a7242c6129282aac8",
+      "mode": "rms",
+      "gain_db": 6.000266543487431,
+      "before": [
+        -24.00026654348743,
+        -22.927312551222798,
+        -12.626691458960984
+      ],
+      "after": [
+        -17.999999007426975,
+        -16.92704860382252,
+        -6.626531614400935
+      ]
+    },
+    "r1b_peak": 0.4899842834117791
+  },
+  {
+    "name": "d30_e1_left_inside_structure_resonance_mid",
+    "sha_source": "2e788dea83e95a837b72bc937703bbd7894ae0459fc1d6439e458225b5355709",
+    "sha_normalized": "39caf86bfd3dcc6ea8b2f384be6f200c804fd4ad7235da3e19d17c5b20fdf938",
+    "mode": "rms",
+    "gain_db": 6.000266011883973,
+    "before": [
+      -24.000266011883973,
+      -23.592588074870072,
+      -12.352060067602924
+    ],
+    "after": [
+      -17.999999064522896,
+      -17.592319316631794,
+      -6.351814064432605
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_structure_resonance_mid",
+      "sha_source": "2e788dea83e95a837b72bc937703bbd7894ae0459fc1d6439e458225b5355709",
+      "sha_normalized": "05da940bb0e34dca484566bd4ff77369e07e48701df5c96155ff923ee9494fd3",
+      "mode": "rms",
+      "gain_db": 6.000266011883973,
+      "before": [
+        -24.000266011883973,
+        -23.592588074870072,
+        -12.352060067602924
+      ],
+      "after": [
+        -17.999999064522896,
+        -17.592319316631794,
+        -6.351814064432605
+      ]
+    },
+    "r1b_peak": 0.49470910563786685
+  },
+  {
+    "name": "d30_e1_left_inside_structure_resonance_takeoff",
+    "sha_source": "800fe92bee4f647d24fb4d735f0f38b6686418370e73a97be04a88267d05632b",
+    "sha_normalized": "1de9cbb4e7b48a9935d787542d899642cc882dc7283ba97a5bedb44b2012f97d",
+    "mode": "rms",
+    "gain_db": 6.0002686067096995,
+    "before": [
+      -24.0002686067097,
+      -23.44496125345592,
+      -13.621856444826257
+    ],
+    "after": [
+      -17.999999509205406,
+      -17.44469555465802,
+      -7.6216310071267825
+    ],
+    "pre_r1b": {
+      "name": "d30_e1_left_inside_structure_resonance_takeoff",
+      "sha_source": "800fe92bee4f647d24fb4d735f0f38b6686418370e73a97be04a88267d05632b",
+      "sha_normalized": "cc561d8273daac005aaf895ab8b166158f240c2883b557e9c1996527cc92009a",
+      "mode": "rms",
+      "gain_db": 6.0002686067096995,
+      "before": [
+        -24.0002686067097,
+        -23.44496125345592,
+        -13.621856444826257
+      ],
+      "after": [
+        -17.999999509205406,
+        -17.44469555465802,
+        -7.6216310071267825
+      ]
+    },
+    "r1b_peak": 0.43984426531158377
+  },
+  {
+    "name": "d30_e2_center_inside_compressor_harmonics_high",
+    "sha_source": "e3c93d5667abb7d4ad866b45d7b8eff9060720f54db59af7f35646b23301ce33",
+    "sha_normalized": "5dca2ebf4f7ca6629d6746fb536efe91c372b3e9c70691241e64ce751410876a",
+    "mode": "rms",
+    "gain_db": 6.710661951686706,
+    "before": [
+      -24.710661951686706,
+      -23.930969323997516,
+      -12.909118696759522
+    ],
+    "after": [
+      -17.99999763400365,
+      -17.220307404892072,
+      -6.198415677958336
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_compressor_harmonics_high",
+      "sha_source": "e3c93d5667abb7d4ad866b45d7b8eff9060720f54db59af7f35646b23301ce33",
+      "sha_normalized": "758f49e29036c5a76af2e5c08e5496399948dfd5916e6bc4e14a4a1568a823b5",
+      "mode": "rms",
+      "gain_db": 6.710661951686706,
+      "before": [
+        -24.710661951686706,
+        -23.930969323997516,
+        -12.909118696759522
+      ],
+      "after": [
+        -17.99999763400365,
+        -17.220307404892072,
+        -6.198415677958336
+      ]
+    },
+    "r1b_peak": 0.309780319118218
+  },
+  {
+    "name": "d30_e2_center_inside_compressor_harmonics_mid",
+    "sha_source": "76c3f93d938eb01ac7bf3cda65a2c12dde3568907973b6600a82fe054958f3be",
+    "sha_normalized": "dddd88a27ea852f0d7c58c17ae8af83f9890d354f5b90fc92807e88b4650e7d0",
+    "mode": "rms",
+    "gain_db": 6.000264334367216,
+    "before": [
+      -24.000264334367216,
+      -23.70983231606717,
+      -12.497225345084612
+    ],
+    "after": [
+      -18.000000754708786,
+      -17.709568066973052,
+      -6.496762742922259
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_compressor_harmonics_mid",
+      "sha_source": "76c3f93d938eb01ac7bf3cda65a2c12dde3568907973b6600a82fe054958f3be",
+      "sha_normalized": "b254b4a7e20033481dd08b29e8badb2365e13d461793b06b6bf545174f911043",
+      "mode": "rms",
+      "gain_db": 6.000264334367216,
+      "before": [
+        -24.000264334367216,
+        -23.70983231606717,
+        -12.497225345084612
+      ],
+      "after": [
+        -18.000000754708786,
+        -17.709568066973052,
+        -6.496762742922259
+      ]
+    },
+    "r1b_peak": 0.3298896371057212
+  },
+  {
+    "name": "d30_e2_center_inside_compressor_harmonics_takeoff",
+    "sha_source": "5eb111cdbc6fe59385f0de3bba04186e64bcc1bcc77cd0307c728a598d7e26e5",
+    "sha_normalized": "292094cd0a6963e24946e082fb414616ebd8db6e64601231b30bc224af8245ae",
+    "mode": "rms",
+    "gain_db": 9.105023129382559,
+    "before": [
+      -27.10502312938256,
+      -26.748405727292223,
+      -11.252181565680326
+    ],
+    "after": [
+      -17.99999999023811,
+      -17.64338235601863,
+      -2.1472535629305276
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_compressor_harmonics_takeoff",
+      "sha_source": "5eb111cdbc6fe59385f0de3bba04186e64bcc1bcc77cd0307c728a598d7e26e5",
+      "sha_normalized": "1aca97c48e5cc81e98ce7931ebfc0cbe51d5647ee17cbb8532323e2274c591be",
+      "mode": "rms",
+      "gain_db": 9.105023129382559,
+      "before": [
+        -27.10502312938256,
+        -26.748405727292223,
+        -11.252181565680326
+      ],
+      "after": [
+        -17.99999999023811,
+        -17.64338235601863,
+        -2.1472535629305276
+      ]
+    },
+    "r1b_peak": 0.4700146622148159
+  },
+  {
+    "name": "d30_e2_center_inside_engine_body_high",
+    "sha_source": "ab9a7b6727e3809e0bc2aaf894f5fc207f290a09bceca712b05ef718100e70aa",
+    "sha_normalized": "5cc2b0df7b05eb999242116f6853c07f7cb0d4748e76841151b6a44c0bd18788",
+    "mode": "rms",
+    "gain_db": -0.006309683323404869,
+    "before": [
+      -17.993690316676595,
+      -17.803107018780008,
+      -7.449327600738005
+    ],
+    "after": [
+      -17.99999703633052,
+      -17.809413177009567,
+      -7.4555791409805705
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_engine_body_high",
+      "sha_source": "ab9a7b6727e3809e0bc2aaf894f5fc207f290a09bceca712b05ef718100e70aa",
+      "sha_normalized": "3bf6905e52b5d05a012b211dfe3e099f8f3499d36d93469bf1d429df621fd22b",
+      "mode": "rms",
+      "gain_db": -0.006309683323404869,
+      "before": [
+        -17.993690316676595,
+        -17.803107018780008,
+        -7.449327600738005
+      ],
+      "after": [
+        -17.99999703633052,
+        -17.809413177009567,
+        -7.4555791409805705
+      ]
+    },
+    "r1b_peak": 0.4242980796267312
+  },
+  {
+    "name": "d30_e2_center_inside_engine_body_idle",
+    "sha_source": "5fcb289a49d3666aaedca66736666435f1af2927e5571b7ff67d5761c7fa55ae",
+    "sha_normalized": "fbc8b13b53f7f0e7306de25ceb99e41f8ce3c7ee32fbc08d23b60b8ec07a20c0",
+    "mode": "rms",
+    "gain_db": 2.3074495202808727,
+    "before": [
+      -20.307449520280873,
+      -19.297403233893775,
+      -7.810441116983697
+    ],
+    "after": [
+      -18.000000037128952,
+      -16.98995746941314,
+      -5.503007059140109
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_engine_body_idle",
+      "sha_source": "5fcb289a49d3666aaedca66736666435f1af2927e5571b7ff67d5761c7fa55ae",
+      "sha_normalized": "4e000023e45d7535b612545e3130044339e6692d938d455b15c9e8bbbfb86dfc",
+      "mode": "rms",
+      "gain_db": 2.3074495202808727,
+      "before": [
+        -20.307449520280873,
+        -19.297403233893775,
+        -7.810441116983697
+      ],
+      "after": [
+        -18.000000037128952,
+        -16.98995746941314,
+        -5.503007059140109
+      ]
+    },
+    "r1b_peak": 0.5841177682149541
+  },
+  {
+    "name": "d30_e2_center_inside_engine_body_low",
+    "sha_source": "35ade3c67abd10d439a74f1ddecffaef966c37947d4e782bf6ebdd825175695a",
+    "sha_normalized": "befb10439bb4dbd4b67c8f72117b3b258954e6b2e6a03e3fb19db1ff161dfc17",
+    "mode": "rms",
+    "gain_db": -2.608713222254451,
+    "before": [
+      -15.391286777745549,
+      -14.797629407686639,
+      -4.326701027183622
+    ],
+    "after": [
+      -17.999998743058725,
+      -17.406340585445328,
+      -6.9355141078527645
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_engine_body_low",
+      "sha_source": "35ade3c67abd10d439a74f1ddecffaef966c37947d4e782bf6ebdd825175695a",
+      "sha_normalized": "6a6a2ddb853fc195f564647eb74cfe03a4011d97c08acce91efe6b52d4edfa21",
+      "mode": "rms",
+      "gain_db": -2.608713222254451,
+      "before": [
+        -15.391286777745549,
+        -14.797629407686639,
+        -4.326701027183622
+      ],
+      "after": [
+        -17.999998743058725,
+        -17.406340585445328,
+        -6.9355141078527645
+      ]
+    },
+    "r1b_peak": 0.4448427429538287
+  },
+  {
+    "name": "d30_e2_center_inside_engine_body_mid",
+    "sha_source": "47849c22d503473fd2754559211d55c98f359bc9c4660500f3e9e04395f31d80",
+    "sha_normalized": "8ed61c8127b2a3c8fda9a1220f07a2f1d81b97e635d65ef54770ae7e33273fef",
+    "mode": "rms",
+    "gain_db": 4.768213213555335,
+    "before": [
+      -22.768213213555335,
+      -22.523977373614773,
+      -9.869509596993156
+    ],
+    "after": [
+      -17.999999955124167,
+      -17.75576254215048,
+      -5.101368947342131
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_engine_body_mid",
+      "sha_source": "47849c22d503473fd2754559211d55c98f359bc9c4660500f3e9e04395f31d80",
+      "sha_normalized": "523c0e7acb2a62f065cae4bf280c298530b3b5048a5b92d18b318b185f547096",
+      "mode": "rms",
+      "gain_db": 4.768213213555335,
+      "before": [
+        -22.768213213555335,
+        -22.523977373614773,
+        -9.869509596993156
+      ],
+      "after": [
+        -17.999999955124167,
+        -17.75576254215048,
+        -5.101368947342131
+      ]
+    },
+    "r1b_peak": 0.46283860627935114
+  },
+  {
+    "name": "d30_e2_center_inside_engine_body_takeoff",
+    "sha_source": "42e9b286e553e10006793c593f38648d4c419bfc915d7aed9fd9eed6ce8a0069",
+    "sha_normalized": "fa84d9bca86636a41ae1304bec9ecefc569e88249315c41de0d2ab92ecaf6828",
+    "mode": "rms",
+    "gain_db": 2.7838960311060816,
+    "before": [
+      -20.78389603110608,
+      -20.53453575452843,
+      -10.58252315817905
+    ],
+    "after": [
+      -18.0000030707146,
+      -17.75064479015937,
+      -7.79872278111206
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_engine_body_takeoff",
+      "sha_source": "42e9b286e553e10006793c593f38648d4c419bfc915d7aed9fd9eed6ce8a0069",
+      "sha_normalized": "14afbf7e36c59bf15216bf01a209318d82ee1257820a445880c1b3adbeb3766c",
+      "mode": "rms",
+      "gain_db": 2.7838960311060816,
+      "before": [
+        -20.78389603110608,
+        -20.53453575452843,
+        -10.58252315817905
+      ],
+      "after": [
+        -18.0000030707146,
+        -17.75064479015937,
+        -7.79872278111206
+      ]
+    },
+    "r1b_peak": 0.41944544079455204
+  },
+  {
+    "name": "d30_e2_center_inside_engine_texture_high",
+    "sha_source": "dee0e9742ca56614f7d66be4c186956af68e9f564193cb5713d59d8820b56aed",
+    "sha_normalized": "5917e1ecdd148ea13ac32319bd6f28d23461b13fd0840550538d4f128ffa14e1",
+    "mode": "rms",
+    "gain_db": 6.000269451442094,
+    "before": [
+      -24.000269451442094,
+      -23.570361298881142,
+      -10.787504066796881
+    ],
+    "after": [
+      -17.999998442315015,
+      -17.570090109840162,
+      -4.787118864010012
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_engine_texture_high",
+      "sha_source": "dee0e9742ca56614f7d66be4c186956af68e9f564193cb5713d59d8820b56aed",
+      "sha_normalized": "e0391f3a263baccac9aa5e9250d1e84c43e2d328d1d3a271c0dc3ea8faa9b1ad",
+      "mode": "rms",
+      "gain_db": 6.000269451442094,
+      "before": [
+        -24.000269451442094,
+        -23.570361298881142,
+        -10.787504066796881
+      ],
+      "after": [
+        -17.999998442315015,
+        -17.570090109840162,
+        -4.787118864010012
+      ]
+    },
+    "r1b_peak": 0.4265369870387333
+  },
+  {
+    "name": "d30_e2_center_inside_ignition",
+    "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+    "sha_normalized": "ffa06c3022decbd686d605ca2374cdb9e138aad84fafc5de443a71d47d9a2a03",
+    "mode": "active90",
+    "gain_db": 9.01163694047769,
+    "before": [
+      -29.815044664653566,
+      -27.01163694047769,
+      -17.597313372969758
+    ],
+    "after": [
+      -21.063892224987764,
+      -17.999999717258817,
+      -8.919336820502132
+    ],
+    "pre_eq": {
+      "name": "d30_e2_center_inside_ignition",
+      "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+      "mode": "active90",
+      "gain_db": 9.01163694047769,
+      "before": [
+        -29.815044664653566,
+        -27.01163694047769,
+        -17.597313372969758
+      ],
+      "after": [
+        -20.80340582366111,
+        -17.999998372444537,
+        -8.58536260619937
+      ]
+    },
+    "bells_hz_q_db": [
+      [
+        105,
+        0.85,
+        -2
+      ],
+      [
+        315,
+        1.1,
+        2
+      ],
+      [
+        750,
+        0.8,
+        2
+      ]
+    ],
+    "trim_db": -0.7218199423449434,
+    "pre_d1": {
+      "name": "d30_e2_center_inside_ignition",
+      "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "sha_normalized": "f137300da0c76e7248bd02c622cf3d98cc34577c759990865ad1c80ec97d7084",
+      "mode": "active90",
+      "gain_db": 9.01163694047769,
+      "before": [
+        -29.815044664653566,
+        -27.01163694047769,
+        -17.597313372969758
+      ],
+      "after": [
+        -21.063892224987764,
+        -17.999999717258817,
+        -8.919336820502132
+      ],
+      "pre_eq": {
+        "name": "d30_e2_center_inside_ignition",
+        "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+        "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+        "mode": "active90",
+        "gain_db": 9.01163694047769,
+        "before": [
+          -29.815044664653566,
+          -27.01163694047769,
+          -17.597313372969758
+        ],
+        "after": [
+          -20.80340582366111,
+          -17.999998372444537,
+          -8.58536260619937
+        ]
+      },
+      "bells_hz_q_db": [
+        [
+          105,
+          0.85,
+          -2
+        ],
+        [
+          315,
+          1.1,
+          2
+        ],
+        [
+          750,
+          0.8,
+          2
+        ]
+      ],
+      "trim_db": -0.7218199423449434
+    },
+    "d1_seconds": 11.0,
+    "d1_peak": 0.46718474687781014,
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_ignition",
+      "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "sha_normalized": "4e194f6dd3a96ca8eec218ee35d4d64b69d81de2e69d088db59af080a3c83738",
+      "mode": "active90",
+      "gain_db": 9.01163694047769,
+      "before": [
+        -29.815044664653566,
+        -27.01163694047769,
+        -17.597313372969758
+      ],
+      "after": [
+        -21.063892224987764,
+        -17.999999717258817,
+        -8.919336820502132
+      ],
+      "pre_eq": {
+        "name": "d30_e2_center_inside_ignition",
+        "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+        "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+        "mode": "active90",
+        "gain_db": 9.01163694047769,
+        "before": [
+          -29.815044664653566,
+          -27.01163694047769,
+          -17.597313372969758
+        ],
+        "after": [
+          -20.80340582366111,
+          -17.999998372444537,
+          -8.58536260619937
+        ]
+      },
+      "bells_hz_q_db": [
+        [
+          105,
+          0.85,
+          -2
+        ],
+        [
+          315,
+          1.1,
+          2
+        ],
+        [
+          750,
+          0.8,
+          2
+        ]
+      ],
+      "trim_db": -0.7218199423449434,
+      "pre_d1": {
+        "name": "d30_e2_center_inside_ignition",
+        "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+        "sha_normalized": "f137300da0c76e7248bd02c622cf3d98cc34577c759990865ad1c80ec97d7084",
+        "mode": "active90",
+        "gain_db": 9.01163694047769,
+        "before": [
+          -29.815044664653566,
+          -27.01163694047769,
+          -17.597313372969758
+        ],
+        "after": [
+          -21.063892224987764,
+          -17.999999717258817,
+          -8.919336820502132
+        ],
+        "pre_eq": {
+          "name": "d30_e2_center_inside_ignition",
+          "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+          "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+          "mode": "active90",
+          "gain_db": 9.01163694047769,
+          "before": [
+            -29.815044664653566,
+            -27.01163694047769,
+            -17.597313372969758
+          ],
+          "after": [
+            -20.80340582366111,
+            -17.999998372444537,
+            -8.58536260619937
+          ]
+        },
+        "bells_hz_q_db": [
+          [
+            105,
+            0.85,
+            -2
+          ],
+          [
+            315,
+            1.1,
+            2
+          ],
+          [
+            750,
+            0.8,
+            2
+          ]
+        ],
+        "trim_db": -0.7218199423449434
+      },
+      "d1_seconds": 11.0,
+      "d1_peak": 0.46718474687781014
+    },
+    "r1b_peak": 0.43598884730499293
+  },
+  {
+    "name": "d30_e2_center_inside_shutdown",
+    "sha_source": "8c6df726eec0fcf4b69b15a251a79bea36c53397104c3279d9cfecd3453a8389",
+    "sha_normalized": "c34d562c7b790410f41241499a446e7b73a7fab18175373841f3ae338eaa9f07",
+    "mode": "active90",
+    "gain_db": 6.09781144887652,
+    "before": [
+      -27.183109843963585,
+      -24.09781144887652,
+      -11.608935670121262
+    ],
+    "after": [
+      -21.085283166590557,
+      -17.999983881164937,
+      -5.511002355655002
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_shutdown",
+      "sha_source": "8c6df726eec0fcf4b69b15a251a79bea36c53397104c3279d9cfecd3453a8389",
+      "sha_normalized": "8a512b2956171476cd3710e7f0e7c61b3c55128b8b90a11ec5f8eea3aee06e2e",
+      "mode": "active90",
+      "gain_db": 6.09781144887652,
+      "before": [
+        -27.183109843963585,
+        -24.09781144887652,
+        -11.608935670121262
+      ],
+      "after": [
+        -21.085283166590557,
+        -17.999983881164937,
+        -5.511002355655002
+      ]
+    },
+    "r1b_peak": 0.5065670390151437
+  },
+  {
+    "name": "d30_e2_center_inside_starter",
+    "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+    "sha_normalized": "b0a8e42b3c62b51a5b3c57aba52e07798c073660240d7fbfadfc543210f854dc",
+    "mode": "active90",
+    "gain_db": 9.32343873613014,
+    "before": [
+      -29.055047507896635,
+      -27.32343873613014,
+      -13.912857407379239
+    ],
+    "after": [
+      -19.81814806604524,
+      -17.99999627242575,
+      -4.875883252148844
+    ],
+    "pre_eq": {
+      "name": "d30_e2_center_inside_starter",
+      "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+      "sha_normalized": "35051878df65f6e0130d8b23edc0dd99219a194150bc7a254c882cd21f9647af",
+      "mode": "active90",
+      "gain_db": 9.32343873613014,
+      "before": [
+        -29.055047507896635,
+        -27.32343873613014,
+        -13.912857407379239
+      ],
+      "after": [
+        -19.73160815229935,
+        -17.999999345487442,
+        -4.589305849449378
+      ]
+    },
+    "bells_hz_q_db": [
+      [
+        205,
+        1,
+        -2
+      ],
+      [
+        510,
+        0.85,
+        3
+      ]
+    ],
+    "trim_db": -0.1464808215668576,
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_starter",
+      "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+      "sha_normalized": "3595949386d524952673c8b6806a10699fdfcba2c3a71e5bd25eae0d8f1c35fb",
+      "mode": "active90",
+      "gain_db": 9.32343873613014,
+      "before": [
+        -29.055047507896635,
+        -27.32343873613014,
+        -13.912857407379239
+      ],
+      "after": [
+        -19.81814806604524,
+        -17.99999627242575,
+        -4.875883252148844
+      ],
+      "pre_eq": {
+        "name": "d30_e2_center_inside_starter",
+        "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+        "sha_normalized": "35051878df65f6e0130d8b23edc0dd99219a194150bc7a254c882cd21f9647af",
+        "mode": "active90",
+        "gain_db": 9.32343873613014,
+        "before": [
+          -29.055047507896635,
+          -27.32343873613014,
+          -13.912857407379239
+        ],
+        "after": [
+          -19.73160815229935,
+          -17.999999345487442,
+          -4.589305849449378
+        ]
+      },
+      "bells_hz_q_db": [
+        [
+          205,
+          1,
+          -2
+        ],
+        [
+          510,
+          0.85,
+          3
+        ]
+      ],
+      "trim_db": -0.1464808215668576
+    },
+    "r1b_peak": 0.6253721397092886
+  },
+  {
+    "name": "d30_e2_center_inside_structure_resonance_high",
+    "sha_source": "819fc8e8ac187b4a98c995f892c30c6630d205616eea589a2976f0f9ac668790",
+    "sha_normalized": "a5f605a1a1a30f0c703efe638a70f42f56c044d996cca399584eb8f50136fb5d",
+    "mode": "rms",
+    "gain_db": 6.000266543487431,
+    "before": [
+      -24.00026654348743,
+      -22.927312551222798,
+      -12.626691458960984
+    ],
+    "after": [
+      -17.999999007426975,
+      -16.92704860382252,
+      -6.626531614400935
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_structure_resonance_high",
+      "sha_source": "819fc8e8ac187b4a98c995f892c30c6630d205616eea589a2976f0f9ac668790",
+      "sha_normalized": "a58dda6fcbb1339ad8d48c246e66a7907dd608a066f02a9a7242c6129282aac8",
+      "mode": "rms",
+      "gain_db": 6.000266543487431,
+      "before": [
+        -24.00026654348743,
+        -22.927312551222798,
+        -12.626691458960984
+      ],
+      "after": [
+        -17.999999007426975,
+        -16.92704860382252,
+        -6.626531614400935
+      ]
+    },
+    "r1b_peak": 0.5518592721260511
+  },
+  {
+    "name": "d30_e2_center_inside_structure_resonance_mid",
+    "sha_source": "2e788dea83e95a837b72bc937703bbd7894ae0459fc1d6439e458225b5355709",
+    "sha_normalized": "1d23b5995e3f8386ae544a5896925e7ab42bff72652d97fbe60d6f2bb96ff709",
+    "mode": "rms",
+    "gain_db": 6.000266011883973,
+    "before": [
+      -24.000266011883973,
+      -23.592588074870072,
+      -12.352060067602924
+    ],
+    "after": [
+      -17.999999064522896,
+      -17.592319316631794,
+      -6.351814064432605
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_structure_resonance_mid",
+      "sha_source": "2e788dea83e95a837b72bc937703bbd7894ae0459fc1d6439e458225b5355709",
+      "sha_normalized": "05da940bb0e34dca484566bd4ff77369e07e48701df5c96155ff923ee9494fd3",
+      "mode": "rms",
+      "gain_db": 6.000266011883973,
+      "before": [
+        -24.000266011883973,
+        -23.592588074870072,
+        -12.352060067602924
+      ],
+      "after": [
+        -17.999999064522896,
+        -17.592319316631794,
+        -6.351814064432605
+      ]
+    },
+    "r1b_peak": 0.5015652734906398
+  },
+  {
+    "name": "d30_e2_center_inside_structure_resonance_takeoff",
+    "sha_source": "800fe92bee4f647d24fb4d735f0f38b6686418370e73a97be04a88267d05632b",
+    "sha_normalized": "1c57c8c93f2369574b7a9eaf8fe5ede435277fe4d619a90e1d47987070f2324a",
+    "mode": "rms",
+    "gain_db": 6.0002686067096995,
+    "before": [
+      -24.0002686067097,
+      -23.44496125345592,
+      -13.621856444826257
+    ],
+    "after": [
+      -17.999999509205406,
+      -17.44469555465802,
+      -7.6216310071267825
+    ],
+    "pre_r1b": {
+      "name": "d30_e2_center_inside_structure_resonance_takeoff",
+      "sha_source": "800fe92bee4f647d24fb4d735f0f38b6686418370e73a97be04a88267d05632b",
+      "sha_normalized": "cc561d8273daac005aaf895ab8b166158f240c2883b557e9c1996527cc92009a",
+      "mode": "rms",
+      "gain_db": 6.0002686067096995,
+      "before": [
+        -24.0002686067097,
+        -23.44496125345592,
+        -13.621856444826257
+      ],
+      "after": [
+        -17.999999509205406,
+        -17.44469555465802,
+        -7.6216310071267825
+      ]
+    },
+    "r1b_peak": 0.4467651276156691
+  },
+  {
+    "name": "d30_e3_right_inside_compressor_harmonics_high",
+    "sha_source": "ace9acd96ff0de8e61fa3cee53018774557d9b9ca20629b0ae4cbc074e215d01",
+    "sha_normalized": "4431c76e72db427cb2689689e21708c73e88c01e75c20668e029e49008818d3b",
+    "mode": "rms",
+    "gain_db": 6.710661951686706,
+    "before": [
+      -24.710661951686706,
+      -23.928734841919585,
+      -12.909118696759522
+    ],
+    "after": [
+      -17.99999763400365,
+      -17.218072803627148,
+      -6.198415677958336
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_compressor_harmonics_high",
+      "sha_source": "ace9acd96ff0de8e61fa3cee53018774557d9b9ca20629b0ae4cbc074e215d01",
+      "sha_normalized": "aeaf098d4e3747a90488fe44052662b38415bceb9d7f11d2d875635e8bc03412",
+      "mode": "rms",
+      "gain_db": 6.710661951686706,
+      "before": [
+        -24.710661951686706,
+        -23.928734841919585,
+        -12.909118696759522
+      ],
+      "after": [
+        -17.99999763400365,
+        -17.218072803627148,
+        -6.198415677958336
+      ]
+    },
+    "r1b_peak": 0.514296347863321
+  },
+  {
+    "name": "d30_e3_right_inside_compressor_harmonics_mid",
+    "sha_source": "76c3f93d938eb01ac7bf3cda65a2c12dde3568907973b6600a82fe054958f3be",
+    "sha_normalized": "0a59154e0d3ed3b3c728869279ac37529a6e4f99f894aba3a10e2ce96be0aca6",
+    "mode": "rms",
+    "gain_db": 6.000264334367216,
+    "before": [
+      -24.000264334367216,
+      -23.70983231606717,
+      -12.497225345084612
+    ],
+    "after": [
+      -18.000000754708786,
+      -17.709568066973052,
+      -6.496762742922259
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_compressor_harmonics_mid",
+      "sha_source": "76c3f93d938eb01ac7bf3cda65a2c12dde3568907973b6600a82fe054958f3be",
+      "sha_normalized": "b254b4a7e20033481dd08b29e8badb2365e13d461793b06b6bf545174f911043",
+      "mode": "rms",
+      "gain_db": 6.000264334367216,
+      "before": [
+        -24.000264334367216,
+        -23.70983231606717,
+        -12.497225345084612
+      ],
+      "after": [
+        -18.000000754708786,
+        -17.709568066973052,
+        -6.496762742922259
+      ]
+    },
+    "r1b_peak": 0.47448272397970737
+  },
+  {
+    "name": "d30_e3_right_inside_compressor_harmonics_takeoff",
+    "sha_source": "0ab2b13205c0a436f6b8e6f5fe78e44736dffc2cd089063cfa17a7d4dcbb0b80",
+    "sha_normalized": "8c5a666ca0119acbc15b4ed98ce022142c1ffab41b72c59d9f14c1101a9f9139",
+    "mode": "rms",
+    "gain_db": 9.105023129382559,
+    "before": [
+      -27.10502312938256,
+      -26.77830231135097,
+      -11.252181565680326
+    ],
+    "after": [
+      -17.99999999023811,
+      -17.67327781446575,
+      -2.1472535629305276
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_compressor_harmonics_takeoff",
+      "sha_source": "0ab2b13205c0a436f6b8e6f5fe78e44736dffc2cd089063cfa17a7d4dcbb0b80",
+      "sha_normalized": "8b9a58f7fc238e32b9bd2bf1794e9972c1a25b45876af18377c356c69b7d6103",
+      "mode": "rms",
+      "gain_db": 9.105023129382559,
+      "before": [
+        -27.10502312938256,
+        -26.77830231135097,
+        -11.252181565680326
+      ],
+      "after": [
+        -17.99999999023811,
+        -17.67327781446575,
+        -2.1472535629305276
+      ]
+    },
+    "r1b_peak": 0.7834111254917714
+  },
+  {
+    "name": "d30_e3_right_inside_engine_body_high",
+    "sha_source": "29211f78590c82360098917594911eccd44395fa54ab7f0dcc4a21c0d10509f1",
+    "sha_normalized": "bfc50505d0bfaedd7ef4c4b424cd8dd8e44fe36e32ca7ad95f308fcb1b48d130",
+    "mode": "rms",
+    "gain_db": -0.006309683323404869,
+    "before": [
+      -17.993690316676595,
+      -17.785184264692383,
+      -7.449327600738005
+    ],
+    "after": [
+      -17.99999703633052,
+      -17.791489260014334,
+      -7.4555791409805705
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_engine_body_high",
+      "sha_source": "29211f78590c82360098917594911eccd44395fa54ab7f0dcc4a21c0d10509f1",
+      "sha_normalized": "74b9489bbc17553e3bed1ff2d3f45c47a420fde2a8bd03f7260c0d86e1fa90f7",
+      "mode": "rms",
+      "gain_db": -0.006309683323404869,
+      "before": [
+        -17.993690316676595,
+        -17.785184264692383,
+        -7.449327600738005
+      ],
+      "after": [
+        -17.99999703633052,
+        -17.791489260014334,
+        -7.4555791409805705
+      ]
+    },
+    "r1b_peak": 0.42666320402023505
+  },
+  {
+    "name": "d30_e3_right_inside_engine_body_idle",
+    "sha_source": "adfa011866209bfc7b7c9dde3dc1b6625fd626e658a1703ba4cd3d4e39c229f5",
+    "sha_normalized": "54da20297ad3e5af7aa3c94defd189c05446e80ab36aaa9a39fc2fbd2a12a04f",
+    "mode": "rms",
+    "gain_db": 2.3074495202808727,
+    "before": [
+      -20.307449520280873,
+      -19.30805333282105,
+      -7.810441116983697
+    ],
+    "after": [
+      -18.000000037128952,
+      -17.000606756432244,
+      -5.503007059140109
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_engine_body_idle",
+      "sha_source": "adfa011866209bfc7b7c9dde3dc1b6625fd626e658a1703ba4cd3d4e39c229f5",
+      "sha_normalized": "f91fd0a90564193194cd0ac9f3c06d94f728815b510c9ceee9af96e257b6188d",
+      "mode": "rms",
+      "gain_db": 2.3074495202808727,
+      "before": [
+        -20.307449520280873,
+        -19.30805333282105,
+        -7.810441116983697
+      ],
+      "after": [
+        -18.000000037128952,
+        -17.000606756432244,
+        -5.503007059140109
+      ]
+    },
+    "r1b_peak": 0.5615589231686603
+  },
+  {
+    "name": "d30_e3_right_inside_engine_body_low",
+    "sha_source": "dadcf214bdb326f37ef05af82364cba2eb8db3692f0b21e95caca0dbb420a555",
+    "sha_normalized": "feffd740d6c1a7005dd32dabd36ddd96fb31c32011684fb6dbd1d7e95956db9c",
+    "mode": "rms",
+    "gain_db": -2.608713222254451,
+    "before": [
+      -15.391286777745549,
+      -14.757555058932292,
+      -4.326701027183622
+    ],
+    "after": [
+      -17.999998743058725,
+      -17.366264756196777,
+      -6.9355141078527645
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_engine_body_low",
+      "sha_source": "dadcf214bdb326f37ef05af82364cba2eb8db3692f0b21e95caca0dbb420a555",
+      "sha_normalized": "5108d232fa15c77da6e64792e4ae9dc1f70960a6ae475409cd4c87888b67b623",
+      "mode": "rms",
+      "gain_db": -2.608713222254451,
+      "before": [
+        -15.391286777745549,
+        -14.757555058932292,
+        -4.326701027183622
+      ],
+      "after": [
+        -17.999998743058725,
+        -17.366264756196777,
+        -6.9355141078527645
+      ]
+    },
+    "r1b_peak": 0.44739100573795737
+  },
+  {
+    "name": "d30_e3_right_inside_engine_body_mid",
+    "sha_source": "063065a9a7dd8ab11f9e7407f41efc0ec57bcbf5171d4175f742df8ca236ba6a",
+    "sha_normalized": "882c684ddc5402ae3c336789a960372da6427db02a14d4b1c5b6804ea2724777",
+    "mode": "rms",
+    "gain_db": 4.768213213555335,
+    "before": [
+      -22.768213213555335,
+      -22.626339093410614,
+      -9.869509596993156
+    ],
+    "after": [
+      -17.999999955124167,
+      -17.85812801775232,
+      -5.101368947342131
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_engine_body_mid",
+      "sha_source": "063065a9a7dd8ab11f9e7407f41efc0ec57bcbf5171d4175f742df8ca236ba6a",
+      "sha_normalized": "829894ca96ac4b4d536d816859677a99602bda4aa7665b97eb120d3c9ca91aa5",
+      "mode": "rms",
+      "gain_db": 4.768213213555335,
+      "before": [
+        -22.768213213555335,
+        -22.626339093410614,
+        -9.869509596993156
+      ],
+      "after": [
+        -17.999999955124167,
+        -17.85812801775232,
+        -5.101368947342131
+      ]
+    },
+    "r1b_peak": 0.5860272825470972
+  },
+  {
+    "name": "d30_e3_right_inside_engine_body_takeoff",
+    "sha_source": "09df09a42c7217a52b3f5b8505128478c4e56dd2f06ca8ce596a6810f9e8b0e3",
+    "sha_normalized": "07b2bb8adc4837ad8a9a29bb48a21bc1c3bb2ac13bce17574d2ab5558a2ecdda",
+    "mode": "rms",
+    "gain_db": 2.7838960311060816,
+    "before": [
+      -20.78389603110608,
+      -20.524891562550994,
+      -10.58252315817905
+    ],
+    "after": [
+      -18.0000030707146,
+      -17.74099978915312,
+      -7.79872278111206
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_engine_body_takeoff",
+      "sha_source": "09df09a42c7217a52b3f5b8505128478c4e56dd2f06ca8ce596a6810f9e8b0e3",
+      "sha_normalized": "ade6c4a7a3f789f7f2854540af30e36a9f07707000f9c2bf3e2f85aef9832f38",
+      "mode": "rms",
+      "gain_db": 2.7838960311060816,
+      "before": [
+        -20.78389603110608,
+        -20.524891562550994,
+        -10.58252315817905
+      ],
+      "after": [
+        -18.0000030707146,
+        -17.74099978915312,
+        -7.79872278111206
+      ]
+    },
+    "r1b_peak": 0.4052429875754137
+  },
+  {
+    "name": "d30_e3_right_inside_engine_texture_high",
+    "sha_source": "dee0e9742ca56614f7d66be4c186956af68e9f564193cb5713d59d8820b56aed",
+    "sha_normalized": "1386a6e328b76bd12594c80451080a40f4ef0e1c2eacde7eb21a9746f623bced",
+    "mode": "rms",
+    "gain_db": 6.000269451442094,
+    "before": [
+      -24.000269451442094,
+      -23.570361298881142,
+      -10.787504066796881
+    ],
+    "after": [
+      -17.999998442315015,
+      -17.570090109840162,
+      -4.787118864010012
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_engine_texture_high",
+      "sha_source": "dee0e9742ca56614f7d66be4c186956af68e9f564193cb5713d59d8820b56aed",
+      "sha_normalized": "e0391f3a263baccac9aa5e9250d1e84c43e2d328d1d3a271c0dc3ea8faa9b1ad",
+      "mode": "rms",
+      "gain_db": 6.000269451442094,
+      "before": [
+        -24.000269451442094,
+        -23.570361298881142,
+        -10.787504066796881
+      ],
+      "after": [
+        -17.999998442315015,
+        -17.570090109840162,
+        -4.787118864010012
+      ]
+    },
+    "r1b_peak": 0.5743475583249557
+  },
+  {
+    "name": "d30_e3_right_inside_ignition",
+    "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+    "sha_normalized": "6bedb2f434ddcc283f73c7b5c917bd5d70fe3c49854011544670aceccb6925e8",
+    "mode": "active90",
+    "gain_db": 9.01163694047769,
+    "before": [
+      -29.815044664653566,
+      -27.01163694047769,
+      -17.597313372969758
+    ],
+    "after": [
+      -21.063892224987764,
+      -17.999999717258817,
+      -8.919336820502132
+    ],
+    "pre_eq": {
+      "name": "d30_e3_right_inside_ignition",
+      "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+      "mode": "active90",
+      "gain_db": 9.01163694047769,
+      "before": [
+        -29.815044664653566,
+        -27.01163694047769,
+        -17.597313372969758
+      ],
+      "after": [
+        -20.80340582366111,
+        -17.999998372444537,
+        -8.58536260619937
+      ]
+    },
+    "bells_hz_q_db": [
+      [
+        105,
+        0.85,
+        -2
+      ],
+      [
+        315,
+        1.1,
+        2
+      ],
+      [
+        750,
+        0.8,
+        2
+      ]
+    ],
+    "trim_db": -0.7218199423449434,
+    "pre_d1": {
+      "name": "d30_e3_right_inside_ignition",
+      "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "sha_normalized": "f137300da0c76e7248bd02c622cf3d98cc34577c759990865ad1c80ec97d7084",
+      "mode": "active90",
+      "gain_db": 9.01163694047769,
+      "before": [
+        -29.815044664653566,
+        -27.01163694047769,
+        -17.597313372969758
+      ],
+      "after": [
+        -21.063892224987764,
+        -17.999999717258817,
+        -8.919336820502132
+      ],
+      "pre_eq": {
+        "name": "d30_e3_right_inside_ignition",
+        "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+        "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+        "mode": "active90",
+        "gain_db": 9.01163694047769,
+        "before": [
+          -29.815044664653566,
+          -27.01163694047769,
+          -17.597313372969758
+        ],
+        "after": [
+          -20.80340582366111,
+          -17.999998372444537,
+          -8.58536260619937
+        ]
+      },
+      "bells_hz_q_db": [
+        [
+          105,
+          0.85,
+          -2
+        ],
+        [
+          315,
+          1.1,
+          2
+        ],
+        [
+          750,
+          0.8,
+          2
+        ]
+      ],
+      "trim_db": -0.7218199423449434
+    },
+    "d1_seconds": 11.0,
+    "d1_peak": 0.46718474687781014,
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_ignition",
+      "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "sha_normalized": "4e194f6dd3a96ca8eec218ee35d4d64b69d81de2e69d088db59af080a3c83738",
+      "mode": "active90",
+      "gain_db": 9.01163694047769,
+      "before": [
+        -29.815044664653566,
+        -27.01163694047769,
+        -17.597313372969758
+      ],
+      "after": [
+        -21.063892224987764,
+        -17.999999717258817,
+        -8.919336820502132
+      ],
+      "pre_eq": {
+        "name": "d30_e3_right_inside_ignition",
+        "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+        "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+        "mode": "active90",
+        "gain_db": 9.01163694047769,
+        "before": [
+          -29.815044664653566,
+          -27.01163694047769,
+          -17.597313372969758
+        ],
+        "after": [
+          -20.80340582366111,
+          -17.999998372444537,
+          -8.58536260619937
+        ]
+      },
+      "bells_hz_q_db": [
+        [
+          105,
+          0.85,
+          -2
+        ],
+        [
+          315,
+          1.1,
+          2
+        ],
+        [
+          750,
+          0.8,
+          2
+        ]
+      ],
+      "trim_db": -0.7218199423449434,
+      "pre_d1": {
+        "name": "d30_e3_right_inside_ignition",
+        "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+        "sha_normalized": "f137300da0c76e7248bd02c622cf3d98cc34577c759990865ad1c80ec97d7084",
+        "mode": "active90",
+        "gain_db": 9.01163694047769,
+        "before": [
+          -29.815044664653566,
+          -27.01163694047769,
+          -17.597313372969758
+        ],
+        "after": [
+          -21.063892224987764,
+          -17.999999717258817,
+          -8.919336820502132
+        ],
+        "pre_eq": {
+          "name": "d30_e3_right_inside_ignition",
+          "sha_source": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+          "sha_normalized": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+          "mode": "active90",
+          "gain_db": 9.01163694047769,
+          "before": [
+            -29.815044664653566,
+            -27.01163694047769,
+            -17.597313372969758
+          ],
+          "after": [
+            -20.80340582366111,
+            -17.999998372444537,
+            -8.58536260619937
+          ]
+        },
+        "bells_hz_q_db": [
+          [
+            105,
+            0.85,
+            -2
+          ],
+          [
+            315,
+            1.1,
+            2
+          ],
+          [
+            750,
+            0.8,
+            2
+          ]
+        ],
+        "trim_db": -0.7218199423449434
+      },
+      "d1_seconds": 11.0,
+      "d1_peak": 0.46718474687781014
+    },
+    "r1b_peak": 0.46161764178791675
+  },
+  {
+    "name": "d30_e3_right_inside_low_frequency_bed",
+    "sha_source": "b206d927a52bc84b79dd7ed2aaf4a891fb0b359106d2582e3d870ed7a398e024",
+    "sha_normalized": "a86cd4613b000062c0ca1a7474387516f31ab0c9579f025b6fc430b06ebeb878",
+    "mode": "rms",
+    "gain_db": 0.4163751657334309,
+    "before": [
+      -18.41637516573343,
+      -18.1643116521061,
+      -12.830966741905133
+    ],
+    "after": [
+      -17.999998555719266,
+      -17.747933563486228,
+      -12.414925647009758
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_low_frequency_bed",
+      "sha_source": "b206d927a52bc84b79dd7ed2aaf4a891fb0b359106d2582e3d870ed7a398e024",
+      "sha_normalized": "115313f3556fe9169a240b88a373fc7b15e0bd9c3869c51a2bb97ea2b25f4422",
+      "mode": "rms",
+      "gain_db": 0.4163751657334309,
+      "before": [
+        -18.41637516573343,
+        -18.1643116521061,
+        -12.830966741905133
+      ],
+      "after": [
+        -17.999998555719266,
+        -17.747933563486228,
+        -12.414925647009758
+      ]
+    },
+    "r1b_peak": 0.30391008644075534
+  },
+  {
+    "name": "d30_e3_right_inside_shutdown",
+    "sha_source": "8c6df726eec0fcf4b69b15a251a79bea36c53397104c3279d9cfecd3453a8389",
+    "sha_normalized": "5424b1e4c03b58f2986dc23f8f45f41a5e9cad7085e96f748f50f4677a200e96",
+    "mode": "active90",
+    "gain_db": 6.09781144887652,
+    "before": [
+      -27.183109843963585,
+      -24.09781144887652,
+      -11.608935670121262
+    ],
+    "after": [
+      -21.085283166590557,
+      -17.999983881164937,
+      -5.511002355655002
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_shutdown",
+      "sha_source": "8c6df726eec0fcf4b69b15a251a79bea36c53397104c3279d9cfecd3453a8389",
+      "sha_normalized": "8a512b2956171476cd3710e7f0e7c61b3c55128b8b90a11ec5f8eea3aee06e2e",
+      "mode": "active90",
+      "gain_db": 6.09781144887652,
+      "before": [
+        -27.183109843963585,
+        -24.09781144887652,
+        -11.608935670121262
+      ],
+      "after": [
+        -21.085283166590557,
+        -17.999983881164937,
+        -5.511002355655002
+      ]
+    },
+    "r1b_peak": 0.49284494163264747
+  },
+  {
+    "name": "d30_e3_right_inside_starter",
+    "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+    "sha_normalized": "be4e091c24ff0bec2c5702808abab94047f1e17fa55e47c9b2bf22e86091b92d",
+    "mode": "active90",
+    "gain_db": 9.32343873613014,
+    "before": [
+      -29.055047507896635,
+      -27.32343873613014,
+      -13.912857407379239
+    ],
+    "after": [
+      -19.81814806604524,
+      -17.99999627242575,
+      -4.875883252148844
+    ],
+    "pre_eq": {
+      "name": "d30_e3_right_inside_starter",
+      "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+      "sha_normalized": "35051878df65f6e0130d8b23edc0dd99219a194150bc7a254c882cd21f9647af",
+      "mode": "active90",
+      "gain_db": 9.32343873613014,
+      "before": [
+        -29.055047507896635,
+        -27.32343873613014,
+        -13.912857407379239
+      ],
+      "after": [
+        -19.73160815229935,
+        -17.999999345487442,
+        -4.589305849449378
+      ]
+    },
+    "bells_hz_q_db": [
+      [
+        205,
+        1,
+        -2
+      ],
+      [
+        510,
+        0.85,
+        3
+      ]
+    ],
+    "trim_db": -0.1464808215668576,
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_starter",
+      "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+      "sha_normalized": "3595949386d524952673c8b6806a10699fdfcba2c3a71e5bd25eae0d8f1c35fb",
+      "mode": "active90",
+      "gain_db": 9.32343873613014,
+      "before": [
+        -29.055047507896635,
+        -27.32343873613014,
+        -13.912857407379239
+      ],
+      "after": [
+        -19.81814806604524,
+        -17.99999627242575,
+        -4.875883252148844
+      ],
+      "pre_eq": {
+        "name": "d30_e3_right_inside_starter",
+        "sha_source": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+        "sha_normalized": "35051878df65f6e0130d8b23edc0dd99219a194150bc7a254c882cd21f9647af",
+        "mode": "active90",
+        "gain_db": 9.32343873613014,
+        "before": [
+          -29.055047507896635,
+          -27.32343873613014,
+          -13.912857407379239
+        ],
+        "after": [
+          -19.73160815229935,
+          -17.999999345487442,
+          -4.589305849449378
+        ]
+      },
+      "bells_hz_q_db": [
+        [
+          205,
+          1,
+          -2
+        ],
+        [
+          510,
+          0.85,
+          3
+        ]
+      ],
+      "trim_db": -0.1464808215668576
+    },
+    "r1b_peak": 0.6144709882770808
+  },
+  {
+    "name": "d30_e3_right_inside_structure_resonance_high",
+    "sha_source": "819fc8e8ac187b4a98c995f892c30c6630d205616eea589a2976f0f9ac668790",
+    "sha_normalized": "b77d4dc6cf35640533680aaa775177b78c8d585a369fc607f45c5b4627fff1ad",
+    "mode": "rms",
+    "gain_db": 6.000266543487431,
+    "before": [
+      -24.00026654348743,
+      -22.927312551222798,
+      -12.626691458960984
+    ],
+    "after": [
+      -17.999999007426975,
+      -16.92704860382252,
+      -6.626531614400935
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_structure_resonance_high",
+      "sha_source": "819fc8e8ac187b4a98c995f892c30c6630d205616eea589a2976f0f9ac668790",
+      "sha_normalized": "a58dda6fcbb1339ad8d48c246e66a7907dd608a066f02a9a7242c6129282aac8",
+      "mode": "rms",
+      "gain_db": 6.000266543487431,
+      "before": [
+        -24.00026654348743,
+        -22.927312551222798,
+        -12.626691458960984
+      ],
+      "after": [
+        -17.999999007426975,
+        -16.92704860382252,
+        -6.626531614400935
+      ]
+    },
+    "r1b_peak": 0.491179310696066
+  },
+  {
+    "name": "d30_e3_right_inside_structure_resonance_mid",
+    "sha_source": "2e788dea83e95a837b72bc937703bbd7894ae0459fc1d6439e458225b5355709",
+    "sha_normalized": "55c557b9881f9516f97be4f622dbf2647e7eaef5661bb14a1739999298051f17",
+    "mode": "rms",
+    "gain_db": 6.000266011883973,
+    "before": [
+      -24.000266011883973,
+      -23.592588074870072,
+      -12.352060067602924
+    ],
+    "after": [
+      -17.999999064522896,
+      -17.592319316631794,
+      -6.351814064432605
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_structure_resonance_mid",
+      "sha_source": "2e788dea83e95a837b72bc937703bbd7894ae0459fc1d6439e458225b5355709",
+      "sha_normalized": "05da940bb0e34dca484566bd4ff77369e07e48701df5c96155ff923ee9494fd3",
+      "mode": "rms",
+      "gain_db": 6.000266011883973,
+      "before": [
+        -24.000266011883973,
+        -23.592588074870072,
+        -12.352060067602924
+      ],
+      "after": [
+        -17.999999064522896,
+        -17.592319316631794,
+        -6.351814064432605
+      ]
+    },
+    "r1b_peak": 0.49418812065129747
+  },
+  {
+    "name": "d30_e3_right_inside_structure_resonance_takeoff",
+    "sha_source": "800fe92bee4f647d24fb4d735f0f38b6686418370e73a97be04a88267d05632b",
+    "sha_normalized": "c0113eee85e30f800610d1c1d3c64988ec04de2efa7ffd77dc0a0e413883e1cc",
+    "mode": "rms",
+    "gain_db": 6.0002686067096995,
+    "before": [
+      -24.0002686067097,
+      -23.44496125345592,
+      -13.621856444826257
+    ],
+    "after": [
+      -17.999999509205406,
+      -17.44469555465802,
+      -7.6216310071267825
+    ],
+    "pre_r1b": {
+      "name": "d30_e3_right_inside_structure_resonance_takeoff",
+      "sha_source": "800fe92bee4f647d24fb4d735f0f38b6686418370e73a97be04a88267d05632b",
+      "sha_normalized": "cc561d8273daac005aaf895ab8b166158f240c2883b557e9c1996527cc92009a",
+      "mode": "rms",
+      "gain_db": 6.0002686067096995,
+      "before": [
+        -24.0002686067097,
+        -23.44496125345592,
+        -13.621856444826257
+      ],
+      "after": [
+        -17.999999509205406,
+        -17.44469555465802,
+        -7.6216310071267825
+      ]
+    },
+    "r1b_peak": 0.4414739623544474
+  }
+]

@@ -1,5 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <SoundInfo Version="1.0">
+  <WwisePackages>
+    <MainPackage Name="D30KU_Tu154M" />
+  </WwisePackages>
   <EngineSoundPresets>
     <Sound WwiseData="false" WwiseEvent="NonCombustion" FileName="t154_s_new_snds_engine_howl" EngineIndex="1" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_howl_G">
@@ -201,11 +204,9 @@
         <Point SimValue="100" Output="1" />
       </PitchCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="Starter" FileName="d30_e1_left_inside_starter" EngineIndex="1" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7" FullScaleDistance="10" CustomSuffix="d30_e1_left_inside_starter">
-      <VolumeCurve LocalVar="T154SND_eng_mix">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="56" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="Starter" EngineIndex="1" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="inside">
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="Starter" FileName="d30_e1_left_outside_starter" EngineIndex="1" CustomSuffix="d30_e1_left_outside_starter" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7">
       <VolumeCurve LocalVar="T154SND_eng_mix">
@@ -370,11 +371,9 @@
         <Point SimValue="100" Output="1" />
       </PitchCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="Starter" FileName="d30_e2_center_inside_starter" EngineIndex="2" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7" FullScaleDistance="10" CustomSuffix="d30_e2_center_inside_starter">
-      <VolumeCurve LocalVar="T154SND_eng_mix">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="56" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="Starter" EngineIndex="2" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="inside">
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="Starter" FileName="d30_e2_center_outside_starter" EngineIndex="2" CustomSuffix="d30_e2_center_outside_starter" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7">
       <VolumeCurve LocalVar="T154SND_eng_mix">
@@ -552,11 +551,9 @@
         <Point SimValue="100" Output="1" />
       </PitchCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="Starter" FileName="d30_e3_right_inside_starter" EngineIndex="3" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7" FullScaleDistance="10" CustomSuffix="d30_e3_right_inside_starter">
-      <VolumeCurve LocalVar="T154SND_eng_mix">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="56" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="Starter" EngineIndex="3" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="inside">
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="Starter" FileName="d30_e3_right_outside_starter" EngineIndex="3" CustomSuffix="d30_e3_right_outside_starter" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7">
       <VolumeCurve LocalVar="T154SND_eng_mix">
@@ -566,11 +563,9 @@
     </Sound>
   </EngineSoundPresets>
   <EngineSoundTransitions>
-    <Sound WwiseData="false" WwiseEvent="eng1_combustion_start" FileName="d30_e1_left_inside_ignition" StateFrom="Start" StateTo="On" EngineIndex="1" Continuous="false" ViewPoint="Inside" FullScaleDistance="10" FadeOutType="2" FadeOutTime="1.2" CustomSuffix="d30_e1_left_inside_ignition">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="35" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng1_combustion_start_inside" StateFrom="Start" StateTo="On" EngineIndex="1" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="eng1_combustion_start" FileName="d30_e1_left_outside_ignition" StateFrom="Start" StateTo="On" EngineIndex="1" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="1.2" CustomSuffix="d30_e1_left_outside_ignition">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -578,11 +573,8 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng1_shutdown" FileName="d30_e1_left_inside_shutdown" StateFrom="On" StateTo="Off" EngineIndex="1" Continuous="false" FullScaleDistance="10" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="d30_e1_left_inside_shutdown" ViewPoint="Inside">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="85" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng1_shutdown_inside" StateFrom="On" StateTo="Off" EngineIndex="1" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="eng1_shutdown" FileName="d30_e1_left_outside_shutdown" StateFrom="On" StateTo="Off" EngineIndex="1" Continuous="false" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="d30_e1_left_outside_shutdown" ViewPoint="Outside">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -590,11 +582,9 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng2_combustion_start" FileName="d30_e2_center_inside_ignition" StateFrom="Start" StateTo="On" EngineIndex="2" Continuous="false" ViewPoint="Inside" FullScaleDistance="10" FadeOutType="2" FadeOutTime="1.2" CustomSuffix="d30_e2_center_inside_ignition">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="35" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng2_combustion_start_inside" StateFrom="Start" StateTo="On" EngineIndex="2" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="eng2_combustion_start" FileName="d30_e2_center_outside_ignition" StateFrom="Start" StateTo="On" EngineIndex="2" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="1.2" CustomSuffix="d30_e2_center_outside_ignition">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -602,11 +592,8 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng2_shutdown" FileName="d30_e2_center_inside_shutdown" StateFrom="On" StateTo="Off" EngineIndex="2" Continuous="false" FullScaleDistance="10" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="d30_e2_center_inside_shutdown" ViewPoint="Inside">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="85" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng2_shutdown_inside" StateFrom="On" StateTo="Off" EngineIndex="2" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="eng2_shutdown" FileName="d30_e2_center_outside_shutdown" StateFrom="On" StateTo="Off" EngineIndex="2" Continuous="false" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="d30_e2_center_outside_shutdown" ViewPoint="Outside">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -614,11 +601,9 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng3_combustion_start" FileName="d30_e3_right_inside_ignition" StateFrom="Start" StateTo="On" EngineIndex="3" Continuous="false" ViewPoint="Inside" FullScaleDistance="10" FadeOutType="2" FadeOutTime="1.2" CustomSuffix="d30_e3_right_inside_ignition">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="35" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng3_combustion_start_inside" StateFrom="Start" StateTo="On" EngineIndex="3" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="eng3_combustion_start" FileName="d30_e3_right_outside_ignition" StateFrom="Start" StateTo="On" EngineIndex="3" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="1.2" CustomSuffix="d30_e3_right_outside_ignition">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -626,11 +611,8 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng3_shutdown" FileName="d30_e3_right_inside_shutdown" StateFrom="On" StateTo="Off" EngineIndex="3" Continuous="false" FullScaleDistance="10" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="d30_e3_right_inside_shutdown" ViewPoint="Inside">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="85" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng3_shutdown_inside" StateFrom="On" StateTo="Off" EngineIndex="3" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="eng3_shutdown" FileName="d30_e3_right_outside_shutdown" StateFrom="On" StateTo="Off" EngineIndex="3" Continuous="false" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="d30_e3_right_outside_shutdown" ViewPoint="Outside">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -948,29 +930,9 @@
         <Point SimValue="1" Output="100" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_03" FileName="d30_apu_run_inside_rpm" PositionX="0" PositionY="0" PositionZ="-13.65" LocalVar="T154SND_apu_int_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.5">
+    <Sound WwiseData="true" WwiseEvent="apu_inside_rpm" PositionX="0" PositionY="0" PositionZ="-13.65" LocalVar="T154SND_apu_int_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.5">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <VolumeCurve LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="3" Output="0" />
-        <Point SimValue="7" Output="2.04" />
-        <Point SimValue="18" Output="4.76" />
-        <Point SimValue="35" Output="8.5" />
-        <Point SimValue="55" Output="11.56" />
-        <Point SimValue="80" Output="14.96" />
-        <Point SimValue="98" Output="17" />
-        <Point SimValue="120" Output="17" />
-      </VolumeCurve>
-      <PitchCurve LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new">
-        <Point SimValue="0" Output="0.25" />
-        <Point SimValue="7" Output="0.3" />
-        <Point SimValue="18" Output="0.42" />
-        <Point SimValue="35" Output="0.57" />
-        <Point SimValue="55" Output="0.73" />
-        <Point SimValue="80" Output="0.9" />
-        <Point SimValue="98" Output="1" />
-        <Point SimValue="120" Output="1.03" />
-      </PitchCurve>
+      <WwiseRTPC LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new" RTPCName="D30KU_APU_RPM" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_11" FileName="t154_s_new_snds_door_unlock_l" LocalVar="T154SND_door_unlock" Continuous="false">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -14911,889 +14873,32 @@
       </VolumeCurve>
       <Range LowerBound="825.75" UpperBound="826.25" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_engine_body_idle" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e1_left_inside_engine_body_idle">
+    <Sound WwiseData="true" WwiseEvent="e1_inside_continuous" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="-3.0" PositionY="0.5" PositionZ="-13.6" FadeOutType="1" FadeOutTime="0.5">
       <Range LowerBound="0.0005" UpperBound="10" />
       <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
+        <Range LowerBound="10" UpperBound="120" />
       </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="29.9187" Output="10.700355" />
-        <Point SimValue="50.1626" Output="10.549645" />
-        <Point SimValue="57.4797" Output="10.248227" />
-        <Point SimValue="60.6504" Output="10.398936" />
-        <Point SimValue="63.0081" Output="7.083333" />
-        <Point SimValue="67.1545" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.978723" />
-        <Point SimValue="60.813" Output="0.978723" />
-        <Point SimValue="65.7724" Output="1.06383" />
-        <Point SimValue="100" Output="1.06383" />
-      </PitchCurve>
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
+      <WwiseRTPC LocalVar="T154SND_e1_int_G" RTPCName="D30KU_T154SND_E1_INT_G" />
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_engine_body_low" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e1_left_inside_engine_body_low">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="52.6016" Output="0" />
-        <Point SimValue="60.6504" Output="0" />
-        <Point SimValue="70" Output="8.439716" />
-        <Point SimValue="70.9756" Output="8.590426" />
-        <Point SimValue="73.0894" Output="8.439716" />
-        <Point SimValue="74.7967" Output="8.439716" />
-        <Point SimValue="90.1626" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.93617" />
-        <Point SimValue="61.2195" Output="0.93617" />
-        <Point SimValue="79.9117" Output="1.361702" />
-        <Point SimValue="100" Output="1.361702" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_engine_body_mid" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e1_left_inside_engine_body_mid">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="64.1463" Output="0" />
-        <Point SimValue="69.5122" Output="11.60461" />
-        <Point SimValue="72.6829" Output="17.632978" />
-        <Point SimValue="75.6098" Output="22.757092" />
-        <Point SimValue="80.1626" Output="30.593972" />
-        <Point SimValue="84.065" Output="25.771277" />
-        <Point SimValue="85.7724" Output="22.757092" />
-        <Point SimValue="99.7792" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.680851" />
-        <Point SimValue="64.6799" Output="0.680851" />
-        <Point SimValue="88.0488" Output="1.489362" />
-        <Point SimValue="100" Output="1.489362" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_engine_body_high" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e1_left_inside_engine_body_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="80.3252" Output="0" />
-        <Point SimValue="83.7398" Output="4.822695" />
-        <Point SimValue="86.748" Output="6.631205" />
-        <Point SimValue="92.2764" Output="6.631205" />
-        <Point SimValue="94.065" Output="6.329787" />
-        <Point SimValue="96.2602" Output="4.822695" />
-        <Point SimValue="98.2114" Output="2.260639" />
-        <Point SimValue="99.5122" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.87234" />
-        <Point SimValue="80.0813" Output="0.87234" />
-        <Point SimValue="99.7792" Output="1.425532" />
-        <Point SimValue="100" Output="1.425532" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_compressor_harmonics_high" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="3" CustomSuffix="d30_e1_left_inside_compressor_harmonics_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="80.3252" Output="0" />
-        <Point SimValue="83.7398" Output="4.822695" />
-        <Point SimValue="86.748" Output="6.631205" />
-        <Point SimValue="92.2764" Output="6.631205" />
-        <Point SimValue="94.065" Output="6.329787" />
-        <Point SimValue="96.2602" Output="4.822695" />
-        <Point SimValue="98.2114" Output="2.260639" />
-        <Point SimValue="99.5122" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.87234" />
-        <Point SimValue="80.0813" Output="0.87234" />
-        <Point SimValue="99.7792" Output="1.425532" />
-        <Point SimValue="100" Output="1.425532" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_engine_body_takeoff" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e1_left_inside_engine_body_takeoff">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="90.1626" Output="0" />
-        <Point SimValue="90.5691" Output="1.808511" />
-        <Point SimValue="90.8943" Output="6.631205" />
-        <Point SimValue="91.5447" Output="12.508865" />
-        <Point SimValue="92.9268" Output="24.716312" />
-        <Point SimValue="94.3902" Output="35.265957" />
-        <Point SimValue="95.5285" Output="44.157803" />
-        <Point SimValue="100" Output="84.698584" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.88" />
-        <Point SimValue="90" Output="0.88" />
-        <Point SimValue="96" Output="0.99" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_compressor_harmonics_takeoff" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="3" CustomSuffix="d30_e1_left_inside_compressor_harmonics_takeoff">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="90.1626" Output="0" />
-        <Point SimValue="90.5691" Output="1.808511" />
-        <Point SimValue="90.8943" Output="6.631205" />
-        <Point SimValue="91.5447" Output="12.508865" />
-        <Point SimValue="92.9268" Output="24.716312" />
-        <Point SimValue="94.3902" Output="35.265957" />
-        <Point SimValue="95.5285" Output="44.157803" />
-        <Point SimValue="100" Output="84.698584" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.88" />
-        <Point SimValue="90" Output="0.88" />
-        <Point SimValue="96" Output="0.99" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_low_frequency_bed" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="12" CustomSuffix="d30_e1_left_inside_low_frequency_bed">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="53.9024" Output="4.558954" />
-        <Point SimValue="65.5285" Output="5.553635" />
-        <Point SimValue="73.7398" Output="6.465425" />
-        <Point SimValue="80.2439" Output="7.211436" />
-        <Point SimValue="87.8049" Output="8.289007" />
-        <Point SimValue="93.7398" Output="9.200798" />
-        <Point SimValue="100" Output="9.946809" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.723404" />
-        <Point SimValue="0.2208" Output="0.723404" />
-        <Point SimValue="100" Output="1.021277" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_structure_resonance_mid" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e1_left_inside_structure_resonance_mid">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="65" Output="0" />
-        <Point SimValue="74.1722" Output="4.611702" />
-        <Point SimValue="81.2362" Output="10.037234" />
-        <Point SimValue="86.0927" Output="18.175532" />
-        <Point SimValue="100" Output="21.165" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="65" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_structure_resonance_high" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e1_left_inside_structure_resonance_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="85" Output="0" />
-        <Point SimValue="100" Output="15.3" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.75" />
-        <Point SimValue="85" Output="0.75" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_engine_texture_high" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e1_left_inside_engine_texture_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="73.6" Output="0" />
-        <Point SimValue="76.9" Output="1.373022" />
-        <Point SimValue="81.9" Output="4.413438" />
-        <Point SimValue="84.7" Output="6.473124" />
-        <Point SimValue="86.6" Output="6.571197" />
-        <Point SimValue="88.9" Output="5.492241" />
-        <Point SimValue="91.7" Output="3.138489" />
-        <Point SimValue="94.4" Output="1.373022" />
-        <Point SimValue="100" Output="1.373022" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.808511" />
-        <Point SimValue="74.8466" Output="0.808511" />
-        <Point SimValue="91.2883" Output="1.638298" />
-        <Point SimValue="100" Output="1.638298" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_compressor_harmonics_mid" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="3" CustomSuffix="d30_e1_left_inside_compressor_harmonics_mid">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="64.4" Output="0.05865" />
-        <Point SimValue="72.2" Output="5.263446" />
-        <Point SimValue="82.9" Output="13.910607" />
-        <Point SimValue="85.6" Output="11.529417" />
-        <Point SimValue="88.4" Output="6.641917" />
-        <Point SimValue="91.7" Output="3.133083" />
-        <Point SimValue="94.9" Output="0.626578" />
-        <Point SimValue="100" Output="0.626578" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.6" />
-        <Point SimValue="63.4" Output="0.6" />
-        <Point SimValue="87.5" Output="1.436" />
-        <Point SimValue="100" Output="1.436" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_10" FileName="d30_e1_left_inside_structure_resonance_takeoff" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e1_left_inside_structure_resonance_takeoff">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:1" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="83.8" Output="0" />
-        <Point SimValue="85.6" Output="0.65382" />
-        <Point SimValue="90.3" Output="11.115348" />
-        <Point SimValue="92.6" Output="14.776943" />
-        <Point SimValue="94.9" Output="16.476875" />
-        <Point SimValue="96.8" Output="17.522989" />
-        <Point SimValue="99.6" Output="19.223125" />
-        <Point SimValue="100" Output="20.269236" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.923" />
-        <Point SimValue="78.7" Output="0.923" />
-        <Point SimValue="99.5" Output="1.021" />
-        <Point SimValue="100" Output="1.021" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_engine_body_idle" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e2_center_inside_engine_body_idle">
+    <Sound WwiseData="true" WwiseEvent="e2_inside_continuous" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0.0" PositionY="0.5" PositionZ="-13.6" FadeOutType="1" FadeOutTime="0.5">
       <Range LowerBound="0.0005" UpperBound="10" />
       <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
+        <Range LowerBound="10" UpperBound="120" />
       </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="29.9187" Output="10.700355" />
-        <Point SimValue="50.1626" Output="10.549645" />
-        <Point SimValue="57.4797" Output="10.248227" />
-        <Point SimValue="60.6504" Output="10.398936" />
-        <Point SimValue="63.0081" Output="7.083333" />
-        <Point SimValue="67.1545" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.978723" />
-        <Point SimValue="60.813" Output="0.978723" />
-        <Point SimValue="65.7724" Output="1.06383" />
-        <Point SimValue="100" Output="1.06383" />
-      </PitchCurve>
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
+      <WwiseRTPC LocalVar="T154SND_e2_int_G" RTPCName="D30KU_T154SND_E2_INT_G" />
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_engine_body_low" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e2_center_inside_engine_body_low">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="52.6016" Output="0" />
-        <Point SimValue="60.6504" Output="0" />
-        <Point SimValue="70" Output="8.439716" />
-        <Point SimValue="70.9756" Output="8.590426" />
-        <Point SimValue="73.0894" Output="8.439716" />
-        <Point SimValue="74.7967" Output="8.439716" />
-        <Point SimValue="90.1626" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.93617" />
-        <Point SimValue="61.2195" Output="0.93617" />
-        <Point SimValue="79.9117" Output="1.361702" />
-        <Point SimValue="100" Output="1.361702" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_engine_body_mid" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e2_center_inside_engine_body_mid">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="64.1463" Output="0" />
-        <Point SimValue="69.5122" Output="11.60461" />
-        <Point SimValue="72.6829" Output="17.632978" />
-        <Point SimValue="75.6098" Output="22.757092" />
-        <Point SimValue="80.1626" Output="30.593972" />
-        <Point SimValue="84.065" Output="25.771277" />
-        <Point SimValue="85.7724" Output="22.757092" />
-        <Point SimValue="99.7792" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.680851" />
-        <Point SimValue="64.6799" Output="0.680851" />
-        <Point SimValue="88.0488" Output="1.489362" />
-        <Point SimValue="100" Output="1.489362" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_engine_body_high" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e2_center_inside_engine_body_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="80.3252" Output="0" />
-        <Point SimValue="83.7398" Output="4.822695" />
-        <Point SimValue="86.748" Output="6.631205" />
-        <Point SimValue="92.2764" Output="6.631205" />
-        <Point SimValue="94.065" Output="6.329787" />
-        <Point SimValue="96.2602" Output="4.822695" />
-        <Point SimValue="98.2114" Output="2.260639" />
-        <Point SimValue="99.5122" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.87234" />
-        <Point SimValue="80.0813" Output="0.87234" />
-        <Point SimValue="99.7792" Output="1.425532" />
-        <Point SimValue="100" Output="1.425532" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_compressor_harmonics_high" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="3" CustomSuffix="d30_e2_center_inside_compressor_harmonics_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="80.3252" Output="0" />
-        <Point SimValue="83.7398" Output="4.822695" />
-        <Point SimValue="86.748" Output="6.631205" />
-        <Point SimValue="92.2764" Output="6.631205" />
-        <Point SimValue="94.065" Output="6.329787" />
-        <Point SimValue="96.2602" Output="4.822695" />
-        <Point SimValue="98.2114" Output="2.260639" />
-        <Point SimValue="99.5122" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.87234" />
-        <Point SimValue="80.0813" Output="0.87234" />
-        <Point SimValue="99.7792" Output="1.425532" />
-        <Point SimValue="100" Output="1.425532" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_engine_body_takeoff" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e2_center_inside_engine_body_takeoff">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="90.1626" Output="0" />
-        <Point SimValue="90.5691" Output="1.808511" />
-        <Point SimValue="90.8943" Output="6.631205" />
-        <Point SimValue="91.5447" Output="12.508865" />
-        <Point SimValue="92.9268" Output="24.716312" />
-        <Point SimValue="94.3902" Output="35.265957" />
-        <Point SimValue="95.5285" Output="44.157803" />
-        <Point SimValue="100" Output="84.698584" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.88" />
-        <Point SimValue="90" Output="0.88" />
-        <Point SimValue="96" Output="0.99" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_compressor_harmonics_takeoff" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="3" CustomSuffix="d30_e2_center_inside_compressor_harmonics_takeoff">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="90.1626" Output="0" />
-        <Point SimValue="90.5691" Output="1.808511" />
-        <Point SimValue="90.8943" Output="6.631205" />
-        <Point SimValue="91.5447" Output="12.508865" />
-        <Point SimValue="92.9268" Output="24.716312" />
-        <Point SimValue="94.3902" Output="35.265957" />
-        <Point SimValue="95.5285" Output="44.157803" />
-        <Point SimValue="100" Output="84.698584" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.88" />
-        <Point SimValue="90" Output="0.88" />
-        <Point SimValue="96" Output="0.99" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_structure_resonance_mid" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e2_center_inside_structure_resonance_mid">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="65" Output="0" />
-        <Point SimValue="74.1722" Output="4.611702" />
-        <Point SimValue="81.2362" Output="10.037234" />
-        <Point SimValue="86.0927" Output="18.175532" />
-        <Point SimValue="100" Output="21.165" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="65" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_structure_resonance_high" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e2_center_inside_structure_resonance_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="85" Output="0" />
-        <Point SimValue="100" Output="15.3" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.75" />
-        <Point SimValue="85" Output="0.75" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_engine_texture_high" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e2_center_inside_engine_texture_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="73.6" Output="0" />
-        <Point SimValue="76.9" Output="1.373022" />
-        <Point SimValue="81.9" Output="4.413438" />
-        <Point SimValue="84.7" Output="6.473124" />
-        <Point SimValue="86.6" Output="6.571197" />
-        <Point SimValue="88.9" Output="5.492241" />
-        <Point SimValue="91.7" Output="3.138489" />
-        <Point SimValue="94.4" Output="1.373022" />
-        <Point SimValue="100" Output="1.373022" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.859" />
-        <Point SimValue="74.5" Output="0.859" />
-        <Point SimValue="93.5" Output="1.474" />
-        <Point SimValue="100" Output="1.474" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_compressor_harmonics_mid" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="3" CustomSuffix="d30_e2_center_inside_compressor_harmonics_mid">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="64.4" Output="0.05865" />
-        <Point SimValue="72.2" Output="5.263446" />
-        <Point SimValue="82.9" Output="13.910607" />
-        <Point SimValue="85.6" Output="11.529417" />
-        <Point SimValue="88.4" Output="6.641917" />
-        <Point SimValue="91.7" Output="3.133083" />
-        <Point SimValue="94.9" Output="0.626578" />
-        <Point SimValue="100" Output="0.626578" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.6" />
-        <Point SimValue="63.4" Output="0.6" />
-        <Point SimValue="85.6" Output="1.2" />
-        <Point SimValue="100" Output="1.2" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_11" FileName="d30_e2_center_inside_structure_resonance_takeoff" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e2_center_inside_structure_resonance_takeoff">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:2" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="83.8" Output="0" />
-        <Point SimValue="85.6" Output="0.65382" />
-        <Point SimValue="90.3" Output="11.115348" />
-        <Point SimValue="92.6" Output="14.776943" />
-        <Point SimValue="94.9" Output="16.476875" />
-        <Point SimValue="96.8" Output="17.522989" />
-        <Point SimValue="99.6" Output="19.223125" />
-        <Point SimValue="100" Output="20.269236" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.923" />
-        <Point SimValue="78.7" Output="0.923" />
-        <Point SimValue="99.5" Output="1.021" />
-        <Point SimValue="100" Output="1.021" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_engine_body_idle" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e3_right_inside_engine_body_idle">
+    <Sound WwiseData="true" WwiseEvent="e3_inside_continuous" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="3.0" PositionY="0.5" PositionZ="-13.6" FadeOutType="1" FadeOutTime="0.5">
       <Range LowerBound="0.0005" UpperBound="10" />
       <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
+        <Range LowerBound="10" UpperBound="120" />
       </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="29.9187" Output="10.700355" />
-        <Point SimValue="50.1626" Output="10.549645" />
-        <Point SimValue="57.4797" Output="10.248227" />
-        <Point SimValue="60.6504" Output="10.398936" />
-        <Point SimValue="63.0081" Output="7.083333" />
-        <Point SimValue="67.1545" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.978723" />
-        <Point SimValue="60.813" Output="0.978723" />
-        <Point SimValue="65.7724" Output="1.06383" />
-        <Point SimValue="100" Output="1.06383" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_engine_body_low" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e3_right_inside_engine_body_low">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="52.6016" Output="0" />
-        <Point SimValue="60.6504" Output="0" />
-        <Point SimValue="70" Output="8.439716" />
-        <Point SimValue="70.9756" Output="8.590426" />
-        <Point SimValue="73.0894" Output="8.439716" />
-        <Point SimValue="74.7967" Output="8.439716" />
-        <Point SimValue="90.1626" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.93617" />
-        <Point SimValue="61.2195" Output="0.93617" />
-        <Point SimValue="79.9117" Output="1.361702" />
-        <Point SimValue="100" Output="1.361702" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_engine_body_mid" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e3_right_inside_engine_body_mid">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="64.1463" Output="0" />
-        <Point SimValue="69.5122" Output="11.60461" />
-        <Point SimValue="72.6829" Output="17.632978" />
-        <Point SimValue="75.6098" Output="22.757092" />
-        <Point SimValue="80.1626" Output="30.593972" />
-        <Point SimValue="84.065" Output="25.771277" />
-        <Point SimValue="85.7724" Output="22.757092" />
-        <Point SimValue="99.7792" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.680851" />
-        <Point SimValue="64.6799" Output="0.680851" />
-        <Point SimValue="88.0488" Output="1.489362" />
-        <Point SimValue="100" Output="1.489362" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_engine_body_high" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e3_right_inside_engine_body_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="80.3252" Output="0" />
-        <Point SimValue="83.7398" Output="4.822695" />
-        <Point SimValue="86.748" Output="6.631205" />
-        <Point SimValue="92.2764" Output="6.631205" />
-        <Point SimValue="94.065" Output="6.329787" />
-        <Point SimValue="96.2602" Output="4.822695" />
-        <Point SimValue="98.2114" Output="2.260639" />
-        <Point SimValue="99.5122" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.87234" />
-        <Point SimValue="80.0813" Output="0.87234" />
-        <Point SimValue="99.7792" Output="1.425532" />
-        <Point SimValue="100" Output="1.425532" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_compressor_harmonics_high" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="3" CustomSuffix="d30_e3_right_inside_compressor_harmonics_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="80.3252" Output="0" />
-        <Point SimValue="83.7398" Output="4.822695" />
-        <Point SimValue="86.748" Output="6.631205" />
-        <Point SimValue="92.2764" Output="6.631205" />
-        <Point SimValue="94.065" Output="6.329787" />
-        <Point SimValue="96.2602" Output="4.822695" />
-        <Point SimValue="98.2114" Output="2.260639" />
-        <Point SimValue="99.5122" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.87234" />
-        <Point SimValue="80.0813" Output="0.87234" />
-        <Point SimValue="99.7792" Output="1.425532" />
-        <Point SimValue="100" Output="1.425532" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_engine_body_takeoff" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e3_right_inside_engine_body_takeoff">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="90.1626" Output="0" />
-        <Point SimValue="90.5691" Output="1.808511" />
-        <Point SimValue="90.8943" Output="6.631205" />
-        <Point SimValue="91.5447" Output="12.508865" />
-        <Point SimValue="92.9268" Output="24.716312" />
-        <Point SimValue="94.3902" Output="35.265957" />
-        <Point SimValue="95.5285" Output="44.157803" />
-        <Point SimValue="100" Output="84.698584" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.88" />
-        <Point SimValue="90" Output="0.88" />
-        <Point SimValue="96" Output="0.99" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_compressor_harmonics_takeoff" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="3" CustomSuffix="d30_e3_right_inside_compressor_harmonics_takeoff">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="90.1626" Output="0" />
-        <Point SimValue="90.5691" Output="1.808511" />
-        <Point SimValue="90.8943" Output="6.631205" />
-        <Point SimValue="91.5447" Output="12.508865" />
-        <Point SimValue="92.9268" Output="24.716312" />
-        <Point SimValue="94.3902" Output="35.265957" />
-        <Point SimValue="95.5285" Output="44.157803" />
-        <Point SimValue="100" Output="84.698584" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.88" />
-        <Point SimValue="90" Output="0.88" />
-        <Point SimValue="96" Output="0.99" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_low_frequency_bed" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="12" CustomSuffix="d30_e3_right_inside_low_frequency_bed">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="53.9024" Output="4.558954" />
-        <Point SimValue="65.5285" Output="5.553635" />
-        <Point SimValue="73.7398" Output="6.465425" />
-        <Point SimValue="80.2439" Output="7.211436" />
-        <Point SimValue="87.8049" Output="8.289007" />
-        <Point SimValue="93.7398" Output="9.200798" />
-        <Point SimValue="100" Output="9.946809" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.723404" />
-        <Point SimValue="0.2208" Output="0.723404" />
-        <Point SimValue="100" Output="1.021277" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_structure_resonance_mid" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e3_right_inside_structure_resonance_mid">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="65" Output="0" />
-        <Point SimValue="74.1722" Output="4.611702" />
-        <Point SimValue="81.2362" Output="10.037234" />
-        <Point SimValue="86.0927" Output="18.175532" />
-        <Point SimValue="100" Output="21.165" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="65" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_structure_resonance_high" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e3_right_inside_structure_resonance_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="85" Output="0" />
-        <Point SimValue="100" Output="15.3" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.75" />
-        <Point SimValue="85" Output="0.75" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_engine_texture_high" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e3_right_inside_engine_texture_high">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="73.6" Output="0" />
-        <Point SimValue="76.9" Output="1.373022" />
-        <Point SimValue="81.9" Output="4.413438" />
-        <Point SimValue="84.7" Output="6.473124" />
-        <Point SimValue="86.6" Output="6.571197" />
-        <Point SimValue="88.9" Output="5.492241" />
-        <Point SimValue="91.7" Output="3.138489" />
-        <Point SimValue="94.4" Output="1.373022" />
-        <Point SimValue="100" Output="1.373022" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.859" />
-        <Point SimValue="74.5" Output="0.859" />
-        <Point SimValue="93.5" Output="1.474" />
-        <Point SimValue="100" Output="1.474" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_compressor_harmonics_mid" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="3" CustomSuffix="d30_e3_right_inside_compressor_harmonics_mid">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="64.4" Output="0.05865" />
-        <Point SimValue="72.2" Output="5.263446" />
-        <Point SimValue="82.9" Output="13.910607" />
-        <Point SimValue="85.6" Output="11.529417" />
-        <Point SimValue="88.4" Output="6.641917" />
-        <Point SimValue="91.7" Output="3.133083" />
-        <Point SimValue="94.9" Output="0.626578" />
-        <Point SimValue="100" Output="0.626578" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.6" />
-        <Point SimValue="63.4" Output="0.6" />
-        <Point SimValue="85.6" Output="1.2" />
-        <Point SimValue="100" Output="1.2" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_12" FileName="d30_e3_right_inside_structure_resonance_takeoff" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="0" PositionY="0.73" PositionZ="17.9" FadeOutType="1" FadeOutTime="0.25" FullScaleDistance="8" CustomSuffix="d30_e3_right_inside_structure_resonance_takeoff">
-      <Range LowerBound="0.0005" UpperBound="10" />
-      <Requires SimVar="TURB ENG N2:3" Units="percent">
-        <Range LowerBound="15" UpperBound="120" />
-      </Requires>
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="83.8" Output="0" />
-        <Point SimValue="85.6" Output="0.65382" />
-        <Point SimValue="90.3" Output="11.115348" />
-        <Point SimValue="92.6" Output="14.776943" />
-        <Point SimValue="94.9" Output="16.476875" />
-        <Point SimValue="96.8" Output="17.522989" />
-        <Point SimValue="99.6" Output="19.223125" />
-        <Point SimValue="100" Output="20.269236" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.923" />
-        <Point SimValue="78.7" Output="0.923" />
-        <Point SimValue="99.5" Output="1.021" />
-        <Point SimValue="100" Output="1.021" />
-      </PitchCurve>
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
+      <WwiseRTPC LocalVar="T154SND_e3_int_G" RTPCName="D30KU_T154SND_E3_INT_G" />
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_ground_sound_02" FileName="d30_gear_extend_inside" LocalVar="T154SND_gear_noise_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" CustomSuffix="d30_gear_extend_inside">
       <Range LowerBound="0.5" UpperBound="1.5" />

@@ -11,3 +11,17 @@ logs.rar
 .env.*
 *.key
 *.pem
+/.wwise-backups/
+/Wwise03-R1B-Long2x/.cache*/
+/Wwise03-R1B-Long2x/GeneratedPCK/
+/Wwise03-R1B-Long2x/GeneratedSoundBanks/*
+!/Wwise03-R1B-Long2x/GeneratedSoundBanks/Windows/
+/Wwise03-R1B-Long2x/GeneratedSoundBanks/Windows/*
+!/Wwise03-R1B-Long2x/GeneratedSoundBanks/Windows/D30KU_Tu154M.xml
+/Wwise03-R1B-Long2x/Originals/Plugins/
+/Wwise03-R1B-Long2x/*.exe
+/Wwise03-R1B-Long2x/GenerateSoundBank.bat
+*.prof
+*.wsettings
+*.validationcache
+*.akd

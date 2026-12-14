@@ -1,0 +1,1598 @@
+{
+  "source_xml_sha256": "e0e4cbaf7d8a05e26bb3b88d59ebe71e6a656d50dd05ff0c5624eab2b0d7a6f4",
+  "sample_rate": 48000,
+  "channels": 1,
+  "bit_depth": 16,
+  "sounds": [
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_starter.wav",
+      "sha256": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+      "frames": 979501,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "Starter",
+        "FileName": "d30_e1_left_inside_starter",
+        "EngineIndex": "1",
+        "Continuous": "false",
+        "ViewPoint": "Inside",
+        "FadeOutType": "2",
+        "FadeOutTime": "0.7",
+        "FullScaleDistance": "10",
+        "CustomSuffix": "d30_e1_left_inside_starter"
+      },
+      "controls": [
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "LocalVar": "T154SND_eng_mix"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "1",
+              "Output": "56"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_ignition.wav",
+      "sha256": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "frames": 336000,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "eng1_combustion_start",
+        "FileName": "d30_e1_left_inside_ignition",
+        "StateFrom": "Start",
+        "StateTo": "On",
+        "EngineIndex": "1",
+        "Continuous": "false",
+        "ViewPoint": "Inside",
+        "FullScaleDistance": "10",
+        "FadeOutType": "2",
+        "FadeOutTime": "1.2",
+        "CustomSuffix": "d30_e1_left_inside_ignition"
+      },
+      "controls": [
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "LocalVar": "T154SND_master_cut"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "35"
+            },
+            {
+              "SimValue": "1",
+              "Output": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_shutdown.wav",
+      "sha256": "8c6df726eec0fcf4b69b15a251a79bea36c53397104c3279d9cfecd3453a8389",
+      "frames": 2200501,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "eng1_shutdown",
+        "FileName": "d30_e1_left_inside_shutdown",
+        "StateFrom": "On",
+        "StateTo": "Off",
+        "EngineIndex": "1",
+        "Continuous": "false",
+        "FullScaleDistance": "10",
+        "FadeOutType": "2",
+        "FadeOutTime": "0.7",
+        "CustomSuffix": "d30_e1_left_inside_shutdown",
+        "ViewPoint": "Inside"
+      },
+      "controls": [
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "LocalVar": "T154SND_master_cut"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "85"
+            },
+            {
+              "SimValue": "1",
+              "Output": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_engine_body_idle.wav",
+      "sha256": "f3e9e14ee9eda94f1410bf1fb5aa35d8345f7de06e34f6e7ad63a971f311a9e8",
+      "frames": 383558,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_engine_body_idle",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "8",
+        "CustomSuffix": "d30_e1_left_inside_engine_body_idle"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "29.9187",
+              "Output": "10.700355"
+            },
+            {
+              "SimValue": "50.1626",
+              "Output": "10.549645"
+            },
+            {
+              "SimValue": "57.4797",
+              "Output": "10.248227"
+            },
+            {
+              "SimValue": "60.6504",
+              "Output": "10.398936"
+            },
+            {
+              "SimValue": "63.0081",
+              "Output": "7.083333"
+            },
+            {
+              "SimValue": "67.1545",
+              "Output": "0"
+            },
+            {
+              "SimValue": "100",
+              "Output": "0"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.978723"
+            },
+            {
+              "SimValue": "60.813",
+              "Output": "0.978723"
+            },
+            {
+              "SimValue": "65.7724",
+              "Output": "1.06383"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1.06383"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_engine_body_low.wav",
+      "sha256": "21fcf7c8edb8e644c6e86db7a489440e572361a49037c9ac927437c8c93f9e5a",
+      "frames": 429926,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_engine_body_low",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "8",
+        "CustomSuffix": "d30_e1_left_inside_engine_body_low"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "52.6016",
+              "Output": "0"
+            },
+            {
+              "SimValue": "60.6504",
+              "Output": "0"
+            },
+            {
+              "SimValue": "70",
+              "Output": "8.439716"
+            },
+            {
+              "SimValue": "70.9756",
+              "Output": "8.590426"
+            },
+            {
+              "SimValue": "73.0894",
+              "Output": "8.439716"
+            },
+            {
+              "SimValue": "74.7967",
+              "Output": "8.439716"
+            },
+            {
+              "SimValue": "90.1626",
+              "Output": "0"
+            },
+            {
+              "SimValue": "100",
+              "Output": "0"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.93617"
+            },
+            {
+              "SimValue": "61.2195",
+              "Output": "0.93617"
+            },
+            {
+              "SimValue": "79.9117",
+              "Output": "1.361702"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1.361702"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_engine_body_mid.wav",
+      "sha256": "636cbf454ef36ea68e0b3318e1747fef44892077289743cd04de3c7e351b7f06",
+      "frames": 383234,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_engine_body_mid",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "8",
+        "CustomSuffix": "d30_e1_left_inside_engine_body_mid"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "64.1463",
+              "Output": "0"
+            },
+            {
+              "SimValue": "69.5122",
+              "Output": "11.60461"
+            },
+            {
+              "SimValue": "72.6829",
+              "Output": "17.632978"
+            },
+            {
+              "SimValue": "75.6098",
+              "Output": "22.757092"
+            },
+            {
+              "SimValue": "80.1626",
+              "Output": "30.593972"
+            },
+            {
+              "SimValue": "84.065",
+              "Output": "25.771277"
+            },
+            {
+              "SimValue": "85.7724",
+              "Output": "22.757092"
+            },
+            {
+              "SimValue": "99.7792",
+              "Output": "0"
+            },
+            {
+              "SimValue": "100",
+              "Output": "0"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.680851"
+            },
+            {
+              "SimValue": "64.6799",
+              "Output": "0.680851"
+            },
+            {
+              "SimValue": "88.0488",
+              "Output": "1.489362"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1.489362"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_engine_body_high.wav",
+      "sha256": "a841b14fc91b2a563691d46daf5d05e5d9369ca83d5d96aa4eae88990bca0e6c",
+      "frames": 383249,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_engine_body_high",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "8",
+        "CustomSuffix": "d30_e1_left_inside_engine_body_high"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "80.3252",
+              "Output": "0"
+            },
+            {
+              "SimValue": "83.7398",
+              "Output": "4.822695"
+            },
+            {
+              "SimValue": "86.748",
+              "Output": "6.631205"
+            },
+            {
+              "SimValue": "92.2764",
+              "Output": "6.631205"
+            },
+            {
+              "SimValue": "94.065",
+              "Output": "6.329787"
+            },
+            {
+              "SimValue": "96.2602",
+              "Output": "4.822695"
+            },
+            {
+              "SimValue": "98.2114",
+              "Output": "2.260639"
+            },
+            {
+              "SimValue": "99.5122",
+              "Output": "0"
+            },
+            {
+              "SimValue": "100",
+              "Output": "0"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.87234"
+            },
+            {
+              "SimValue": "80.0813",
+              "Output": "0.87234"
+            },
+            {
+              "SimValue": "99.7792",
+              "Output": "1.425532"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1.425532"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_compressor_harmonics_high.wav",
+      "sha256": "672dd605e4634f99a7c78c3b1773a633fa5adbef8fc968d51ebeb1142ebf3da5",
+      "frames": 383249,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_compressor_harmonics_high",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "3",
+        "CustomSuffix": "d30_e1_left_inside_compressor_harmonics_high"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "80.3252",
+              "Output": "0"
+            },
+            {
+              "SimValue": "83.7398",
+              "Output": "4.822695"
+            },
+            {
+              "SimValue": "86.748",
+              "Output": "6.631205"
+            },
+            {
+              "SimValue": "92.2764",
+              "Output": "6.631205"
+            },
+            {
+              "SimValue": "94.065",
+              "Output": "6.329787"
+            },
+            {
+              "SimValue": "96.2602",
+              "Output": "4.822695"
+            },
+            {
+              "SimValue": "98.2114",
+              "Output": "2.260639"
+            },
+            {
+              "SimValue": "99.5122",
+              "Output": "0"
+            },
+            {
+              "SimValue": "100",
+              "Output": "0"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.87234"
+            },
+            {
+              "SimValue": "80.0813",
+              "Output": "0.87234"
+            },
+            {
+              "SimValue": "99.7792",
+              "Output": "1.425532"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1.425532"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_engine_body_takeoff.wav",
+      "sha256": "c05799662bce6b6322409d7b9030521c4ce4a56841202f007ebe9ed2399ea89b",
+      "frames": 383083,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_engine_body_takeoff",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "8",
+        "CustomSuffix": "d30_e1_left_inside_engine_body_takeoff"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "90.1626",
+              "Output": "0"
+            },
+            {
+              "SimValue": "90.5691",
+              "Output": "1.808511"
+            },
+            {
+              "SimValue": "90.8943",
+              "Output": "6.631205"
+            },
+            {
+              "SimValue": "91.5447",
+              "Output": "12.508865"
+            },
+            {
+              "SimValue": "92.9268",
+              "Output": "24.716312"
+            },
+            {
+              "SimValue": "94.3902",
+              "Output": "35.265957"
+            },
+            {
+              "SimValue": "95.5285",
+              "Output": "44.157803"
+            },
+            {
+              "SimValue": "100",
+              "Output": "84.698584"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.88"
+            },
+            {
+              "SimValue": "90",
+              "Output": "0.88"
+            },
+            {
+              "SimValue": "96",
+              "Output": "0.99"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_compressor_harmonics_takeoff.wav",
+      "sha256": "450fe13b5640d7be12565769c2296969b9fed82b357e1e6fb4c89db4a0604717",
+      "frames": 383083,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_compressor_harmonics_takeoff",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "3",
+        "CustomSuffix": "d30_e1_left_inside_compressor_harmonics_takeoff"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "90.1626",
+              "Output": "0"
+            },
+            {
+              "SimValue": "90.5691",
+              "Output": "1.808511"
+            },
+            {
+              "SimValue": "90.8943",
+              "Output": "6.631205"
+            },
+            {
+              "SimValue": "91.5447",
+              "Output": "12.508865"
+            },
+            {
+              "SimValue": "92.9268",
+              "Output": "24.716312"
+            },
+            {
+              "SimValue": "94.3902",
+              "Output": "35.265957"
+            },
+            {
+              "SimValue": "95.5285",
+              "Output": "44.157803"
+            },
+            {
+              "SimValue": "100",
+              "Output": "84.698584"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.88"
+            },
+            {
+              "SimValue": "90",
+              "Output": "0.88"
+            },
+            {
+              "SimValue": "96",
+              "Output": "0.99"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_low_frequency_bed.wav",
+      "sha256": "f1f8a874df23b3ba2f5eff1ade1f73b2ed252a2d146098336c1742da85d1f1df",
+      "frames": 479617,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_low_frequency_bed",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "12",
+        "CustomSuffix": "d30_e1_left_inside_low_frequency_bed"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "53.9024",
+              "Output": "4.558954"
+            },
+            {
+              "SimValue": "65.5285",
+              "Output": "5.553635"
+            },
+            {
+              "SimValue": "73.7398",
+              "Output": "6.465425"
+            },
+            {
+              "SimValue": "80.2439",
+              "Output": "7.211436"
+            },
+            {
+              "SimValue": "87.8049",
+              "Output": "8.289007"
+            },
+            {
+              "SimValue": "93.7398",
+              "Output": "9.200798"
+            },
+            {
+              "SimValue": "100",
+              "Output": "9.946809"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.723404"
+            },
+            {
+              "SimValue": "0.2208",
+              "Output": "0.723404"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1.021277"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_structure_resonance_mid.wav",
+      "sha256": "2e788dea83e95a837b72bc937703bbd7894ae0459fc1d6439e458225b5355709",
+      "frames": 297854,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_structure_resonance_mid",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "8",
+        "CustomSuffix": "d30_e1_left_inside_structure_resonance_mid"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "65",
+              "Output": "0"
+            },
+            {
+              "SimValue": "74.1722",
+              "Output": "4.611702"
+            },
+            {
+              "SimValue": "81.2362",
+              "Output": "10.037234"
+            },
+            {
+              "SimValue": "86.0927",
+              "Output": "18.175532"
+            },
+            {
+              "SimValue": "100",
+              "Output": "21.165"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.8"
+            },
+            {
+              "SimValue": "65",
+              "Output": "0.8"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_structure_resonance_high.wav",
+      "sha256": "819fc8e8ac187b4a98c995f892c30c6630d205616eea589a2976f0f9ac668790",
+      "frames": 524444,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_structure_resonance_high",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "8",
+        "CustomSuffix": "d30_e1_left_inside_structure_resonance_high"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "85",
+              "Output": "0"
+            },
+            {
+              "SimValue": "100",
+              "Output": "15.3"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.75"
+            },
+            {
+              "SimValue": "85",
+              "Output": "0.75"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_engine_texture_high.wav",
+      "sha256": "dee0e9742ca56614f7d66be4c186956af68e9f564193cb5713d59d8820b56aed",
+      "frames": 284829,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_engine_texture_high",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "8",
+        "CustomSuffix": "d30_e1_left_inside_engine_texture_high"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "73.6",
+              "Output": "0"
+            },
+            {
+              "SimValue": "76.9",
+              "Output": "1.373022"
+            },
+            {
+              "SimValue": "81.9",
+              "Output": "4.413438"
+            },
+            {
+              "SimValue": "84.7",
+              "Output": "6.473124"
+            },
+            {
+              "SimValue": "86.6",
+              "Output": "6.571197"
+            },
+            {
+              "SimValue": "88.9",
+              "Output": "5.492241"
+            },
+            {
+              "SimValue": "91.7",
+              "Output": "3.138489"
+            },
+            {
+              "SimValue": "94.4",
+              "Output": "1.373022"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1.373022"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.808511"
+            },
+            {
+              "SimValue": "74.8466",
+              "Output": "0.808511"
+            },
+            {
+              "SimValue": "91.2883",
+              "Output": "1.638298"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1.638298"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_compressor_harmonics_mid.wav",
+      "sha256": "76c3f93d938eb01ac7bf3cda65a2c12dde3568907973b6600a82fe054958f3be",
+      "frames": 382252,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_compressor_harmonics_mid",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "3",
+        "CustomSuffix": "d30_e1_left_inside_compressor_harmonics_mid"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "64.4",
+              "Output": "0.05865"
+            },
+            {
+              "SimValue": "72.2",
+              "Output": "5.263446"
+            },
+            {
+              "SimValue": "82.9",
+              "Output": "13.910607"
+            },
+            {
+              "SimValue": "85.6",
+              "Output": "11.529417"
+            },
+            {
+              "SimValue": "88.4",
+              "Output": "6.641917"
+            },
+            {
+              "SimValue": "91.7",
+              "Output": "3.133083"
+            },
+            {
+              "SimValue": "94.9",
+              "Output": "0.626578"
+            },
+            {
+              "SimValue": "100",
+              "Output": "0.626578"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.6"
+            },
+            {
+              "SimValue": "63.4",
+              "Output": "0.6"
+            },
+            {
+              "SimValue": "87.5",
+              "Output": "1.436"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1.436"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/Audio/d30_e1_left_inside_structure_resonance_takeoff.wav",
+      "sha256": "800fe92bee4f647d24fb4d735f0f38b6686418370e73a97be04a88267d05632b",
+      "frames": 123616,
+      "event": {
+        "WwiseData": "false",
+        "WwiseEvent": "custom_rain_sound_10",
+        "FileName": "d30_e1_left_inside_structure_resonance_takeoff",
+        "LocalVar": "T154SND_e1_int_G",
+        "Continuous": "true",
+        "ViewPoint": "Inside",
+        "PositionX": "0",
+        "PositionY": "0.73",
+        "PositionZ": "17.9",
+        "FadeOutType": "1",
+        "FadeOutTime": "0.25",
+        "FullScaleDistance": "8",
+        "CustomSuffix": "d30_e1_left_inside_structure_resonance_takeoff"
+      },
+      "controls": [
+        {
+          "type": "Range",
+          "source": {
+            "LowerBound": "0.0005",
+            "UpperBound": "10"
+          },
+          "points": []
+        },
+        {
+          "type": "Requires",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "LowerBound": "15",
+              "UpperBound": "120"
+            }
+          ]
+        },
+        {
+          "type": "VolumeCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0"
+            },
+            {
+              "SimValue": "15",
+              "Output": "0"
+            },
+            {
+              "SimValue": "83.8",
+              "Output": "0"
+            },
+            {
+              "SimValue": "85.6",
+              "Output": "0.65382"
+            },
+            {
+              "SimValue": "90.3",
+              "Output": "11.115348"
+            },
+            {
+              "SimValue": "92.6",
+              "Output": "14.776943"
+            },
+            {
+              "SimValue": "94.9",
+              "Output": "16.476875"
+            },
+            {
+              "SimValue": "96.8",
+              "Output": "17.522989"
+            },
+            {
+              "SimValue": "99.6",
+              "Output": "19.223125"
+            },
+            {
+              "SimValue": "100",
+              "Output": "20.269236"
+            }
+          ]
+        },
+        {
+          "type": "PitchCurve",
+          "source": {
+            "SimVar": "TURB ENG N2:1",
+            "Units": "percent"
+          },
+          "points": [
+            {
+              "SimValue": "0",
+              "Output": "0.923"
+            },
+            {
+              "SimValue": "78.7",
+              "Output": "0.923"
+            },
+            {
+              "SimValue": "99.5",
+              "Output": "1.021"
+            },
+            {
+              "SimValue": "100",
+              "Output": "1.021"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

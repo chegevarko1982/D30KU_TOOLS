@@ -1,5 +1,11 @@
 # Tu154M Immersive Sound Overhaul
 
+## Рабочий проект Long2x · 14.12.2026
+
+[FlightSim.wproj](Wwise03-R1B-Long2x/FlightSim.wproj) — принятый вариант для всех трёх двигателей. Готовый банк и XML находятся в Stage и в SDKProject/PackageSources/Audio. Демо доступно в [Long2x-E1-E2-E3.wav](EngineAcousticV2/Long2x-E1-E2-E3.wav).
+
+Из корня проекта выполните `python -B wwise_current.py test` для проверки и `python -B wwise_current.py rebuild-test` для контрольной сборки во временной папке. Нужны Python с NumPy и SciPy, для пересборки также Wwise 2022.1.13.8454 и FilePackager. Процедура применения и отката приведена в [§13 мастер-ранбука](RUNBOOK-Tu154M-v0.5.5-2026-12-13.md). Старые генераторы экспериментов зависят от архивных проектов и локальных записей.
+
 Приватный проект для MSFS 2024. WAV и другие сторонние материалы предназначены для личного использования. Сведения об источниках — [Credits.rtf](Tu154M-v0.5.5-Full/Credits.rtf) и [FILE_MAP.csv](Tu154M-v0.5.5-Full/FILE_MAP.csv).
 
 Активный комплект — [0.5.5 Full](Tu154M-v0.5.5-Full), релиз 0.5.4, диагностика 0.5.3. DEV содержит LIVE-01 для рабочего гула наземного источника питания. После сборки XML смените самолёт и вернитесь к Ту-154М.

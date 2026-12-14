@@ -1,0 +1,447 @@
+{
+  "target_rms_dbfs": -18.0,
+  "peak_ceiling_dbfs": -2.0,
+  "algorithm": "constant_scalar_gain_int16_48k_mono",
+  "oneshot_window": "1.0s_hop_0.25s_p90",
+  "loop_window": "full_file_rms",
+  "generated_pck_sha256": "a7619084906db39a591b3871e780e4761bd7ad95916e80b752e2ec7dfd25ba1b",
+  "files": [
+    {
+      "filename": "d30_e1_left_inside_compressor_harmonics_high.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_compressor_harmonics_high.wav",
+      "source_sha256": "672dd605e4634f99a7c78c3b1773a633fa5adbef8fc968d51ebeb1142ebf3da5",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_compressor_harmonics_high.wav",
+      "output_sha256": "a7b07b1e59714a07dab99efce82fcb471093274912e3ed73b6f8ec0cf1750773",
+      "mode": "loop_rms",
+      "frames": 383249,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -24.71,
+      "active90_before_dbfs": -24.51,
+      "peak_before_dbfs": -12.91,
+      "applied_gain_db": 6.7107,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.79,
+      "peak_after_dbfs": -6.2,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_compressor_harmonics_high",
+          "pre_norm_vol_db": 4.0,
+          "wwise_base_vol_db": -2.7
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_compressor_harmonics_mid.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_compressor_harmonics_mid.wav",
+      "source_sha256": "76c3f93d938eb01ac7bf3cda65a2c12dde3568907973b6600a82fe054958f3be",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_compressor_harmonics_mid.wav",
+      "output_sha256": "b254b4a7e20033481dd08b29e8badb2365e13d461793b06b6bf545174f911043",
+      "mode": "loop_rms",
+      "frames": 382252,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -24.0,
+      "active90_before_dbfs": -23.71,
+      "peak_before_dbfs": -12.5,
+      "applied_gain_db": 6.0003,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.71,
+      "peak_after_dbfs": -6.5,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_compressor_whine_startup_idle",
+          "pre_norm_vol_db": 2.0,
+          "wwise_base_vol_db": -4.0
+        },
+        {
+          "object_name": "e1_in_compressor_harmonics_mid",
+          "pre_norm_vol_db": 4.0,
+          "wwise_base_vol_db": -2.0
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_compressor_harmonics_takeoff.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_compressor_harmonics_takeoff.wav",
+      "source_sha256": "450fe13b5640d7be12565769c2296969b9fed82b357e1e6fb4c89db4a0604717",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_compressor_harmonics_takeoff.wav",
+      "output_sha256": "7dda18c371d290354346dc47f6c8243c8cbe704a01d4292273e3dc8023181cf1",
+      "mode": "loop_rms",
+      "frames": 383083,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -27.11,
+      "active90_before_dbfs": -26.76,
+      "peak_before_dbfs": -11.25,
+      "applied_gain_db": 9.105,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.66,
+      "peak_after_dbfs": -2.15,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_compressor_harmonics_takeoff",
+          "pre_norm_vol_db": 2.0,
+          "wwise_base_vol_db": -7.1
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_engine_body_high.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_engine_body_high.wav",
+      "source_sha256": "a841b14fc91b2a563691d46daf5d05e5d9369ca83d5d96aa4eae88990bca0e6c",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_engine_body_high.wav",
+      "output_sha256": "3e2f543352958a98e104151deea7994c17c84ca91edd19fd2be4b415f6e8fd7b",
+      "mode": "loop_rms",
+      "frames": 383249,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -17.99,
+      "active90_before_dbfs": -17.78,
+      "peak_before_dbfs": -7.45,
+      "applied_gain_db": -0.0063,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.78,
+      "peak_after_dbfs": -7.46,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_engine_body_high",
+          "pre_norm_vol_db": 2.0,
+          "wwise_base_vol_db": 2.0
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_engine_body_idle.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_engine_body_idle.wav",
+      "source_sha256": "f3e9e14ee9eda94f1410bf1fb5aa35d8345f7de06e34f6e7ad63a971f311a9e8",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_engine_body_idle.wav",
+      "output_sha256": "da7ee10e2f5f7edee288074815549805b12f731b121395a81c3785232891858a",
+      "mode": "loop_rms",
+      "frames": 383558,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -20.31,
+      "active90_before_dbfs": -19.27,
+      "peak_before_dbfs": -7.81,
+      "applied_gain_db": 2.3074,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -16.96,
+      "peak_after_dbfs": -5.5,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_engine_body_idle",
+          "pre_norm_vol_db": 4.0,
+          "wwise_base_vol_db": 1.7
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_engine_body_low.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_engine_body_low.wav",
+      "source_sha256": "21fcf7c8edb8e644c6e86db7a489440e572361a49037c9ac927437c8c93f9e5a",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_engine_body_low.wav",
+      "output_sha256": "c6a4d878fa30e3dd015507a400606bf107c4770c399d750610a55c5be0383a39",
+      "mode": "loop_rms",
+      "frames": 429926,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -15.39,
+      "active90_before_dbfs": -14.77,
+      "peak_before_dbfs": -4.33,
+      "applied_gain_db": -2.6087,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.38,
+      "peak_after_dbfs": -6.94,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_engine_body_low",
+          "pre_norm_vol_db": 4.0,
+          "wwise_base_vol_db": 6.6
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_engine_body_mid.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_engine_body_mid.wav",
+      "source_sha256": "636cbf454ef36ea68e0b3318e1747fef44892077289743cd04de3c7e351b7f06",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_engine_body_mid.wav",
+      "output_sha256": "b4c8cccd78950da86288bf5b4f4676aba5e95248a717fdb8e6d708464a933aaf",
+      "mode": "loop_rms",
+      "frames": 383234,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -22.77,
+      "active90_before_dbfs": -22.53,
+      "peak_before_dbfs": -9.87,
+      "applied_gain_db": 4.7682,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.76,
+      "peak_after_dbfs": -5.1,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_engine_body_mid",
+          "pre_norm_vol_db": 3.0,
+          "wwise_base_vol_db": -1.8
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_engine_body_takeoff.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_engine_body_takeoff.wav",
+      "source_sha256": "c05799662bce6b6322409d7b9030521c4ce4a56841202f007ebe9ed2399ea89b",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_engine_body_takeoff.wav",
+      "output_sha256": "30e4f2d8823d928eb4a4765e7dbb3fcf4c289fbbacf95ca965465387b2dceedf",
+      "mode": "loop_rms",
+      "frames": 383083,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -20.78,
+      "active90_before_dbfs": -20.51,
+      "peak_before_dbfs": -10.58,
+      "applied_gain_db": 2.7839,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.73,
+      "peak_after_dbfs": -7.8,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_engine_body_takeoff",
+          "pre_norm_vol_db": 0.0,
+          "wwise_base_vol_db": -2.8
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_engine_texture_high.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_engine_texture_high.wav",
+      "source_sha256": "dee0e9742ca56614f7d66be4c186956af68e9f564193cb5713d59d8820b56aed",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_engine_texture_high.wav",
+      "output_sha256": "e0391f3a263baccac9aa5e9250d1e84c43e2d328d1d3a271c0dc3ea8faa9b1ad",
+      "mode": "loop_rms",
+      "frames": 284829,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -24.0,
+      "active90_before_dbfs": -23.57,
+      "peak_before_dbfs": -10.79,
+      "applied_gain_db": 6.0003,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.57,
+      "peak_after_dbfs": -4.79,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_engine_texture_high",
+          "pre_norm_vol_db": 2.0,
+          "wwise_base_vol_db": -4.0
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_ignition.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_ignition.wav",
+      "source_sha256": "d5524ff0724b5a134e4fc8c9ea21c91d65c06cb9e24a4d22f0c21d34bb1c5174",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_ignition.wav",
+      "output_sha256": "e928e3a692ceb6733a66e73181e654b47011c8fd6b02f6084a5a72b6045c5c00",
+      "mode": "active_p90",
+      "frames": 336000,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -29.82,
+      "active90_before_dbfs": -27.01,
+      "peak_before_dbfs": -17.6,
+      "applied_gain_db": 9.0116,
+      "clamped": false,
+      "rms_after_dbfs": -20.8,
+      "active90_after_dbfs": -18.0,
+      "peak_after_dbfs": -8.59,
+      "wwise_objects": [
+        {
+          "object_name": "d30_e1_left_inside_ignition",
+          "pre_norm_vol_db": 10.0,
+          "wwise_base_vol_db": 1.0
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_low_frequency_bed.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_low_frequency_bed.wav",
+      "source_sha256": "f1f8a874df23b3ba2f5eff1ade1f73b2ed252a2d146098336c1742da85d1f1df",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_low_frequency_bed.wav",
+      "output_sha256": "da659cdfa2b4878c20facb623355e5dcce159179e5e0865f39d3ed4951aad318",
+      "mode": "loop_rms",
+      "frames": 479617,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -18.42,
+      "active90_before_dbfs": -18.08,
+      "peak_before_dbfs": -12.83,
+      "applied_gain_db": 0.4164,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.66,
+      "peak_after_dbfs": -12.41,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_low_frequency_bed",
+          "pre_norm_vol_db": -4.0,
+          "wwise_base_vol_db": -4.4
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_shutdown.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_shutdown.wav",
+      "source_sha256": "8c6df726eec0fcf4b69b15a251a79bea36c53397104c3279d9cfecd3453a8389",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_shutdown.wav",
+      "output_sha256": "8a512b2956171476cd3710e7f0e7c61b3c55128b8b90a11ec5f8eea3aee06e2e",
+      "mode": "active_p90",
+      "frames": 2200501,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -27.18,
+      "active90_before_dbfs": -24.1,
+      "peak_before_dbfs": -11.61,
+      "applied_gain_db": 6.0978,
+      "clamped": false,
+      "rms_after_dbfs": -21.09,
+      "active90_after_dbfs": -18.0,
+      "peak_after_dbfs": -5.51,
+      "wwise_objects": [
+        {
+          "object_name": "d30_e1_left_inside_shutdown",
+          "pre_norm_vol_db": 4.0,
+          "wwise_base_vol_db": -2.1
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_starter.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_starter.wav",
+      "source_sha256": "b4caf4a1f4c95c3b0702dd68d94b8e514a2256a9b74660d27d887870230f40ca",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_starter.wav",
+      "output_sha256": "35051878df65f6e0130d8b23edc0dd99219a194150bc7a254c882cd21f9647af",
+      "mode": "active_p90",
+      "frames": 979501,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -29.06,
+      "active90_before_dbfs": -27.32,
+      "peak_before_dbfs": -13.91,
+      "applied_gain_db": 9.3234,
+      "clamped": false,
+      "rms_after_dbfs": -19.73,
+      "active90_after_dbfs": -18.0,
+      "peak_after_dbfs": -4.59,
+      "wwise_objects": [
+        {
+          "object_name": "d30_e1_left_inside_starter",
+          "pre_norm_vol_db": 12.0,
+          "wwise_base_vol_db": 2.7
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_structure_resonance_high.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_structure_resonance_high.wav",
+      "source_sha256": "819fc8e8ac187b4a98c995f892c30c6630d205616eea589a2976f0f9ac668790",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_structure_resonance_high.wav",
+      "output_sha256": "a58dda6fcbb1339ad8d48c246e66a7907dd608a066f02a9a7242c6129282aac8",
+      "mode": "loop_rms",
+      "frames": 524444,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -24.0,
+      "active90_before_dbfs": -22.93,
+      "peak_before_dbfs": -12.63,
+      "applied_gain_db": 6.0003,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -16.93,
+      "peak_after_dbfs": -6.63,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_structure_resonance_high",
+          "pre_norm_vol_db": 2.0,
+          "wwise_base_vol_db": -4.0
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_structure_resonance_mid.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_structure_resonance_mid.wav",
+      "source_sha256": "2e788dea83e95a837b72bc937703bbd7894ae0459fc1d6439e458225b5355709",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_structure_resonance_mid.wav",
+      "output_sha256": "05da940bb0e34dca484566bd4ff77369e07e48701df5c96155ff923ee9494fd3",
+      "mode": "loop_rms",
+      "frames": 297854,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -24.0,
+      "active90_before_dbfs": -23.59,
+      "peak_before_dbfs": -12.35,
+      "applied_gain_db": 6.0003,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.59,
+      "peak_after_dbfs": -6.35,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_structure_resonance_mid",
+          "pre_norm_vol_db": 2.0,
+          "wwise_base_vol_db": -4.0
+        }
+      ]
+    },
+    {
+      "filename": "d30_e1_left_inside_structure_resonance_takeoff.wav",
+      "source_path": "F:\\D30KU_TOOLS\\Tu154M-v0.5.5-Full\\SDK-Dev\\SDKProject\\PackageSources\\Audio\\d30_e1_left_inside_structure_resonance_takeoff.wav",
+      "source_sha256": "800fe92bee4f647d24fb4d735f0f38b6686418370e73a97be04a88267d05632b",
+      "output_path": "F:\\D30KU_TOOLS\\WwiseProject\\Originals\\SFX\\d30_e1_left_inside_structure_resonance_takeoff.wav",
+      "output_sha256": "cc561d8273daac005aaf895ab8b166158f240c2883b557e9c1996527cc92009a",
+      "mode": "loop_rms",
+      "frames": 123616,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "rms_before_dbfs": -24.0,
+      "active90_before_dbfs": -23.44,
+      "peak_before_dbfs": -13.62,
+      "applied_gain_db": 6.0003,
+      "clamped": false,
+      "rms_after_dbfs": -18.0,
+      "active90_after_dbfs": -17.44,
+      "peak_after_dbfs": -7.62,
+      "wwise_objects": [
+        {
+          "object_name": "e1_in_structure_resonance_takeoff",
+          "pre_norm_vol_db": 2.0,
+          "wwise_base_vol_db": -4.0
+        }
+      ]
+    }
+  ]
+}

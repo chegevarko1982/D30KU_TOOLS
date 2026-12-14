@@ -1,5 +1,140 @@
 # Tu154M · журнал испытаний DEV-01, LIVE-01, ВСУ и двигателей
 
+14.12.2026 20:57 MSK. Пользователь принял Long2x All. Чистая пересборка из индекса Git без предыдущих проектов и кэшей совпала с eb85c2bef874e4212e9d946803be397e6ed89675131850155c2e1b9bc03b44a3. Проверка отката All → E1 → All → R1B → All на копии PASS. На последней сверке Packages/VFS ещё E1. Применение All в симе не подтверждено.
+
+14.12.2026 20:51 MSK. Long2x распространён на №2 и №3. От одобренной E1 отличаются только четыре RTPC Volume в Actor-Mixer. У всех свой N2, DATA банка неизменны, 51 медиа, 13 событий и 9 RTPC. engine_long_preview.py, ENG01, одинаковое усиление. В Long2x-E1-E2-E3.wav старты отрывков 0/26/52 с. Время в пределах 3 дБ от максимума полосы 3.2–4.8 кГц 3.33/3.18/2.96 с. Пик №2 на 4.8 дБ ниже №1, кривые одинаковые. Откат на копии PASS. На слух в MSFS ещё не проверено.
+
+14.12.2026 20:48 MSK. Long2x №1 одобрен пользователем по демо. В Packages и VFS пока R1B, прослушивание Long2x в MSFS предстоит.
+
+14.12.2026 20:47 MSK. E1 Long2x. `python -B engine_idle7_preview.py --wide` по ENG01. EngineAcousticV2/E1-long-AB.wav, Sharp с 0 с, Long2x с 26 с. Длительность в пределах 3 дБ от пика по полосе 3.2–4.8 кГц, скользящее окно RMS 500 мс с шагом 10 мс — 1.67 → 3.33 с. Новый пик 31.05–34.38 с, изменение максимума +0.017 дБ. МГ совпадает, DATA банка неизменны. В симе ещё не проверено.
+
+14.12.2026 20:43 MSK. E1 Sharp. Офлайн E1-sharp-AB.wav (Pass с 0 с, Sharp с 26 с) и E1-sharp-graph.png получены скриптами engine_idle7_preview.py и engine_idle7_graph.py с --sharp. На ENG01 пик полосы 3.2–4.8 кГц при N2 ~50.6%, спад к МГ 14.8 дБ вместо 11.3. Общий коэффициент обоих отрывков, пик файла 0.42. С 59.5% N2 уровни в этом пуске совпадают. DATA банка совпадает с R1B, WwiseConsole и тест отката на копии PASS. На слух в MSFS не подтверждено.
+
+14.12.2026 20:40 MSK. E1 Pass. Проверены банк, совпадение DATA с R1B, 13 событий и 9 RTPC. engine_idle7_preview.py и engine_idle7_graph.py используют ENG01-133417.csv из BB_THREAD_STORAGE. EngineAcousticV2/E1-pass-AB.wav — R1B с 0 с и новая кривая №1 с 26 с. Полоса 3.2–4.8 кГц, RMS за 0.5 с с общим усилением. Пик смеси в окне 4–4.5 с около 48.1% N2, максимум огибающей Wwise 50.5%. Контраст с МГ 11.3 против 7.2 дБ. Офлайн без ВСУ, проверка в симе ожидается.
+
+14.12.2026 20:27 MSK. R1B, dev_project.py check PASS (1025 WAV). SHA256 XML 15649045… и PCK c6df24d0… в исходниках, сборке и VFSProjection совпали с Wwise03-R1B/Stage.json. Звучание в кабине ещё не проверено.
+
+## R1B · 14.12.2026 20:24 MSK
+
+Одобрены B и 00:22 E2-duct. В отдельной копии D1 обработаны 50 внутренних WAV двигателей для места БИ. Первые отражения с относительной компенсацией V2b и хвост B, S-канал только у стартера и компрессора №2. У циклов круговая свёртка при опорной скорости, время отражений на других оборотах меняется вместе с Pitch. Внешний выхлоп, задержки распространения и динамическая смена мест из модели отдельно не добавлены. В проекте сохранены XML, Actor-Mixer, WAV ВСУ. 51 медиа, 13 событий и 9 RTPC, откат на копии PASS. На МГ изменение мощности свиста 4459 ±50 Гц по WAV №1/2/3 относительно D1 +0.20/−4.96/−0.05 дБ. В EngineAcousticV2/R1B-preview.wav по WAV и кривым пуск с 0 с и МГ трёх с 17 с, −23 LUFS. Расхождение с B по относительной энергии пяти широких полос до 0.74 дБ. Ожидается проверка в симе.
+
+## ENGINE V2 и R1 · 14.12.2026 20:18 MSK
+
+Только офлайн, 48 кГц моно, каждый фрагмент −23 LUFS. Без ВСУ и систем. Места экипажа и границы приближённого объёма из GPU V3. Координаты в системе glTF (+X влево). Использованы центры габаритов заглушек входов и сопел с учётом родительских смещений, точки тяги engines.cfg для корпуса. До БИ вход/корпус/сопло в метрах 26.42/31.96/32.50, 26.10/36.38/37.41, 26.42/31.96/32.52. [Компоновка](https://pilot-online.ru/tu-154m-2024/). Канал №2 моделируется добавочной задержкой по разнице расстояний между отверстиями и пробным ослаблением до 6 дБ на ВЧ. Геометрия тракта внутри и его передача не измерены.
+
+EngineAcousticV2/paths.json, transfer.csv и relative.csv содержат 9 сочетаний. По 4096 выборок отражения от земли. Направленность, опорные 10 м наружных WAV, связь с конструкцией, скорость 2500 м/с, поглощение условны. V2a дополнительно затемняет уже обработанные Inside, V2b использует поправки относительно №1 у БИ. В comparison.csv для всех двигателей доля 2–6 кГц у D1 −15.06, V2a −22.35, V2b −16.72 дБ. Референс −4.54 дБ включает фон и другие источники, точного спектрального совпадения нет.
+
+BI-D1-V2b.wav — пары D1/V2b, пуск №1 с 0/17 с, МГ трёх с 34/45 с. E2-duct.wav с 0/11/22 с — D1, V2b без дополнительной фильтрации канала, с ней (задержка одинакова у обоих V2b). Seats.wav с 0/11/22 с — КВС, второй пилот, БИ. BI-cabin-R1.wav — V2b с ранними отражениями, плюс короткий хвост, плюс хвост на 6 дБ сильнее. Пуск 0/17/34 с и МГ 51/62/73 с. BI-decay-test.wav — те же три варианта с 0/5/10 с. R1 использует шесть первых отражений V2b и синтетический диффузный хвост от 18.77 мс. По T20 импульса оценка RT60 от 0.373 с на 125 Гц до 0.115 с на 4 кГц. Это расчёт для условного объёма, не измерение салона. На слух не подтверждено.
+
+## D1 · 14.12.2026 20:10 MSK
+
+Пользователь слышит почти тишину при воспламенении и спад около 200 °C. Фактическая телеметрия этого пуска отсутствует. По старому ENG02C на первом подъёме 200 °C через 4.35 с, N2 24.37%. Реконструкция START-C1b-D1.wav, по 16 с с общим усилением, пауза 1 с, без ВСУ и шин MSFS. D1 добавляет в начало ignition фрагмент стартера с затуханием за 2.4 с, продлевает горение с 7 до 11 с с перекрытием и поднимает engine_body_idle при 21–40% N2. Три двигателя Inside. МГ C1b сохранён.
+
+Расчётный RMS за 250 мс при +0.25 с −28.8 → −15.8, при +4.35 с −19.8 → −18.3, при +7 с −38.0 → −18.5 dBFS. С ENG02B отдельно проверены 25 с после устойчивого воспламенения без повторного запуска стартера в модели, пик 0.553. Первоначально рендер обрывался на 13 с из-за фиксированной длины огибающей демонстрации, исправлено. WwiseConsole PASS, 51 медиа, 13 событий, 9 RTPC. Успешная сверка проекта с демо, перенос в DEV source. Работа в симуляторе не проверена.
+
+14.12.2026 20:01 MSK. C1b. dev_project.py check PASS (1025 WAV). SHA256 XML 15649045… и PCK cd65a358… совпали с Wwise03-C1b/Stage.json в source, Packages и VFSProjection. Воспроизведение ещё не подтверждено.
+
+14.12.2026 19:55 MSK. Пользователь выбрал C1b и подтвердил позицию БИ. Wwise03-C1b на дисковой B2, отдельные 3 циклических WAV, фильтр пересчитан в частоты WAV для +450 центов. Вход 50–56%, полностью C1b 56–62%, возврат 62–65%. Исправлена интерполяция у концов перехода. Проверка суммы коэффициентов с шагом 0.05% PASS. На 60% офлайн по новым WAV и кривым отношения полос совпали с демо до 0.01 дБ. WwiseConsole PASS, 51 медиа, 13 событий и 9 RTPC. DEV source переключён. Влияние виртуализации и фаз на переходы в MSFS ещё не проверено.
+
+## ENGINE C1 · 14.12.2026 19:51 MSK
+
+ENGINE-C1.wav (SHA256 78dc77fb954b2d84304f4009a240a5db0607d66b9a8b4c601fa7bafc88d8bead). Моно, 48 кГц, PCM16. Офлайн приближение с места БИ, N2 60%, int_G 0.76, ВСУ выкл., без шин MSFS. Стартовые фазы двигателей условные. №1 с 0/11/22 с, все три с 33/44/55 с. В каждом блоке B2, C1a, C1b по 10 с. После чтения WAV все шесть −23 LUFS, без клиппинга. Сравнение тембра, абсолютные уровни между режимами не сохраняются.
+
+Только startup_idle после штатного Pitch. C1a — относительная поправка к 32 м, усреднённое отражение от земли и 35% наклона структурной кривой V2 выше 1 кГц. C1b дополнительно −18 дБ около 2230 Гц. Это гипотезы для внутренних WAV. Отношение мощности 4459/2230 Гц (±50 Гц) для трёх двигателей −0.87 / −3.13 / +14.38 дБ, референс 100–124 с +14.77 дБ. В C1b 6689/4459 −11.01 против −12.73 дБ. Совпадение одного отношения не подтверждает модель. Проверка на слух и в симе открыта.
+
+14.12.2026 19:35 MSK. PSY-01 B2. SDK check PASS (1025 WAV). SHA256 XML 15649045… и PCK 256f1bee… совпали с Wwise03-PSY-Idle/Stage.json в DEV source, сборке и VFS. Осталось проверить звук в кабине после смены самолёта.
+
+14.12.2026 19:32 MSK. На B пользователь отметил пронзительный звук МГ внутри. B2 ослабляет только свист трёх двигателей на 4 dB при 56–62% N2. Сравнение кривых при 59,9% PASS, медиа DATA одинаковы, 13 событий и 9 RTPC проверены. Откат на копии PASS. На слух B2 ещё не проверен.
+
+## PSY-01 B · 14.12.2026 18:55 MSK
+
+SDK check PASS, 1025 WAV. SHA256 XML и PCK совпали с Wwise03-PSY/Stage.json в DEV source, сборке и VFS. GeneratedPCK также совпал. Загрузка аудиодвижком и прослушивание ещё не подтверждены.
+
+## PSY-01 · 13.12.2026 23:13 MSK · выбран B для испытаний
+
+По офлайн-сравнению пользователю интереснее второй вариант. Проверки обоих банков и переключения прошли. В DEV source выбран B, SHA256 PCK c3ea14d391b4c2e3c14a5b26bf995b2acbb860186abe07e11ffa92693416ef9e. Проверка в MSFS ожидается.
+
+## PSY-01 · 13.12.2026 21:50 MSK · офлайн
+
+Оба PCK прошли проверку 13 событий и 9 RTPC. Сравнение DATA по DIDX подтвердило, что изменились только шесть медиа стартеров и воспламенения. Переключение A → B → B → A и отказ при неизвестном PCK проверены во временной копии. В DEV source A. В PSY-01-AB.wav расчётная моносумма до выравнивания A −20,9 LUFS, B −21,1 LUFS, после −22,0 LUFS обе. Это оценка фрагмента пуска, не запись и не приёмка MSFS.
+
+## WWISE-03 · 13.12.2026 21:42 MSK · DEV source
+
+После прослушивания W2 пользователь одобрил перенос на №2, №3 и ВСУ. Применён банк 8 046 142 Б (233f99da…), XML 15649045…. Проверки 9/9, 48 медиа, 13 событий, 9 RTPC, 1858 записей без изменений относительно W2. Проверен возврат к W2 на копии. Ожидаются пересборка и тест из кабины. Методика, нормализация и откат в мастер-ранбуке WWISE-03.
+
+## WWISE-02 · 13.12.2026 21:32 MSK · сборка и VFS проверены
+
+dev_project.py check PASS (1057 WAV). wwise02_check.py PASS, 4 события и 4 RTPC, 1886 остальных записей без изменений. Хеши sound.xml b72f3081…, D30KU_Tu154M.PC.PCK a7619084… и t154_s_inverters.wav 1477d672… совпадают в исходниках, сборке и VFS. Загрузка нового банка аудиодвижком и звучание ещё не подтверждены.
+
+## WWISE-02 · 13.12.2026 21:21 MSK · нормализация 16 WAV и пересборка банка (VERIFIED ON DISK, NOT TESTED IN SIM)
+
+- **Метод:** постоянный скалярный гейн (48 кГц моно PCM16, без компрессии/EQ и правки длины) **только в копиях** `WwiseProject\Originals\SFX\`; все 16 оригиналов в `PackageSources\Audio\` проверены по SHA256 против `WWISE-01-E1.json` и остались неизменны.
+  - 13 циклов (`loop_rms`): интегральный RMS → `−18.00 dBFS`, потолок пика `≤ −2.0 dBFS` (факт `≤ −2.15 dBFS`, ни один файл не упёрся в лимит).
+  - 3 переходных (`active_p90`, 90-й перцентиль 1-с окна с шагом `0.25 с`): `starter` `+9.32 dB` (`−29.06 → −19.73` / active `−18.00`, пик `−4.59`), `ignition` `+9.01 dB` (`−29.82 → −20.80` / active `−18.00`, пик `−8.59`), `shutdown` `+6.10 dB` (`−27.18 → −21.09` / active `−18.00`, пик `−5.51`).
+- **Компенсация Wwise `Voice Volume` (`round(pre_norm - gain, 1)`):** `starter` `+2.7 dB` (сохраняет `+12 dB` до нормализации), `ignition` `+1.0 dB`, `shutdown` `−2.1 dB`, `e1_in_compressor_whine_startup_idle` `−4.0 dB`, `e1_in_engine_body_idle` `+1.7 dB`, `e1_in_low_frequency_bed` `−4.4 dB`, все остальные слои в `[−7.1 … +6.6 dB]`. Полная таблица в `WWISE-02-NORM.json` (`18 189 B`, SHA256 `7e18826e7830eb38d27ad3e45bc1236d5dc4980fa057b4a8bef0e9f4a8dcaa1f`), методика зафиксирована в `RUNBOOK-Tu154M-v0.5.5-2026-12-13.md`.
+- **Новый пакет и проверки:**
+  - Принудительная переконвертация в `.cache_norm` (`--no-wwise-dat`) → новый `D30KU_Tu154M.PC.PCK` (`2 722 438 B`, SHA256 `a7619084906db39a591b3871e780e4761bd7ad95916e80b752e2ec7dfd25ba1b`).
+  - DEV `sound.xml`: `852 103 B`, SHA256 `b72f3081f42b78933ac2272973d6678bd03fb8a2b0cf2b60cbfbcb3b66b6f14b`.
+  - `wwise02_check.py --self-test` PASS (`7/7`), `wwise02_check.py --test-dir PackageSources\Audio` PASS (`0` legacy E1 Inside, `1886` неизменных `<Sound>`), `validate_sound` = `1057`, бэкап `before_wwise01_e0e4cbaf.xml` цел (`e0e4cbaf…`).
+  - Откат: `python -B F:\D30KU_TOOLS\wwise01_apply.py restore`.
+
+## WWISE-02 · 13.12.2026 19:55 MSK · полный комплект E1 Inside в DEV source (VERIFIED ON DISK, NOT TESTED IN SIM)
+
+- **Предшествующая живая проверка (VERIFIED IN SIM):** в Wwise `Profile and Edit` пользователь поднял `Voice Volume` у `d30_e1_left_inside_starter` с `-5` до `+12 dB` и подтвердил уверенную слышимость стартера №1 в кабине.
+- **Собранный банк и пакет (`wwise02_build.py`):**
+  - `D30KU_Tu154M.PC.PCK` (`2 698 142 B`, `SoundBankVersion=145`, SHA256 `eff391b7ffea1574e000fde3c6fef6977acb75ded93bc2a38153e46634658df0`).
+  - **16 медиа-файлов WAV** E1 Inside (SHA256 сверены с `WWISE-01-E1.json`, без коллизий с `mediaIDs.txt`).
+  - **4 события Wwise:**
+    1. `Play_D30KU_Tu154M_eng1_starter_inside` (`Id=2094787533`, шина `jetwhine_inside_generic`, `+12 dB`, `D30KU_T154SND_ENG_MIX`).
+    2. `Play_D30KU_Tu154M_eng1_combustion_start_inside` (`Id=2112141180`, шина `combustion_inside_generic`, `+10 dB`, `D30KU_T154SND_MASTER_CUT`).
+    3. `Play_D30KU_Tu154M_eng1_shutdown_inside` (`Id=340781386`, шина `combustion_inside_generic`, `+4 dB`, `D30KU_T154SND_MASTER_CUT`).
+    4. `Play_D30KU_Tu154M_e1_inside_continuous` (`Id=671944570`, `BlendContainer d30_e1_inside_continuous`, общие гейты `D30KU_T154SND_E1_INT_G` + `D30KU_T154SND_MASTER_CUT`): 14 зацикленных слоёв — 13 штатных слоёв `E1 Inside` + новый слой нарастающего свиста компрессора на пуске/МГ `e1_in_compressor_whine_startup_idle` (`N2 18→65%`, питч `−1200→+650` центов).
+  - Позиционирование для всех слоёв: `aircraft_player_inside_3m_spread60` (`Focus=0`, без провала канала в `−∞`); дочерние шины: `jetwhine_inside_generic` (`3840590584`) и `combustion_inside_generic`.
+- **Проверки DEV source (`PackageSources\Audio`):**
+  - `wwise02_check.py --self-test` PASS (`7/7`), `wwise02_check.py --test-dir PackageSources\Audio` PASS (`0` legacy E1 Inside, `1886` прочих `<Sound>` идентичны baseline).
+  - `validate_sound` = `1057` legacy-ссылок WAV (`1073 − 16`).
+  - DEV `sound.xml`: `852 103 B`, SHA256 `b72f3081f42b78933ac2272973d6678bd03fb8a2b0cf2b60cbfbcb3b66b6f14b`.
+  - Иммутабельный бэкап `SDKProject\Baseline\before_wwise01_e0e4cbaf.xml`: `853 682 B`, SHA256 `e0e4cbaf7d8a05e26bb3b88d59ebe71e6a656d50dd05ff0c5624eab2b0d7a6f4`.
+  - Откат к APU20: `python -B F:\D30KU_TOOLS\wwise01_apply.py restore` (затем Clean All → Build and Mount, VFS Projector Stop → Start).
+- **Следующие действия:** закрыть открытый Wwise **без сохранения**, в MSFS DevMode выполнить Clean All → Build and Mount и VFS Projector Stop → Start, затем подтвердить для проверки `dev_project.py check` и VFS перед сменой самолёта и живой настройкой в Wwise (`Profile and Edit`).
+
+## WWISE-01 · 13.12.2026 19:38 MSK · VERIFIED IN SIM (Profiler PASS, акустический дефицит подтверждён)
+
+- **Сборка и VFS:** `dev_project.py check` PASS (`1072` legacy-ссылок WAV); `sound.xml` (`869 522 B`, SHA256 `22eeecdb3f7876b96fbf09b9d8f483c692625ce8c9863fd98ebabf63602f8756`) и `D30KU_Tu154M.PC.PCK` (`304 409 B`, SHA256 `960af1e2e38ad70e15ac0aa2dd3a1e1274e2af1fce647c2b99090143c091a009`) полностью совпали в source / output / VFSProjection и присутствуют в `layout.json`.
+- **Wwise Profiler (`2022.1.13.8454`, подключение `Profile Only` к `DESKTOP-EMOTLR5`):**
+  - **SoundBanks:** `D30KU_Tu154M` загружен по имени (`296.8 KB`, `Wwise Objects=5`, `Media Files=1`, `Explicit Load=✓`). Гибридный режим (`WwiseData="true"` + legacy `aircraft_audioinput_player` / `audioinput_engine`) работает штатно.
+  - **Capture Log (фильтр `D30`):** `Play_D30KU_Tu154M_eng1_starter_inside` / `d30_e1_left_inside_starter` (Game Object `10466`): `2:56:08.853` Play/Playing → `2:56:08.896` Fade Completed (`+43 мс`) → `2:56:28.842` Fade Started (`+19.99 с`) → `2:56:29.258` Fade Aborted / End Reached (`+20.405 с`, без ошибок и без зацикливания).
+  - **Voices (`2:56:08.896`):** физический голос (`Virtual` пусто), Listener `6`, Bus `engine_inside` (через дочернюю `jetwhine_inside_generic`), `Voice Volume = -5.1 dB`, `Total Volume = -5.2 dB` (подтверждает работу `D30KU_T154SND_ENG_MIX = 1.0`), `Voice LPF = 0`, `Voice HPF = 0`, `Priority = 50`, `Panning Volumes = -∞ 0.0`.
+- **Диагностика низкой слышимости пуска №1 в кабине (VERIFIED ON DISK + Profiler):**
+  1. Исходный `d30_e1_left_inside_starter.wav` имеет `RMS = -29.06 dBFS` (`Peak = -13.91 dBFS`, 0–2 с `-42.61 dBFS`), что с базовым ослаблением `−5 dB` (`Output=56`) даёт `−34.1 dBFS` — на **~6.5 дБ тише** принятого фона преобразователей `t154_s_inverters.wav` (`RMS = -27.56 dBFS`, `Output=100`); `d30_apu_run_inside_rpm.wav` имеет `RMS = -23.00 dBFS` (при `Output=17` ≈ `-38.4 dBFS`).
+  2. `aircraft_player_inside_3m_spread50_focus70` задаёт `Focus = 70` (в отличие от `Focus = 0` у `aircraft_player_inside_3m_spread60` в `_Template_Airliner.wwu`), из-за чего `Panning Volumes` при задне-левом эмиттере схлопывается в один канал (`-∞ / 0.0`).
+  3. Остальные слои пуска/раскрутки E1 (`d30_e1_left_inside_ignition.wav` с `RMS = -29.82 dBFS` при legacy `Output=35` ≈ `-38.9 dBFS`, `engine_body_idle`, `compressor_harmonics`) всё ещё находятся в legacy XML и также проседают по уровню и спектру относительно референса.
+- **Следующий шаг (предлагаемый WWISE-02):** перевести все 16 слоёв `E1 Inside` в Wwise, сменить Attenuation на `aircraft_player_inside_3m_spread60` (`Focus=0`) и выполнить ремастеринг WAV пуска/воспламенения/свиста компрессора под целевой баланс кабины. (Для быстрой живой проверки громкости одного стартера допустимо также переключить подключение на `Profile and Edit`.)
+
+## WWISE-01 · 13.12.2026 19:14 MSK · пилот E1 Inside Starter в DEV source (VERIFIED ON DISK, NOT TESTED IN SIM)
+
+Установлены Wwise 2022.1.13 Build 8454 (`C:\Audiokinetic\Wwise2022.1.13.8454`) и MSFS 2024 SDK Samples (`C:\MSFS 2024 SDK\Samples\WWise\WwiseSampleProject_MFS2024`). Из шаблона создан проект `F:\D30KU_TOOLS\WwiseProject` (`wwise01_setup.py`), сгенерированы `D30KU_Tu154M.bnk` (304 329 B, `SoundBankVersion=145`) и `D30KU_Tu154M.PC.PCK` (304 409 B, SHA256 `960af1e2e38ad70e15ac0aa2dd3a1e1274e2af1fce647c2b99090143c091a009`). Ошибки `MissingPlugin` (`Wwise Convolution Reverb`) при генерации относятся только к шаблонному банку `Init` (MSFS использует свой `Init.bnk`); при открытии `FlightSim.wproj` в Wwise Authoring для Profiler предупреждение по `Wwise Convolution Reverb` можно проигнорировать.
+
+Параметры пилота:
+- SoundBank `D30KU_Tu154M` (`Id=3291513147`), Media `975552134` (`d30_e1_left_inside_starter.wav`, SHA256 `b4caf4a1…`, Vorbis Q9 `303 885 B`), Event `Play_D30KU_Tu154M_eng1_starter_inside` (`Id=2094787533`).
+- Шина: `jetwhine_inside_generic` (`Id=3840590584`); затухание: `aircraft_player_inside_3m_spread50_focus70` (плоская кривая 0 dB dry).
+- RTPC: `D30KU_T154SND_ENG_MIX` (`Id=1461956238`, 0 → −200 dB, 1 → 0 dB) и `SIMVAR_TURB_ENG_N2_1` (`Id=90321687`, 0..120% → 0 dB диагностически).
+
+Применение и проверки:
+- `dev_project.py` (`check()`) дополнен расширением `.pck`; `TEST_DEV.py` PASS.
+- `wwise01_apply.py self-test` PASS; `wwise01_apply.py stage` → `wwise_check.py` PASS; `wwise01_apply.py apply` → `wwise_check.py` PASS (`1901` прочих `<Sound>` идентичны baseline).
+- DEV source `sound.xml`: 869 522 B, SHA256 `22eeecdb3f7876b96fbf09b9d8f483c692625ce8c9863fd98ebabf63602f8756`.
+- Бэкап: `SDKProject\Baseline\before_wwise01_e0e4cbaf.xml` (853 682 B, SHA256 `e0e4cbaf7d8a05e26bb3b88d59ebe71e6a656d50dd05ff0c5624eab2b0d7a6f4`).
+- Откат из любого каталога: `python -B F:\D30KU_TOOLS\wwise01_apply.py restore`, затем Clean All → Build and Mount, VFS Projector Stop → Start, проверка `dev_project.py check` и возврата `e0e4cbaf…`.
+
+Ожидаемые шаги пользователя: DevMode `Tu154M-Audio-Dev` → Clean All → Build and Mount, VFS Projector Stop → Start, затем подтверждение для `dev_project.py check` и сверки VFS перед сменой самолёта и подключением Wwise Profiler (`F:\D30KU_TOOLS\WwiseProject\FlightSim.wproj`, `Ctrl+Shift+R`).
+
+## WWISE-01 · 13.12.2026 18:44 MSK · подготовка
+
+Внутри пуск почти не слышен, снаружи слышен. После пуска eng_mix=1, master_cut=0, e1/e2/e3_int_G около 0,76. Это не доказывает срабатывание Starter. Перед переходом SHA локального HEAD и GitHub main совпали на bdf4e3f2b550a98fe76bbc7676d47230ec1af736. В WWISE-01-E1.json сохранены кривые, параметры событий и SHA256 16 моно WAV 48 кГц PCM16, идентичных samples. Проверка A/B планируется на том же WAV стартера. DEV и стабильный пакет не менялись.
+
+Образец получить через DevMode → Help → Samples согласно https://docs.flightsimulator.com/msfs2024/retail/sound/using-wwise/ . Версия для Profiler указана в https://docs.flightsimulator.com/msfs2024/retail/sound/audio-migration-and-updating/ . При запросе страницы загрузки Audiokinetic из консоли получен HTTP 403. Установка и лицензия не проверены.
+
 ## APU20 · 13.12.2026 18:29 MSK · сборка и VFS проверены
 
 SDK check PASS, 1073 ссылки. SHA256 XML и WAV ELEC-02 совпали в source/output/VFS. В проекции 0 ссылок D30KU_DEV_MX_, на 98–120% оборотов Output 17 внутри и 85 снаружи. Процесс live_mixer не запущен. Звучание при пуске пока не проверено.
