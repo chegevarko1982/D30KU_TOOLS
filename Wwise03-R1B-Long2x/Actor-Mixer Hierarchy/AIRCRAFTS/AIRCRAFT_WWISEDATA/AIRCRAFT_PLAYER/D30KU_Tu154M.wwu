@@ -15410,6 +15410,1919 @@
 								<ActiveSource Name="d30_apu_run_inside_rpm" ID="{B1E17000-304B-4154-8001-000000000003}" Platform="Linked" />
 							</ActiveSourceList>
 						</Sound>
+						<BlendContainer Name="d30_gpu_v4_inside" ID="{B1E40020-304B-4154-8001-000000000020}" ShortID="104000023">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="0" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
+								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-7.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="gpu_v3_in_idle_loop" ID="{B1E40008-304B-4154-8001-000000000008}" ShortID="104000011">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="gpu_v3_in_idle_loop" ID="{B1E40009-304B-4154-8001-000000000009}">
+											<Language>SFX</Language>
+											<AudioFile>gpu_v3_in_idle_loop.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40006-304B-4154-8001-000000000006}" ShortID="104000010">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_IDLE_GAIN" ID="{B1E40001-304B-4154-8001-000000000001}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E40007-304B-4154-8001-000000000007}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.005</XPos>
+																				<YPos>-46</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.02</XPos>
+																				<YPos>-34</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.05</XPos>
+																				<YPos>-26.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.1</XPos>
+																				<YPos>-20</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.25</XPos>
+																				<YPos>-12.04</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.5</XPos>
+																				<YPos>-6.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.75</XPos>
+																				<YPos>-2.5</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="gpu_v3_in_idle_loop" ID="{B1E40009-304B-4154-8001-000000000009}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="gpu_v3_in_run_loop" ID="{B1E40012-304B-4154-8001-000000000012}" ShortID="104000016">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>0</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="gpu_v3_in_run_loop" ID="{B1E40013-304B-4154-8001-000000000013}">
+											<Language>SFX</Language>
+											<AudioFile>gpu_v3_in_run_loop.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E4000A-304B-4154-8001-00000000000A}" ShortID="104000012">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_RUN_GAIN" ID="{B1E40002-304B-4154-8001-000000000002}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E4000B-304B-4154-8001-00000000000B}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.005</XPos>
+																				<YPos>-46</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.02</XPos>
+																				<YPos>-34</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.05</XPos>
+																				<YPos>-26.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.1</XPos>
+																				<YPos>-20</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.25</XPos>
+																				<YPos>-12.04</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.5</XPos>
+																				<YPos>-6.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.75</XPos>
+																				<YPos>-2.5</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E4000C-304B-4154-8001-00000000000C}" ShortID="104000013">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_LOAD" ID="{B1E40003-304B-4154-8001-000000000003}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E4000D-304B-4154-8001-00000000000D}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.5</XPos>
+																				<YPos>1.75</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>3.5</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E4000E-304B-4154-8001-00000000000E}" ShortID="104000014">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Lowpass" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_LOAD" ID="{B1E40003-304B-4154-8001-000000000003}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E4000F-304B-4154-8001-00000000000F}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>18</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.5</XPos>
+																				<YPos>8</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40010-304B-4154-8001-000000000010}" ShortID="104000015">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Pitch" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_DIP" ID="{B1E40004-304B-4154-8001-000000000004}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E40011-304B-4154-8001-000000000011}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="65537" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>-1</XPos>
+																				<YPos>-45</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>25</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="gpu_v3_in_run_loop" ID="{B1E40013-304B-4154-8001-000000000013}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="gpu_v3_in_run_load_loop" ID="{B1E4001A-304B-4154-8001-00000000001A}" ShortID="104000020">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>0</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="gpu_v3_in_run_load_loop" ID="{B1E4001B-304B-4154-8001-00000000001B}">
+											<Language>SFX</Language>
+											<AudioFile>gpu_v3_in_run_load_loop.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40014-304B-4154-8001-000000000014}" ShortID="104000017">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_RUN_GAIN" ID="{B1E40002-304B-4154-8001-000000000002}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E40015-304B-4154-8001-000000000015}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.005</XPos>
+																				<YPos>-46</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.02</XPos>
+																				<YPos>-34</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.05</XPos>
+																				<YPos>-26.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.1</XPos>
+																				<YPos>-20</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.25</XPos>
+																				<YPos>-12.04</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.5</XPos>
+																				<YPos>-6.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.75</XPos>
+																				<YPos>-2.5</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40016-304B-4154-8001-000000000016}" ShortID="104000018">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_LOAD" ID="{B1E40003-304B-4154-8001-000000000003}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E40017-304B-4154-8001-000000000017}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-28</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.25</XPos>
+																				<YPos>-14</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.6</XPos>
+																				<YPos>-5</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>2</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40018-304B-4154-8001-000000000018}" ShortID="104000019">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Pitch" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_DIP" ID="{B1E40004-304B-4154-8001-000000000004}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E40019-304B-4154-8001-000000000019}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="65537" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>-1</XPos>
+																				<YPos>-45</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>25</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="gpu_v3_in_run_load_loop" ID="{B1E4001B-304B-4154-8001-00000000001B}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E4001C-304B-4154-8001-00000000001C}" ShortID="104000021">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E4001D-304B-4154-8001-00000000001D}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>0.5</XPos>
+																		<YPos>0</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>1</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E4001E-304B-4154-8001-00000000001E}" ShortID="104000022">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_DEV_GPU_ATTEN_PCT" ID="{B1E40005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E4001F-304B-4154-8001-00000000001F}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>25</XPos>
+																		<YPos>-2.5</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>50</XPos>
+																		<YPos>-6.02</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>75</XPos>
+																		<YPos>-12.04</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>90</XPos>
+																		<YPos>-20</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>98</XPos>
+																		<YPos>-34</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</BlendContainer>
+						<Sound Name="gpu_v3_in_ramp_up" ID="{B1E40027-304B-4154-8001-000000000027}" ShortID="104000027">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="0" />
+								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideConversion" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-7.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="gpu_v3_in_ramp_up" ID="{B1E40028-304B-4154-8001-000000000028}">
+									<Language>SFX</Language>
+									<AudioFile>gpu_v3_in_ramp_up.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E40023-304B-4154-8001-000000000023}" ShortID="104000025">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E40024-304B-4154-8001-000000000024}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>0.5</XPos>
+																		<YPos>0</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>1</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E40025-304B-4154-8001-000000000025}" ShortID="104000026">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_DEV_GPU_ATTEN_PCT" ID="{B1E40005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E40026-304B-4154-8001-000000000026}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>25</XPos>
+																		<YPos>-2.5</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>50</XPos>
+																		<YPos>-6.02</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>75</XPos>
+																		<YPos>-12.04</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>90</XPos>
+																		<YPos>-20</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>98</XPos>
+																		<YPos>-34</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="gpu_v3_in_ramp_up" ID="{B1E40028-304B-4154-8001-000000000028}" Platform="Linked" />
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="gpu_v3_in_ramp_down" ID="{B1E4002F-304B-4154-8001-00000000002F}" ShortID="104000031">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="0" />
+								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideConversion" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-7.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="gpu_v3_in_ramp_down" ID="{B1E40030-304B-4154-8001-000000000030}">
+									<Language>SFX</Language>
+									<AudioFile>gpu_v3_in_ramp_down.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E4002B-304B-4154-8001-00000000002B}" ShortID="104000029">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E4002C-304B-4154-8001-00000000002C}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>0.5</XPos>
+																		<YPos>0</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>1</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E4002D-304B-4154-8001-00000000002D}" ShortID="104000030">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_DEV_GPU_ATTEN_PCT" ID="{B1E40005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E4002E-304B-4154-8001-00000000002E}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>25</XPos>
+																		<YPos>-2.5</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>50</XPos>
+																		<YPos>-6.02</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>75</XPos>
+																		<YPos>-12.04</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>90</XPos>
+																		<YPos>-20</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>98</XPos>
+																		<YPos>-34</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="gpu_v3_in_ramp_down" ID="{B1E40030-304B-4154-8001-000000000030}" Platform="Linked" />
+							</ActiveSourceList>
+						</Sound>
+						<BlendContainer Name="d30_gpu_v4_outside" ID="{B1E4004D-304B-4154-8001-00000000004D}" ShortID="104000046">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
+								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="aircraft_player_outside_100m" ID="{312D4560-28DA-42AA-9A25-2DCE88BD6C64}" WorkUnitID="{60292DF5-73DF-4CD4-B755-61C8D02B90BD}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="miscellaneous_outside" ID="{4A8B5323-F453-4DE8-BAF7-C4676658CB9F}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="gpu_v3_out_idle_loop" ID="{B1E40035-304B-4154-8001-000000000035}" ShortID="104000034">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>9.5</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="gpu_v3_out_idle_loop" ID="{B1E40036-304B-4154-8001-000000000036}">
+											<Language>SFX</Language>
+											<AudioFile>gpu_v3_out_idle_loop.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40033-304B-4154-8001-000000000033}" ShortID="104000033">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_IDLE_GAIN" ID="{B1E40001-304B-4154-8001-000000000001}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E40034-304B-4154-8001-000000000034}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.005</XPos>
+																				<YPos>-46</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.02</XPos>
+																				<YPos>-34</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.05</XPos>
+																				<YPos>-26.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.1</XPos>
+																				<YPos>-20</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.25</XPos>
+																				<YPos>-12.04</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.5</XPos>
+																				<YPos>-6.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.75</XPos>
+																				<YPos>-2.5</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="gpu_v3_out_idle_loop" ID="{B1E40036-304B-4154-8001-000000000036}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="gpu_v3_out_run_loop" ID="{B1E4003F-304B-4154-8001-00000000003F}" ShortID="104000039">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>0</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="gpu_v3_out_run_loop" ID="{B1E40040-304B-4154-8001-000000000040}">
+											<Language>SFX</Language>
+											<AudioFile>gpu_v3_out_run_loop.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40037-304B-4154-8001-000000000037}" ShortID="104000035">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_RUN_GAIN" ID="{B1E40002-304B-4154-8001-000000000002}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E40038-304B-4154-8001-000000000038}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.005</XPos>
+																				<YPos>-46</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.02</XPos>
+																				<YPos>-34</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.05</XPos>
+																				<YPos>-26.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.1</XPos>
+																				<YPos>-20</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.25</XPos>
+																				<YPos>-12.04</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.5</XPos>
+																				<YPos>-6.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.75</XPos>
+																				<YPos>-2.5</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40039-304B-4154-8001-000000000039}" ShortID="104000036">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_LOAD" ID="{B1E40003-304B-4154-8001-000000000003}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E4003A-304B-4154-8001-00000000003A}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.5</XPos>
+																				<YPos>1.75</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>3.5</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E4003B-304B-4154-8001-00000000003B}" ShortID="104000037">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Lowpass" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_LOAD" ID="{B1E40003-304B-4154-8001-000000000003}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E4003C-304B-4154-8001-00000000003C}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="1" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>18</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.5</XPos>
+																				<YPos>8</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E4003D-304B-4154-8001-00000000003D}" ShortID="104000038">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Pitch" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_DIP" ID="{B1E40004-304B-4154-8001-000000000004}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E4003E-304B-4154-8001-00000000003E}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="65537" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>-1</XPos>
+																				<YPos>-45</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>25</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="gpu_v3_out_run_loop" ID="{B1E40040-304B-4154-8001-000000000040}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="gpu_v3_out_run_load_loop" ID="{B1E40047-304B-4154-8001-000000000047}" ShortID="104000043">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>0</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="gpu_v3_out_run_load_loop" ID="{B1E40048-304B-4154-8001-000000000048}">
+											<Language>SFX</Language>
+											<AudioFile>gpu_v3_out_run_load_loop.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40041-304B-4154-8001-000000000041}" ShortID="104000040">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_RUN_GAIN" ID="{B1E40002-304B-4154-8001-000000000002}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E40042-304B-4154-8001-000000000042}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.005</XPos>
+																				<YPos>-46</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.02</XPos>
+																				<YPos>-34</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.05</XPos>
+																				<YPos>-26.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.1</XPos>
+																				<YPos>-20</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.25</XPos>
+																				<YPos>-12.04</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.5</XPos>
+																				<YPos>-6.02</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.75</XPos>
+																				<YPos>-2.5</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40043-304B-4154-8001-000000000043}" ShortID="104000041">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_LOAD" ID="{B1E40003-304B-4154-8001-000000000003}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E40044-304B-4154-8001-000000000044}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-28</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.25</XPos>
+																				<YPos>-14</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0.6</XPos>
+																				<YPos>-5</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>2</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{B1E40045-304B-4154-8001-000000000045}" ShortID="104000042">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Pitch" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_GPU_DIP" ID="{B1E40004-304B-4154-8001-000000000004}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B1E40046-304B-4154-8001-000000000046}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="65537" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>-1</XPos>
+																				<YPos>-45</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>25</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="gpu_v3_out_run_load_loop" ID="{B1E40048-304B-4154-8001-000000000048}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E40049-304B-4154-8001-000000000049}" ShortID="104000044">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E4004A-304B-4154-8001-00000000004A}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>0.5</XPos>
+																		<YPos>0</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>1</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E4004B-304B-4154-8001-00000000004B}" ShortID="104000045">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_DEV_GPU_ATTEN_PCT" ID="{B1E40005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E4004C-304B-4154-8001-00000000004C}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>25</XPos>
+																		<YPos>-2.5</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>50</XPos>
+																		<YPos>-6.02</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>75</XPos>
+																		<YPos>-12.04</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>90</XPos>
+																		<YPos>-20</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>98</XPos>
+																		<YPos>-34</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</BlendContainer>
+						<Sound Name="gpu_v3_out_ramp_up" ID="{B1E40054-304B-4154-8001-000000000054}" ShortID="104000050">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2" />
+								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideConversion" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-2.69</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="aircraft_player_outside_100m" ID="{312D4560-28DA-42AA-9A25-2DCE88BD6C64}" WorkUnitID="{60292DF5-73DF-4CD4-B755-61C8D02B90BD}" />
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="miscellaneous_outside" ID="{4A8B5323-F453-4DE8-BAF7-C4676658CB9F}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="gpu_v3_out_ramp_up" ID="{B1E40055-304B-4154-8001-000000000055}">
+									<Language>SFX</Language>
+									<AudioFile>gpu_v3_out_ramp_up.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E40050-304B-4154-8001-000000000050}" ShortID="104000048">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E40051-304B-4154-8001-000000000051}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>0.5</XPos>
+																		<YPos>0</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>1</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E40052-304B-4154-8001-000000000052}" ShortID="104000049">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_DEV_GPU_ATTEN_PCT" ID="{B1E40005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E40053-304B-4154-8001-000000000053}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>25</XPos>
+																		<YPos>-2.5</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>50</XPos>
+																		<YPos>-6.02</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>75</XPos>
+																		<YPos>-12.04</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>90</XPos>
+																		<YPos>-20</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>98</XPos>
+																		<YPos>-34</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="gpu_v3_out_ramp_up" ID="{B1E40055-304B-4154-8001-000000000055}" Platform="Linked" />
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="gpu_v3_out_ramp_down" ID="{B1E4005C-304B-4154-8001-00000000005C}" ShortID="104000054">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2" />
+								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideConversion" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-5.5</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="aircraft_player_outside_100m" ID="{312D4560-28DA-42AA-9A25-2DCE88BD6C64}" WorkUnitID="{60292DF5-73DF-4CD4-B755-61C8D02B90BD}" />
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="miscellaneous_outside" ID="{4A8B5323-F453-4DE8-BAF7-C4676658CB9F}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="gpu_v3_out_ramp_down" ID="{B1E4005D-304B-4154-8001-00000000005D}">
+									<Language>SFX</Language>
+									<AudioFile>gpu_v3_out_ramp_down.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E40058-304B-4154-8001-000000000058}" ShortID="104000052">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E40059-304B-4154-8001-000000000059}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>0.5</XPos>
+																		<YPos>0</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>1</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<RTPC Name="" ID="{B1E4005A-304B-4154-8001-00000000005A}" ShortID="104000053">
+												<PropertyList>
+													<Property Name="PropertyName" Type="string" Value="Volume" />
+												</PropertyList>
+												<ReferenceList>
+													<Reference Name="ControlInput">
+														<ObjectRef Name="D30KU_DEV_GPU_ATTEN_PCT" ID="{B1E40005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+													</Reference>
+													<Reference Name="Curve">
+														<Custom>
+															<Curve Name="" ID="{B1E4005B-304B-4154-8001-00000000005B}">
+																<PropertyList>
+																	<Property Name="Flags" Type="int32" Value="3" />
+																</PropertyList>
+																<PointList>
+																	<Point>
+																		<XPos>0</XPos>
+																		<YPos>0</YPos>
+																		<Flags>5</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>25</XPos>
+																		<YPos>-2.5</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>50</XPos>
+																		<YPos>-6.02</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>75</XPos>
+																		<YPos>-12.04</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>90</XPos>
+																		<YPos>-20</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>98</XPos>
+																		<YPos>-34</YPos>
+																		<Flags>0</Flags>
+																		<SegmentShape>Linear</SegmentShape>
+																	</Point>
+																	<Point>
+																		<XPos>100</XPos>
+																		<YPos>-200</YPos>
+																		<Flags>37</Flags>
+																	</Point>
+																</PointList>
+															</Curve>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</RTPC>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="gpu_v3_out_ramp_down" ID="{B1E4005D-304B-4154-8001-00000000005D}" Platform="Linked" />
+							</ActiveSourceList>
+						</Sound>
 					</ChildrenList>
 				</ActorMixer>
 			</ChildrenList>

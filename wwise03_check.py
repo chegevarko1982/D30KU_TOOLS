@@ -115,6 +115,37 @@ def is_legacy_any_forbidden(elem: ET.Element) -> bool:
     return fn.startswith(LEGACY_FORBIDDEN_PREFIXES) or fn == LEGACY_APU_INSIDE_FN
 
 
+GPU_V4_EVENTS = [
+    f"Play_{BANK_NAME}_gpu_v4_inside",
+    f"Play_{BANK_NAME}_gpu_v4_ramp_up_inside",
+    f"Play_{BANK_NAME}_gpu_v4_ramp_down_inside",
+    f"Play_{BANK_NAME}_gpu_v4_outside",
+    f"Play_{BANK_NAME}_gpu_v4_ramp_up_outside",
+    f"Play_{BANK_NAME}_gpu_v4_ramp_down_outside",
+]
+GPU_V4_GPS = [
+    "D30KU_GPU_IDLE_GAIN",
+    "D30KU_GPU_RUN_GAIN",
+    "D30KU_GPU_LOAD",
+    "D30KU_GPU_DIP",
+    "D30KU_DEV_GPU_ATTEN_PCT",
+]
+GPU_V4_XML_EVENTS = {
+    "gpu_v4_inside": ("Inside", "gpu_v4_inside"),
+    "gpu_v4_ramp_up_inside": ("Inside", "gpu_v4_ramp_up_inside"),
+    "gpu_v4_ramp_down_inside": ("Inside", "gpu_v4_ramp_down_inside"),
+    "gpu_v4_outside": ("Outside", "gpu_v4_outside"),
+    "gpu_v4_ramp_up_outside": ("Outside", "gpu_v4_ramp_up_outside"),
+    "gpu_v4_ramp_down_outside": ("Outside", "gpu_v4_ramp_down_outside"),
+}
+
+
+def is_legacy_gpu_entry(elem: ET.Element) -> bool:
+    if elem.tag != "Sound" or elem.attrib.get("WwiseData", "").lower() != "false":
+        return False
+    return "gpu" in elem.attrib.get("FileName", "").lower()
+
+
 def classify_wwise_entry(sec_tag: str, elem: ET.Element) -> Optional[str]:
     if elem.tag != "Sound" or elem.attrib.get("WwiseData", "").lower() != "true":
         return None
@@ -135,6 +166,10 @@ def classify_wwise_entry(sec_tag: str, elem: ET.Element) -> Optional[str]:
                 return f"e{i}_continuous"
         if elem.attrib.get("LocalVar") == APU_GATE_LVAR:
             return "apu_inside"
+    if sec_tag == "SimVarSounds" and ev in GPU_V4_XML_EVENTS:
+        exp_vp, key = GPU_V4_XML_EVENTS[ev]
+        if vp == exp_vp:
+            return key
     return "unknown_wwise"
 
 
@@ -209,8 +244,8 @@ def inspect_pck(
     if bkhd_ver != 145:
         report.errors.append(f"PCK BKHD version {bkhd_ver} != expected 145 (Wwise 2022.1.13)")
 
-    if len(expected_events) != 13:
-        report.errors.append(f"Internal error: expected 13 events, got {len(expected_events)}")
+    if len(expected_events) not in (13, 19):
+        report.errors.append(f"Internal error: expected 13 or 19 events, got {len(expected_events)}")
 
     for name in expected_events + expected_gps:
         hid = fnv1_32(name)
@@ -288,12 +323,17 @@ def validate_wwise03(
     else:
         report.info.append("Legacy Inside cleanup OK: 0 remaining (E1/E2/E3/APU Inside)")
 
-    # 3. Collect and classify all WwiseData="true" entries (expect exactly 13)
+    # 3. Collect and classify all WwiseData="true" entries (13 for W3, or 19 with GPU V4)
+    has_gpu_v4 = any(
+        ch.tag == "Sound" and ch.attrib.get("WwiseData", "").lower() == "true" and ch.attrib.get("WwiseEvent", "") in GPU_V4_XML_EVENTS
+        for sec in cand_root
+        for ch in sec
+    )
     expected_keys = [
         f"e{i}_{kind}"
         for i in (1, 2, 3)
         for kind in ("starter", "ignition", "shutdown", "continuous")
-    ] + ["apu_inside"]
+    ] + ["apu_inside"] + (list(GPU_V4_XML_EVENTS.keys()) if has_gpu_v4 else [])
     found: Dict[str, List[ET.Element]] = {k: [] for k in expected_keys}
     unknown_wwise: List[str] = []
 
@@ -395,8 +435,8 @@ def validate_wwise03(
     elif apu_event_full and apu_rpm_rtpc:
         inspect_pck(
             matched[0],
-            ENGINE_EVENTS + [apu_event_full],
-            ENGINE_GPS + [apu_rpm_rtpc],
+            ENGINE_EVENTS + [apu_event_full] + (GPU_V4_EVENTS if has_gpu_v4 else []),
+            ENGINE_GPS + [apu_rpm_rtpc] + (GPU_V4_GPS if has_gpu_v4 else []),
             report,
         )
     extras = [p.name for p in pck_files if p.name != expected_pck]
@@ -414,7 +454,7 @@ def validate_wwise03(
         f"e{i}_{kind}"
         for i in (2, 3)
         for kind in ("starter", "ignition", "shutdown", "continuous")
-    } | {"apu_inside"}
+    } | {"apu_inside"} | (set(GPU_V4_XML_EVENTS.keys()) if has_gpu_v4 else set())
 
     preserved = 0
     e1_preserved = 0
@@ -422,11 +462,13 @@ def validate_wwise03(
         if bs.tag != cs.tag or bs.attrib != cs.attrib:
             report.errors.append(f"Section mismatch: <{bs.tag}> vs <{cs.tag}>")
             continue
-        b_keep = [e for e in list(bs) if not is_legacy_w3_replaced(e)]
+        b_keep = [e for e in list(bs) if not is_legacy_w3_replaced(e) and not (has_gpu_v4 and is_legacy_gpu_entry(e))]
         c_keep = [
             e
             for e in list(cs)
-            if not is_legacy_w3_replaced(e) and classify_wwise_entry(cs.tag, e) not in new_w3_keys
+            if not is_legacy_w3_replaced(e)
+            and not (has_gpu_v4 and is_legacy_gpu_entry(e))
+            and classify_wwise_entry(cs.tag, e) not in new_w3_keys
         ]
         if len(b_keep) != len(c_keep):
             report.errors.append(

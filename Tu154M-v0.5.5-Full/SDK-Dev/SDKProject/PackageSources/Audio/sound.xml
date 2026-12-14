@@ -999,27 +999,43 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_09" FileName="t154_s_gpu_run_out" LocalVar="T154_anim_gpu_present" Continuous="true" FadeOutType="1" FadeOutTime="1.5">
-      <VolumeCurve LocalVar="D30KU_DEV_GPU_ATTEN_PCT">
-        <Point SimValue="0" Output="25" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="gpu_v4_inside" LocalVar="D30KU_GPU_ACTIVE" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="1.5">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <Requires LocalVar="T154SND_master_cut">
-        <Range LowerBound="-0.000001" UpperBound="0.000001" />
-      </Requires>
+      <WwiseRTPC LocalVar="D30KU_GPU_IDLE_GAIN" RTPCName="D30KU_GPU_IDLE_GAIN" />
+      <WwiseRTPC LocalVar="D30KU_GPU_RUN_GAIN" RTPCName="D30KU_GPU_RUN_GAIN" />
+      <WwiseRTPC LocalVar="D30KU_GPU_LOAD" RTPCName="D30KU_GPU_LOAD" />
+      <WwiseRTPC LocalVar="D30KU_GPU_DIP" RTPCName="D30KU_GPU_DIP" />
+      <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_10" FileName="t154_s_gpu_start_out" LocalVar="T154SND_gpu_start" Continuous="false">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="25" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="gpu_v4_ramp_up_inside" LocalVar="D30KU_GPU_RAMP_UP_TRIG" Continuous="false" ViewPoint="Inside">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_11" FileName="t154_s_gpu_stop_out" LocalVar="T154SND_gpu_stop" Continuous="false">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="25" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="gpu_v4_ramp_down_inside" LocalVar="D30KU_GPU_RAMP_DN_TRIG" Continuous="false" ViewPoint="Inside">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    </Sound>
+    <Sound WwiseData="true" WwiseEvent="gpu_v4_outside" LocalVar="D30KU_GPU_ACTIVE" Continuous="true" ViewPoint="Outside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22" FadeOutType="1" FadeOutTime="1.5">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <WwiseRTPC LocalVar="D30KU_GPU_IDLE_GAIN" RTPCName="D30KU_GPU_IDLE_GAIN" />
+      <WwiseRTPC LocalVar="D30KU_GPU_RUN_GAIN" RTPCName="D30KU_GPU_RUN_GAIN" />
+      <WwiseRTPC LocalVar="D30KU_GPU_LOAD" RTPCName="D30KU_GPU_LOAD" />
+      <WwiseRTPC LocalVar="D30KU_GPU_DIP" RTPCName="D30KU_GPU_DIP" />
+      <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    </Sound>
+    <Sound WwiseData="true" WwiseEvent="gpu_v4_ramp_up_outside" LocalVar="D30KU_GPU_RAMP_UP_TRIG" Continuous="false" ViewPoint="Outside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    </Sound>
+    <Sound WwiseData="true" WwiseEvent="gpu_v4_ramp_down_outside" LocalVar="D30KU_GPU_RAMP_DN_TRIG" Continuous="false" ViewPoint="Outside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_12" FileName="t154_ce_inn_starter_cutout_l" LocalVar="T154SND_starter_cutout_int" Continuous="false" ViewPoint="Inside">
       <VolumeCurve LocalVar="T154SND_eng_mix">

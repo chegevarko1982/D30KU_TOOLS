@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="145">
 	<SoundBanks>
-		<SoundBank Id="3291513147" Type="User" GUID="{B1E10031-304B-4154-8001-000000000031}" Language="SFX" Hash="{75DA39EE-5EB4-148B-A61A-3728FB52564C}">
+		<SoundBank Id="3291513147" Type="User" GUID="{B1E10031-304B-4154-8001-000000000031}" Language="SFX" Hash="{E6A1902D-03D8-F178-9A59-9FFE38156359}">
 			<ShortName>D30KU_Tu154M</ShortName>
 			<Path>D30KU_Tu154M.bnk</Path>
 			<Media>
@@ -69,6 +69,10 @@
 					<ShortName>d30_e2_inside_whine_c1b.wav</ShortName>
 					<CachePath>SFX/d30_e2_inside_whine_c1b_DC34B6C6.wem</CachePath>
 				</File>
+				<File Id="332699511" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>gpu_v3_out_ramp_down.wav</ShortName>
+					<CachePath>SFX/gpu_v3_out_ramp_down_DA3F1C7C.wem</CachePath>
+				</File>
 				<File Id="333158681" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e2_center_inside_structure_resonance_mid.wav</ShortName>
 					<CachePath>SFX/d30_e2_center_inside_structure_resonance_mid_DC34B6C6.wem</CachePath>
@@ -76,6 +80,10 @@
 				<File Id="373526968" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e2_center_inside_engine_body_idle.wav</ShortName>
 					<CachePath>SFX/d30_e2_center_inside_engine_body_idle_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="408026510" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>gpu_v3_in_idle_loop.wav</ShortName>
+					<CachePath>SFX/gpu_v3_in_idle_loop_DC34B6C6.wem</CachePath>
 				</File>
 				<File Id="430513931" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e3_right_inside_structure_resonance_takeoff.wav</ShortName>
@@ -93,6 +101,10 @@
 					<ShortName>d30_e3_right_inside_compressor_harmonics_mid.wav</ShortName>
 					<CachePath>SFX/d30_e3_right_inside_compressor_harmonics_mid_DC34B6C6.wem</CachePath>
 				</File>
+				<File Id="455764918" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>gpu_v3_out_run_load_loop.wav</ShortName>
+					<CachePath>SFX/gpu_v3_out_run_load_loop_DC34B6C6.wem</CachePath>
+				</File>
 				<File Id="515915948" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e2_center_inside_engine_body_takeoff.wav</ShortName>
 					<CachePath>SFX/d30_e2_center_inside_engine_body_takeoff_DC34B6C6.wem</CachePath>
@@ -109,9 +121,17 @@
 					<ShortName>d30_e1_left_inside_compressor_harmonics_takeoff.wav</ShortName>
 					<CachePath>SFX/d30_e1_left_inside_compressor_harmonics_takeoff_DC34B6C6.wem</CachePath>
 				</File>
+				<File Id="559783206" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>gpu_v3_in_run_loop.wav</ShortName>
+					<CachePath>SFX/gpu_v3_in_run_loop_DC34B6C6.wem</CachePath>
+				</File>
 				<File Id="569928965" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e2_center_inside_engine_body_high.wav</ShortName>
 					<CachePath>SFX/d30_e2_center_inside_engine_body_high_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="611881383" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>gpu_v3_out_ramp_up.wav</ShortName>
+					<CachePath>SFX/gpu_v3_out_ramp_up_DA3F1C7C.wem</CachePath>
 				</File>
 				<File Id="631119132" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e1_left_inside_structure_resonance_high.wav</ShortName>
@@ -125,6 +145,10 @@
 					<ShortName>d30_e3_right_inside_low_frequency_bed.wav</ShortName>
 					<CachePath>SFX/d30_e3_right_inside_low_frequency_bed_DC34B6C6.wem</CachePath>
 				</File>
+				<File Id="651408628" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>gpu_v3_in_ramp_up.wav</ShortName>
+					<CachePath>SFX/gpu_v3_in_ramp_up_DA3F1C7C.wem</CachePath>
+				</File>
 				<File Id="673554175" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e2_center_inside_ignition.wav</ShortName>
 					<CachePath>SFX/d30_e2_center_inside_ignition_DA3F1C7C.wem</CachePath>
@@ -132,6 +156,10 @@
 				<File Id="684377811" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e2_center_inside_compressor_harmonics_takeoff.wav</ShortName>
 					<CachePath>SFX/d30_e2_center_inside_compressor_harmonics_takeoff_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="714579493" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>gpu_v3_out_run_loop.wav</ShortName>
+					<CachePath>SFX/gpu_v3_out_run_loop_DC34B6C6.wem</CachePath>
 				</File>
 				<File Id="749562917" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e3_inside_whine_c1b.wav</ShortName>
@@ -165,6 +193,10 @@
 					<ShortName>d30_e1_left_inside_engine_body_low.wav</ShortName>
 					<CachePath>SFX/d30_e1_left_inside_engine_body_low_DC34B6C6.wem</CachePath>
 				</File>
+				<File Id="849543383" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>gpu_v3_in_run_load_loop.wav</ShortName>
+					<CachePath>SFX/gpu_v3_in_run_load_loop_DC34B6C6.wem</CachePath>
+				</File>
 				<File Id="851824683" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e3_right_inside_structure_resonance_mid.wav</ShortName>
 					<CachePath>SFX/d30_e3_right_inside_structure_resonance_mid_DC34B6C6.wem</CachePath>
@@ -189,9 +221,17 @@
 					<ShortName>d30_e3_right_inside_shutdown.wav</ShortName>
 					<CachePath>SFX/d30_e3_right_inside_shutdown_DA3F1C7C.wem</CachePath>
 				</File>
+				<File Id="940388811" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>gpu_v3_out_idle_loop.wav</ShortName>
+					<CachePath>SFX/gpu_v3_out_idle_loop_DC34B6C6.wem</CachePath>
+				</File>
 				<File Id="942412753" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e3_right_inside_engine_body_mid.wav</ShortName>
 					<CachePath>SFX/d30_e3_right_inside_engine_body_mid_DC34B6C6.wem</CachePath>
+				</File>
+				<File Id="958053893" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>gpu_v3_in_ramp_down.wav</ShortName>
+					<CachePath>SFX/gpu_v3_in_ramp_down_DA3F1C7C.wem</CachePath>
 				</File>
 				<File Id="975552134" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>d30_e1_left_inside_starter.wav</ShortName>
@@ -314,19 +354,58 @@
 						<MediaRef Id="166453600"/>
 					</MediaRefs>
 				</Event>
+				<Event Id="246139039" Name="Play_D30KU_Tu154M_gpu_v4_inside" GUID="{B1E40021-304B-4154-8001-000000000021}" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="408026510"/>
+						<MediaRef Id="559783206"/>
+						<MediaRef Id="849543383"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1705807308" Name="Play_D30KU_Tu154M_gpu_v4_outside" GUID="{B1E4004E-304B-4154-8001-00000000004E}" MaxAttenuation="100" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="455764918"/>
+						<MediaRef Id="714579493"/>
+						<MediaRef Id="940388811"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2724689781" Name="Play_D30KU_Tu154M_gpu_v4_ramp_down_inside" GUID="{B1E40031-304B-4154-8001-000000000031}" DurationType="OneShot" DurationMin="9" DurationMax="9">
+					<MediaRefs>
+						<MediaRef Id="958053893"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="958703902" Name="Play_D30KU_Tu154M_gpu_v4_ramp_down_outside" GUID="{B1E4005E-304B-4154-8001-00000000005E}" MaxAttenuation="100" DurationType="OneShot" DurationMin="9" DurationMax="9">
+					<MediaRefs>
+						<MediaRef Id="332699511"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="108635212" Name="Play_D30KU_Tu154M_gpu_v4_ramp_up_inside" GUID="{B1E40029-304B-4154-8001-000000000029}" DurationType="OneShot" DurationMin="4.5" DurationMax="4.5">
+					<MediaRefs>
+						<MediaRef Id="651408628"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3938198677" Name="Play_D30KU_Tu154M_gpu_v4_ramp_up_outside" GUID="{B1E40056-304B-4154-8001-000000000056}" MaxAttenuation="100" DurationType="OneShot" DurationMin="4.5" DurationMax="4.5">
+					<MediaRefs>
+						<MediaRef Id="611881383"/>
+					</MediaRefs>
+				</Event>
 			</Events>
 			<GameParameters>
+				<GameParameter Id="58797555" Name="D30KU_GPU_RUN_GAIN" GUID="{B1E40002-304B-4154-8001-000000000002}"/>
 				<GameParameter Id="90321684" Name="SIMVAR_TURB_ENG_N2_2" GUID="{B1E20003-304B-4154-8001-000000000003}"/>
 				<GameParameter Id="90321685" Name="SIMVAR_TURB_ENG_N2_3" GUID="{B1E30003-304B-4154-8001-000000000003}"/>
 				<GameParameter Id="90321687" Name="SIMVAR_TURB_ENG_N2_1" GUID="{B1E10003-304B-4154-8001-000000000003}"/>
+				<GameParameter Id="568966664" Name="D30KU_DEV_GPU_ATTEN_PCT" GUID="{B1E40005-304B-4154-8001-000000000005}"/>
+				<GameParameter Id="607611896" Name="D30KU_GPU_IDLE_GAIN" GUID="{B1E40001-304B-4154-8001-000000000001}"/>
+				<GameParameter Id="875452444" Name="D30KU_GPU_LOAD" GUID="{B1E40003-304B-4154-8001-000000000003}"/>
 				<GameParameter Id="1461956238" Name="D30KU_T154SND_ENG_MIX" GUID="{B1E10002-304B-4154-8001-000000000002}"/>
 				<GameParameter Id="1606131784" Name="D30KU_T154SND_MASTER_CUT" GUID="{B1E10005-304B-4154-8001-000000000005}"/>
 				<GameParameter Id="2121865557" Name="D30KU_APU_RPM" GUID="{B1E17000-304B-4154-8001-000000000001}"/>
 				<GameParameter Id="2297258607" Name="D30KU_T154SND_E3_INT_G" GUID="{B1E30004-304B-4154-8001-000000000004}"/>
+				<GameParameter Id="2864905175" Name="D30KU_GPU_DIP" GUID="{B1E40004-304B-4154-8001-000000000004}"/>
 				<GameParameter Id="3975795626" Name="D30KU_T154SND_E2_INT_G" GUID="{B1E20004-304B-4154-8001-000000000004}"/>
 				<GameParameter Id="4214323349" Name="D30KU_T154SND_E1_INT_G" GUID="{B1E10004-304B-4154-8001-000000000004}"/>
 			</GameParameters>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{7792BD30-3E3D-083F-C20E-D2331B810CC8}</FileHash>
+	<FileHash>{77C24043-E440-61CE-D02C-FF7952C781D2}</FileHash>
 </SoundBanksInfo>

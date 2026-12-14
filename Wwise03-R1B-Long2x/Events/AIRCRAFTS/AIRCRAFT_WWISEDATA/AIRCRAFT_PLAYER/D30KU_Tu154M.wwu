@@ -211,6 +211,102 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_D30KU_Tu154M_gpu_v4_inside" ID="{B1E40021-304B-4154-8001-000000000021}">
+					<ChildrenList>
+						<Action Name="" ID="{B1E40022-304B-4154-8001-000000000022}" ShortID="104000024">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+								<Property Name="FadeInCurve" Type="int16" Value="1" />
+								<Property Name="FadeTime" Type="Real64" Value="0.1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="d30_gpu_v4_inside" ID="{B1E40020-304B-4154-8001-000000000020}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_D30KU_Tu154M_gpu_v4_ramp_up_inside" ID="{B1E40029-304B-4154-8001-000000000029}">
+					<ChildrenList>
+						<Action Name="" ID="{B1E4002A-304B-4154-8001-00000000002A}" ShortID="104000028">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+								<Property Name="FadeInCurve" Type="int16" Value="1" />
+								<Property Name="FadeTime" Type="Real64" Value="0.05" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="gpu_v3_in_ramp_up" ID="{B1E40027-304B-4154-8001-000000000027}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_D30KU_Tu154M_gpu_v4_ramp_down_inside" ID="{B1E40031-304B-4154-8001-000000000031}">
+					<ChildrenList>
+						<Action Name="" ID="{B1E40032-304B-4154-8001-000000000032}" ShortID="104000032">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+								<Property Name="FadeInCurve" Type="int16" Value="1" />
+								<Property Name="FadeTime" Type="Real64" Value="0.05" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="gpu_v3_in_ramp_down" ID="{B1E4002F-304B-4154-8001-00000000002F}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_D30KU_Tu154M_gpu_v4_outside" ID="{B1E4004E-304B-4154-8001-00000000004E}">
+					<ChildrenList>
+						<Action Name="" ID="{B1E4004F-304B-4154-8001-00000000004F}" ShortID="104000047">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+								<Property Name="FadeInCurve" Type="int16" Value="1" />
+								<Property Name="FadeTime" Type="Real64" Value="0.1" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="d30_gpu_v4_outside" ID="{B1E4004D-304B-4154-8001-00000000004D}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_D30KU_Tu154M_gpu_v4_ramp_up_outside" ID="{B1E40056-304B-4154-8001-000000000056}">
+					<ChildrenList>
+						<Action Name="" ID="{B1E40057-304B-4154-8001-000000000057}" ShortID="104000051">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+								<Property Name="FadeInCurve" Type="int16" Value="1" />
+								<Property Name="FadeTime" Type="Real64" Value="0.05" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="gpu_v3_out_ramp_up" ID="{B1E40054-304B-4154-8001-000000000054}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_D30KU_Tu154M_gpu_v4_ramp_down_outside" ID="{B1E4005E-304B-4154-8001-00000000005E}">
+					<ChildrenList>
+						<Action Name="" ID="{B1E4005F-304B-4154-8001-00000000005F}" ShortID="104000055">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+								<Property Name="FadeInCurve" Type="int16" Value="1" />
+								<Property Name="FadeTime" Type="Real64" Value="0.05" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="gpu_v3_out_ramp_down" ID="{B1E4005C-304B-4154-8001-00000000005C}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

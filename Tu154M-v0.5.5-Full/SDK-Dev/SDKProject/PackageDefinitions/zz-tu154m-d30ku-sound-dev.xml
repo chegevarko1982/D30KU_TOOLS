@@ -34,5 +34,13 @@
       <AssetDir>PackageSources\Audio\</AssetDir>
       <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\sound\</OutputDir>
     </AssetGroup>
+    <AssetGroup Name="Tu154MModelCopy">
+      <Type>Copy</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Model\</AssetDir>
+      <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\model\</OutputDir>
+    </AssetGroup>
   </AssetGroups>
 </AssetPackage>

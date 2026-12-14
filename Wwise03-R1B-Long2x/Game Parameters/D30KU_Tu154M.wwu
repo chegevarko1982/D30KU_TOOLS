@@ -75,6 +75,46 @@
 						<Property Name="Min" Type="Real64" Value="0" />
 					</PropertyList>
 				</GameParameter>
+				<GameParameter Name="D30KU_GPU_IDLE_GAIN" ID="{B1E40001-304B-4154-8001-000000000001}">
+					<Comment>LocalVar D30KU_GPU_IDLE_GAIN (0..1)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="1" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="D30KU_GPU_RUN_GAIN" ID="{B1E40002-304B-4154-8001-000000000002}">
+					<Comment>LocalVar D30KU_GPU_RUN_GAIN (0..1)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="1" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="D30KU_GPU_LOAD" ID="{B1E40003-304B-4154-8001-000000000003}">
+					<Comment>LocalVar D30KU_GPU_LOAD (0..1)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="1" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="D30KU_GPU_DIP" ID="{B1E40004-304B-4154-8001-000000000004}">
+					<Comment>LocalVar D30KU_GPU_DIP (-1..1)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="1" />
+						<Property Name="Min" Type="Real64" Value="-1" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="D30KU_DEV_GPU_ATTEN_PCT" ID="{B1E40005-304B-4154-8001-000000000005}">
+					<Comment>LocalVar D30KU_DEV_GPU_ATTEN_PCT (0..100)</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="100" />
+						<Property Name="Min" Type="Real64" Value="0" />
+					</PropertyList>
+				</GameParameter>
 			</ChildrenList>
 		</WorkUnit>
 	</GameParameters>

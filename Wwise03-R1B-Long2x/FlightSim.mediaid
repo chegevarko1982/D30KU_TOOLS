@@ -760,6 +760,66 @@
             <Hash Platform="Windows" Value="3694442182" />
           </WObject>
         </File>
+        <File Name="gpu_v3_in_idle_loop.wav">
+          <WObject ID="{B1E40009-304B-4154-8001-000000000009}">
+            <MediaID ID="408026510" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_in_ramp_down.wav">
+          <WObject ID="{B1E40030-304B-4154-8001-000000000030}">
+            <MediaID ID="958053893" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_in_ramp_up.wav">
+          <WObject ID="{B1E40028-304B-4154-8001-000000000028}">
+            <MediaID ID="651408628" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_in_run_load_loop.wav">
+          <WObject ID="{B1E4001B-304B-4154-8001-00000000001B}">
+            <MediaID ID="849543383" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_in_run_loop.wav">
+          <WObject ID="{B1E40013-304B-4154-8001-000000000013}">
+            <MediaID ID="559783206" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_out_idle_loop.wav">
+          <WObject ID="{B1E40036-304B-4154-8001-000000000036}">
+            <MediaID ID="940388811" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_out_ramp_down.wav">
+          <WObject ID="{B1E4005D-304B-4154-8001-00000000005D}">
+            <MediaID ID="332699511" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_out_ramp_up.wav">
+          <WObject ID="{B1E40055-304B-4154-8001-000000000055}">
+            <MediaID ID="611881383" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_out_run_load_loop.wav">
+          <WObject ID="{B1E40048-304B-4154-8001-000000000048}">
+            <MediaID ID="455764918" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_out_run_loop.wav">
+          <WObject ID="{B1E40040-304B-4154-8001-000000000040}">
+            <MediaID ID="714579493" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
       </Language>
     </MediaIDs>
   </MediaIDInfo>

@@ -1,0 +1,2744 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{8a9dcfea-7032-571b-97cc-2c72876ccd99}">
+	<LODS>
+		<LOD minSize="50" ModelFile="x0_TU154M_2024_ext.gltf"/>
+		<LOD minSize="15" ModelFile="x1_TU154M_2024_ext.gltf"/>
+		<LOD ModelFile="x2_TU154M_2024_ext.gltf"/>
+	</LODS>
+	<Behaviors>
+		<Include ModelBehaviorFile="Asobo\Generic\FX.xml"/>
+		<Include ModelBehaviorFile="Asobo\Common.xml"/>
+		<Include ModelBehaviorFile="Asobo\Generic.xml"/>
+		<Include ModelBehaviorFile="Asobo_EX1\ExteriorDefs.xml"/>
+		<Component ID="T154_WIPER_GLASS">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>T154_wiper_glass_left</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_wiper_angle_left, number) -793.6001178 - 1649.199236 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>T154_wiper_glass_right</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_wiper_angle_right, number) -793.6001178 - 1649.199236 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+		</Component>
+		<Component ID="XP_ANIMATIONS">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_aircraft_parts_acf_gear_deploy_3</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_light_open_right) } els{ 0 } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_aircraft_parts_acf_gear_deploy_4</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_light_open_right) } els{ 0 } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_aircraft_parts_acf_gear_deploy_5</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_light_open_left) } els{ 0 } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_aircraft_parts_acf_gear_deploy_6</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_light_open_left) } els{ 0 } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_cockpit2_controls_elevator_trim</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A0) } els{ (A:ELEVATOR TRIM PCT, percent over 100) } -1 - 2 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_custom_anim_pax_door_3</ANIM_NAME>
+				<ANIM_CODE>(L:T154X_sim_custom_anim_pax_door_3) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_custom_engines_nk_rotation_1</ANIM_NAME>
+				<ANIM_CODE>(L:T154_fan_angle_1) 360 / 1000 *</ANIM_CODE>
+				<ANIM_LENGTH>1000</ANIM_LENGTH>
+				<ANIM_WRAP>True</ANIM_WRAP>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_custom_engines_nk_rotation_3</ANIM_NAME>
+				<ANIM_CODE>(L:T154_fan_angle_3) 360 / 1000 *</ANIM_CODE>
+				<ANIM_LENGTH>1000</ANIM_LENGTH>
+				<ANIM_WRAP>True</ANIM_WRAP>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel2_controls_slat1_deploy_ratio</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A1) } els{ (A:LEADING EDGE FLAPS LEFT PERCENT, percent over 100) } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel2_engines_engine_rotation_angle_deg_0</ANIM_NAME>
+				<ANIM_CODE>(L:T154_fan_angle_1) 360 / 1000 *</ANIM_CODE>
+				<ANIM_LENGTH>1000</ANIM_LENGTH>
+				<ANIM_WRAP>True</ANIM_WRAP>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel2_engines_engine_rotation_angle_deg_2</ANIM_NAME>
+				<ANIM_CODE>(L:T154_fan_angle_3) 360 / 1000 *</ANIM_CODE>
+				<ANIM_LENGTH>1000</ANIM_LENGTH>
+				<ANIM_WRAP>True</ANIM_WRAP>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel2_gear_tire_rotation_angle_deg_0</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A4) } els{ (A:WHEEL ROTATION ANGLE:0, degrees) } 360 + 360 % 360 % 360 / 1000 *</ANIM_CODE>
+				<ANIM_LENGTH>1000</ANIM_LENGTH>
+				<ANIM_WRAP>True</ANIM_WRAP>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel2_gear_tire_rotation_angle_deg_1</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A5) } els{ (A:WHEEL ROTATION ANGLE:1, degrees) } 360 + 360 % 360 % 360 / 1000 *</ANIM_CODE>
+				<ANIM_LENGTH>1000</ANIM_LENGTH>
+				<ANIM_WRAP>True</ANIM_WRAP>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel2_gear_tire_rotation_angle_deg_2</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A6) } els{ (A:WHEEL ROTATION ANGLE:2, degrees) } 360 + 360 % 360 % 360 / 1000 *</ANIM_CODE>
+				<ANIM_LENGTH>1000</ANIM_LENGTH>
+				<ANIM_WRAP>True</ANIM_WRAP>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel_controls_wing1l_fla1def</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A7) } els{ (A:TRAILING EDGE FLAPS LEFT PERCENT, percent over 100) } 45 * 0 - 45 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel_controls_wing1r_fla1def</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A8) } els{ (A:TRAILING EDGE FLAPS RIGHT PERCENT, percent over 100) } 45 * 0 - 45 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel_controls_wing2l_fla2def</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A7) } els{ (A:TRAILING EDGE FLAPS LEFT PERCENT, percent over 100) } 40 * 0 - 45 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel_controls_wing2l_spo1def</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A9) } els{ (A:SPOILERS LEFT POSITION, percent over 100) } 60 * 0 - 60 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel_controls_wing2l_spo2def</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A9) } els{ (A:SPOILERS LEFT POSITION, percent over 100) } 60 * 0 - 60 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel_controls_wing2r_fla2def</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A8) } els{ (A:TRAILING EDGE FLAPS RIGHT PERCENT, percent over 100) } 40 * 0 - 45 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel_controls_wing2r_spo1def</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A10) } els{ (A:SPOILERS RIGHT POSITION, percent over 100) } 60 * 0 - 60 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel_controls_wing2r_spo2def</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A10) } els{ (A:SPOILERS RIGHT POSITION, percent over 100) } 60 * 0 - 60 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel_controls_wing3l_ail1def</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A11) } els{ (A:AILERON LEFT DEFLECTION, degrees) } -25 - 50 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_flightmodel_controls_wing3r_ail1def</ANIM_NAME>
+				<ANIM_CODE>(L:T154SC_MIR) if{ (L:T154SC_A12) } els{ (A:AILERON RIGHT DEFLECTION, degrees) } -1 * -25 - 50 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_graphics_animation_windsock_phi</ANIM_NAME>
+				<ANIM_CODE>0 -10000 - 10000 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_graphics_animation_windsock_psi</ANIM_NAME>
+				<ANIM_CODE>0 0 - 90 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_sim_graphics_animation_windsock_the</ANIM_NAME>
+				<ANIM_CODE>0 -10000 - 10000 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_swanim_sim_custom_gauges_eng_oil_qty_cap</ANIM_NAME>
+				<ANIM_CODE>(L:T154X_swanim_sim_custom_gauges_eng_oil_qty_cap) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_swanim_sim_custom_t154gnd_refuel_panel_cap</ANIM_NAME>
+				<ANIM_CODE>(L:T154X_swanim_sim_custom_t154gnd_refuel_panel_cap) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_apu_doors</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_apu_doors) } els{ (L:T154SC_MIR) if{ (L:T154SC_A13) } els{ (A:APU PCT RPM, percent over 100) } 0.05 &gt; (L:T154SC_MIR) if{ (L:T154SC_A14) } els{ (A:APU SWITCH, bool) } or } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_cargo_1</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_cargo_1) } els{ (L:T154SC_MIR) if{ (L:T154SC_A15) } els{ (A:INTERACTIVE POINT OPEN:3, percent over 100) } } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_cargo_2</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_cargo_2) } els{ (L:T154SC_MIR) if{ (L:T154SC_A16) } els{ (A:INTERACTIVE POINT OPEN:4, percent over 100) } } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_cockpit_window_left</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_cockpit_window_left) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_cockpit_window_right</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_cockpit_window_right) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_elev_anim_L</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_elev_anim_L) } els{ (L:T154SC_MIR) if{ (L:T154SC_A17) } els{ (A:ELEVATOR DEFLECTION, degrees) } -1 * } -30 - 60 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_elev_anim_R</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_elev_anim_R) } els{ (L:T154SC_MIR) if{ (L:T154SC_A17) } els{ (A:ELEVATOR DEFLECTION, degrees) } -1 * } -30 - 60 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_fuel_tanker</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_fuel_tanker) -10000 - 20000 / 10000 * 0 max 10000 min</ANIM_CODE>
+				<ANIM_LENGTH>10000</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_lg_front_defl</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_lg_front_defl) } els{ (L:T154SC_MIR) if{ (L:T154SC_A18) } els{ (A:CONTACT POINT COMPRESSION:0, percent over 100) } 3.9 * } 0 - 3 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_lg_front_pos</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_lg_front_pos) } els{ (L:T154SC_MIR) if{ (L:T154SC_A19) } els{ (A:GEAR CENTER POSITION, percent over 100) } } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_lg_front_turn</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_lg_front_turn) } els{ (L:T154SC_MIR) if{ (L:T154SC_A20) } els{ (A:GEAR STEER ANGLE:0, degrees) } } -70 - 130 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_lg_main_pos_left</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_lg_main_pos_left) } els{ (L:T154SC_MIR) if{ (L:T154SC_A21) } els{ (A:GEAR LEFT POSITION, percent over 100) } sp0 l0 0.999 &lt; if{ l0 } els{ (L:T154SC_MIR) if{ (L:T154SC_A22) } els{ (A:CONTACT POINT COMPRESSION:1, percent over 100) } -4.5 * 1 - } } -5 - 6 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_lg_main_pos_right</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_lg_main_pos_right) } els{ (L:T154SC_MIR) if{ (L:T154SC_A23) } els{ (A:GEAR RIGHT POSITION, percent over 100) } sp0 l0 0.999 &lt; if{ l0 } els{ (L:T154SC_MIR) if{ (L:T154SC_A24) } els{ (A:CONTACT POINT COMPRESSION:2, percent over 100) } -4.5 * 1 - } } -5 - 6 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_lg_main_rot_left</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_lg_main_rot_left) } els{ (L:T154SC_MIR) if{ (L:T154SC_A21) } els{ (A:GEAR LEFT POSITION, percent over 100) } 0.9 &lt; (L:T154SC_MIR) if{ (L:T154SC_A22) } els{ (A:CONTACT POINT COMPRESSION:1, percent over 100) } 0.02 &lt; or if{ -11 } els{ 0 } } -15 - 30 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_lg_main_rot_right</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_lg_main_rot_right) } els{ (L:T154SC_MIR) if{ (L:T154SC_A23) } els{ (A:GEAR RIGHT POSITION, percent over 100) } 0.9 &lt; (L:T154SC_MIR) if{ (L:T154SC_A24) } els{ (A:CONTACT POINT COMPRESSION:2, percent over 100) } 0.02 &lt; or if{ -11 } els{ 0 } } -15 - 30 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_pax_door_1</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_pax_door_1) } els{ (L:T154SC_MIR) if{ (L:T154SC_A25) } els{ (A:INTERACTIVE POINT OPEN:0, percent over 100) } } 0 - 1 / 100000 * 0 max 100000 min</ANIM_CODE>
+				<ANIM_LENGTH>100000</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_pax_door_2</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_pax_door_2) } els{ (L:T154SC_MIR) if{ (L:T154SC_A26) } els{ (A:INTERACTIVE POINT OPEN:1, percent over 100) } } 0 - 1 / 100000 * 0 max 100000 min</ANIM_CODE>
+				<ANIM_LENGTH>100000</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_pax_door_3</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_pax_door_3) } els{ (L:T154SC_MIR) if{ (L:T154SC_A27) } els{ (A:INTERACTIVE POINT OPEN:2, percent over 100) } } 0 - 1 / 100000 * 0 max 100000 min</ANIM_CODE>
+				<ANIM_LENGTH>100000</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_rudder_anim</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_rudder_anim) } els{ (L:T154SC_MIR) if{ (L:T154SC_A28) } els{ (A:RUDDER DEFLECTION, degrees) } -1 * } -35 - 70 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_spd_brk_inn_left</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_spd_brk_inn_left) } els{ (L:T154SC_MIR) if{ (L:T154SC_A9) } els{ (A:SPOILERS LEFT POSITION, percent over 100) } 45 * } 0 - 60 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_spd_brk_inn_right</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_spd_brk_inn_right) } els{ (L:T154SC_MIR) if{ (L:T154SC_A10) } els{ (A:SPOILERS RIGHT POSITION, percent over 100) } 45 * } 0 - 60 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_wing_flx_left</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_wing_flx_left) } els{ (L:T154SC_MIR) if{ (L:T154SC_A29) } els{ (A:SIM ON GROUND, bool) } if{ 0 } els{ (L:T154SC_MIR) if{ (L:T154SC_A30) } els{ (A:G FORCE, GForce) } 0.9 * } } -3 - 8 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_anim_wing_flx_right</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_anim_wing_flx_right) } els{ (L:T154SC_MIR) if{ (L:T154SC_A29) } els{ (A:SIM ON GROUND, bool) } if{ 0 } els{ (L:T154SC_MIR) if{ (L:T154SC_A30) } els{ (A:G FORCE, GForce) } 0.9 * } } -3 - 8 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_sc_rev_eff_0</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_sc_rev_eff_0) } els{ (L:T154SC_MIR) if{ (L:T154SC_A31) } els{ (A:TURB ENG REVERSE NOZZLE PERCENT:1, percent over 100) } } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>XP_tu154b2_custom_sc_rev_eff_2</ANIM_NAME>
+				<ANIM_CODE>(L:T154_HOST_READY) if{ (L:T154_sc_rev_eff_2) } els{ (L:T154SC_MIR) if{ (L:T154SC_A32) } els{ (A:TURB ENG REVERSE NOZZLE PERCENT:3, percent over 100) } } 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_engines_m001" Node="engines_m001">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_fan_lp_1) sp8 l8 1 &gt;= l8 10000 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_engines_m003" Node="engines_m003">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_fan_lp_1) sp8 l8 0 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_fan_lp_1) sp8 l8 5 &gt;= l8 10000 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_engines_m004" Node="engines_m004">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_fan_lp_1) sp8 l8 0 &gt;= l8 5 &lt;= and if{ 0 sp9 } (L:T154_fan_lp_1) sp8 l8 10 &gt;= l8 10000 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_engines_m005" Node="engines_m005">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_fan_lp_1) sp8 l8 0 &gt;= l8 10 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_engines_m006" Node="engines_m006">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_fan_lp_3) sp8 l8 1 &gt;= l8 10000 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_engines_m008" Node="engines_m008">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_fan_lp_3) sp8 l8 0 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_fan_lp_3) sp8 l8 5 &gt;= l8 10000 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_engines_m009" Node="engines_m009">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_fan_lp_3) sp8 l8 0 &gt;= l8 5 &lt;= and if{ 0 sp9 } (L:T154_fan_lp_3) sp8 l8 10 &gt;= l8 10000 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_engines_m010" Node="engines_m010">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_fan_lp_3) sp8 l8 0 &gt;= l8 10 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m000" Node="gears_m000">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m001" Node="gears_m001">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m002" Node="gears_m002">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m003" Node="gears_m003">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m004" Node="gears_m004">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m005" Node="gears_m005">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m006" Node="gears_m006">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m007" Node="gears_m007">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m008" Node="gears_m008">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m009" Node="gears_m009">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m010" Node="gears_m010">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m011" Node="gears_m011">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m012" Node="gears_m012">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m013" Node="gears_m013">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m014" Node="gears_m014">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m015" Node="gears_m015">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m016" Node="gears_m016">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m017" Node="gears_m017">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m018" Node="gears_m018">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m019" Node="gears_m019">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m020" Node="gears_m020">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m021" Node="gears_m021">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m022" Node="gears_m022">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m023" Node="gears_m023">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m024" Node="gears_m024">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m025" Node="gears_m025">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m026" Node="gears_m026">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m027" Node="gears_m027">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m028" Node="gears_m028">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m029" Node="gears_m029">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m030" Node="gears_m030">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m031" Node="gears_m031">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m032" Node="gears_m032">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m033" Node="gears_m033">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m034" Node="gears_m034">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m035" Node="gears_m035">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m036" Node="gears_m036">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m037" Node="gears_m037">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m038" Node="gears_m038">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m039" Node="gears_m039">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m040" Node="gears_m040">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m041" Node="gears_m041">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m042" Node="gears_m042">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m043" Node="gears_m043">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m044" Node="gears_m044">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m045" Node="gears_m045">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m046" Node="gears_m046">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m047" Node="gears_m047">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m048" Node="gears_m048">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m049" Node="gears_m049">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m050" Node="gears_m050">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gears_m051" Node="gears_m051">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m000" Node="aux_stuff_m000">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_chock_r) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m001" Node="aux_stuff_m001">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_gauges_eng_oil_qty_cap) sp8 l8 0 &gt;= l8 0 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m002" Node="aux_stuff_m002">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_chock_l) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m003" Node="aux_stuff_m003">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s12) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m004" Node="aux_stuff_m004">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s13) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s01" Node="aux_stuff_m005_s01">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s01) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s02" Node="aux_stuff_m005_s02">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s02) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s03" Node="aux_stuff_m005_s03">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s03) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s04" Node="aux_stuff_m005_s04">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s04) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s05" Node="aux_stuff_m005_s05">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s05) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s06" Node="aux_stuff_m005_s06">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s06) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s07" Node="aux_stuff_m005_s07">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s07) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s08" Node="aux_stuff_m005_s08">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s08) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s09" Node="aux_stuff_m005_s09">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s09) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s10" Node="aux_stuff_m005_s10">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s10) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s11" Node="aux_stuff_m005_s11">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s11) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s12" Node="aux_stuff_m005_s12">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s12) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s13" Node="aux_stuff_m005_s13">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s13) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_antenna_m000" Node="antenna_m000">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_antenna_m001" Node="antenna_m001">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_antenna_m002" Node="antenna_m002">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_antenna_m003" Node="antenna_m003">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_antenna_m004" Node="antenna_m004">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_antenna_m005" Node="antenna_m005">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_antenna_m006" Node="antenna_m006">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_antenna_m007" Node="antenna_m007">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154cfg_hide_antenna) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_outside_misc_m000" Node="outside_misc_m000">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_outside_misc_m001" Node="outside_misc_m001">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_optimize) sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m000" Node="snow_on_fuse_m000">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.78 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m001" Node="snow_on_fuse_m001">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.78 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m002" Node="snow_on_fuse_m002">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.78 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m003" Node="snow_on_fuse_m003">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.78 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m004" Node="snow_on_fuse_m004">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.78 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m005" Node="snow_on_fuse_m005">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.34 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m006" Node="snow_on_fuse_m006">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.34 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m007" Node="snow_on_fuse_m007">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.34 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m008" Node="snow_on_fuse_m008">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.34 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m009" Node="snow_on_fuse_m009">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.34 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m010" Node="snow_on_fuse_m010">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.05 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m011" Node="snow_on_fuse_m011">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.05 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m012" Node="snow_on_fuse_m012">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.05 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m013" Node="snow_on_fuse_m013">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.05 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_snow_on_fuse_m014" Node="snow_on_fuse_m014">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 -1 &gt;= l8 10 &lt;= and if{ 0 sp9 } (L:T154X_sim_custom_t154gnd_snow_fuse) sp8 l8 0.05 &gt;= l8 10 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng1_in" Node="aux_stuff_1_m000_eng1_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng1) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng1_ex" Node="aux_stuff_1_m000_eng1_ex">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng1) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng2_in" Node="aux_stuff_1_m000_eng2_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng2) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng2_ex" Node="aux_stuff_1_m000_eng2_ex">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng2) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng3_in" Node="aux_stuff_1_m000_eng3_in">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng3) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng3_ex" Node="aux_stuff_1_m000_eng3_ex">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng3) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s01" Node="aux_stuff_1_m001_s01">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s01) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s02" Node="aux_stuff_1_m001_s02">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s02) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s03" Node="aux_stuff_1_m001_s03">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s03) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s04" Node="aux_stuff_1_m001_s04">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s04) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s05" Node="aux_stuff_1_m001_s05">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s05) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s06" Node="aux_stuff_1_m001_s06">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s06) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s07" Node="aux_stuff_1_m001_s07">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s07) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s08" Node="aux_stuff_1_m001_s08">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s08) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s09" Node="aux_stuff_1_m001_s09">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s09) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s10" Node="aux_stuff_1_m001_s10">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s10) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s11" Node="aux_stuff_1_m001_s11">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s11) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s12" Node="aux_stuff_1_m001_s12">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s12) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m001_s13" Node="aux_stuff_1_m001_s13">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s13) 0.5 &gt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m000" Node="lamps_m000">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154SC_MIR) if{ (L:T154SC_A33) } els{ (A:LIGHT NAV ON, bool) } 0 - 1 / 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m001" Node="lamps_m001">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154_HOST_READY) if{ (L:T154_lights_beacon_light_T) } els{ (L:T154SC_MIR) if{ (L:T154SC_A34) } els{ (A:LIGHT BEACON ON, bool) } (E:SIMULATION TIME, seconds) 0.6 + 1.2 % 0.15 &lt; and } 0 - 1 / 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m002" Node="lamps_m002">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154_HOST_READY) if{ (L:T154_lights_beacon_light_B) } els{ (L:T154SC_MIR) if{ (L:T154SC_A34) } els{ (A:LIGHT BEACON ON, bool) } (E:SIMULATION TIME, seconds) 1.2 % 0.15 &lt; and } 0 - 1 / 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m003" Node="lamps_m003">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154_lamp_NR) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m004" Node="lamps_m004">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154_lamp_NL) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m005" Node="lamps_m005">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154_lamp_TL) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m006" Node="lamps_m006">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154_lamp_TR) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m007" Node="lamps_m007">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154_lamp_WR) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m008" Node="lamps_m008">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154_lamp_WL) 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m009" Node="lamps_m009">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154SC_MIR) if{ (L:T154SC_A33) } els{ (A:LIGHT NAV ON, bool) } 0 - 1 / 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="EMI_lamps_m010" Node="lamps_m010">
+			<UseTemplate Name="ASOBO_GT_Material_Emissive_Code">
+				<EMISSIVE_CODE>(L:T154SC_MIR) if{ (L:T154SC_A33) } els{ (A:LIGHT NAV ON, bool) } 0 - 1 / 0 max 1 min</EMISSIVE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="T154_GSE_ANIMATIONS">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_ground_stuff_angle</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_ground_stuff_angle) -90 - 180 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_lg_main_pos_right</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_lg_main_pos_right) -5 - 6 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_sim_custom_t154gnd_ladd1</ANIM_NAME>
+				<ANIM_CODE>(L:T154X_sim_custom_t154gnd_ladd1) -501 - 1002 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_pax_door_1</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_pax_door_1) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_sim_custom_t154gnd_ladd2</ANIM_NAME>
+				<ANIM_CODE>(L:T154X_sim_custom_t154gnd_ladd2) -501 - 1002 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_pax_door_2</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_pax_door_2) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_deice</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_deice) -46.5 - 47.5 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_deice2</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_deice2) 0 - 10000 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_fuel_tanker</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_fuel_tanker) -600 - 1200 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_catering</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_catering) -501 - 1002 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_ladder_2</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_ladder_2) -501 - 1002 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_ladder_1</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_ladder_1) -501 - 1002 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>GSE_tu154b2_custom_anim_lg_front_defl</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_lg_front_defl) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g1" Node="gse_ground_g0_g1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_stremya1) sp8 l8 0 &gt;= l8 19 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g2" Node="gse_ground_g0_g2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_autoladd) sp8 l8 0 &gt;= l8 0 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g3" Node="gse_ground_g0_g3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_stremya2) sp8 l8 0 &gt;= l8 19 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g4" Node="gse_ground_g0_g4">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_ladd1) sp8 l8 27 &gt;= l8 35 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g41" Node="gse_ground_g0_g41">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154gnd_ladd2) sp8 l8 27 &gt;= l8 35 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78" Node="gse_ground_g0_g78">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g79" Node="gse_ground_g0_g78_g79">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g79_g80_g84_g94_g95_g99_g103_g107_g111" Node="gse_ground_g0_g78_g79_g80_g84_g94_g95_g99_g103_g107_g111">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 3 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g79_g80_g84_g94_g95_g99_g103_g107_g111_g112" Node="gse_ground_g0_g78_g79_g80_g84_g94_g95_g99_g103_g107_g111_g112">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 3 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 -501 &gt;= l8 -3 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g79_g80_g84_g94_g128" Node="gse_ground_g0_g78_g79_g80_g84_g94_g128">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 -5 &gt;= l8 5 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g79_g80_g84_g94_g128_g129" Node="gse_ground_g0_g78_g79_g80_g84_g94_g128_g129">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 -5 &gt;= l8 5 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 29.200001 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g79_g80_g84_g94_g138" Node="gse_ground_g0_g78_g79_g80_g84_g94_g138">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 29 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g143" Node="gse_ground_g0_g78_g143">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g143_g144_g148_g158_g159_g163_g167_g171_g175" Node="gse_ground_g0_g78_g143_g144_g148_g158_g159_g163_g167_g171_g175">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 3 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g143_g144_g148_g158_g159_g163_g167_g171_g175_g176" Node="gse_ground_g0_g78_g143_g144_g148_g158_g159_g163_g167_g171_g175_g176">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 3 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 -501 &gt;= l8 -3 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g143_g144_g148_g158_g192" Node="gse_ground_g0_g78_g143_g144_g148_g158_g192">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 -5 &gt;= l8 5 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g143_g144_g148_g158_g192_g193" Node="gse_ground_g0_g78_g143_g144_g148_g158_g192_g193">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 -5 &gt;= l8 5 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 29.200001 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_ground_g0_g78_g143_g144_g148_g158_g202" Node="gse_ground_g0_g78_g143_g144_g148_g158_g202">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_deice) sp8 l8 29 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground" Node="gse_def_ground">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208" Node="gse_def_ground_g207_g208">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g213" Node="gse_def_ground_g207_g208_g209_g213">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -501 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g213_g214" Node="gse_def_ground_g207_g208_g209_g213_g214">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -501 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -2 &gt;= l8 2 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g237" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g237">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -4.6 &gt;= l8 4.6 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -501 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238_g239" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238_g239">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -501 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -2.5 &gt;= l8 2.5 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238_g240" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238_g240">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -501 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -3 &gt;= l8 3 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238_g241" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238_g241">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -501 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -3.5 &gt;= l8 3.5 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238_g242" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238_g242">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -501 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -4 &gt;= l8 4 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238_g243" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g238_g243">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -501 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -4.5 &gt;= l8 4.5 &lt;= and if{ 1 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g276" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g276">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 33 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g285" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g285">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 5 &gt;= l8 33 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g285_g286" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g285_g286">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 5 &gt;= l8 33 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -501 &gt;= l8 -5 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g285_g286_g287" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g285_g286_g287">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 5 &gt;= l8 33 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -501 &gt;= l8 -5 &lt;= and if{ 0 sp9 } 0 sp8 l8 0.05 &gt;= l8 0.8 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g289" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g289">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 33 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g289_g290" Node="gse_def_ground_g207_g208_g209_g219_g221_g225_g229_g233_g235_g289_g290">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 499 &gt;= l8 1000 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 33 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_fuel_tanker) sp8 l8 -4.8 &gt;= l8 4.8 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g291" Node="gse_def_ground_g207_g291">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g291_g292_g296_g298_g300_g304_g326_g330_g354" Node="gse_def_ground_g207_g291_g292_g296_g298_g300_g304_g326_g330_g354">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 -5 &gt;= l8 5 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g291_g292_g296_g298_g300_g304_g326_g330_g354_g355" Node="gse_def_ground_g207_g291_g292_g296_g298_g300_g304_g326_g330_g354_g355">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 -5 &gt;= l8 5 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 29.200001 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g291_g292_g296_g298_g300_g304_g326_g330_g364_g368_g376_g382" Node="gse_def_ground_g207_g291_g292_g296_g298_g300_g304_g326_g330_g364_g368_g376_g382">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 3 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g291_g292_g296_g298_g300_g304_g326_g330_g364_g368_g376_g382_g383" Node="gse_def_ground_g207_g291_g292_g296_g298_g300_g304_g326_g330_g364_g368_g376_g382_g383">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 3 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 -501 &gt;= l8 -3 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g291_g292_g296_g298_g300_g304_g326_g330_g364_g368_g376_g384" Node="gse_def_ground_g207_g291_g292_g296_g298_g300_g304_g326_g330_g364_g368_g376_g384">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_catering) sp8 l8 29 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g389" Node="gse_def_ground_g207_g389">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_2) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g389_g390_g394_g396_g400_g402_g404_g408_g434_g438_g468" Node="gse_def_ground_g207_g389_g390_g394_g396_g400_g402_g404_g408_g434_g438_g468">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_2) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_2) sp8 l8 -5 &gt;= l8 5 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g389_g390_g394_g396_g400_g402_g404_g408_g434_g438_g468_g469" Node="gse_def_ground_g207_g389_g390_g394_g396_g400_g402_g404_g408_g434_g438_g468_g469">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_2) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_2) sp8 l8 -5 &gt;= l8 5 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_2) sp8 l8 46 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g486" Node="gse_def_ground_g207_g486">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_1) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g486_g487_g491_g493_g497_g499_g501_g505_g531_g535_g543" Node="gse_def_ground_g207_g486_g487_g491_g493_g497_g499_g501_g505_g531_g535_g543">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_1) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_2) sp8 l8 -5 &gt;= l8 5 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_ground_g207_g486_g487_g491_g493_g497_g499_g501_g505_g531_g535_g543_g544" Node="gse_def_ground_g207_g486_g487_g491_g493_g497_g499_g501_g505_g531_g535_g543_g544">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_1) sp8 l8 500 &gt;= l8 501 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_2) sp8 l8 -5 &gt;= l8 5 &lt;= and if{ 0 sp9 } (L:T154_anim_ladder_2) sp8 l8 46 &gt;= l8 501 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_gpu" Node="gse_def_gpu">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } (L:T154_anim_gpu_present) sp8 l8 -1 &gt;= l8 0.5 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_gse_def_gpu_g583_g584" Node="gse_def_gpu_g583_g584">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 154 sp7 (L:T154X_sim_custom_t154cfg_hide_def) sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 }  (L:T154_anim_gpu_present) sp8 l8 -1 &gt;= l8 0.5 &lt;= and if{ 0 sp9 } (L:T154_anim_gpu_work) sp8 l8 0 &gt;= l8 0.001 &lt;= and if{ 0 sp9 } l9</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="T154_CABIN_ANIMATIONS">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>CAB_tu154b2_custom_anim_pax_door_1</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_pax_door_1) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>CAB_tu154b2_custom_anim_pax_door_2</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_pax_door_2) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>CAB_tu154b2_custom_anim_pax_door_3</ANIM_NAME>
+				<ANIM_CODE>(L:T154_anim_pax_door_3) 0 - 1 / 100 * 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_salon_g0_g1" Node="cab_salon_g0_g1">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_cabin_hidden) sp8 l8 0.5 &gt;= l8 1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_salon_g0_g1_g2" Node="cab_salon_g0_g1_g2">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 0 sp8 l8 1 &gt;= l8 1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_salon_g0_g1_g3" Node="cab_salon_g0_g1_g3">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 0 sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_salon_g0_g1_g3_g5" Node="cab_salon_g0_g1_g3_g5">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 1 sp8 l8 0 &gt;= l8 0.1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_salon2_g65_g66" Node="cab_salon2_g65_g66">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_cabin_hidden) sp8 l8 0.5 &gt;= l8 1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_salon2_g65_g66_g67" Node="cab_salon2_g65_g66_g67">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 0 sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_salon2_g65_g66_g67_g68" Node="cab_salon2_g65_g66_g67_g68">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 1 sp8 l8 0 &gt;= l8 0.1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_salon3_g69_g70" Node="cab_salon3_g69_g70">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_cabin_hidden) sp8 l8 0.5 &gt;= l8 1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_salon3_g69_g70_g71" Node="cab_salon3_g69_g70_g71">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 0 sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_floor_g139_g140" Node="cab_floor_g139_g140">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 (L:T154_cabin_hidden) sp8 l8 0.5 &gt;= l8 1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_cab_floor_g139_g140_g141" Node="cab_floor_g139_g140_g141">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>1 sp9 0 sp8 l8 1 &gt;= l8 1.1 &lt;= and if{ 0 sp9 } l9 (L:T154_cabin_hidden) 0.5 &lt; and</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_m" Node="cab_salon_g0_g1_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g2_m" Node="cab_salon_g0_g1_g2_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_m" Node="cab_salon_g0_g1_g3_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g4_m" Node="cab_salon_g0_g1_g3_g4_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g5_m" Node="cab_salon_g0_g1_g3_g5_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g6_m" Node="cab_salon_g0_g1_g3_g6_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g6_g10_m" Node="cab_salon_g0_g1_g3_g6_g10_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g6_g10_g14_m" Node="cab_salon_g0_g1_g3_g6_g10_g14_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g6_g10_g18_m" Node="cab_salon_g0_g1_g3_g6_g10_g18_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g19_g20_m" Node="cab_salon_g0_g1_g3_g19_g20_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g24_m" Node="cab_salon_g0_g1_g3_g24_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g28_m" Node="cab_salon_g0_g1_g3_g28_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g28_g32_m" Node="cab_salon_g0_g1_g3_g28_g32_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g28_g32_g36_m" Node="cab_salon_g0_g1_g3_g28_g32_g36_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g28_g32_g40_m" Node="cab_salon_g0_g1_g3_g28_g32_g40_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g41_m" Node="cab_salon_g0_g1_g3_g41_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g45_m" Node="cab_salon_g0_g1_g3_g45_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g49_m" Node="cab_salon_g0_g1_g3_g49_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g49_g53_m" Node="cab_salon_g0_g1_g3_g49_g53_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g57_m" Node="cab_salon_g0_g1_g3_g57_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon_g0_g1_g3_g61_m" Node="cab_salon_g0_g1_g3_g61_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon2_g65_g66_g67_m" Node="cab_salon2_g65_g66_g67_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon2_g65_g66_g67_g68_m" Node="cab_salon2_g65_g66_g67_g68_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g72_m" Node="cab_salon3_g69_g70_g71_g72_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g74_m" Node="cab_salon3_g69_g70_g71_g74_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g76_m" Node="cab_salon3_g69_g70_g71_g76_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g78_m" Node="cab_salon3_g69_g70_g71_g78_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g79_g83_g87_m" Node="cab_salon3_g69_g70_g71_g79_g83_g87_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g79_g83_g87_g91_m" Node="cab_salon3_g69_g70_g71_g79_g83_g87_g91_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g79_g83_g87_g95_m" Node="cab_salon3_g69_g70_g71_g79_g83_g87_g95_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g99_g103_g107_m" Node="cab_salon3_g69_g70_g71_g99_g103_g107_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g99_g103_g107_g111_m" Node="cab_salon3_g69_g70_g71_g99_g103_g107_g111_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g99_g103_g107_g115_m" Node="cab_salon3_g69_g70_g71_g99_g103_g107_g115_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g119_g123_g127_m" Node="cab_salon3_g69_g70_g71_g119_g123_g127_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g119_g123_g127_g131_m" Node="cab_salon3_g69_g70_g71_g119_g123_g127_g131_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_salon3_g69_g70_g71_g119_g123_g127_g135_m" Node="cab_salon3_g69_g70_g71_g119_g123_g127_g135_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS2_cab_floor_g139_g140_g141_m" Node="cab_floor_g139_g140_g141_m">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cabin_hidden) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<!-- T154_WALK begin -->
+		<Component ID="T154_WALK">
+			<Component ID="T154_WALK_CHOCKS_L" Node="aux_stuff_m002">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Wheel chocks, left gear</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_chock_l, number) 1 (&gt;L:1:T154G_chock_l, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_CHOCKS_R" Node="aux_stuff_m000">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Wheel chocks, right gear</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_chock_r, number) 1 (&gt;L:1:T154G_chock_r, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S01" Node="aux_stuff_m005_s01">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s01, number) 1 (&gt;L:1:T154G_s01, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S02" Node="aux_stuff_m005_s02">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s02, number) 1 (&gt;L:1:T154G_s02, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S03" Node="aux_stuff_m005_s03">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s03, number) 1 (&gt;L:1:T154G_s03, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S04" Node="aux_stuff_m005_s04">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s04, number) 1 (&gt;L:1:T154G_s04, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S05" Node="aux_stuff_m005_s05">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s05, number) 1 (&gt;L:1:T154G_s05, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S06" Node="aux_stuff_m005_s06">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s06, number) 1 (&gt;L:1:T154G_s06, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S07" Node="aux_stuff_m005_s07">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s07, number) 1 (&gt;L:1:T154G_s07, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S08" Node="aux_stuff_m005_s08">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s08, number) 1 (&gt;L:1:T154G_s08, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S09" Node="aux_stuff_m005_s09">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s09, number) 1 (&gt;L:1:T154G_s09, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S10" Node="aux_stuff_m005_s10">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s10, number) 1 (&gt;L:1:T154G_s10, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S11" Node="aux_stuff_m005_s11">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s11, number) 1 (&gt;L:1:T154G_s11, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S12" Node="aux_stuff_m005_s12">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s12, number) 1 (&gt;L:1:T154G_s12, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_S13" Node="aux_stuff_m005_s13">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s13, number) 1 (&gt;L:1:T154G_s13, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_R12" Node="aux_stuff_m003">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s12, number) 1 (&gt;L:1:T154G_s12, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_SENSORS_R13" Node="aux_stuff_m004">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s13, number) 1 (&gt;L:1:T154G_s13, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_ENGINES_1_IN" Node="aux_stuff_1_m000_eng1_in">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 1 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng1, number) 1 (&gt;L:1:T154G_eng1, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_ENGINES_1_EX" Node="aux_stuff_1_m000_eng1_ex">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 1 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng1, number) 1 (&gt;L:1:T154G_eng1, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_ENGINES_2_IN" Node="aux_stuff_1_m000_eng2_in">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 2 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng2, number) 1 (&gt;L:1:T154G_eng2, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_ENGINES_2_EX" Node="aux_stuff_1_m000_eng2_ex">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 2 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng2, number) 1 (&gt;L:1:T154G_eng2, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_ENGINES_3_IN" Node="aux_stuff_1_m000_eng3_in">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 3 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng3, number) 1 (&gt;L:1:T154G_eng3, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_ENGINES_3_EX" Node="aux_stuff_1_m000_eng3_ex">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 3 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng3, number) 1 (&gt;L:1:T154G_eng3, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_OIL_CAP" Node="antenna_m002">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Oil filler cap</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_oil, number) 1 (&gt;L:1:T154G_oil, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_REFUEL_A" Node="antenna_m004">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Refuelling panel</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_refuel, number) 1 (&gt;L:1:T154G_refuel, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_REFUEL_B" Node="antenna_m005">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Refuelling panel</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_refuel, number) 1 (&gt;L:1:T154G_refuel, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_REFUEL_C" Node="antenna_m006">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Refuelling panel</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_refuel, number) 1 (&gt;L:1:T154G_refuel, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_CARGO_1" Node="fuselage_m008">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Forward cargo door</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_cargo1, number) 1 (&gt;L:1:T154G_cargo1, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_CARGO_2" Node="fuselage_m010">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Aft cargo door</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_cargo2, number) 1 (&gt;L:1:T154G_cargo2, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_DOOR_1" Node="fuselage_m004">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Front passenger door</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_door1, number) 1 (&gt;L:1:T154G_door1, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_DOOR_2" Node="fuselage_m002">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Middle passenger door</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_door2, number) 1 (&gt;L:1:T154G_door2, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALK_DOOR_3" Node="fuselage_m003">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Galley service door</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_door3, number) 1 (&gt;L:1:T154G_door3, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+		</Component>
+		<Component ID="T154_WALKX">
+			<Component ID="T154_WALKX_CHOCKS_L" Node="aux_stuff_m002">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Wheel chocks, left gear</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_chock_l, number) 1 (&gt;L:1:T154G_chock_l, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_CHOCKS_R" Node="aux_stuff_m000">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Wheel chocks, right gear</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_chock_r, number) 1 (&gt;L:1:T154G_chock_r, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S01" Node="aux_stuff_m005_s01">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s01, number) 1 (&gt;L:1:T154G_s01, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S02" Node="aux_stuff_m005_s02">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s02, number) 1 (&gt;L:1:T154G_s02, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S03" Node="aux_stuff_m005_s03">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s03, number) 1 (&gt;L:1:T154G_s03, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S04" Node="aux_stuff_m005_s04">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s04, number) 1 (&gt;L:1:T154G_s04, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S05" Node="aux_stuff_m005_s05">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s05, number) 1 (&gt;L:1:T154G_s05, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S06" Node="aux_stuff_m005_s06">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s06, number) 1 (&gt;L:1:T154G_s06, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S07" Node="aux_stuff_m005_s07">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s07, number) 1 (&gt;L:1:T154G_s07, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S08" Node="aux_stuff_m005_s08">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s08, number) 1 (&gt;L:1:T154G_s08, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S09" Node="aux_stuff_m005_s09">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s09, number) 1 (&gt;L:1:T154G_s09, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S10" Node="aux_stuff_m005_s10">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s10, number) 1 (&gt;L:1:T154G_s10, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S11" Node="aux_stuff_m005_s11">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s11, number) 1 (&gt;L:1:T154G_s11, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S12" Node="aux_stuff_m005_s12">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s12, number) 1 (&gt;L:1:T154G_s12, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_S13" Node="aux_stuff_m005_s13">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s13, number) 1 (&gt;L:1:T154G_s13, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_R12" Node="aux_stuff_m003">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s12, number) 1 (&gt;L:1:T154G_s12, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_SENSORS_R13" Node="aux_stuff_m004">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s13, number) 1 (&gt;L:1:T154G_s13, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_ENGINES_1_IN" Node="aux_stuff_1_m000_eng1_in">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 1 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng1, number) 1 (&gt;L:1:T154G_eng1, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_ENGINES_1_EX" Node="aux_stuff_1_m000_eng1_ex">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 1 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng1, number) 1 (&gt;L:1:T154G_eng1, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_ENGINES_2_IN" Node="aux_stuff_1_m000_eng2_in">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 2 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng2, number) 1 (&gt;L:1:T154G_eng2, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_ENGINES_2_EX" Node="aux_stuff_1_m000_eng2_ex">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 2 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng2, number) 1 (&gt;L:1:T154G_eng2, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_ENGINES_3_IN" Node="aux_stuff_1_m000_eng3_in">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 3 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng3, number) 1 (&gt;L:1:T154G_eng3, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_ENGINES_3_EX" Node="aux_stuff_1_m000_eng3_ex">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 3 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng3, number) 1 (&gt;L:1:T154G_eng3, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_OIL_CAP" Node="antenna_m002">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Oil filler cap</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_oil, number) 1 (&gt;L:1:T154G_oil, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_REFUEL_A" Node="antenna_m004">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Refuelling panel</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_refuel, number) 1 (&gt;L:1:T154G_refuel, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_REFUEL_B" Node="antenna_m005">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Refuelling panel</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_refuel, number) 1 (&gt;L:1:T154G_refuel, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_REFUEL_C" Node="antenna_m006">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Refuelling panel</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_refuel, number) 1 (&gt;L:1:T154G_refuel, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_CARGO_1" Node="fuselage_m008">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Forward cargo door</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_cargo1, number) 1 (&gt;L:1:T154G_cargo1, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_CARGO_2" Node="fuselage_m010">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Aft cargo door</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_cargo2, number) 1 (&gt;L:1:T154G_cargo2, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_DOOR_1" Node="fuselage_m004">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Front passenger door</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_door1, number) 1 (&gt;L:1:T154G_door1, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_DOOR_2" Node="fuselage_m002">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Middle passenger door</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_door2, number) 1 (&gt;L:1:T154G_door2, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKX_DOOR_3" Node="fuselage_m003">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Galley service door</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_door3, number) 1 (&gt;L:1:T154G_door3, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+		</Component>
+		<!-- T154_WALKR begin -->
+		<!-- tools/walk_reinstall.js: removed chocks / covers can be clicked back on (proxy shown only while the item is removed) -->
+		<Component ID="VIS_aux_stuff_m002_clk" Node="aux_stuff_m002_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_chock_l) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m000_clk" Node="aux_stuff_m000_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_chock_r) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s01_clk" Node="aux_stuff_m005_s01_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s01) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s02_clk" Node="aux_stuff_m005_s02_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s02) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s03_clk" Node="aux_stuff_m005_s03_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s03) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s04_clk" Node="aux_stuff_m005_s04_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s04) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s05_clk" Node="aux_stuff_m005_s05_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s05) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s06_clk" Node="aux_stuff_m005_s06_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s06) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s07_clk" Node="aux_stuff_m005_s07_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s07) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s08_clk" Node="aux_stuff_m005_s08_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s08) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s09_clk" Node="aux_stuff_m005_s09_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s09) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s10_clk" Node="aux_stuff_m005_s10_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s10) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s11_clk" Node="aux_stuff_m005_s11_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s11) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s12_clk" Node="aux_stuff_m005_s12_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s12) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m005_s13_clk" Node="aux_stuff_m005_s13_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s13) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m003_clk" Node="aux_stuff_m003_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s12) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_m004_clk" Node="aux_stuff_m004_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_s13) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng1_in_clk" Node="aux_stuff_1_m000_eng1_in_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng1) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng1_ex_clk" Node="aux_stuff_1_m000_eng1_ex_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng1) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng2_in_clk" Node="aux_stuff_1_m000_eng2_in_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng2) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng2_ex_clk" Node="aux_stuff_1_m000_eng2_ex_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng2) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng3_in_clk" Node="aux_stuff_1_m000_eng3_in_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng3) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="VIS_aux_stuff_1_m000_eng3_ex_clk" Node="aux_stuff_1_m000_eng3_ex_clk">
+			<UseTemplate Name="ASOBO_GT_Visibility_Code">
+				<VISIBILITY_CODE>(L:T154_cov_eng3) 0.5 &lt;</VISIBILITY_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="T154_WALKR">
+			<Component ID="T154_WALKR_CHOCKS_L" Node="aux_stuff_m002_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Wheel chocks, left gear</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_chock_l, number) 1 (&gt;L:1:T154G_chock_l, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_CHOCKS_R" Node="aux_stuff_m000_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Wheel chocks, right gear</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_chock_r, number) 1 (&gt;L:1:T154G_chock_r, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S01" Node="aux_stuff_m005_s01_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s01, number) 1 (&gt;L:1:T154G_s01, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S02" Node="aux_stuff_m005_s02_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s02, number) 1 (&gt;L:1:T154G_s02, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S03" Node="aux_stuff_m005_s03_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s03, number) 1 (&gt;L:1:T154G_s03, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S04" Node="aux_stuff_m005_s04_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s04, number) 1 (&gt;L:1:T154G_s04, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S05" Node="aux_stuff_m005_s05_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s05, number) 1 (&gt;L:1:T154G_s05, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S06" Node="aux_stuff_m005_s06_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s06, number) 1 (&gt;L:1:T154G_s06, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S07" Node="aux_stuff_m005_s07_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s07, number) 1 (&gt;L:1:T154G_s07, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S08" Node="aux_stuff_m005_s08_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s08, number) 1 (&gt;L:1:T154G_s08, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S09" Node="aux_stuff_m005_s09_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s09, number) 1 (&gt;L:1:T154G_s09, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S10" Node="aux_stuff_m005_s10_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s10, number) 1 (&gt;L:1:T154G_s10, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S11" Node="aux_stuff_m005_s11_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s11, number) 1 (&gt;L:1:T154G_s11, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S12" Node="aux_stuff_m005_s12_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s12, number) 1 (&gt;L:1:T154G_s12, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_S13" Node="aux_stuff_m005_s13_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s13, number) 1 (&gt;L:1:T154G_s13, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_R12" Node="aux_stuff_m003_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s12, number) 1 (&gt;L:1:T154G_s12, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_SENSORS_R13" Node="aux_stuff_m004_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Pitot / static cover</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_s13, number) 1 (&gt;L:1:T154G_s13, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_ENGINES_1_IN" Node="aux_stuff_1_m000_eng1_in_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 1 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng1, number) 1 (&gt;L:1:T154G_eng1, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_ENGINES_1_EX" Node="aux_stuff_1_m000_eng1_ex_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 1 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng1, number) 1 (&gt;L:1:T154G_eng1, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_ENGINES_2_IN" Node="aux_stuff_1_m000_eng2_in_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 2 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng2, number) 1 (&gt;L:1:T154G_eng2, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_ENGINES_2_EX" Node="aux_stuff_1_m000_eng2_ex_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 2 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng2, number) 1 (&gt;L:1:T154G_eng2, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_ENGINES_3_IN" Node="aux_stuff_1_m000_eng3_in_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 3 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng3, number) 1 (&gt;L:1:T154G_eng3, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+			<Component ID="T154_WALKR_ENGINES_3_EX" Node="aux_stuff_1_m000_eng3_ex_clk">
+				<MouseRect>
+					<Cursor>Hand</Cursor>
+					<TooltipID>Engine 3 covers</TooltipID>
+					<MouseFlags>LeftSingle+LeftRelease</MouseFlags>
+					<CallbackCode>
+						<Code>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:T154G_eng3, number) 1 (&gt;L:1:T154G_eng3, number) }</Code>
+					</CallbackCode>
+				</MouseRect>
+			</Component>
+		</Component>
+		<!-- T154_WALKR end -->
+		<!-- T154_WALK end -->
+		<!-- T154_CONTRAILS (tools/add_contrail_fx.js, GitHub #59) -->
+		<Component ID="T154_FX_CONTRAIL_QUAD">
+			<UseTemplate Name="ASOBO_CONTRAIL_QUAD_FX">
+				<FX_NAME>T154_FX_CONTRAIL_1_QUAD</FX_NAME>
+				<FX_NODE>T154_FX_CONTRAIL_1</FX_NODE>
+				<FX_ENGINE_ID>1</FX_ENGINE_ID>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_CONTRAIL_QUAD_FX">
+				<FX_NAME>T154_FX_CONTRAIL_2_QUAD</FX_NAME>
+				<FX_NODE>T154_FX_CONTRAIL_2</FX_NODE>
+				<FX_ENGINE_ID>2</FX_ENGINE_ID>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_CONTRAIL_QUAD_FX">
+				<FX_NAME>T154_FX_CONTRAIL_3_QUAD</FX_NAME>
+				<FX_NODE>T154_FX_CONTRAIL_3</FX_NODE>
+				<FX_ENGINE_ID>3</FX_ENGINE_ID>
+			</UseTemplate>
+		</Component>
+		<Component ID="T154_FX_CONTRAIL_RIBBON">
+			<UseTemplate Name="ASOBO_CONTRAIL_RIBBON_FX">
+				<FX_NAME>T154_FX_CONTRAIL_1_RIBBON</FX_NAME>
+				<FX_NODE>T154_FX_CONTRAIL_1</FX_NODE>
+				<FX_ENGINE_ID>1</FX_ENGINE_ID>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_CONTRAIL_RIBBON_FX">
+				<FX_NAME>T154_FX_CONTRAIL_2_RIBBON</FX_NAME>
+				<FX_NODE>T154_FX_CONTRAIL_2</FX_NODE>
+				<FX_ENGINE_ID>2</FX_ENGINE_ID>
+			</UseTemplate>
+			<UseTemplate Name="ASOBO_CONTRAIL_RIBBON_FX">
+				<FX_NAME>T154_FX_CONTRAIL_3_RIBBON</FX_NAME>
+				<FX_NODE>T154_FX_CONTRAIL_3</FX_NODE>
+				<FX_ENGINE_ID>3</FX_ENGINE_ID>
+			</UseTemplate>
+		</Component>
+		<Component ID="D30KU_GPU_V4_LOGIC">
+			<UseTemplate Name="ASOBO_GT_Update">
+				<FREQUENCY>20</FREQUENCY>
+				<UPDATE_CODE>
+					(L:D30KU_GPU_HEARTBEAT, number) 1 + 10000 % (&gt;L:D30KU_GPU_HEARTBEAT, number)
+
+					(E:ABSOLUTE TIME, seconds) (L:D30KU_GPU_LAST_T, seconds) -
+					(L:D30KU_GPU_LAST_T, seconds) 0.5 &lt; if{ pop 0.05 }
+					0.005 max 0.2 min sp0
+					(E:ABSOLUTE TIME, seconds) (&gt;L:D30KU_GPU_LAST_T, seconds)
+
+					(L:T154M_ST_GPU, number) 0.5 &gt; (L:T154_anim_gpu_present, number) 0.5 &gt; or sp1
+					l1 (L:T154_switchers_eng_gpu_on, number) 0.5 &gt; and sp2
+
+					(L:D30KU_GPU_INIT, number) 0.5 &lt; if{
+						1 (&gt;L:D30KU_GPU_INIT, number)
+						l1 if{
+							1 (&gt;L:D30KU_GPU_ACTIVE, number)
+							1 (&gt;L:D30KU_GPU_FADE, number)
+							0 (&gt;L:D30KU_GPU_ST_T, number)
+							l2 if{
+								3 (&gt;L:D30KU_GPU_STATE, number)
+								0 (&gt;L:D30KU_GPU_IDLE_RAW, number)
+								1 (&gt;L:D30KU_GPU_RUN_RAW, number)
+							} els{
+								1 (&gt;L:D30KU_GPU_STATE, number)
+								1 (&gt;L:D30KU_GPU_IDLE_RAW, number)
+								0 (&gt;L:D30KU_GPU_RUN_RAW, number)
+							}
+						}
+					}
+
+					(L:D30KU_GPU_UP_TMR, number) 0 &gt; if{
+						(L:D30KU_GPU_UP_TMR, number) l0 - 0 max (&gt;L:D30KU_GPU_UP_TMR, number)
+						(L:D30KU_GPU_UP_TMR, number) 0 &gt; (&gt;L:D30KU_GPU_RAMP_UP_TRIG, number)
+					} els{
+						0 (&gt;L:D30KU_GPU_RAMP_UP_TRIG, number)
+					}
+
+					(L:D30KU_GPU_DN_TMR, number) 0 &gt; if{
+						(L:D30KU_GPU_DN_TMR, number) l0 - 0 max (&gt;L:D30KU_GPU_DN_TMR, number)
+						(L:D30KU_GPU_DN_TMR, number) 0 &gt; (&gt;L:D30KU_GPU_RAMP_DN_TRIG, number)
+					} els{
+						0 (&gt;L:D30KU_GPU_RAMP_DN_TRIG, number)
+					}
+
+					l1 ! if{
+						(L:D30KU_GPU_STATE, number) 0 != if{
+							0 (&gt;L:D30KU_GPU_STATE, number)
+							0 (&gt;L:D30KU_GPU_ST_T, number)
+						}
+						(L:D30KU_GPU_FADE, number) l0 2.0 / - 0 max (&gt;L:D30KU_GPU_FADE, number)
+						(L:D30KU_GPU_FADE, number) 0.001 &lt; if{
+							0 (&gt;L:D30KU_GPU_FADE, number)
+							0 (&gt;L:D30KU_GPU_ACTIVE, number)
+							0 (&gt;L:D30KU_GPU_IDLE_RAW, number)
+							0 (&gt;L:D30KU_GPU_RUN_RAW, number)
+						}
+					} els{
+						1 (&gt;L:D30KU_GPU_ACTIVE, number)
+						(L:D30KU_GPU_FADE, number) l0 1.5 / + 1 min (&gt;L:D30KU_GPU_FADE, number)
+						(L:D30KU_GPU_STATE, number) 0 == if{
+							1 (&gt;L:D30KU_GPU_STATE, number)
+							0 (&gt;L:D30KU_GPU_ST_T, number)
+							1 (&gt;L:D30KU_GPU_IDLE_RAW, number)
+							0 (&gt;L:D30KU_GPU_RUN_RAW, number)
+						} els{
+							(L:D30KU_GPU_ST_T, number) l0 + (&gt;L:D30KU_GPU_ST_T, number)
+							(L:D30KU_GPU_STATE, number) 1 == if{
+								l2 if{
+									2 (&gt;L:D30KU_GPU_STATE, number)
+									0 (&gt;L:D30KU_GPU_ST_T, number)
+									0.45 (&gt;L:D30KU_GPU_UP_TMR, number)
+									1 (&gt;L:D30KU_GPU_RAMP_UP_TRIG, number)
+								} els{
+									(L:D30KU_GPU_IDLE_RAW, number) l0 0.4 / + 1 min (&gt;L:D30KU_GPU_IDLE_RAW, number)
+									(L:D30KU_GPU_RUN_RAW, number) l0 0.4 / - 0 max (&gt;L:D30KU_GPU_RUN_RAW, number)
+								}
+							} els{
+								(L:D30KU_GPU_STATE, number) 2 == if{
+									l2 ! if{
+										1 (&gt;L:D30KU_GPU_STATE, number)
+										0 (&gt;L:D30KU_GPU_ST_T, number)
+									} els{
+										(L:D30KU_GPU_ST_T, number) 4.5 &gt;= if{
+											3 (&gt;L:D30KU_GPU_STATE, number)
+											0 (&gt;L:D30KU_GPU_ST_T, number)
+											0 (&gt;L:D30KU_GPU_IDLE_RAW, number)
+											1 (&gt;L:D30KU_GPU_RUN_RAW, number)
+										} els{
+											(L:D30KU_GPU_IDLE_RAW, number) l0 0.35 / - 0 max (&gt;L:D30KU_GPU_IDLE_RAW, number)
+											(L:D30KU_GPU_ST_T, number) 4.05 &gt;= if{
+												(L:D30KU_GPU_RUN_RAW, number) l0 0.45 / + 1 min (&gt;L:D30KU_GPU_RUN_RAW, number)
+											} els{
+												(L:D30KU_GPU_RUN_RAW, number) l0 0.45 / - 0 max (&gt;L:D30KU_GPU_RUN_RAW, number)
+											}
+										}
+									}
+								} els{
+									(L:D30KU_GPU_STATE, number) 3 == if{
+										l2 ! if{
+											4 (&gt;L:D30KU_GPU_STATE, number)
+											0 (&gt;L:D30KU_GPU_ST_T, number)
+											0.45 (&gt;L:D30KU_GPU_DN_TMR, number)
+											1 (&gt;L:D30KU_GPU_RAMP_DN_TRIG, number)
+										} els{
+											(L:D30KU_GPU_IDLE_RAW, number) l0 0.4 / - 0 max (&gt;L:D30KU_GPU_IDLE_RAW, number)
+											(L:D30KU_GPU_RUN_RAW, number) l0 0.4 / + 1 min (&gt;L:D30KU_GPU_RUN_RAW, number)
+										}
+									} els{
+										l2 if{
+											3 (&gt;L:D30KU_GPU_STATE, number)
+											0 (&gt;L:D30KU_GPU_ST_T, number)
+										} els{
+											(L:D30KU_GPU_ST_T, number) 9.0 &gt;= if{
+												1 (&gt;L:D30KU_GPU_STATE, number)
+												0 (&gt;L:D30KU_GPU_ST_T, number)
+												1 (&gt;L:D30KU_GPU_IDLE_RAW, number)
+												0 (&gt;L:D30KU_GPU_RUN_RAW, number)
+											} els{
+												(L:D30KU_GPU_RUN_RAW, number) l0 0.45 / - 0 max (&gt;L:D30KU_GPU_RUN_RAW, number)
+												(L:D30KU_GPU_ST_T, number) 8.5 &gt;= if{
+													(L:D30KU_GPU_IDLE_RAW, number) l0 0.5 / + 1 min (&gt;L:D30KU_GPU_IDLE_RAW, number)
+												} els{
+													(L:D30KU_GPU_IDLE_RAW, number) l0 0.5 / - 0 max (&gt;L:D30KU_GPU_IDLE_RAW, number)
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+
+					(L:D30KU_GPU_IDLE_RAW, number) (L:D30KU_GPU_FADE, number) * (&gt;L:D30KU_GPU_IDLE_GAIN, number)
+					(L:D30KU_GPU_RUN_RAW, number) (L:D30KU_GPU_FADE, number) * (&gt;L:D30KU_GPU_RUN_GAIN, number)
+
+					0 sp3
+					l2 (L:D30KU_GPU_STATE, number) 3 == (L:D30KU_GPU_STATE, number) 2 == or and if{
+						(L:T154X_sim_custom_lights_small_bus_connected_new, number) 0.5 &gt; 0.08 *
+						(L:T154SND_vu6_run_LP, number) 0.5 &gt; 0.22 * +
+						(L:T154SND_inverters_LP, number) 0.5 &gt; (L:T154_switchers_eng_bus27_vu1, number) 0.5 &gt; or 0.09 * +
+						(L:T154SND_inverters_res_LP, number) 0.5 &gt; (L:T154_switchers_eng_bus27_vu2, number) 0.5 &gt; or 0.09 * +
+						(L:T154SND_po_run_LP, number) 0.5 &gt; 0.14 * +
+						(L:T154SND_pts_run_LP, number) 0.5 &gt; 0.10 * +
+						(L:T154SND_tr_run_LP, number) 0.5 &gt; 0.06 * +
+						(L:T154SND_air_cond_LP, number) 0.5 &gt; 0.14 * +
+						(L:T154SND_lights_noise_LP, number) 0.5 &gt; 0.04 *
+						(L:T154_lights_landing_ext_set_L, number) 0.5 &gt; 0.03 * +
+						(L:T154_lights_landing_ext_set_R, number) 0.5 &gt; 0.03 * + 0.10 min +
+						(L:T154SND_cockpit_fan_LP, number) 0.5 &gt; 0.025 *
+						(L:T154SND_gyro_agr72_LP, number) 0.5 &gt; 0.025 * +
+						(L:T154SND_eup53_LP, number) 0.5 &gt; 0.015 * +
+						(L:T154SND_dlt_LP, number) 0.5 &gt; 0.015 * + 0.08 min +
+						(L:T154_switchers_console_buster_on_1, number) 0.5 &gt; 0.03 *
+						(L:T154_switchers_console_buster_on_2, number) 0.5 &gt; 0.03 * +
+						(L:T154_switchers_console_buster_on_3, number) 0.5 &gt; 0.03 * + 0.09 min +
+						(L:T154_switchers_eng_apu_gen_on, number) 0.5 &gt; (L:T154X_sim_custom_gauges_eng_apu_rpm_new, number) 80 &gt; and
+						(L:T154_switchers_eng_gen_1_on, number) 0.5 &gt; (A:TURB ENG N2:1, percent) 45 &gt; and +
+						(L:T154_switchers_eng_gen_2_on, number) 0.5 &gt; (A:TURB ENG N2:2, percent) 45 &gt; and +
+						(L:T154_switchers_eng_gen_3_on, number) 0.5 &gt; (A:TURB ENG N2:3, percent) 45 &gt; and + 1 + /
+						0 max 1 min sp3
+					}
+
+					l3 (L:D30KU_GPU_LOAD, number) &gt;= if{ l0 l0 0.6 + / } els{ l0 l0 1.0 + / } sp4
+					(L:D30KU_GPU_LOAD, number) l3 (L:D30KU_GPU_LOAD, number) - l4 * + (&gt;L:D30KU_GPU_LOAD, number)
+
+					(L:D30KU_GPU_LOAD_FAST, number) l3 (L:D30KU_GPU_LOAD_FAST, number) - l0 l0 0.15 + / * + (&gt;L:D30KU_GPU_LOAD_FAST, number)
+					(L:D30KU_GPU_LOAD_SLOW, number) l3 (L:D30KU_GPU_LOAD_SLOW, number) - l0 l0 0.90 + / * + (&gt;L:D30KU_GPU_LOAD_SLOW, number)
+					(L:D30KU_GPU_LOAD_SLOW, number) (L:D30KU_GPU_LOAD_FAST, number) - 3.2 * -1 max 0.5 min (&gt;L:D30KU_GPU_DIP, number)
+				</UPDATE_CODE>
+			</UseTemplate>
+		</Component>
+	</Behaviors>
+</ModelInfo>
+

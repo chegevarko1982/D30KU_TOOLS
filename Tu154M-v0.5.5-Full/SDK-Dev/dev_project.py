@@ -131,6 +131,16 @@ def check(dest):
         if not p.is_file() or p.suffix.lower() not in ('.xml','.wav','.pck'):raise ValueError(f'Unexpected source file: {p}')
         q=target/p.name
         if layout.get((SOUND/p.name).as_posix().lower())!=p.stat().st_size or not q.is_file() or digest(p)!=digest(q):raise ValueError(f'Built file does not match source/layout: {p.name}')
+    extra_groups = [
+        (dest/'PackageSources'/'Model', Path('SimObjects/Airplanes/TU154M_NATIVE/common/model'), {'.xml'}),
+    ]
+    for src_dir, rel_out, exts in extra_groups:
+        if not src_dir.is_dir(): continue
+        for p in src_dir.iterdir():
+            if not p.is_file() or p.suffix.lower() not in exts: raise ValueError(f'Unexpected extra source file: {p}')
+            q = output / rel_out / p.name
+            if layout.get((rel_out / p.name).as_posix().lower()) != p.stat().st_size or not q.is_file() or digest(p) != digest(q):
+                raise ValueError(f'Built extra file does not match source/layout: {rel_out / p.name}')
     print(f'PASS: SDK output matches source ({n} WAV references). This does not prove active VFS or sound playback.')
 
 def main():
