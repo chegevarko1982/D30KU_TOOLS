@@ -1,5 +1,5 @@
-"""Check the accepted active bank (Long2x + GPU V4) and switch DEV to archived banks cleanly."""
-import json, os, shutil, tempfile, sys, subprocess
+"""Check the accepted active bank (DOOR-01 + SPACE-02 + ACCEL-02 + Long2x + GPU V4) and switch DEV to archived banks cleanly."""
+import json, os, shutil, tempfile, sys, subprocess, time
 from pathlib import Path
 import psy01 as p
 
@@ -7,16 +7,25 @@ active = p.root / 'Wwise03-R1B-Long2x'
 history = p.root / 'Long2x-Rollback'
 XML_W3 = '15649045504fd831316d90c945e03892bec0e2d99f304007949e129b63eb9770'
 XML_V4 = 'a878738e04abb647f219b5033f3bd7b5ac0403d006e6f17c0143bd20a2a36db6'
+XML_ACCEL02 = 'a899f2d475c98659893492064e85bc39c8db263ed6c053f4fa93ac4df4e90ccc'
+XML_SPACE02 = '6ba99512c20f8468735aea8f734382bbce4a7d10cdafb8f48eb26e6bef5cc9d4'
+XML_DOOR01 = '421d8fad1f6238e79a0a9ea12b4639d8b57c94b26ac69886a982e737de5875d7'
 
 projects = {
     'All': active,
+    'SPACE02': history / 'Wwise03-R1B-Long2x-SPACE02',
+    'ACCEL02': history / 'Wwise03-R1B-Long2x-ACCEL02',
+    'GPUV4': history / 'Wwise03-R1B-Long2x-GPUV4',
     'Long2xM2dB': history / 'Wwise03-R1B-Long2x-m2dB',
     'Long2xOrig': history / 'Wwise03-R1B-Long2x-Orig',
     'E1': history / 'Wwise03-R1B-E1-Long2x',
     'R1B': history / 'Wwise03-R1B',
 }
 banks = {
-    'All': ('2c3a1b89d61d1a1fc311e01dc88b194b08881ed0af0f7b1e2129e9e797e1238f', XML_V4),
+    'All': ('58ec28ebc16eddc981a71a0d1537d3df56206ca2f035175f2bc2e6bd00b83db2', XML_DOOR01),
+    'SPACE02': ('a9ea2bfc8b93aafec99280ae27475a4565a875b97663d5b270becf6b80271969', XML_SPACE02),
+    'ACCEL02': ('d5e40fb93949f1a9a0e0e84e1f8cfdb3e5c1c44d8d2f85e047428f039d4fdda2', XML_ACCEL02),
+    'GPUV4': ('2c3a1b89d61d1a1fc311e01dc88b194b08881ed0af0f7b1e2129e9e797e1238f', XML_V4),
     'Long2xM2dB': ('3c7eaf888e40bdbc394c60631c63142e61878dcacaf447f949e1e67c8473cbc7', XML_W3),
     'Long2xOrig': ('eb85c2bef874e4212e9d946803be397e6ed89675131850155c2e1b9bc03b44a3', XML_W3),
     'E1': ('dd7178d90b0290887a30f92fe06c751cab7d9dd9922252e98d4aa31ef482979c', XML_W3),
@@ -42,9 +51,15 @@ def switch(folder, label):
     p.guard(folder, expected(source))
     with tempfile.TemporaryDirectory(dir=folder.parent.parent) as td:
         tmp = Path(td)
+        prev_sec = max((folder / fn).stat().st_mtime_ns // 1_000_000_000 for fn in ('sound.xml', p.pck))
         for fn in ('sound.xml', p.pck):
             shutil.copyfile(src_stage / fn, tmp / ('new_' + fn))
             shutil.copyfile(folder / fn, tmp / ('old_' + fn))
+        now = time.time()
+        if prev_sec and int(now) <= prev_sec:
+            time.sleep(prev_sec + 1 - now + 0.02)
+        for fn in ('sound.xml', p.pck):
+            os.utime(tmp / ('new_' + fn), None)
         try:
             for fn in ('sound.xml', p.pck):
                 os.replace(tmp / ('new_' + fn), folder / fn)
@@ -64,9 +79,9 @@ def test():
     with tempfile.TemporaryDirectory() as td:
         folder = Path(td) / 'test/Audio'
         shutil.copytree(active / 'Stage', folder)
-        for label in ['Long2xM2dB', 'All', 'Long2xOrig', 'All', 'E1', 'All', 'R1B', 'All']:
+        for label in ['SPACE02', 'All', 'ACCEL02', 'All', 'GPUV4', 'All', 'Long2xM2dB', 'All', 'Long2xOrig', 'All', 'E1', 'All', 'R1B', 'All']:
             switch(folder, label)
-        print('PASS All -> Long2xM2dB -> All -> Long2xOrig -> All -> E1 -> All -> R1B -> All (copy)')
+        print('PASS All -> SPACE02 -> All -> ACCEL02 -> All -> GPUV4 -> All -> Long2xM2dB -> All -> Long2xOrig -> All -> E1 -> All -> R1B -> All (copy)')
 
 def rebuild_test():
     with tempfile.TemporaryDirectory(dir=p.root) as td:
@@ -77,7 +92,7 @@ def rebuild_test():
         p.b.EXPECTED_EVENTS = [e.get('Name') for e in xml.findall('.//Events/Event')]
         p.b.EXPECTED_GPS = [e.get('Name') for e in xml.findall('.//GameParameters/GameParameter')]
         p.b.WWISE_PROJECT = copy
-        out = p.b.generate_bank_and_pck(61)
+        out = p.b.generate_bank_and_pck(76)
         print('rebuild', p.sha(out))
         assert p.sha(out) == banks['All'][0]
 

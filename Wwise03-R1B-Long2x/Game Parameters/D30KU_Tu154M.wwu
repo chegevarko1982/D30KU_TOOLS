@@ -115,6 +115,50 @@
 						<Property Name="Min" Type="Real64" Value="0" />
 					</PropertyList>
 				</GameParameter>
+				<GameParameter Name="SIMVAR_TURB_ENG_N1_1" ID="{B1E1A200-304B-4154-8001-000000000001}">
+					<Comment>TURB ENG N1:1 Percent, ACCEL-02</Comment>
+					<PropertyList>
+						<Property Name="FilterTimeDown" Value="0.42" Type="Real64" />
+						<Property Name="FilterTimeUp" Value="0.25" Type="Real64" />
+						<Property Name="InitialValue" Value="0" Type="Real64" />
+						<Property Name="Max" Value="120" Type="Real64" />
+						<Property Name="Min" Value="0" Type="Real64" />
+						<Property Name="RTPCRamping" Value="2" Type="int16" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SIMVAR_TURB_ENG_N1_2" ID="{B1E1A200-304B-4154-8001-000000000002}">
+					<Comment>TURB ENG N1:2 Percent, ACCEL-02</Comment>
+					<PropertyList>
+						<Property Name="FilterTimeDown" Value="0.42" Type="Real64" />
+						<Property Name="FilterTimeUp" Value="0.25" Type="Real64" />
+						<Property Name="InitialValue" Value="0" Type="Real64" />
+						<Property Name="Max" Value="120" Type="Real64" />
+						<Property Name="Min" Value="0" Type="Real64" />
+						<Property Name="RTPCRamping" Value="2" Type="int16" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SIMVAR_TURB_ENG_N1_3" ID="{B1E1A200-304B-4154-8001-000000000003}">
+					<Comment>TURB ENG N1:3 Percent, ACCEL-02</Comment>
+					<PropertyList>
+						<Property Name="FilterTimeDown" Value="0.42" Type="Real64" />
+						<Property Name="FilterTimeUp" Value="0.25" Type="Real64" />
+						<Property Name="InitialValue" Value="0" Type="Real64" />
+						<Property Name="Max" Value="120" Type="Real64" />
+						<Property Name="Min" Value="0" Type="Real64" />
+						<Property Name="RTPCRamping" Value="2" Type="int16" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="D30KU_COCKPIT_DOOR" ID="{B1E1A400-304B-4154-8001-000000000001}">
+					<Comment>LocalVar T154_anim_cockpit_door (-0.8..+1.0, DOOR-01)</Comment>
+					<PropertyList>
+						<Property Name="FilterTimeDown" Type="Real64" Value="0.18" />
+						<Property Name="FilterTimeUp" Type="Real64" Value="0.18" />
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="2" />
+						<Property Name="Min" Type="Real64" Value="-1" />
+						<Property Name="RTPCRamping" Type="int16" Value="2" />
+					</PropertyList>
+				</GameParameter>
 			</ChildrenList>
 		</WorkUnit>
 	</GameParameters>

@@ -1,5 +1,70 @@
 # Tu154M · журнал испытаний DEV-01, LIVE-01, ВСУ и двигателей
 
+## DOOR-01 · 15.12.2026 13:01 MSK · двусторонний барьер двери кабины пилотов (`D30KU_COCKPIT_DOOR`) · VERIFIED ON DISK, NOT TESTED IN SIM
+
+- **Продвижение после одобрения пользователем:** стратегия A (Dual-Path Bulkhead Crossfade, `door01_build.py` `51aa0f62…`) перенесена в активный `Wwise03-R1B-Long2x` и DEV `PackageSources/Audio` (`DEV source All`). `TU154M_2024_ext.xml` (`af3caacd…`), `Packages/` и все 76 WAV в `Originals/SFX` не тронуты.
+- **Архив отката SPACE-02:** `Long2x-Rollback/Wwise03-R1B-Long2x-SPACE02` (`sound.xml` `6ba99512…`, PCK `a9ea2bfc…`). Откат: `python -B wwise_current.py SPACE02` (также доступны `ACCEL02`, `GPUV4`).
+- **Хеши активного проекта и DEV source (`DEV source All`):**
+  - `sound.xml`: `421d8fad1f6238e79a0a9ea12b4639d8b57c94b26ac69886a982e737de5875d7` (821254 Б; ровно +16 `<WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />` на внутренних событиях)
+  - `D30KU_Tu154M.PC.PCK`: `58ec28ebc16eddc981a71a0d1537d3df56206ca2f035175f2bc2e6bd00b83db2` (13421710 Б; **76/200 медиа**, 19 Events [`16` внутри `MaxAttenuation="45"`, `3` наружных GPU `100`], 18 GameParameters; пересборка на месте и `wwise_current.py rebuild-test` совпали побайтно)
+  - `GeneratedSoundBanks/Windows/D30KU_Tu154M.xml`: `0ead059e2fcec1f0b1dc41d02c0bab4eb51f0528ee8e56f76a28c341abe8d80b` (25988 Б)
+  - `Attenuations/D30KU_Tu154M.wwu`: `9e25fb02…` (10 ShareSet 45 м), `Game Parameters/D30KU_Tu154M.wwu`: `2e03a474…` (`D30KU_COCKPIT_DOOR` `RTPCRamping=2` `0.18/0.18 с`), `Actor-Mixer`: `0ce28f51…` (Virtual Voice `BelowThresholdBehavior=2` / `Play from elapsed time`).
+- **Офлайн-демо (`door01_demo.py` `53de16bf…`, 48 кГц стерео PCM16, −22 LUFS, без клиппинга):**
+  - [DOOR-01-cockpit-FE.wav](EngineAcousticV2/DOOR-01-cockpit-FE.wav) (`5ef54406…`, 33 с, пик −8.82 dBFS): место БИ (закрыта Δ=`0.000 дБ` к SPACE-02; мёртвая зона ручки `−0.80..+0.10` `max|diff|=0.000000`; открытие `+0.10..+1.00`: ВСУ `+5.49 дБ`, 3 двигателя `+2.22 дБ` [HF/LF `+2.85 дБ`], РАП `0.00 дБ`).
+  - [DOOR-01-cabin-check.wav](EngineAcousticV2/DOOR-01-cabin-check.wav) (`39528d00…`, 27 с, пик −9.81 dBFS): передний салон (`Z=+15 м`) РАП `+4.31 дБ` при открытии, ВСУ/двигатели `0.00 дБ`; хвост (`Z=−11.5 м`) ВСУ/двигатели `0.000 дБ` (`max|diff|=0.000000`, кроссфейд `cos²/sin²` без всплеска на полуоткрытии).
+  - [DOOR-01-walk-through-door.wav](EngineAcousticV2/DOOR-01-walk-through-door.wav) (`92e23613…`, 29 с, пик −10.18 dBFS) и [DOOR-01-graph.png](EngineAcousticV2/DOOR-01-graph.png) (`0a4c07e1…`): проверены, проход через перегородку `Z=+17.59 м`.
+- **Проверки:** `wwise03_check.py --self-test` PASS (13/13), `wwise03_check.py` PASS на `GPUV4`/`ACCEL02`/`SPACE02`/`All`, `wwise_current.py test` PASS (`All↔SPACE02↔ACCEL02↔GPUV4…`), `wwise_current.py rebuild-test` PASS (`58ec28eb…`), `door01_check.py` PASS.
+
+## SPACE-02 · 15.12.2026 07:18 MSK · пространственность кабина→салон→хвост (E1/E2/E3, ВСУ, РАП) · VERIFIED ON DISK, NOT TESTED IN SIM
+
+- **Причина и решение:** устранена плоская 3 м кривая `aircraft_player_inside_3m_spread60` (0 дБ, без LPF). В `Wwise03-R1B-Long2x/Attenuations/D30KU_Tu154M.wwu` (`3d4680b2…`) созданы 4 ShareSet затухания 45 м (`d30ku_inside_eng_air_45m`, `d30ku_inside_eng_body_45m`, `d30ku_inside_apu_45m`, `d30ku_inside_gpu_45m`) с кривыми `VolumeDry`, `LowPassFilter` и `Spread`; все 76 WAV в `Originals/SFX` остались побайтно неизменными.
+- **Калибровка места БИ `(0, 0.76, +18.19 м)` (`Δ = 0.000 дБ` к ACCEL-02 / GPU V4):** E1/E3 (`d=31.93 м`: air `+8.5` / body `+4.5 дБ`), E2 (`d=36.39 м`: air `+9.5` / body `+5.0 дБ`), ВСУ (`d=37.70 м`: `+10.0 дБ`), РАП (`d=4.24 м`: плато `0.0 дБ` до 5 м, LPF 0% → 35% в хвосте, спад до −13 дБ в хвосте). Координаты в `sound.xml`: `e2_inside_continuous` `Z=-18.2`, `apu_inside_rpm` `Z=-19.5`, `gpu_v4_*_inside` `(1.72, -2.98, 19.22)`.
+- **Хеши активного проекта и DEV source (`DEV source All`):**
+  - `sound.xml`: `6ba99512c20f8468735aea8f734382bbce4a7d10cdafb8f48eb26e6bef5cc9d4` (819894 Б)
+  - `D30KU_Tu154M.PC.PCK`: `a9ea2bfc8b93aafec99280ae27475a4565a875b97663d5b270becf6b80271969` (13313606 Б; 76/200 медиа, 19 Events, 17 RTPC; все 16 внутренних событий `MaxAttenuation="45"`, 3 наружных GPU `MaxAttenuation="100"`)
+  - `GeneratedSoundBanks/Windows/D30KU_Tu154M.xml`: `09d4e8126de8667cc06cdaf9345a6b733e4a67c0ce071382ca8b29fbc308d39a` (25879 Б)
+  - `TU154M_2024_ext.xml` (`af3caacd…`) и `Packages/` не тронуты.
+- **Архив отката ACCEL-02:** `Long2x-Rollback/Wwise03-R1B-Long2x-ACCEL02` (`sound.xml` `a899f2d4…`, PCK `d5e40fb9…`). Откат: `python -B wwise_current.py ACCEL02` (или `GPUV4`).
+- **Проверки:** `space02_build.py --promote` (двойная детерминированная пересборка PASS), `wwise03_check.py --self-test` PASS (11/11), `wwise_current.py test` PASS (`All↔ACCEL02↔GPUV4…`), `wwise_current.py rebuild-test` PASS (`a9ea2bfc…`). Офлайн-демо SPACE-02 и проверка в симе ожидаются.
+
+## ACCEL-02 · 15.12.2026 06:59 MSK · продвижение в `Wwise03-R1B-Long2x` и DEV `PackageSources/Audio` · VERIFIED ON DISK, NOT TESTED IN SIM
+
+- **Продвижение после одобрения пользователем:** проверенный кандидат ACCEL-02 перенесён в активный `Wwise03-R1B-Long2x` и переключён в DEV `PackageSources/Audio` (`wwise_current.py All`). `TU154M_2024_ext.xml` (GPU V4 RPN) и `Packages/` не изменялись.
+- **Архив отката GPU V4 (`3e3b200`):** создан `Long2x-Rollback/Wwise03-R1B-Long2x-GPUV4` (`Stage/sound.xml` `a878738e…`, `Stage/D30KU_Tu154M.PC.PCK` `2c3a1b89…`, `Stage.json`). Откат: `python -B wwise_current.py GPUV4`.
+- **Хеши активного проекта и DEV source (`DEV source All`):**
+  - `sound.xml`: `a899f2d475c98659893492064e85bc39c8db263ed6c053f4fa93ac4df4e90ccc` (819736 Б)
+  - `D30KU_Tu154M.PC.PCK`: `d5e40fb93949f1a9a0e0e84e1f8cfdb3e5c1c44d8d2f85e047428f039d4fdda2` (13312493 Б; 76/200 медиа, 19 Events, 17 RTPC; пересборка на месте и `wwise_current.py rebuild-test` совпали побайтно)
+  - `GeneratedSoundBanks/Windows/D30KU_Tu154M.xml`: `6aa501ed35e4fe8a06c088523e3180d4f587ae7666a09e8dc794d7a131069e32` (25806 Б)
+- **Проверки:** `wwise03_check.py --self-test` PASS (11/11), `wwise03_check.py` PASS на `GPUV4` и `All` (1855 инвариантов W2), `wwise_current.py test` PASS (полный цикл переключений с `GPUV4`), `wwise_current.py rebuild-test` PASS.
+- **Чек-лист приёмки в симе:** Build and Mount → Projector Stop → Start → `dev_project.py check` → смена самолёта → проверить с места БИ: (1) запуск Long2x и МГ без изменений; (2) плавный переход 60.6→68% N2 без провала; (3) асинхронное триммирование 3 двигателей и инерция свиста (`FilterTimeUp=0.25 / FilterTimeDown=0.42 с`); (4) мягкий S-канал №2; (5) запас шины на взлётном (N1=N2=100%, `int_G=1.0`) и плавный возврат к МГ.
+
+## ACCEL-02 · 15.12.2026 06:46 MSK · независимый разгон 3 двигателей (кандидат Wwise) · VERIFIED ON DISK
+
+- **Кандидат (`C:\Users\chege\.bb\thread-storage\thr_kiad35ezth\ACCEL-02-candidate`, сборка `accel02_build.py` `5d7765f9…`):** построен поверх неизменённого `Wwise03-R1B-Long2x` (`3e3b200`). Активный DEV (`PackageSources/Audio`) не тронут (`wwise_current.py status` → `DEV source All`, `dev_project.py check` PASS 1022 WAV).
+- **Банк и инварианты (`accel02_check.py` `055a5ab1…` PASS, 0 ошибок / 0 предупреждений):**
+  - `Stage/sound.xml` (`a899f2d475c98659893492064e85bc39c8db263ed6c053f4fa93ac4df4e90ccc`, 819736 Б): ровно +3 добавления `<WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="{1,2,3}" RTPCName="SIMVAR_TURB_ENG_N1_{1,2,3}" />` внутри `e{1,2,3}_inside_continuous`; остальные `<Sound>` канонически идентичны V4.
+  - `Stage/D30KU_Tu154M.PC.PCK` (`d5e40fb93949f1a9a0e0e84e1f8cfdb3e5c1c44d8d2f85e047428f039d4fdda2`, 13312493 Б): валидный `AKPK`/`BKHD` v145, без `Master Audio Bus`, **76/200 медиа** (31 V4 + 45 ACCEL-02; удалены 33 legacy high-power Sound / 30 WAV; 0 коллизий ID), 19 Events, 17 GameParameters (`SIMVAR_TURB_ENG_N1_{1,2,3}`: `RTPCRamping=2`, `FilterTimeUp=0.25 с`, `FilterTimeDown=0.42 с`; `N2_{1,2,3}` без сглаживания).
+  - Детерминированная пересборка во временный каталог дала побайтно идентичные `sound.xml`, `D30KU_Tu154M.PC.PCK`, `ACCEL-02.json`, `.wwu` и `FlightSim.mediaid`. Все 45 новых WAV: 48 кГц моно PCM16, max peak `−2.62 dBFS`, max wrap `2.42× step_std`.
+- **Офлайн-демо (`accel02_demo.py` `d3a327c2…`, 48 кГц стерео PCM16, −22 LUFS, без клиппинга):**
+  - [ACCEL-02-sweep-AB.wav](EngineAcousticV2/ACCEL-02-sweep-AB.wav) (`ab8c792d…`, 37 с, peak `−7.43 dBFS`): разгон N2 59.9→100% / N1 23.6→100%, V4 (00:00) vs ACCEL-02 (после 1 с паузы).
+  - [ACCEL-02-async-3eng.wav](EngineAcousticV2/ACCEL-02-async-3eng.wav) (`047873c5…`, 26 с, peak `−8.62 dBFS`): асинхронный разгон и триммирование №3 с биениями и инерцией N1 (`+1.3% N1` пиковое запаздывание).
+  - [ACCEL-02-engines-E1-E2-E3.wav](EngineAcousticV2/ACCEL-02-engines-E1-E2-E3.wav) (`9feb7e63…`, 38 с, peak `−6.87 dBFS`): сольный разгон E1, E2 (S-канал), E3.
+  - [ACCEL-02-graph.png](EngineAcousticV2/ACCEL-02-graph.png) (`02fa103a…`): проверен визуально (3 панели, без наложений).
+- **Объективные метрики симуляции Wwise (`int_G=0.76`, `master_cut=0`):**
+  - Совпадение МГ @ N2=60.0%, N1=23.6%: E1 `−16.453`, E2 `−15.948`, E3 `−15.543`, sum3 `−11.252 dBFS`, расхождение с V4 `0.000 дБ` по всем каналам.
+  - Минимальный спад ниже МГ на `N2 ∈ [60.6, 100]%`: `0.00 дБ` (устранён спад V4: E1 `−21.71`, E2 `−59.98`, E3 `−20.58`, sum3 `−22.73 дБ`). Рост МГ → взлётный: E1 `+8.62`, E2 `+8.74`, E3 `+7.97`, sum3 `+8.29 дБ`.
+  - S-канал №2 на взлётном vs mean(E1, E3): `−2.86 дБ` @ 2.3 кГц, `−4.48 дБ` (2.5–5 кГц), `−4.84 дБ` (5–10 кГц), `+0.49 дБ` (20–250 Гц).
+  - Независимость двигателей (разгон E3): `max|diff| = 0.000000` на E1 и E2.
+  - Внутренний 32-bit float уровень 3 двигателей на взлётном до глобальной шины MSFS (`int_G=0.76`): stereo RMS `−5.88 dBFS` / peak `+6.16 dBFS` (для сравнения, МГ V4: `−14.29 dBFS` RMS / `−1.95 dBFS` peak); проверить запас шины в симе на взлётном при `int_G=1.0`.
+- **Статус:** прослушивание демо и решение о переносе в DEV OPEN.
+
+## ACCEL-01 · 15.12.2026 06:17 MSK · разгон в салоне · VERIFIED ON DISK
+
+- По уточнению пользователя запись fd06535a… сделана в салоне напротив правого двигателя. Прежняя классификация REF-EXT (2) ошибочна. Фрагмент 18–50 с содержит переход 859 → 1575 → 1333 → 2315 Гц. Между 34 и 37 с линии перекрываются, однозначной идентификации двигателей нет.
+- Стерео 48 кГц, PCM16. В локальном ACCEL-01-AB.wav запись 00:00–00:32 и синтез 00:33–01:05 выровнены до −22,0 LUFS, истинные пики −13,2 и −9,4 дБ. В окне 44–50 с у записи 2316/4638 Гц, у модели 2318/4634 Гц. В окне 34–36 с наиболее сильная линия в полосе 4,2–4,9 кГц отличается (4262 и 4604 Гц). См. [измерения](EngineAcousticV2/ACCEL-01-metrics.csv).
+- Прямой разгон 20 с, пик −6,3 дБ, максимальное падение среднего уровня между соседними окнами 0,5 с около 1,14 дБ. Все 30 циклов по 8 с проверены на стыках. Отношение сигнала к ошибке повторного рендера из PCM16 после выравнивания уровня 78,4 дБ.
+- Текущий E3 Inside в Long2x при фиксированных int_G=0,76, master_cut=0 даёт расчётный спад 20,6 дБ между 60 и 66% N2 по сумме мощностей WAV с учётом Volume RTPC. Это оценка до обработки в симуляторе. Новый звук в Wwise не загружен. Слуховая оценка двух демо OPEN.
+
 14.12.2026 23:10 MSK. Пользователь принял GPU V4 («Все работает») — VERIFIED IN SIM. `dev_project.py check` PASS (1022 WAV); SHA256 `sound.xml` (`a878738e…`, 819436 Б), `D30KU_Tu154M.PC.PCK` (`2c3a1b89d61d1a1fc311e01dc88b194b08881ed0af0f7b1e2129e9e797e1238f`, 11504585 Б) и `TU154M_2024_ext.xml` (`af3caacd…`, 146044 Б) совпали в DEV source, `Packages` и `VFSProjection`. Нативный ModelBehavior RPN `ASOBO_GT_Update` (20 Гц, `L:D30KU_GPU_HEARTBEAT` подтверждён в SimConnect ~28 Гц) ведёт конечный автомат `OFF→IDLE↔RAMP_UP→RUN↔RAMP_DOWN→IDLE→OFF` без автоотключения на спавне и оценивает нагрузку по реальным потребителям Ту-154М (`vu6`, `inverters`, `po`, `pts`, `air_cond`, `lights`, `boosters`, распределение при включённых генераторах ВСУ/двигателей). 10 WAV GPU (4 stereo Cockpit V3 + 4 mono Exterior + 2 слоя нагрузки 45–180/400 Гц, источник Freesound #615556 CC BY 4.0) в Wwise (61/200 медиа, 19 Events, 14 RTPC; все 51 WAV и 54 объекта двигателей/ВСУ без изменений). Калибровка: Cockpit IDLE `−30.59` / RUN light `−27.96` / med `−24.89` / heavy `−20.94 dBFS` (Peak `−9.35 dBFS`), Exterior (2 м) IDLE `−25.01` / RUN light `−20.21` / heavy `−13.77 dBFS` (Peak `−1.13 dBFS`), бесшовный линейный наклон в дБ на 4 рампах. Проверки `wwise03_check.py`, `wwise_current.py test`, `rebuild-test` и `test_gpu_v4_rpn.py` PASS. Демо: `EngineAcousticV2/GPU-V4-preview.wav`, `GPU-V4-graph.png`.
 
 14.12.2026 22:08 MSK. Пользователь принял правки Long2x All (−2.0 дБ пик свиста компрессора на N2=50.5%, +4.0 дБ воспламенение и `engine_body_idle` для E1/E2/E3) — VERIFIED IN SIM. `dev_project.py check` PASS (1025 WAV); SHA256 `sound.xml` (`15649045…`, 817512 Б) и `D30KU_Tu154M.PC.PCK` (`3c7eaf888e40bdbc394c60631c63142e61878dcacaf447f949e1e67c8473cbc7`, 8551140 Б) совпали в DEV source, `Packages` и `VFSProjection`. DATA-чанк банка (8522119 Б) побайтно идентичен `81c86b9` (51 WAV без изменений), изменены ровно 12 объектов Sound в `D30KU_Tu154M.wwu`. Офлайн-сравнение по `ENG01-133417.csv`: пик 3.2–4.8 кГц снижен на E1 −1.89 / E2 −1.84 / E3 −1.90 дБ, полоса 60–400 Гц на воспламенении (E1) +4.00 дБ и на МГ (N2 ≥ 59.5%) E1 +3.95 / E2 +4.00 / E3 +3.94 дБ (`EngineAcousticV2/Long2x-m2dB-AB.wav`, `Long2x-m2dB-E1-E2-E3.wav`, `Long2x-m2dB-graph.png`). Откат `All → Long2xOrig → All → E1 → All → R1B → All` на копии и чистая пересборка `wwise_current.py rebuild-test` PASS.
@@ -220,6 +285,8 @@ FFmpeg ebur128, стерео. В симе 125–133 с −26,1 LUFS, 185–195 �
 В ENG02B по отсчётам N2 пороги через 1,33 и 2,32 с после устойчивого горения. Neon подтвердил интервал около 1 с. При пуске №1 из кабины с прежним миксом и ВСУ отметить исчезновение, сохранение у начала движения EGT или сдвиг цика на 1–2 с. При воспламенении выше 23,5% тест не изолирует вход слоя. Откат `python -B live_xml.py idle-restore`, пересобрать по §4 MASTER RUNBOOK, сверить 50820261… и сменить самолёт.
 
 ## REF-EXT · 13.12.2026 · наружный взлёт
+
+> Исправление от 15.12.2026. Только (1) относится к наружному пролёту. Файл (2) — запись из салона у двигателя №3, см. ACCEL-01. Не использовать (2) для вывода о внешней направленности или доплеровском сдвиге.
 
 Hydrogen сверил архивы и карту слоёв, Neon Medium оценил спектр и стерео. Координатор проверил ключевые замеры. Вложения совпали с MP3 (1) и (2) в Исходники/Референсы (SHA256 6c3df12f… и fd06535a…). График BB_THREAD_STORAGE/REF-EXT.png. FFmpeg float32, 24 кГц, RMS стерео по 1 с, Welch моносуммы с окном 1 с.
 

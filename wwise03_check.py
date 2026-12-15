@@ -138,6 +138,37 @@ GPU_V4_XML_EVENTS = {
     "gpu_v4_ramp_up_outside": ("Outside", "gpu_v4_ramp_up_outside"),
     "gpu_v4_ramp_down_outside": ("Outside", "gpu_v4_ramp_down_outside"),
 }
+ACCEL02_GPS = [
+    "SIMVAR_TURB_ENG_N1_1",
+    "SIMVAR_TURB_ENG_N1_2",
+    "SIMVAR_TURB_ENG_N1_3",
+]
+DOOR01_GP = "D30KU_COCKPIT_DOOR"
+DOOR01_LVAR = "T154_anim_cockpit_door"
+
+
+def is_accel02_n1_rtpc(elem: ET.Element, eng_idx: int) -> bool:
+    return (
+        elem.tag == "WwiseRTPC"
+        and elem.attrib
+        == {
+            "SimVar": "TURB ENG N1",
+            "Units": "PERCENT",
+            "Index": str(eng_idx),
+            "RTPCName": f"SIMVAR_TURB_ENG_N1_{eng_idx}",
+        }
+        and not (elem.text or "").strip()
+        and len(list(elem)) == 0
+    )
+
+
+def is_door01_rtpc(elem: ET.Element) -> bool:
+    return (
+        elem.tag == "WwiseRTPC"
+        and elem.attrib == {"LocalVar": DOOR01_LVAR, "RTPCName": DOOR01_GP}
+        and not (elem.text or "").strip()
+        and len(list(elem)) == 0
+    )
 
 
 def is_legacy_gpu_entry(elem: ET.Element) -> bool:
@@ -353,6 +384,58 @@ def validate_wwise03(
         if len(found[k]) != 1:
             report.errors.append(f"Expected exactly 1 WWISE-03 '{k}' entry, found {len(found[k])}")
 
+    # Detect optional ACCEL-02 N1 RTPCs on e{1,2,3}_inside_continuous
+    has_accel02 = any(
+        any(r.attrib.get("SimVar") == "TURB ENG N1" or r.attrib.get("RTPCName", "").startswith("SIMVAR_TURB_ENG_N1_")
+            for r in found[f"e{i}_continuous"][0].findall("WwiseRTPC"))
+        for i in (1, 2, 3)
+        if len(found[f"e{i}_continuous"]) == 1
+    )
+    if has_accel02:
+        for i in (1, 2, 3):
+            if len(found[f"e{i}_continuous"]) == 1:
+                ct = found[f"e{i}_continuous"][0]
+                n1_matches = [r for r in ct.findall("WwiseRTPC") if is_accel02_n1_rtpc(r, i)]
+                n1_any = [
+                    r for r in ct.findall("WwiseRTPC")
+                    if r.attrib.get("SimVar") == "TURB ENG N1"
+                    or r.attrib.get("RTPCName", "").startswith("SIMVAR_TURB_ENG_N1_")
+                ]
+                if len(n1_matches) != 1 or len(n1_any) != 1:
+                    report.errors.append(
+                        f"e{i}_continuous: ACCEL-02 requires exact 1 <WwiseRTPC SimVar='TURB ENG N1' "
+                        f"Units='PERCENT' Index='{i}' RTPCName='SIMVAR_TURB_ENG_N1_{i}'/>"
+                    )
+
+    # Detect optional DOOR-01 cockpit door RTPC on inside Wwise events
+    inside_keys = [
+        f"e{i}_{kind}" for i in (1, 2, 3) for kind in ("starter", "ignition", "shutdown", "continuous")
+    ] + ["apu_inside"] + (["gpu_v4_inside", "gpu_v4_ramp_up_inside", "gpu_v4_ramp_down_inside"] if has_gpu_v4 else [])
+    has_door01 = any(
+        any(r.attrib.get("LocalVar") == DOOR01_LVAR or r.attrib.get("RTPCName") == DOOR01_GP
+            for r in found[k][0].findall("WwiseRTPC"))
+        for k in inside_keys
+        if len(found[k]) == 1
+    )
+    if has_door01:
+        for k in inside_keys:
+            if len(found[k]) == 1:
+                el = found[k][0]
+                d_matches = [r for r in el.findall("WwiseRTPC") if is_door01_rtpc(r)]
+                d_any = [
+                    r for r in el.findall("WwiseRTPC")
+                    if r.attrib.get("LocalVar") == DOOR01_LVAR or r.attrib.get("RTPCName") == DOOR01_GP
+                ]
+                if len(d_matches) != 1 or len(d_any) != 1:
+                    report.errors.append(
+                        f"{k}: DOOR-01 requires exact 1 <WwiseRTPC LocalVar='{DOOR01_LVAR}' RTPCName='{DOOR01_GP}'/>"
+                    )
+        if has_gpu_v4:
+            for gk in ("gpu_v4_outside", "gpu_v4_ramp_up_outside", "gpu_v4_ramp_down_outside"):
+                if len(found[gk]) == 1:
+                    if any(r.attrib.get("RTPCName") == DOOR01_GP for r in found[gk][0].findall("WwiseRTPC")):
+                        report.errors.append(f"{gk}: outside GPU event must NOT carry {DOOR01_GP}")
+
     # 4. Validate E2 and E3 Inside by exact analogy with E1 (E1 itself is checked by baseline invariance)
     for i in (2, 3):
         if len(found[f"e{i}_starter"]) == 1:
@@ -395,9 +478,12 @@ def validate_wwise03(
             req = ct.find("Requires")
             if req is None or req.attrib.get("SimVar") != f"TURB ENG N2:{i}" or req.find("Range") is None:
                 report.errors.append(f"e{i}_continuous: missing <Requires SimVar='TURB ENG N2:{i}'> with <Range>")
+            req_rtpcs = {f"SIMVAR_TURB_ENG_N2_{i}", f"D30KU_T154SND_E{i}_INT_G", "D30KU_T154SND_MASTER_CUT"}
+            if has_accel02:
+                req_rtpcs.add(f"SIMVAR_TURB_ENG_N1_{i}")
             validate_rtpcs(
                 ct,
-                {f"SIMVAR_TURB_ENG_N2_{i}", f"D30KU_T154SND_E{i}_INT_G", "D30KU_T154SND_MASTER_CUT"},
+                req_rtpcs,
                 report,
                 f"e{i}_continuous",
             )
@@ -426,7 +512,24 @@ def validate_wwise03(
             apu_rpm_rtpc = var_map[APU_RPM_LVAR]
             report.info.append(f"APU Inside OK: event={apu_event_full}, RPM RTPC={apu_rpm_rtpc}")
 
-    # 6. Validate PCK (13 events + all RTPCs + BKHD 145 + no Master Audio Bus)
+    # 5b. Validate optional 3D coordinates on GPU V4 Inside (SPACE-02)
+    if has_gpu_v4:
+        for gk in ("gpu_v4_inside", "gpu_v4_ramp_up_inside", "gpu_v4_ramp_down_inside"):
+            if len(found[gk]) == 1:
+                el = found[gk][0]
+                pos_keys = [k for k in ("PositionX", "PositionY", "PositionZ") if k in el.attrib]
+                if pos_keys and len(pos_keys) != 3:
+                    report.errors.append(f"{gk}: partial 3D coordinates {pos_keys} (expected all 3 PositionX/Y/Z)")
+                elif len(pos_keys) == 3:
+                    for pk in pos_keys:
+                        try:
+                            val = float(el.attrib[pk])
+                            if not (-100.0 <= val <= 100.0):
+                                report.errors.append(f"{gk}: out-of-range {pk}={val}")
+                        except ValueError:
+                            report.errors.append(f"{gk}: non-numeric {pk}={el.attrib[pk]!r}")
+
+    # 6. Validate PCK (13/19 events + all RTPCs + BKHD 145 + no Master Audio Bus)
     pck_files = sorted(p for p in test_dir.iterdir() if p.is_file() and p.name.lower().endswith(".pck"))
     expected_pck = f"{BANK_NAME}.PC.PCK"
     matched = [p for p in pck_files if p.name == expected_pck]
@@ -436,7 +539,7 @@ def validate_wwise03(
         inspect_pck(
             matched[0],
             ENGINE_EVENTS + [apu_event_full] + (GPU_V4_EVENTS if has_gpu_v4 else []),
-            ENGINE_GPS + [apu_rpm_rtpc] + (GPU_V4_GPS if has_gpu_v4 else []),
+            ENGINE_GPS + [apu_rpm_rtpc] + (GPU_V4_GPS if has_gpu_v4 else []) + (ACCEL02_GPS if has_accel02 else []) + ([DOOR01_GP] if has_door01 else []),
             report,
         )
     extras = [p.name for p in pck_files if p.name != expected_pck]
@@ -476,7 +579,30 @@ def validate_wwise03(
             )
             continue
         for idx, (be, ce) in enumerate(zip(b_keep, c_keep)):
-            if canonical_element(be) != canonical_element(ce):
+            ce_cmp = ce
+            bk = classify_wwise_entry(bs.tag, be)
+            if (has_accel02 and bk == "e1_continuous") or (has_door01 and bk in ("e1_starter", "e1_ignition", "e1_shutdown", "e1_continuous")):
+                ce_cmp = copy.deepcopy(ce)
+                ok_strip = True
+                if has_accel02 and bk == "e1_continuous":
+                    removed_n1 = 0
+                    for child in list(ce_cmp):
+                        if is_accel02_n1_rtpc(child, 1):
+                            ce_cmp.remove(child)
+                            removed_n1 += 1
+                    if removed_n1 != 1:
+                        ok_strip = False
+                if has_door01 and bk in ("e1_starter", "e1_ignition", "e1_shutdown", "e1_continuous"):
+                    removed_d = 0
+                    for child in list(ce_cmp):
+                        if is_door01_rtpc(child):
+                            ce_cmp.remove(child)
+                            removed_d += 1
+                    if removed_d != 1:
+                        ok_strip = False
+                if not ok_strip:
+                    ce_cmp = ce
+            if canonical_element(be) != canonical_element(ce_cmp):
                 report.errors.append(
                     f"Unintended change vs W2 in <{bs.tag}>[{idx}] "
                     f"(ev={be.attrib.get('WwiseEvent')}, fn={be.attrib.get('FileName', '')})"
@@ -579,13 +705,14 @@ def _make_synthetic_pck(
     apu_rtpc: str = "D30KU_APU_RPM",
     omit_name: Optional[str] = None,
     include_master: bool = False,
+    extra_names: Optional[List[str]] = None,
 ) -> None:
     lang_tbl = struct.pack("<I", 0)
     banks_tbl = struct.pack("<I", 1) + b"\x00" * 16
     streams_tbl = struct.pack("<I", 0)
     hdr_sz = 16 + len(lang_tbl) + len(banks_tbl) + len(streams_tbl)
     hdr = b"AKPK" + struct.pack("<IIIII", hdr_sz, 1, len(lang_tbl), len(banks_tbl), len(streams_tbl)) + lang_tbl + banks_tbl + streams_tbl
-    all_names = ENGINE_EVENTS + [f"Play_{BANK_NAME}_{apu_ev}"] + ENGINE_GPS + [apu_rtpc]
+    all_names = ENGINE_EVENTS + [f"Play_{BANK_NAME}_{apu_ev}"] + ENGINE_GPS + [apu_rtpc] + (extra_names or [])
     ids = [fnv1_32(n) for n in all_names if n != omit_name]
     if include_master:
         ids.append(fnv1_32("Master Audio Bus"))
@@ -685,8 +812,52 @@ def run_self_test(baseline_xml: Path) -> int:
             write_xml(d, r)
             _make_synthetic_pck(d / f"{BANK_NAME}.PC.PCK")
 
+        def case_valid_accel02(d: Path) -> None:
+            r = copy.deepcopy(w3_root)
+            for s in r.iter("Sound"):
+                for i in (1, 2, 3):
+                    if s.attrib.get("WwiseEvent") == f"e{i}_inside_continuous":
+                        ET.SubElement(s, "WwiseRTPC", {
+                            "SimVar": "TURB ENG N1", "Units": "PERCENT",
+                            "Index": str(i), "RTPCName": f"SIMVAR_TURB_ENG_N1_{i}",
+                        })
+            write_xml(d, r)
+            _make_synthetic_pck(d / f"{BANK_NAME}.PC.PCK", extra_names=ACCEL02_GPS)
+
+        def case_accel02_wrong_n1_idx(d: Path) -> None:
+            r = copy.deepcopy(w3_root)
+            for s in r.iter("Sound"):
+                for i in (1, 2, 3):
+                    if s.attrib.get("WwiseEvent") == f"e{i}_inside_continuous":
+                        ET.SubElement(s, "WwiseRTPC", {
+                            "SimVar": "TURB ENG N1", "Units": "PERCENT",
+                            "Index": "2" if i == 1 else str(i), "RTPCName": f"SIMVAR_TURB_ENG_N1_{i}",
+                        })
+            write_xml(d, r)
+            _make_synthetic_pck(d / f"{BANK_NAME}.PC.PCK", extra_names=ACCEL02_GPS)
+
+        def case_valid_door01(d: Path) -> None:
+            r = copy.deepcopy(w3_root)
+            for s in r.iter("Sound"):
+                if s.attrib.get("WwiseData", "").lower() == "true" and s.attrib.get("ViewPoint") == "Inside":
+                    ET.SubElement(s, "WwiseRTPC", {"LocalVar": DOOR01_LVAR, "RTPCName": DOOR01_GP})
+            write_xml(d, r)
+            _make_synthetic_pck(d / f"{BANK_NAME}.PC.PCK", extra_names=[DOOR01_GP])
+
+        def case_door01_partial(d: Path) -> None:
+            r = copy.deepcopy(w3_root)
+            for s in r.iter("Sound"):
+                if s.attrib.get("WwiseEvent") == "e1_inside_continuous":
+                    ET.SubElement(s, "WwiseRTPC", {"LocalVar": DOOR01_LVAR, "RTPCName": DOOR01_GP})
+            write_xml(d, r)
+            _make_synthetic_pck(d / f"{BANK_NAME}.PC.PCK", extra_names=[DOOR01_GP])
+
         run_case("pos_valid_wwise03", True, case_valid)
+        run_case("pos_valid_accel02", True, case_valid_accel02)
+        run_case("pos_valid_door01", True, case_valid_door01)
         run_case("neg_mutated_e1", False, case_mutated_e1)
+        run_case("neg_accel02_wrong_n1_idx", False, case_accel02_wrong_n1_idx)
+        run_case("neg_door01_partial", False, case_door01_partial)
         run_case("neg_legacy_e2_leftover", False, case_legacy_e2_leftover)
         run_case("neg_mutated_apu_outside", False, case_mutated_apu_outside)
         run_case("neg_apu_missing_rpm_rtpc", False, case_apu_missing_rpm_rtpc)
@@ -695,7 +866,7 @@ def run_self_test(baseline_xml: Path) -> int:
         run_case("neg_bad_localvar_units", False, case_bad_localvar_units)
         run_case("neg_dup_e2_starter", False, case_dup_e2_starter)
 
-    print(f"SELF-TEST RESULT: {'ALL PASS (9/9)' if failures == 0 else f'FAILURES={failures}'}")
+    print(f"SELF-TEST RESULT: {'ALL PASS (13/13)' if failures == 0 else f'FAILURES={failures}'}")
     return 0 if failures == 0 else 1
 
 
