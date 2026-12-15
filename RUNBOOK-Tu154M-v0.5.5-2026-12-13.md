@@ -338,6 +338,54 @@ Live Tuning: не обещать, что LVAR автоматически умн�
 
 ## 13. Последняя точка входа для агента
 
+### MECH-03 · 15.12.2026 · VERIFIED ON DISK · NOT TESTED IN SIM
+
+- Профиль All — Wwise03-MECH03/Stage и DEV PackageSources/Audio. PCK 2e38a10e462f, XML a9a378320268 и три WAV EXT-02 D. Откат к предыдущей версии через `python -B astra.py rollback EXT`, возврат через `python -B astra.py rollback All`. Резерв .astra/mech01/before-MECH03. Имена All ниже относятся к состоянию на дату записи.
+- Сборка из PANEL-01 + EXT-02 D в новую папку через `python -B mech_build.py .astra/mech01/new-build`. Локальные PCM из .astra/mech01/src по source_map.json, исходники распространять нельзя без проверки прав. Проверить `python -B mech_listen.py Wwise03-MECH03 --out .astra/previews/MECH-03`, затем QUICK и FULL. Сэмплы без двигателей, 150 узлов, общий уровень, XML/WWU и оригиналы, без обработки шин и воспроизведения PCK.
+- Закрылки L/R реагируют на обе стороны хода TRAILING EDGE FLAPS LEFT/RIGHT PERCENT. Выпуск и уборка шасси используют знак производной GEAR TOTAL PCT EXTENDED. Диапазон по модулю 0.01–200 предварительный. Обтекание по проценту и TAS, замки по T154SND_gear_lock, два пространственных пути одного сигнала. Носовая стойка и центры закрылков акустически приближены. T154SND_gear_shake и рычаги сохранены. Схема сигналов .astra/mech01/signals.md описывает также альтернативные one-shot, в All применены циклы движения. [Примеры SDK](https://docs.flightsimulator.com/msfs2024/flighting/content-configuration/sounds/sound-xml-examples/).
+- При доступе к MSFS повторить Build and Mount, Projector Stop → Start и check LIVE, сменить самолёт. Сравнить SimVar с реальным движением и T154_anim_lg_* при T154_HOST_READY, проверить T154SC_MIR. Слушать покой, остановки, реверс хода, оба крыла, нейтраль рычага, обе фиксации без дубля, обжатие, master cut, смену камеры и зависимость от скорости. Сравнить наружную камеру, оба салона, крыло и КВС с двигателями.
+
+### EXT-02 D · 15.12.2026 · принят по сэмплу · VERIFIED ON DISK · NOT TESTED IN SIM
+
+- All — `Wwise03-PANEL01/EXT-02-D/Stage` и DEV PackageSources/Audio. PCK f3d08b798214 без изменений, XML 8e743b683785 и три d30_e{1,2,3}_outside_exhaust_body_d.wav. Авторский Wwise-проект по-прежнему PANEL-01. Его исходный Stage 24e703e46a0b — откат PANEL. Не перепутать с активным Stage.
+- Из корня: `python -B exterior_build.py .astra/new-ext-d` в новую папку. `python -B exterior_check.py .astra/new-ext-d/Stage` проверяет 32 слоя относительно одобренного .astra/previews/EXT-02/EXT-02-D.wav. Исходные 29 WAV берутся из DEV. Исторический рендер C воспроизводится из XML PANEL-01 до EXT. Для офлайн-рендера те же координаты и N2, что в EXT-01. Промежуточные режимы требуют проверки.
+- Проверки `python -B astra.py status`, `python -B astra.py check QUICK`, `python -B astra.py check FULL`. Откат XML и банка `python -B astra.py rollback PANEL`, возврат D `python -B astra.py rollback All`. Старые профили не ссылаются на новые WAV, их не удалять. Неизвестные контрольные суммы блокируют перезапись. Резерв .astra/ext01/before-D.
+- После Build and Mount, Projector Stop → Start и check LIVE проверить три новых WAV в VFS, перезагрузить самолёт. Прослушать №2 отдельно и все три двигателя на 55/80/100% N2, на постоянном радиусе от двигателей и при проходе справа налево. Проверить обе стороны, плавность набора выше 72%, стыки, звук сзади и в кабине.
+
+### PANEL-01 · 15.12.2026 · локально · VERIFIED ON DISK · NOT TESTED IN SIM
+
+- Активный All — Wwise03-PANEL01/FlightSim.wproj, 164/200 медиа, PCK f3d08b798214, XML 24e703e46a0b. WINDOW-01 A сохранён как WINDOW. Сборка панели из WINDOW-01 командой `python -B switch_build.py .astra/new-panel` в новый каталог. Нужны локальные одобренные WAV из .astra/previews (SWITCH-02 C, SWITCH-01 B2, CAP-07 C). Не публиковать проект и DEV PCK до проверки прав.
+- Команды status, check QUICK/FULL и порядок Build and Mount / LIVE ниже сохраняются. Откат DEV — `python -B astra.py rollback WINDOW`, возврат — `python -B astra.py rollback All`. Проверить после смены самолёта повторные тумблеры clk_metal, шаги clk_rot, master cut и старые крышки без дублирования. Индивидуальный профиль по адресу тумблера не включён. Подробности в журнале испытаний.
+- Четыре события CAP-07 C присутствуют в банке. Для замены общего clk_cap нужны полная карта источников, подтверждение порогов и исключение дублей. .astra/switch01/signals.md, signals.json и cap-pilot.xml — локальные материалы. Пробные Upward/Downward по [Sound XML Properties](https://docs.flightsimulator.com/msfs2024/flighting/content-configuration/sounds/sound-xml-properties/) предназначены только для проверки.
+
+### WINDOW-01 A · 15.12.2026 · принято по сэмплу · VERIFIED ON DISK · NOT TESTED IN SIM
+
+- Активный Wwise — `Wwise03-WINDOW01/FlightSim.wproj`, банк All в Stage и DEV PackageSources/Audio. `Wwise03-R1B-Long2x` оставлен без изменений как FILTER (принятая дверь с LPF). Ниже записи до WINDOW-01 используют прежнее значение All.
+- Из корня выполнить `python -B astra.py status`, `python -B astra.py check QUICK`, `python -B astra.py check FULL`. Для новой изолированной сборки из FILTER — `python -B window_build.py .astra/new-window`, затем `python -B window_check.py .astra/new-window`. Требуются локальные WwiseConsole и FilePackager, NumPy, SciPy, ffmpeg, активные исходные WAV и фильтр двери. Конечный каталог должен быть новым.
+- `python -B astra.py preview --windows` повторяет исходное сравнение с места КВС. Для сравнения авторского проекта с A выполнить `python -B window_listen.py Wwise03-WINDOW01 .astra/new-listen`. Записи и measurements.json сохраняются локально. При отсутствии папки эталона скрипт повторяет генерацию и сверяет SHA-256. Сверка оценивает уровни, стереобаланс, спектр и отключение источников. Ограничения см. в журнале.
+- В DevMode выполнить Build and Mount → VFS Projector Stop → Start, затем `python -B astra.py check LIVE`. После PASS сменить самолёт, проверить состояния закрыто → левая → обе → правая → закрыто в кабине, салоне и снаружи. Проверить L:T154_anim_cockpit_window_left/right, ход ручки до 0.20, промежуточный ход 0.20–0.40, сдвиг 0.40–1.00, максимум по телеметрии. При 1.00 звук насыщается. Сверить РАП справа, ВСУ, три двигателя, поток на рулении, отключение питания, смену камеры и независимость двери. Штатные сэмплы механики должны срабатывать один раз.
+- Откат только DEV — `python -B astra.py rollback FILTER`. Вернуть WINDOW-01 A — `python -B astra.py rollback All`. После переключения повторить сборку и монтирование. Для FILTER проверять SDK через dev_project.py check и проекцию вручную, LIVE ожидает только WINDOW-01 A.
+
+### ASTRA · команды из корня проекта · 15.12.2026
+
+Для восстановления контекста достаточно `ASTRA-STATE.md`. Открывать здесь только текущую задачу. Все команды ниже запускаются через `python -B astra.py` из корня, без запуска MSFS.
+
+| Аргументы | Действие |
+| --- | --- |
+| `status` | Определить версии Stage, DEV, Packages и доступной VFS по паре SHA-256 XML/PCK. |
+| `check QUICK` или `check` | Проверить синтаксис изменённых Python, разобрать изменённые поддерживаемые файлы и ключевые входы, сверить текущие пары Stage и DEV All, WWU, метаданные банка, модель, привязки двери и манифест WINDOW-01. |
+| `analyze <файлы>` | Получить локальную сводку XML, WWU, JSON, glTF, GLB или WAV. Флаг `--details` раскрывает списки. `--spectrum` добавляет к WAV оценку спектра по выборке до 16 окон по 4096 кадров. Внешние буферы glTF не анализируются. |
+| `preview` | Воспроизвести принятые WAV с проверкой SHA-256 в новом подкаталоге `.astra/previews/`. Вариант `preview --lpf 52 54 53` создаёт пробные записи по трём фиксированным сценам. Порядок значений — свист, ВСУ, РАП. База A — path, B — фильтр. |
+| `build` | Пересобрать активный Wwise во временной копии, сравнить PCK с эталоном и убрать копию. Постоянная сборка кандидата описана ниже. |
+| `check FULL` | Выполнить локальные проверки исходников, тесты CLI, кэша, развёртывания и GPU, затем полный `--promoted --rebuild-test --check-audition` и независимые проверки door_filter_preview.py и window_listen.py. Требуются локальные Wwise, архивы, GeneratedPCK и SDK Packages. |
+| `check LIVE` | После Build and Mount и перезапуска VFS Projector проверить процесс MSFS 2024, SDK и реальные файлы проекции через `--deployed`. Даже при PASS остаётся проверка на слух после смены самолёта. |
+| `rollback FILTER`, `rollback PATH`, `rollback DOOR01`, `rollback All` | **Меняет DEV PackageSources/Audio.** Проверить текущую пару, переключить с защитой от неизвестных хешей и проверкой результата. All возвращает WINDOW-01 A. Затем повторить Build and Mount и обновление проекции. |
+| `report` | Показать последние локальные результаты каждого режима с временем и HEAD. При изменении файлов повторить нужную проверку. |
+
+Для экспериментов использовать QUICK и локальные A/B или A/B/C. Менять рабочий звук только после выбора пользователя. Перед коммитом принятого варианта выполнять FULL. QUICK и FULL проверяют текущий эталон All. Новые эталонные демо WAV в EngineAcousticV2 по умолчанию игнорируются. После приёмки и проверки прав добавлять только конкретный файл через `git add -f -- <путь>` вместе с генератором. Прежние отслеживаемые WAV сохраняются.
+
+В `.astra/cache/` сохраняются только результаты статического анализа по SHA-256 содержимого, коду, параметрам и версиям среды. При повреждении записи выполняется повторный анализ. Проверки банков, сборки, PCM и развёртывания выполняются заново. Полный текст ошибки последней проверки доступен в `.astra/<режим>.txt`.
+
 **15.12.2026 14:44 MSK · DOOR-01 path с фильтром закрытой двери · принято по сэмплу, VERIFIED ON DISK, NOT TESTED IN SIM.**
 
 Рабочий проект `Wwise03-R1B-Long2x` и DEV source All используют `D30KU_Tu154M.PC.PCK` SHA256 `ac6b634ed484407a668e858cc25002c4c4716f5f29545b655c8225e6e23089a0` (13 422 618 Б), XML `421d8fad…`. Закрытые ShareSet переводят LPF от локального уровня к 53 для свиста, 55 для ВСУ и 54 для РАП. Переход по расстоянию совпадает с зоной компенсации path. Риск — фактический фильтр и проекция в MSFS могут отличаться от офлайн-рендера.

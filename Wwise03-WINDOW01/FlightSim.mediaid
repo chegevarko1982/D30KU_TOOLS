@@ -1,0 +1,1552 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="MediaIDs" SchemaVersion="110">
+  <MediaIDInfo>
+    <MediaIDs>
+      <Language ID="8323075">
+        <File Name="AE_DistantBuilding_MicsFar.wav">
+          <WObject ID="{84593B82-37A8-4206-8A7C-7BFBCD87047A}">
+            <MediaID ID="74039723" />
+          </WObject>
+          <WObject ID="{8CF8C3E0-9350-4608-BE4B-B85308DE04DB}">
+            <MediaID ID="74039723" />
+          </WObject>
+          <WObject ID="{372CD829-DD97-4657-92AC-0F0A45F44D4E}">
+            <MediaID ID="74039723" />
+          </WObject>
+          <WObject ID="{23F37D72-CCD4-47A8-9230-91DF080B63EC}">
+            <MediaID ID="74039723" />
+          </WObject>
+          <WObject ID="{C522245B-F956-4C3D-BEE6-13A60C46CFFD}">
+            <MediaID ID="74039723" />
+          </WObject>
+          <WObject ID="{EB0EBCAD-3C47-4CBD-A911-79926C2BAFAE}">
+            <MediaID ID="74039723" />
+          </WObject>
+          <WObject ID="{9977BE6A-C5C4-4ED3-A72E-7B7842A086B7}">
+            <MediaID ID="74039723" />
+          </WObject>
+          <WObject ID="{DA028BC5-804A-4F85-BFD6-3E90DA2952AD}">
+            <MediaID ID="74039723" />
+          </WObject>
+        </File>
+        <File Name="Bell407_IR_dpa4061.wav">
+          <WObject ID="{D67F5623-BEB7-48BF-8B1A-BCF003B91215}">
+            <MediaID ID="330441550" />
+          </WObject>
+        </File>
+        <File Name="Boom Field Spaces\Metropole 05 50m\Metropole 05 50m FOA.wav">
+          <WObject ID="{5A0E934A-6254-4B7C-A80B-43E7E9776B90}">
+            <MediaID ID="970042124" />
+          </WObject>
+        </File>
+        <File Name="IR_A319_ASOBO_CABIN_2m_DPA4061.wav">
+          <WObject ID="{ADB152A0-2247-47C9-9798-4617810540D9}">
+            <MediaID ID="194322396" />
+          </WObject>
+        </File>
+        <File Name="IR_ANTONOV_AN2_back.wav">
+          <WObject ID="{F186694F-3A46-41BA-8549-577067FF2AFA}">
+            <MediaID ID="544987835" />
+          </WObject>
+        </File>
+        <File Name="IR_ANTONOV_AN2_front.wav">
+          <WObject ID="{1FF7D01F-E106-49AE-BE26-1E9FAC5D5BA8}">
+            <MediaID ID="544620770" />
+          </WObject>
+        </File>
+        <File Name="IR_ANTONOV_AN2_FUMA.wav">
+          <WObject ID="{336056B3-C48F-45C4-A943-0043C2FDB14C}">
+            <MediaID ID="63803944" />
+          </WObject>
+        </File>
+        <File Name="IR_ASK21_ASOBO.wav">
+          <WObject ID="{698F2F39-BF0D-4E6C-82EE-1FAABA78B7B0}">
+            <MediaID ID="557825104" />
+          </WObject>
+        </File>
+        <File Name="IR_AT802_at4022_inside.wav">
+          <WObject ID="{999D86DE-6821-4391-AA38-B85DCD724FF3}">
+            <MediaID ID="1007372979" />
+          </WObject>
+        </File>
+        <File Name="IR_ATR42-600_AT4022.wav">
+          <WObject ID="{D7263029-B703-42C8-9151-19233C4FF68A}">
+            <MediaID ID="231298281" />
+          </WObject>
+          <WObject ID="{3DD5DD71-672B-4B94-AE87-855F4BA1200D}">
+            <MediaID ID="231298281" />
+          </WObject>
+          <WObject ID="{8BECCF3E-0724-4D26-8D50-694A78CAF6AB}">
+            <MediaID ID="231298281" />
+          </WObject>
+          <WObject ID="{C1A58CF4-025E-4F80-A49E-7869BC4F4592}">
+            <MediaID ID="231298281" />
+          </WObject>
+        </File>
+        <File Name="IR_ATR_42-600_Cabin_FUMA.wav">
+          <WObject ID="{574E36EF-A836-45AD-9699-3158B76DEC9B}">
+            <MediaID ID="991885048" />
+          </WObject>
+        </File>
+        <File Name="IR_ATR_42-600_Cockpit_FUMA.wav">
+          <WObject ID="{61A4212A-2A2F-4CC0-A631-C415091D1360}">
+            <MediaID ID="258321128" />
+          </WObject>
+          <WObject ID="{1A5C397B-EE3A-4E27-81C2-0E8C0FFA562D}">
+            <MediaID ID="258321128" />
+          </WObject>
+        </File>
+        <File Name="IR_B737_FUMA.wav">
+          <WObject ID="{0E7471E4-001C-4929-ABFC-EA0CCD2FF905}">
+            <MediaID ID="77985919" />
+          </WObject>
+        </File>
+        <File Name="IR_B737_MAX8.wav">
+          <WObject ID="{BC4E153E-1A11-4536-AF34-ED1CE5CDC145}">
+            <MediaID ID="137512029" />
+          </WObject>
+        </File>
+        <File Name="IR_BARON58_PPP.wav">
+          <WObject ID="{04A1EB21-288C-4889-BEA1-2C918D029813}">
+            <MediaID ID="600867304" />
+          </WObject>
+        </File>
+        <File Name="IR_Baron_G58_FUMA.wav">
+          <WObject ID="{6D87373D-3F17-4F7C-A1A5-78CDDFF37B6A}">
+            <MediaID ID="1041249329" />
+          </WObject>
+        </File>
+        <File Name="IR_BELL407_FUMA.wav">
+          <WObject ID="{28FC2514-032D-4840-8BFA-76FFF895DABC}">
+            <MediaID ID="714842487" />
+          </WObject>
+        </File>
+        <File Name="IR_BONANZA_DYNAMEDION.wav">
+          <WObject ID="{9DF7EBBF-FDBE-43B7-B932-415839EEBE54}">
+            <MediaID ID="326482379" />
+          </WObject>
+        </File>
+        <File Name="IR_BONANZA_G36_FUMA.wav">
+          <WObject ID="{D192998C-5D9F-4977-9C10-A02C12A4B60F}">
+            <MediaID ID="1027318000" />
+          </WObject>
+        </File>
+        <File Name="IR_C152_ASOBO.wav">
+          <WObject ID="{6CDFE03D-0EC7-43D1-A72D-D8CA7180A980}">
+            <MediaID ID="207365925" />
+          </WObject>
+        </File>
+        <File Name="IR_C152_FUMA.wav">
+          <WObject ID="{879F23BD-848F-4FFD-B657-723D2BD63A93}">
+            <MediaID ID="351069130" />
+          </WObject>
+        </File>
+        <File Name="IR_C172_SKYHAWK_ASOBO.wav">
+          <WObject ID="{8C34B3BC-D412-4BC4-91D1-ADB5011B8C12}">
+            <MediaID ID="345029181" />
+          </WObject>
+        </File>
+        <File Name="IR_C172R_ASOBO.wav">
+          <WObject ID="{9D9A6E47-A3E4-4DFF-9D4E-2A16D737F7F5}">
+            <MediaID ID="655849201" />
+          </WObject>
+        </File>
+        <File Name="IR_C172S_FUMA.wav">
+          <WObject ID="{45D8DDEB-DCE0-4DD5-B8E7-473C8EF24734}">
+            <MediaID ID="551561765" />
+          </WObject>
+        </File>
+        <File Name="IR_C208_CARAVAN_PPP.wav">
+          <WObject ID="{5F8F0988-618F-4393-BD5B-E4F5C510C490}">
+            <MediaID ID="392113444" />
+          </WObject>
+        </File>
+        <File Name="IR_C208B_ASOBO_AT4022_V2.wav">
+          <WObject ID="{619D23D4-A9E7-4228-B30F-C43B1890F342}">
+            <MediaID ID="634487144" />
+          </WObject>
+          <WObject ID="{3A4E174C-7EB5-4E9C-B7A6-541A3F2B3761}">
+            <MediaID ID="634487144" />
+          </WObject>
+        </File>
+        <File Name="IR_C208B_ASOBO_DPA4061_V2.wav">
+          <WObject ID="{BC6AA70A-138E-46E0-9F31-F7D097B54F47}">
+            <MediaID ID="813081312" />
+          </WObject>
+        </File>
+        <File Name="IR_CABRI_G2_FUMA.wav">
+          <WObject ID="{8413FAF5-DA38-4B85-BD29-1E0F26CE502A}">
+            <MediaID ID="1016256008" />
+          </WObject>
+        </File>
+        <File Name="IR_CABRIG2_ASOBO.wav">
+          <WObject ID="{57D80C37-8C55-47F8-83B2-785AD994B1F2}">
+            <MediaID ID="704834599" />
+          </WObject>
+        </File>
+        <File Name="IR_CAP10C_BACK_ASOBO.wav">
+          <WObject ID="{3DA9430B-8B86-41C7-ACB0-27AF38FD4E05}">
+            <MediaID ID="899891401" />
+          </WObject>
+        </File>
+        <File Name="IR_CAP10C_FRONT_ASOBO.wav">
+          <WObject ID="{851C453A-1E47-4B3D-8406-5AD959503D1D}">
+            <MediaID ID="310175414" />
+          </WObject>
+        </File>
+        <File Name="IR_CAP10C_FUMA.wav">
+          <WObject ID="{5714D1E9-40EF-4ABF-A4BA-95C05158D2DC}">
+            <MediaID ID="911637322" />
+          </WObject>
+        </File>
+        <File Name="IR_D17S_FUMA.wav">
+          <WObject ID="{C184FE2A-F074-4D51-89EC-8F95E4061837}">
+            <MediaID ID="294769899" />
+          </WObject>
+        </File>
+        <File Name="IR_D18S_FUMA.wav">
+          <WObject ID="{814FE442-DA76-4170-9750-96F2667777D5}">
+            <MediaID ID="211966229" />
+          </WObject>
+        </File>
+        <File Name="IR_DA40_ASOBO.wav">
+          <WObject ID="{A84EDF1E-6AF4-428A-B05A-D6BFA9C86BB4}">
+            <MediaID ID="1003119990" />
+          </WObject>
+        </File>
+        <File Name="IR_DA40_FUMA.wav">
+          <WObject ID="{4E72EB62-FC24-4D0F-BBE1-05632D4527D9}">
+            <MediaID ID="490667305" />
+          </WObject>
+        </File>
+        <File Name="IR_DA62_ASOBO.wav">
+          <WObject ID="{57395750-DBF2-4F05-AE51-7EF9B1A1C042}">
+            <MediaID ID="841200363" />
+          </WObject>
+        </File>
+        <File Name="IR_DA62_FUMA.wav">
+          <WObject ID="{4B7493AC-F7DC-410E-A721-7E1A61AF3DC9}">
+            <MediaID ID="985200198" />
+          </WObject>
+        </File>
+        <File Name="IR_DG1001E_NEO_FUMA.wav">
+          <WObject ID="{74C4A6B4-4E59-4C78-8A02-880C492C10ED}">
+            <MediaID ID="825073977" />
+          </WObject>
+        </File>
+        <File Name="IR_DG_1001E_NEO_ASOBO.wav">
+          <WObject ID="{08F755ED-4C9E-48F0-B57A-F2A1AD5D068F}">
+            <MediaID ID="804160209" />
+          </WObject>
+        </File>
+        <File Name="IR_DR400_120_ASOBO.wav">
+          <WObject ID="{FF150D51-CC18-423A-8CCF-1FBA1A2A303F}">
+            <MediaID ID="295048985" />
+          </WObject>
+        </File>
+        <File Name="IR_DR400_FUMA.wav">
+          <WObject ID="{B7115673-B393-4499-98C5-DE8894C26EB9}">
+            <MediaID ID="496384993" />
+          </WObject>
+        </File>
+        <File Name="IR_DR401_ASOBO.wav">
+          <WObject ID="{E1B23A5A-B1EC-4DE4-8CEA-459DA273DB97}">
+            <MediaID ID="15085474" />
+          </WObject>
+        </File>
+        <File Name="IR_DR401_FUMA.wav">
+          <WObject ID="{9849789A-F5C7-4B6F-8F0D-0FF0A9370E1B}">
+            <MediaID ID="828241175" />
+          </WObject>
+        </File>
+        <File Name="IR_DV20_ASOBO.wav">
+          <WObject ID="{0FEF8526-7C63-48AC-A972-4D351055F4FE}">
+            <MediaID ID="299035505" />
+          </WObject>
+        </File>
+        <File Name="IR_DV20_FUMA.wav">
+          <WObject ID="{B1A0C413-83AE-4B96-B85D-520FC5CA10E6}">
+            <MediaID ID="922398158" />
+          </WObject>
+        </File>
+        <File Name="IR_E330_DYNAMEDION.wav">
+          <WObject ID="{DEE504D5-FBCB-423C-A584-5B2CDFE7E328}">
+            <MediaID ID="774411165" />
+          </WObject>
+        </File>
+        <File Name="IR_E330_FUMA.wav">
+          <WObject ID="{434899C9-C94A-423B-8452-8FBE4180C1D9}">
+            <MediaID ID="371559090" />
+          </WObject>
+        </File>
+        <File Name="IR_FLIGHTDESIGN_CT_ASOBO.wav">
+          <WObject ID="{AFDC1E52-BB5F-42BB-8524-E49347721211}">
+            <MediaID ID="854613416" />
+          </WObject>
+        </File>
+        <File Name="IR_FLIGHTDESIGN_CT_FUMA.wav">
+          <WObject ID="{4AC534A8-D751-49A3-A2EF-DA7B57408EEE}">
+            <MediaID ID="690495219" />
+          </WObject>
+        </File>
+        <File Name="IR_JU52_ASOBO.wav">
+          <WObject ID="{16752951-7E1C-4A1E-BDAC-35211C64A9CE}">
+            <MediaID ID="749531728" />
+          </WObject>
+        </File>
+        <File Name="IR_JU52_FUMA.wav">
+          <WObject ID="{2F10B1D2-1727-4AEC-A27D-3B7004D223E7}">
+            <MediaID ID="659796286" />
+          </WObject>
+        </File>
+        <File Name="IR_KingAir350_FUMA.wav">
+          <WObject ID="{62D4B30F-5D57-4961-9302-9ABD760D9260}">
+            <MediaID ID="257557834" />
+          </WObject>
+        </File>
+        <File Name="IR_KINGAIR350_PPP.wav">
+          <WObject ID="{2238C775-492D-4BC5-AC3A-FE9CBFF3808A}">
+            <MediaID ID="354035720" />
+          </WObject>
+        </File>
+        <File Name="IR_L39_albatros_at4022.wav">
+          <WObject ID="{565CB65B-11F7-4797-81BB-F00E84E09B2A}">
+            <MediaID ID="233122489" />
+          </WObject>
+        </File>
+        <File Name="IR_L39_albatros_dpa4061.wav">
+          <WObject ID="{8263D802-137E-4EA4-B060-BB05EF2090A4}">
+            <MediaID ID="949635014" />
+          </WObject>
+        </File>
+        <File Name="IR_L39_ALBATROS_FUMA.wav">
+          <WObject ID="{D93A53F7-F9BD-497E-BDDE-CACDC7189304}">
+            <MediaID ID="881491225" />
+          </WObject>
+        </File>
+        <File Name="IR_LS8_ASOBO.wav">
+          <WObject ID="{01615CEA-2F2F-4360-92D5-05E1CF8A8575}">
+            <MediaID ID="149953150" />
+          </WObject>
+        </File>
+        <File Name="IR_LS8_FUMA.wav">
+          <WObject ID="{53C95187-41E4-4760-976C-D3BEACC84A4E}">
+            <MediaID ID="516883737" />
+          </WObject>
+        </File>
+        <File Name="IR_P51_MUSTANG_FUMA.wav">
+          <WObject ID="{F329967D-549E-4976-9D18-6921F212C78C}">
+            <MediaID ID="264663031" />
+          </WObject>
+        </File>
+        <File Name="IR_PC6_FUMA.wav">
+          <WObject ID="{4CC414AD-90D5-487A-AE10-6B164F66A1D8}">
+            <MediaID ID="443561635" />
+          </WObject>
+        </File>
+        <File Name="IR_PIPER_J3_BERGERAC_ASOBO.wav">
+          <WObject ID="{227E2A7B-BCCA-472F-8C6A-20AD0A91A905}">
+            <MediaID ID="12659519" />
+          </WObject>
+        </File>
+        <File Name="IR_Pipistrel_Virus_ASOBO.wav">
+          <WObject ID="{81B9B3AF-2EE4-47CC-99DC-AE984598D6D6}">
+            <MediaID ID="836456900" />
+          </WObject>
+        </File>
+        <File Name="IR_PIPISTREL_VIRUS_FUMA.wav">
+          <WObject ID="{AF61AE42-15D0-40EB-8870-9A5184C09871}">
+            <MediaID ID="43222588" />
+          </WObject>
+        </File>
+        <File Name="IR_PITTS_ASOBO.wav">
+          <WObject ID="{08AA07D1-92A9-48D1-99EF-FA7D04DB98F3}">
+            <MediaID ID="538460369" />
+          </WObject>
+        </File>
+        <File Name="IR_PITTS_S2S_FUMA.wav">
+          <WObject ID="{12CA9502-995B-40FE-AEE8-3D0267EC698C}">
+            <MediaID ID="323013174" />
+          </WObject>
+        </File>
+        <File Name="IR_SAVAGE_CUB_FUMA.wav">
+          <WObject ID="{DAC17A03-4E75-4995-A525-0358FD06CB5A}">
+            <MediaID ID="878863876" />
+          </WObject>
+        </File>
+        <File Name="IR_SR22_FUMA.wav">
+          <WObject ID="{1C53526A-56DB-4554-B1E0-C1E95C046D98}">
+            <MediaID ID="983156790" />
+          </WObject>
+        </File>
+        <File Name="IR_T6_Texan_ASOBO.wav">
+          <WObject ID="{059E7615-3940-4F45-A6C1-EC38184C7237}">
+            <MediaID ID="578600325" />
+          </WObject>
+        </File>
+        <File Name="IR_T6_TEXAN_FUMA.wav">
+          <WObject ID="{25A54B62-08F2-48AB-84CB-09DB415BA789}">
+            <MediaID ID="279272814" />
+          </WObject>
+        </File>
+        <File Name="IR_TBM930_DPA4061_FRONT_ASOBO.wav">
+          <WObject ID="{93917A9D-3665-48B2-8B66-434EAC1115A2}">
+            <MediaID ID="798801757" />
+          </WObject>
+        </File>
+        <File Name="IR_TBM930_FUMA.wav">
+          <WObject ID="{BA2421A6-0870-4CD9-9156-13ED6BA42C30}">
+            <MediaID ID="296358843" />
+          </WObject>
+        </File>
+        <File Name="IR_TBM930_MSTC64_BACK_ASOBO.wav">
+          <WObject ID="{712CA4FA-BD54-4044-9BD8-0926B3BEC5A6}">
+            <MediaID ID="456840995" />
+          </WObject>
+          <WObject ID="{3CA7E9A0-049C-4C36-A92A-C34DC30CCFA7}">
+            <MediaID ID="456840995" />
+          </WObject>
+        </File>
+        <File Name="IR_VL3_ASOBO.wav">
+          <WObject ID="{39F2C3D7-950B-4CF4-AECA-DF9AC652354B}">
+            <MediaID ID="475364986" />
+          </WObject>
+        </File>
+        <File Name="IR_VL3_FUMA.wav">
+          <WObject ID="{41551925-97E1-4D4D-A274-40BD41DDEC2B}">
+            <MediaID ID="853281197" />
+          </WObject>
+        </File>
+        <File Name="IR_Xcub_ASOBO.wav">
+          <WObject ID="{A63A5D88-BA55-4A82-8BDF-4D82CEAF9CB4}">
+            <MediaID ID="767317874" />
+          </WObject>
+        </File>
+        <File Name="IR_XCUB_FUMA.wav">
+          <WObject ID="{950BAB9C-C24C-476E-A64F-DB0F1573A6BF}">
+            <MediaID ID="884307300" />
+          </WObject>
+        </File>
+        <File Name="Kittyhawk_IR_SR22.wav">
+          <WObject ID="{C807D00A-A82C-4873-96C4-C3A10336A078}">
+            <MediaID ID="266641650" />
+          </WObject>
+          <WObject ID="{6A412FA2-01D8-48C8-8A45-0489F58DD9E6}">
+            <MediaID ID="266641650" />
+          </WObject>
+        </File>
+        <File Name="Savage IR.wav">
+          <WObject ID="{387B4E9C-8F4B-4F33-9199-54AE6C4A76AB}">
+            <MediaID ID="543770063" />
+          </WObject>
+        </File>
+      </Language>
+      <Language ID="393239870" Name="SFX">
+        <File Name="d30_apu_run_inside_rpm.wav">
+          <WObject ID="{B1E17000-304B-4154-8001-000000000003}">
+            <MediaID ID="821289370" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000017F}">
+            <MediaID ID="821289370" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e1_inside_whine_c1b.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000001A}">
+            <MediaID ID="105441475" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{C1B11001-304B-4154-8001-000000000002}">
+            <MediaID ID="105441475" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e1_left_inside_compressor_harmonics_mid.wav">
+          <WObject ID="{B1E11001-304B-4154-8001-000000000002}">
+            <MediaID ID="871277857" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000008}">
+            <MediaID ID="871277857" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e1_left_inside_engine_body_idle.wav">
+          <WObject ID="{B1E11002-304B-4154-8001-000000000002}">
+            <MediaID ID="775406802" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000000E}">
+            <MediaID ID="775406802" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e1_left_inside_ignition.wav">
+          <WObject ID="{B1E10102-304B-4154-8001-000000000002}">
+            <MediaID ID="1002469063" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="d30_e1_left_inside_low_frequency_bed.wav">
+          <WObject ID="{B1E11003-304B-4154-8001-000000000002}">
+            <MediaID ID="182615158" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000014}">
+            <MediaID ID="182615158" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e1_left_inside_shutdown.wav">
+          <WObject ID="{B1E10202-304B-4154-8001-000000000002}">
+            <MediaID ID="552387280" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="d30_e1_left_inside_starter.wav">
+          <WObject ID="{B1E10013-304B-4154-8001-000000000013}">
+            <MediaID ID="975552134" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="d30_e2_center_inside_compressor_harmonics_mid.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000088}">
+            <MediaID ID="46762937" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E21001-304B-4154-8001-000000000002}">
+            <MediaID ID="46762937" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e2_center_inside_engine_body_idle.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000008E}">
+            <MediaID ID="373526968" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E21002-304B-4154-8001-000000000002}">
+            <MediaID ID="373526968" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e2_center_inside_ignition.wav">
+          <WObject ID="{B1E20102-304B-4154-8001-000000000002}">
+            <MediaID ID="673554175" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="d30_e2_center_inside_shutdown.wav">
+          <WObject ID="{B1E20202-304B-4154-8001-000000000002}">
+            <MediaID ID="247704548" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="d30_e2_center_inside_starter.wav">
+          <WObject ID="{B1E20013-304B-4154-8001-000000000013}">
+            <MediaID ID="178549202" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="d30_e2_inside_whine_c1b.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000094}">
+            <MediaID ID="328297915" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{C1B21001-304B-4154-8001-000000000002}">
+            <MediaID ID="328297915" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e3_inside_whine_c1b.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000114}">
+            <MediaID ID="749562917" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{C1B31001-304B-4154-8001-000000000002}">
+            <MediaID ID="749562917" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e3_right_inside_compressor_harmonics_mid.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000102}">
+            <MediaID ID="450137925" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E31001-304B-4154-8001-000000000002}">
+            <MediaID ID="450137925" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e3_right_inside_engine_body_idle.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000108}">
+            <MediaID ID="823578411" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E31002-304B-4154-8001-000000000002}">
+            <MediaID ID="823578411" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e3_right_inside_ignition.wav">
+          <WObject ID="{B1E30102-304B-4154-8001-000000000002}">
+            <MediaID ID="913345832" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="d30_e3_right_inside_low_frequency_bed.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000010E}">
+            <MediaID ID="640276819" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E31003-304B-4154-8001-000000000002}">
+            <MediaID ID="640276819" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="d30_e3_right_inside_shutdown.wav">
+          <WObject ID="{B1E30202-304B-4154-8001-000000000002}">
+            <MediaID ID="917386584" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="d30_e3_right_inside_starter.wav">
+          <WObject ID="{B1E30013-304B-4154-8001-000000000013}">
+            <MediaID ID="166453600" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_body_1150.wav">
+          <WObject ID="{B1E1A212-304B-4154-8001-000000000002}">
+            <MediaID ID="106000009" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000028}">
+            <MediaID ID="106000009" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_body_1332.wav">
+          <WObject ID="{B1E1A213-304B-4154-8001-000000000002}">
+            <MediaID ID="106000012" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000002C}">
+            <MediaID ID="106000012" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_body_1575.wav">
+          <WObject ID="{B1E1A214-304B-4154-8001-000000000002}">
+            <MediaID ID="106000015" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000030}">
+            <MediaID ID="106000015" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_body_1922.wav">
+          <WObject ID="{B1E1A215-304B-4154-8001-000000000002}">
+            <MediaID ID="106000018" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000034}">
+            <MediaID ID="106000018" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_body_2315.wav">
+          <WObject ID="{B1E1A216-304B-4154-8001-000000000002}">
+            <MediaID ID="106000021" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000038}">
+            <MediaID ID="106000021" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_body_859.wav">
+          <WObject ID="{B1E1A210-304B-4154-8001-000000000002}">
+            <MediaID ID="106000003" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000020}">
+            <MediaID ID="106000003" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_body_995.wav">
+          <WObject ID="{B1E1A211-304B-4154-8001-000000000002}">
+            <MediaID ID="106000006" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000024}">
+            <MediaID ID="106000006" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_tone_1075.wav">
+          <WObject ID="{B1E1A218-304B-4154-8001-000000000002}">
+            <MediaID ID="106000031" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000044}">
+            <MediaID ID="106000031" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_tone_1332.wav">
+          <WObject ID="{B1E1A219-304B-4154-8001-000000000002}">
+            <MediaID ID="106000036" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000004C}">
+            <MediaID ID="106000036" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_tone_1575.wav">
+          <WObject ID="{B1E1A21A-304B-4154-8001-000000000002}">
+            <MediaID ID="106000041" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000054}">
+            <MediaID ID="106000041" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_tone_1727.wav">
+          <WObject ID="{B1E1A21B-304B-4154-8001-000000000002}">
+            <MediaID ID="106000046" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000005C}">
+            <MediaID ID="106000046" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_tone_1922.wav">
+          <WObject ID="{B1E1A21C-304B-4154-8001-000000000002}">
+            <MediaID ID="106000051" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000064}">
+            <MediaID ID="106000051" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_tone_2213.wav">
+          <WObject ID="{B1E1A21D-304B-4154-8001-000000000002}">
+            <MediaID ID="106000056" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000006C}">
+            <MediaID ID="106000056" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_tone_2315.wav">
+          <WObject ID="{B1E1A21E-304B-4154-8001-000000000002}">
+            <MediaID ID="106000061" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000074}">
+            <MediaID ID="106000061" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e1_in_accel_tone_859.wav">
+          <WObject ID="{B1E1A217-304B-4154-8001-000000000002}">
+            <MediaID ID="106000026" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000003C}">
+            <MediaID ID="106000026" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_body_1150.wav">
+          <WObject ID="{B1E1A221-304B-4154-8001-000000000002}">
+            <MediaID ID="106000070" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000A2}">
+            <MediaID ID="106000070" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_body_1332.wav">
+          <WObject ID="{B1E1A222-304B-4154-8001-000000000002}">
+            <MediaID ID="106000073" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000A6}">
+            <MediaID ID="106000073" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_body_1575.wav">
+          <WObject ID="{B1E1A223-304B-4154-8001-000000000002}">
+            <MediaID ID="106000076" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000AA}">
+            <MediaID ID="106000076" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_body_1922.wav">
+          <WObject ID="{B1E1A224-304B-4154-8001-000000000002}">
+            <MediaID ID="106000079" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000AE}">
+            <MediaID ID="106000079" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_body_2315.wav">
+          <WObject ID="{B1E1A225-304B-4154-8001-000000000002}">
+            <MediaID ID="106000082" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000B2}">
+            <MediaID ID="106000082" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_body_859.wav">
+          <WObject ID="{B1E1A21F-304B-4154-8001-000000000002}">
+            <MediaID ID="106000064" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000009A}">
+            <MediaID ID="106000064" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_body_995.wav">
+          <WObject ID="{B1E1A220-304B-4154-8001-000000000002}">
+            <MediaID ID="106000067" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000009E}">
+            <MediaID ID="106000067" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_tone_1075.wav">
+          <WObject ID="{B1E1A227-304B-4154-8001-000000000002}">
+            <MediaID ID="106000092" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000BE}">
+            <MediaID ID="106000092" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_tone_1332.wav">
+          <WObject ID="{B1E1A228-304B-4154-8001-000000000002}">
+            <MediaID ID="106000097" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000C6}">
+            <MediaID ID="106000097" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_tone_1575.wav">
+          <WObject ID="{B1E1A229-304B-4154-8001-000000000002}">
+            <MediaID ID="106000102" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000CE}">
+            <MediaID ID="106000102" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_tone_1727.wav">
+          <WObject ID="{B1E1A22A-304B-4154-8001-000000000002}">
+            <MediaID ID="106000107" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000D6}">
+            <MediaID ID="106000107" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_tone_1922.wav">
+          <WObject ID="{B1E1A22B-304B-4154-8001-000000000002}">
+            <MediaID ID="106000112" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000DE}">
+            <MediaID ID="106000112" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_tone_2213.wav">
+          <WObject ID="{B1E1A22C-304B-4154-8001-000000000002}">
+            <MediaID ID="106000117" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000E6}">
+            <MediaID ID="106000117" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_tone_2315.wav">
+          <WObject ID="{B1E1A22D-304B-4154-8001-000000000002}">
+            <MediaID ID="106000122" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000EE}">
+            <MediaID ID="106000122" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e2_in_accel_tone_859.wav">
+          <WObject ID="{B1E1A226-304B-4154-8001-000000000002}">
+            <MediaID ID="106000087" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-0000000000B6}">
+            <MediaID ID="106000087" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_body_1150.wav">
+          <WObject ID="{B1E1A230-304B-4154-8001-000000000002}">
+            <MediaID ID="106000131" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000122}">
+            <MediaID ID="106000131" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_body_1332.wav">
+          <WObject ID="{B1E1A231-304B-4154-8001-000000000002}">
+            <MediaID ID="106000134" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000126}">
+            <MediaID ID="106000134" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_body_1575.wav">
+          <WObject ID="{B1E1A232-304B-4154-8001-000000000002}">
+            <MediaID ID="106000137" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000012A}">
+            <MediaID ID="106000137" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_body_1922.wav">
+          <WObject ID="{B1E1A233-304B-4154-8001-000000000002}">
+            <MediaID ID="106000140" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000012E}">
+            <MediaID ID="106000140" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_body_2315.wav">
+          <WObject ID="{B1E1A234-304B-4154-8001-000000000002}">
+            <MediaID ID="106000143" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000132}">
+            <MediaID ID="106000143" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_body_859.wav">
+          <WObject ID="{B1E1A22E-304B-4154-8001-000000000002}">
+            <MediaID ID="106000125" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000011A}">
+            <MediaID ID="106000125" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_body_995.wav">
+          <WObject ID="{B1E1A22F-304B-4154-8001-000000000002}">
+            <MediaID ID="106000128" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000011E}">
+            <MediaID ID="106000128" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_tone_1075.wav">
+          <WObject ID="{B1E1A236-304B-4154-8001-000000000002}">
+            <MediaID ID="106000153" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000013E}">
+            <MediaID ID="106000153" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_tone_1332.wav">
+          <WObject ID="{B1E1A237-304B-4154-8001-000000000002}">
+            <MediaID ID="106000158" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000146}">
+            <MediaID ID="106000158" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_tone_1575.wav">
+          <WObject ID="{B1E1A238-304B-4154-8001-000000000002}">
+            <MediaID ID="106000163" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000014E}">
+            <MediaID ID="106000163" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_tone_1727.wav">
+          <WObject ID="{B1E1A239-304B-4154-8001-000000000002}">
+            <MediaID ID="106000168" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000156}">
+            <MediaID ID="106000168" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_tone_1922.wav">
+          <WObject ID="{B1E1A23A-304B-4154-8001-000000000002}">
+            <MediaID ID="106000173" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000015E}">
+            <MediaID ID="106000173" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_tone_2213.wav">
+          <WObject ID="{B1E1A23B-304B-4154-8001-000000000002}">
+            <MediaID ID="106000178" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000166}">
+            <MediaID ID="106000178" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_tone_2315.wav">
+          <WObject ID="{B1E1A23C-304B-4154-8001-000000000002}">
+            <MediaID ID="106000183" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000016E}">
+            <MediaID ID="106000183" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="e3_in_accel_tone_859.wav">
+          <WObject ID="{B1E1A235-304B-4154-8001-000000000002}">
+            <MediaID ID="106000148" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000136}">
+            <MediaID ID="106000148" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_in_idle_loop.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000187}">
+            <MediaID ID="408026510" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E40009-304B-4154-8001-000000000009}">
+            <MediaID ID="408026510" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_in_ramp_down.wav">
+          <WObject ID="{B1E40030-304B-4154-8001-000000000030}">
+            <MediaID ID="958053893" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_in_ramp_up.wav">
+          <WObject ID="{B1E40028-304B-4154-8001-000000000028}">
+            <MediaID ID="651408628" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_in_run_load_loop.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-000000000195}">
+            <MediaID ID="849543383" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E4001B-304B-4154-8001-00000000001B}">
+            <MediaID ID="849543383" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_in_run_loop.wav">
+          <WObject ID="{B1E1A490-304B-4154-8001-00000000018B}">
+            <MediaID ID="559783206" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+          <WObject ID="{B1E40013-304B-4154-8001-000000000013}">
+            <MediaID ID="559783206" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_out_idle_loop.wav">
+          <WObject ID="{B1E40036-304B-4154-8001-000000000036}">
+            <MediaID ID="940388811" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_out_ramp_down.wav">
+          <WObject ID="{B1E4005D-304B-4154-8001-00000000005D}">
+            <MediaID ID="332699511" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_out_ramp_up.wav">
+          <WObject ID="{B1E40055-304B-4154-8001-000000000055}">
+            <MediaID ID="611881383" />
+            <Hash Platform="Windows" Value="3661569148" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_out_run_load_loop.wav">
+          <WObject ID="{B1E40048-304B-4154-8001-000000000048}">
+            <MediaID ID="455764918" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="gpu_v3_out_run_loop.wav">
+          <WObject ID="{B1E40040-304B-4154-8001-000000000040}">
+            <MediaID ID="714579493" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_apu_run_outside_rpm.wav">
+          <WObject ID="{B1E1D11D-304B-4154-8001-000000000002}">
+            <MediaID ID="115000251" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e1_left_outside_compressor_whine_high.wav">
+          <WObject ID="{B1E1D102-304B-4154-8001-000000000002}">
+            <MediaID ID="115000224" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e1_left_outside_compressor_whine_low.wav">
+          <WObject ID="{B1E1D100-304B-4154-8001-000000000002}">
+            <MediaID ID="115000222" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e1_left_outside_compressor_whine_low_aux.wav">
+          <WObject ID="{B1E1D105-304B-4154-8001-000000000002}">
+            <MediaID ID="115000227" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e1_left_outside_compressor_whine_mid.wav">
+          <WObject ID="{B1E1D101-304B-4154-8001-000000000002}">
+            <MediaID ID="115000223" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e1_left_outside_compressor_whine_mid_aux.wav">
+          <WObject ID="{B1E1D106-304B-4154-8001-000000000002}">
+            <MediaID ID="115000228" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e1_left_outside_compressor_whine_takeoff.wav">
+          <WObject ID="{B1E1D103-304B-4154-8001-000000000002}">
+            <MediaID ID="115000225" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e1_left_outside_exhaust_broadband_bed.wav">
+          <WObject ID="{B1E1D104-304B-4154-8001-000000000002}">
+            <MediaID ID="115000226" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e1_left_outside_exhaust_roar_high.wav">
+          <WObject ID="{B1E1D108-304B-4154-8001-000000000002}">
+            <MediaID ID="115000230" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e1_left_outside_exhaust_roar_mid.wav">
+          <WObject ID="{B1E1D107-304B-4154-8001-000000000002}">
+            <MediaID ID="115000229" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e1_left_outside_exhaust_turbulent_rasp.wav">
+          <WObject ID="{B1E1D109-304B-4154-8001-000000000002}">
+            <MediaID ID="115000231" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e2_center_outside_compressor_whine_high.wav">
+          <WObject ID="{B1E1D10C-304B-4154-8001-000000000002}">
+            <MediaID ID="115000234" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e2_center_outside_compressor_whine_low.wav">
+          <WObject ID="{B1E1D10A-304B-4154-8001-000000000002}">
+            <MediaID ID="115000232" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e2_center_outside_compressor_whine_low_aux.wav">
+          <WObject ID="{B1E1D10E-304B-4154-8001-000000000002}">
+            <MediaID ID="115000236" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e2_center_outside_compressor_whine_mid.wav">
+          <WObject ID="{B1E1D10B-304B-4154-8001-000000000002}">
+            <MediaID ID="115000233" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e2_center_outside_compressor_whine_mid_aux.wav">
+          <WObject ID="{B1E1D10F-304B-4154-8001-000000000002}">
+            <MediaID ID="115000237" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e2_center_outside_compressor_whine_takeoff.wav">
+          <WObject ID="{B1E1D10D-304B-4154-8001-000000000002}">
+            <MediaID ID="115000235" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e2_center_outside_exhaust_roar_high.wav">
+          <WObject ID="{B1E1D111-304B-4154-8001-000000000002}">
+            <MediaID ID="115000239" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e2_center_outside_exhaust_roar_mid.wav">
+          <WObject ID="{B1E1D110-304B-4154-8001-000000000002}">
+            <MediaID ID="115000238" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e2_center_outside_exhaust_turbulent_rasp.wav">
+          <WObject ID="{B1E1D112-304B-4154-8001-000000000002}">
+            <MediaID ID="115000240" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e3_right_outside_compressor_whine_high.wav">
+          <WObject ID="{B1E1D115-304B-4154-8001-000000000002}">
+            <MediaID ID="115000243" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e3_right_outside_compressor_whine_low.wav">
+          <WObject ID="{B1E1D113-304B-4154-8001-000000000002}">
+            <MediaID ID="115000241" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e3_right_outside_compressor_whine_low_aux.wav">
+          <WObject ID="{B1E1D118-304B-4154-8001-000000000002}">
+            <MediaID ID="115000246" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e3_right_outside_compressor_whine_mid.wav">
+          <WObject ID="{B1E1D114-304B-4154-8001-000000000002}">
+            <MediaID ID="115000242" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e3_right_outside_compressor_whine_mid_aux.wav">
+          <WObject ID="{B1E1D119-304B-4154-8001-000000000002}">
+            <MediaID ID="115000247" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e3_right_outside_compressor_whine_takeoff.wav">
+          <WObject ID="{B1E1D116-304B-4154-8001-000000000002}">
+            <MediaID ID="115000244" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e3_right_outside_exhaust_broadband_bed.wav">
+          <WObject ID="{B1E1D117-304B-4154-8001-000000000002}">
+            <MediaID ID="115000245" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e3_right_outside_exhaust_roar_high.wav">
+          <WObject ID="{B1E1D11B-304B-4154-8001-000000000002}">
+            <MediaID ID="115000249" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e3_right_outside_exhaust_roar_mid.wav">
+          <WObject ID="{B1E1D11A-304B-4154-8001-000000000002}">
+            <MediaID ID="115000248" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_d30_e3_right_outside_exhaust_turbulent_rasp.wav">
+          <WObject ID="{B1E1D11C-304B-4154-8001-000000000002}">
+            <MediaID ID="115000250" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_gpu_v3_out_idle_loop.wav">
+          <WObject ID="{B1E1D11E-304B-4154-8001-000000000002}">
+            <MediaID ID="115000252" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_gpu_v3_out_run_load_loop.wav">
+          <WObject ID="{B1E1D120-304B-4154-8001-000000000002}">
+            <MediaID ID="115000254" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_gpu_v3_out_run_loop.wav">
+          <WObject ID="{B1E1D11F-304B-4154-8001-000000000002}">
+            <MediaID ID="115000253" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_left_wind.wav">
+          <WObject ID="{B1E1D121-304B-4154-8001-000000000002}">
+            <MediaID ID="115000255" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_apu_run_outside_rpm.wav">
+          <WObject ID="{B1E1D13F-304B-4154-8001-000000000002}">
+            <MediaID ID="115000285" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e1_left_outside_compressor_whine_high.wav">
+          <WObject ID="{B1E1D124-304B-4154-8001-000000000002}">
+            <MediaID ID="115000258" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e1_left_outside_compressor_whine_low.wav">
+          <WObject ID="{B1E1D122-304B-4154-8001-000000000002}">
+            <MediaID ID="115000256" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e1_left_outside_compressor_whine_low_aux.wav">
+          <WObject ID="{B1E1D127-304B-4154-8001-000000000002}">
+            <MediaID ID="115000261" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e1_left_outside_compressor_whine_mid.wav">
+          <WObject ID="{B1E1D123-304B-4154-8001-000000000002}">
+            <MediaID ID="115000257" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e1_left_outside_compressor_whine_mid_aux.wav">
+          <WObject ID="{B1E1D128-304B-4154-8001-000000000002}">
+            <MediaID ID="115000262" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e1_left_outside_compressor_whine_takeoff.wav">
+          <WObject ID="{B1E1D125-304B-4154-8001-000000000002}">
+            <MediaID ID="115000259" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e1_left_outside_exhaust_broadband_bed.wav">
+          <WObject ID="{B1E1D126-304B-4154-8001-000000000002}">
+            <MediaID ID="115000260" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e1_left_outside_exhaust_roar_high.wav">
+          <WObject ID="{B1E1D12A-304B-4154-8001-000000000002}">
+            <MediaID ID="115000264" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e1_left_outside_exhaust_roar_mid.wav">
+          <WObject ID="{B1E1D129-304B-4154-8001-000000000002}">
+            <MediaID ID="115000263" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e1_left_outside_exhaust_turbulent_rasp.wav">
+          <WObject ID="{B1E1D12B-304B-4154-8001-000000000002}">
+            <MediaID ID="115000265" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e2_center_outside_compressor_whine_high.wav">
+          <WObject ID="{B1E1D12E-304B-4154-8001-000000000002}">
+            <MediaID ID="115000268" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e2_center_outside_compressor_whine_low.wav">
+          <WObject ID="{B1E1D12C-304B-4154-8001-000000000002}">
+            <MediaID ID="115000266" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e2_center_outside_compressor_whine_low_aux.wav">
+          <WObject ID="{B1E1D130-304B-4154-8001-000000000002}">
+            <MediaID ID="115000270" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e2_center_outside_compressor_whine_mid.wav">
+          <WObject ID="{B1E1D12D-304B-4154-8001-000000000002}">
+            <MediaID ID="115000267" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e2_center_outside_compressor_whine_mid_aux.wav">
+          <WObject ID="{B1E1D131-304B-4154-8001-000000000002}">
+            <MediaID ID="115000271" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e2_center_outside_compressor_whine_takeoff.wav">
+          <WObject ID="{B1E1D12F-304B-4154-8001-000000000002}">
+            <MediaID ID="115000269" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e2_center_outside_exhaust_roar_high.wav">
+          <WObject ID="{B1E1D133-304B-4154-8001-000000000002}">
+            <MediaID ID="115000273" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e2_center_outside_exhaust_roar_mid.wav">
+          <WObject ID="{B1E1D132-304B-4154-8001-000000000002}">
+            <MediaID ID="115000272" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e2_center_outside_exhaust_turbulent_rasp.wav">
+          <WObject ID="{B1E1D134-304B-4154-8001-000000000002}">
+            <MediaID ID="115000274" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e3_right_outside_compressor_whine_high.wav">
+          <WObject ID="{B1E1D137-304B-4154-8001-000000000002}">
+            <MediaID ID="115000277" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e3_right_outside_compressor_whine_low.wav">
+          <WObject ID="{B1E1D135-304B-4154-8001-000000000002}">
+            <MediaID ID="115000275" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e3_right_outside_compressor_whine_low_aux.wav">
+          <WObject ID="{B1E1D13A-304B-4154-8001-000000000002}">
+            <MediaID ID="115000280" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e3_right_outside_compressor_whine_mid.wav">
+          <WObject ID="{B1E1D136-304B-4154-8001-000000000002}">
+            <MediaID ID="115000276" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e3_right_outside_compressor_whine_mid_aux.wav">
+          <WObject ID="{B1E1D13B-304B-4154-8001-000000000002}">
+            <MediaID ID="115000281" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e3_right_outside_compressor_whine_takeoff.wav">
+          <WObject ID="{B1E1D138-304B-4154-8001-000000000002}">
+            <MediaID ID="115000278" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e3_right_outside_exhaust_broadband_bed.wav">
+          <WObject ID="{B1E1D139-304B-4154-8001-000000000002}">
+            <MediaID ID="115000279" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e3_right_outside_exhaust_roar_high.wav">
+          <WObject ID="{B1E1D13D-304B-4154-8001-000000000002}">
+            <MediaID ID="115000283" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e3_right_outside_exhaust_roar_mid.wav">
+          <WObject ID="{B1E1D13C-304B-4154-8001-000000000002}">
+            <MediaID ID="115000282" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_d30_e3_right_outside_exhaust_turbulent_rasp.wav">
+          <WObject ID="{B1E1D13E-304B-4154-8001-000000000002}">
+            <MediaID ID="115000284" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_gpu_v3_out_idle_loop.wav">
+          <WObject ID="{B1E1D140-304B-4154-8001-000000000002}">
+            <MediaID ID="115000286" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_gpu_v3_out_run_load_loop.wav">
+          <WObject ID="{B1E1D142-304B-4154-8001-000000000002}">
+            <MediaID ID="115000288" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_gpu_v3_out_run_loop.wav">
+          <WObject ID="{B1E1D141-304B-4154-8001-000000000002}">
+            <MediaID ID="115000287" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+        <File Name="win01_right_wind.wav">
+          <WObject ID="{B1E1D143-304B-4154-8001-000000000002}">
+            <MediaID ID="115000289" />
+            <Hash Platform="Windows" Value="3694442182" />
+          </WObject>
+        </File>
+      </Language>
+    </MediaIDs>
+  </MediaIDInfo>
+</WwiseDocument>

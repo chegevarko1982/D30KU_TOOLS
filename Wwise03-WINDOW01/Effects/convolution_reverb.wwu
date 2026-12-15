@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{3CD5ED68-08EA-41E5-8D55-D23074903629}" SchemaVersion="110">
+	<Effects>
+		<WorkUnit Name="convolution_reverb" ID="{3CD5ED68-08EA-41E5-8D55-D23074903629}" PersistMode="Standalone">
+			<ChildrenList>
+				<WorkUnit Name="convolution_rev_inside" ID="{4E84551A-BE50-4E28-9CEC-A6D713B206DA}" PersistMode="Reference"/>
+				<WorkUnit Name="convolution_rev_outside" ID="{42122B33-2FD1-4F9F-8F00-DAA150F48CAB}" PersistMode="Reference"/>
+			</ChildrenList>
+		</WorkUnit>
+	</Effects>
+</WwiseDocument>

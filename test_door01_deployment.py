@@ -42,6 +42,9 @@ class DeploymentTests(unittest.TestCase):
         hashes = {f"Stage/{name}": door.sha256_file(self.built / "sound" / name)
                   for name in ("sound.xml", door.PCK_NAME)}
         self.enterContext(patch.dict(door.PROMOTED_DOOR01_HASHES, hashes))
+        self.enterContext(patch("wwise_current.expected", return_value={
+            name: hashes[f"Stage/{name}"] for name in ("sound.xml", door.PCK_NAME)
+        }))
         self.enterContext(patch.object(door, "DEV_EXT_XML_SHA256",
                                        door.sha256_file(self.built / "model" / door.DEV_EXT_XML.name)))
 

@@ -153,7 +153,7 @@ if __name__ == "__main__":
         raise SystemExit(0)
     report = check.CheckReport()
     check.check_bank_files(check.ACTIVE_DIR / "Stage", "Stage", report)
-    check.check_bank_files(check.DEV_AUDIO_DIR, "DEV", report)
+    check.check_bank_files(check.DEV_AUDIO_DIR, "DEV", report, current=True)
     if not report.ok:
         raise RuntimeError(report.errors)
     # Keep historical probes relative to A after promotion. Never add +3 dB twice.

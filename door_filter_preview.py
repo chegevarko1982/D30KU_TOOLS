@@ -19,10 +19,11 @@ SCENES = [
 ]
 
 
-def filter_closed(project, z):
+def filter_closed(project, z, levels=(53, 55, 54)):
     """Fixed seats only. Leave body, local sources and all open branches intact."""
-    settings = ({"eng13_air": 53, "eng2_air": 53, "apu": 55}
-                if z == demo.Z_FE else {"gpu": 54})
+    engine, apu, gpu = levels
+    settings = ({"eng13_air": engine, "eng2_air": engine, "apu": apu}
+                if z == demo.Z_FE else {"gpu": gpu})
     for group, value in settings.items():
         att = project.attenuations[f"d30ku_inside_{group}_closed_45m"]
         att.lpf_yp = np.full_like(att.lpf_yp, value, dtype=float)
@@ -43,13 +44,21 @@ def main():
     if not __debug__:
         raise RuntimeError("Assertions required")
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--verify", nargs="?", type=Path, const=check.ACTIVE_DIR,
-                        help="Read actual LPF curves and compare PCM without rewriting the approved audio")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--verify", nargs="?", type=Path, const=check.ACTIVE_DIR,
+                      help="Read actual LPF curves and compare PCM without rewriting the approved audio")
+    mode.add_argument("--out", type=Path, help="Render listening copies in a new directory")
+    parser.add_argument("--lpf", type=int, nargs=3, metavar=("ENGINE", "APU", "GPU"),
+                        help="Experimental closed-door LPF values at fixed seats (requires --out)")
     args = parser.parse_args()
+    if args.lpf and (not args.out or not all(0 <= v <= 100 for v in args.lpf)):
+        parser.error("--lpf requires --out and three values in 0..100")
+    if args.out:
+        args.out.mkdir(parents=True, exist_ok=False)
     report = check.CheckReport()
     if args.verify is None or args.verify.resolve() == check.ACTIVE_DIR.resolve():
         check.check_bank_files(check.ACTIVE_DIR / "Stage", "Stage", report)
-        check.check_bank_files(check.DEV_AUDIO_DIR, "DEV", report)
+        check.check_bank_files(check.DEV_AUDIO_DIR, "DEV", report, current=True)
     if not report.ok:
         raise RuntimeError(report.errors)
     assert check.sha256_file(REFERENCE) == "77ab4c6b9198932166141b592df033226a7838c8e893f87f3c1ef37bccdff93f"
@@ -61,7 +70,7 @@ def main():
     for i, (label, z, keys) in enumerate(SCENES):
         project = actual or copy.deepcopy(base)
         if actual is None:
-            filter_closed(project, z)
+            filter_closed(project, z, args.lpf or (53, 55, 54))
         xyz = np.tile([0, demo.Y_CABIN, z], (len(T), 1))
 
         def render(source, position):
@@ -87,8 +96,9 @@ def main():
                 return source.render_emitter("gpu", xyz, controls, N, T)
             isolated = bands(gpu(project)) - bands(gpu(base))
             print("Isolated cabin GPU dB", np.round(isolated, 3))
-            assert abs(isolated[0]) < 0.5 and isolated[1] < -10
-        else:
+            if not args.lpf:
+                assert abs(isolated[0]) < 0.5 and isolated[1] < -10
+        elif not args.lpf:
             assert delta[1] < -1
         print(label, "closed dB (60-250, 1k-4k, 1.8k-8k)", np.round(delta, 3),
               "open PCM mismatches", np.count_nonzero(error), flush=True)
@@ -99,10 +109,13 @@ def main():
         "AB": "8c1efc3ce9942f7ba0ceaf8d86a65432aae92b1d05d32c911b79b3abed650af9",
     }
     for name, parts in (("closed", filtered), ("AB", pairs)):
-        path = demo.DEFAULT_OUT / f"DOOR-filter-{name}.wav"
+        path = (args.out or demo.DEFAULT_OUT) / f"DOOR-filter-{name}.wav"
         audio = join(parts)
         if actual is None:
-            print(demo.save_stereo_wav(path, audio))
+            result = demo.save_stereo_wav(path, audio)
+            print(result)
+            if args.out and not args.lpf:
+                assert result["sha256"] == hashes[name]
         else:
             assert check.sha256_file(path) == hashes[name]
             sr, accepted = demo.wavfile.read(path)

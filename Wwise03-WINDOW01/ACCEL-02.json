@@ -1,0 +1,364 @@
+{
+  "source": "fd06535ad1b1a5891ee3200ed56c2c8cbc3dede2d485aab754d5c6951524ecb4",
+  "bank_media_count": 76,
+  "preserved_v4_media_count": 31,
+  "removed_legacy_media_count": 30,
+  "added_media_count": 45,
+  "filter_time_up": 0.25,
+  "filter_time_down": 0.42,
+  "idle_base_db": -13.6,
+  "body_growth_db": 8.0,
+  "tone_growth_db": 10.0,
+  "removed_legacy_sounds": [
+    "e1_in_engine_body_low",
+    "e1_in_engine_body_mid",
+    "e1_in_engine_body_high",
+    "e1_in_engine_body_takeoff",
+    "e1_in_compressor_harmonics_mid",
+    "e1_in_compressor_harmonics_high",
+    "e1_in_compressor_harmonics_takeoff",
+    "e1_in_structure_resonance_mid",
+    "e1_in_structure_resonance_high",
+    "e1_in_structure_resonance_takeoff",
+    "e1_in_engine_texture_high",
+    "e2_in_engine_body_low",
+    "e2_in_engine_body_mid",
+    "e2_in_engine_body_high",
+    "e2_in_engine_body_takeoff",
+    "e2_in_compressor_harmonics_mid",
+    "e2_in_compressor_harmonics_high",
+    "e2_in_compressor_harmonics_takeoff",
+    "e2_in_structure_resonance_mid",
+    "e2_in_structure_resonance_high",
+    "e2_in_structure_resonance_takeoff",
+    "e2_in_engine_texture_high",
+    "e3_in_engine_body_low",
+    "e3_in_engine_body_mid",
+    "e3_in_engine_body_high",
+    "e3_in_engine_body_takeoff",
+    "e3_in_compressor_harmonics_mid",
+    "e3_in_compressor_harmonics_high",
+    "e3_in_compressor_harmonics_takeoff",
+    "e3_in_structure_resonance_mid",
+    "e3_in_structure_resonance_high",
+    "e3_in_structure_resonance_takeoff",
+    "e3_in_engine_texture_high"
+  ],
+  "media": [
+    {
+      "name": "e1_in_accel_body_859",
+      "media_id": 106000003,
+      "sha256": "9da7697009f35ee7ee2d9044fabef43f6ab9b7090f24306d2c689da93e999701",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -14.775
+    },
+    {
+      "name": "e1_in_accel_body_995",
+      "media_id": 106000006,
+      "sha256": "3c03f1668e334590861968fededf2b04aed79e1c13ef6910feb53979ce336552",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -15.119
+    },
+    {
+      "name": "e1_in_accel_body_1150",
+      "media_id": 106000009,
+      "sha256": "8e79ca7a4bb6c155b15436f0ee0e0604399adb7c4438f73f0bee99661c10dd3e",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -15.029
+    },
+    {
+      "name": "e1_in_accel_body_1332",
+      "media_id": 106000012,
+      "sha256": "d8b3c08ceef23a0a19029e6d6711cbc84cfcb7d9268a108b8f8b57863667f7bb",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -15.816
+    },
+    {
+      "name": "e1_in_accel_body_1575",
+      "media_id": 106000015,
+      "sha256": "adc69a7d7d8cfcce8c3fe0eb60a4c177f0396b06796f6d4e8ab0350469c917b3",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -14.424
+    },
+    {
+      "name": "e1_in_accel_body_1922",
+      "media_id": 106000018,
+      "sha256": "93210be751885a1928c42febcc3ad96e7931acbf56b0a49565ecf5d3a9203376",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -16.264
+    },
+    {
+      "name": "e1_in_accel_body_2315",
+      "media_id": 106000021,
+      "sha256": "382ae07099f337a1cacc40c77061501a523bb10cef8efe9a8fa22668d9a83dd5",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -14.725
+    },
+    {
+      "name": "e1_in_accel_tone_859",
+      "media_id": 106000026,
+      "sha256": "846f97210198a5fa549b0f1e2144ad18933ba6cc8110408bde46dda14b66db05",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -13.128
+    },
+    {
+      "name": "e1_in_accel_tone_1075",
+      "media_id": 106000031,
+      "sha256": "76c71cf83be23467cc0d6b70529b66a2b1acb6fa9e277b453406637c850aebf2",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.219
+    },
+    {
+      "name": "e1_in_accel_tone_1332",
+      "media_id": 106000036,
+      "sha256": "33ee13b5be97383331525e5d4fb3bad7618eba964174b71e130d32e7f9375a7a",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.521
+    },
+    {
+      "name": "e1_in_accel_tone_1575",
+      "media_id": 106000041,
+      "sha256": "781e8bc0f2f3edc0a348c81a7cc9ea3d3c5c74ace02423a89ad5d9a1ce768a3a",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.515
+    },
+    {
+      "name": "e1_in_accel_tone_1727",
+      "media_id": 106000046,
+      "sha256": "f81ede5a7f28581f5f872de40cf10dadff53e4e44b8efcf430b113e2e06e37b9",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.58
+    },
+    {
+      "name": "e1_in_accel_tone_1922",
+      "media_id": 106000051,
+      "sha256": "b270c14aa453d379324c4edbba3c187dbf57f849d0de830c18651f70725a4a29",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.397
+    },
+    {
+      "name": "e1_in_accel_tone_2213",
+      "media_id": 106000056,
+      "sha256": "c30983723c8531b5a63dde0d68801cb8b25cc57da8dea7acfd040b0f8d1e0106",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -10.302
+    },
+    {
+      "name": "e1_in_accel_tone_2315",
+      "media_id": 106000061,
+      "sha256": "3e8dc9059f4e2b7fa9a094f31e295b4c2651b71560c91eac8d5d9de39eb9fccd",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -10.771
+    },
+    {
+      "name": "e2_in_accel_body_859",
+      "media_id": 106000064,
+      "sha256": "998e202ee044018389beb3f8678012933fe5bb8c3ce54e10dc7d0d4e1c3cafc0",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -14.504
+    },
+    {
+      "name": "e2_in_accel_body_995",
+      "media_id": 106000067,
+      "sha256": "45090a4ab516bce9863947d6b24ad0005425e057f6d12dc41e8ed05d89787d2c",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -14.708
+    },
+    {
+      "name": "e2_in_accel_body_1150",
+      "media_id": 106000070,
+      "sha256": "6eb2a5c991e8e6e8966f33812bec1616fe7a497966c3aac0c54f9c1602aa4cee",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -16.356
+    },
+    {
+      "name": "e2_in_accel_body_1332",
+      "media_id": 106000073,
+      "sha256": "4621c50bec896681bb0276abdb3131903e91361d977fd85bc1d630cc8c2a2720",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -14.636
+    },
+    {
+      "name": "e2_in_accel_body_1575",
+      "media_id": 106000076,
+      "sha256": "7029ef4eedad66a5ca6fa2eeb9efedef3100676a27f6c6e5e52b7b2abf9df0d7",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -15.354
+    },
+    {
+      "name": "e2_in_accel_body_1922",
+      "media_id": 106000079,
+      "sha256": "92dc5d6134d310f02b2e1e2f0a0349e92c2540dfbf709c9e3adc4bde11d3264b",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -16.489
+    },
+    {
+      "name": "e2_in_accel_body_2315",
+      "media_id": 106000082,
+      "sha256": "61b49741f2b9be0d4279cc9d35e960bb57dadd1648d5c67b19ae1962d4e59fe2",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -14.262
+    },
+    {
+      "name": "e2_in_accel_tone_859",
+      "media_id": 106000087,
+      "sha256": "4ca8f14f3c06111d81dfadea39b06a85d52a9ac8402aba3247ea6e2b33b4b936",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -13.191
+    },
+    {
+      "name": "e2_in_accel_tone_1075",
+      "media_id": 106000092,
+      "sha256": "a41d5b95a6550b678be42cd37775db9b82b21893774017747acae9e4c943fc90",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -10.554
+    },
+    {
+      "name": "e2_in_accel_tone_1332",
+      "media_id": 106000097,
+      "sha256": "bc3293a4d1282cb20a0e3c0dfdb152179c313092432dcccaa33909b7f3e55acf",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.126
+    },
+    {
+      "name": "e2_in_accel_tone_1575",
+      "media_id": 106000102,
+      "sha256": "2ea5a70d655230f3339631cb5cce647e3266013ca759340e3de9f1d0a3ad9a25",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.343
+    },
+    {
+      "name": "e2_in_accel_tone_1727",
+      "media_id": 106000107,
+      "sha256": "bb2d8153cac53888f422f8a9a6f183da3b89229219ef0a0273cc675c3f425785",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.554
+    },
+    {
+      "name": "e2_in_accel_tone_1922",
+      "media_id": 106000112,
+      "sha256": "cd2eda563283428eb7f4245c16fcc8f4b52054310c9e424177f61aafa0fc3371",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.696
+    },
+    {
+      "name": "e2_in_accel_tone_2213",
+      "media_id": 106000117,
+      "sha256": "ae3e6cefb3733686009194b37fa9b7c5f0a1c56807e2011a2ca5c4440dfe0a0b",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.298
+    },
+    {
+      "name": "e2_in_accel_tone_2315",
+      "media_id": 106000122,
+      "sha256": "2ab56f993d3a0c4dfeef902dc57fd5c3b2f4b0dd399fc6cc824ff413af7377d1",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -10.739
+    },
+    {
+      "name": "e3_in_accel_body_859",
+      "media_id": 106000125,
+      "sha256": "193bfcbcbc5e58b543430b33aa272cdb3f40e137cba6f19c32b9918ecad9ee0e",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -14.983
+    },
+    {
+      "name": "e3_in_accel_body_995",
+      "media_id": 106000128,
+      "sha256": "04d6b8763592806c8c504c61f4c86e8aaacd636a4d5c3b6d66e1c285d8403a18",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -15.566
+    },
+    {
+      "name": "e3_in_accel_body_1150",
+      "media_id": 106000131,
+      "sha256": "001a5ecd927c7bd067802c6ee094e4789f5845127bb0522d519626ad9fab2a07",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -15.297
+    },
+    {
+      "name": "e3_in_accel_body_1332",
+      "media_id": 106000134,
+      "sha256": "8bcc98928c970c47c13e18f253103d457462b86427f0ba5de38871a901b6cfde",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -14.75
+    },
+    {
+      "name": "e3_in_accel_body_1575",
+      "media_id": 106000137,
+      "sha256": "dd81972fb3e8643b46b9441f9a4062f41cbe6588192a5151e8138597e05e15fb",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -14.251
+    },
+    {
+      "name": "e3_in_accel_body_1922",
+      "media_id": 106000140,
+      "sha256": "c2d889811eb6cc6f47b4ed2242055cfdf76a49b4c51e7d73d4a6a99455719be7",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -15.231
+    },
+    {
+      "name": "e3_in_accel_body_2315",
+      "media_id": 106000143,
+      "sha256": "987fb44cba404d17eb0d7f492daa399b8e36962efb2cb4d744ba7c48277e4921",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -15.536
+    },
+    {
+      "name": "e3_in_accel_tone_859",
+      "media_id": 106000148,
+      "sha256": "37671c728e8ce76767ac205486a103f43356712009907053b2399a0744adeecb",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -13.322
+    },
+    {
+      "name": "e3_in_accel_tone_1075",
+      "media_id": 106000153,
+      "sha256": "9f70002cbd2f250358e8e3d59bd6eb4ed6a54248a9ace725bee84f488c89754a",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.34
+    },
+    {
+      "name": "e3_in_accel_tone_1332",
+      "media_id": 106000158,
+      "sha256": "126c3752b429cedb77e339d799858d8f85b398c60d904d4dd52e21fcce0ea58c",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.072
+    },
+    {
+      "name": "e3_in_accel_tone_1575",
+      "media_id": 106000163,
+      "sha256": "7fa50f58761cca4c3410bcc24e0251e0ac9542045ee7d2dbba7df2fd7f5b16f5",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.794
+    },
+    {
+      "name": "e3_in_accel_tone_1727",
+      "media_id": 106000168,
+      "sha256": "fa03eae4da1498d76f6712870ea23f0eb185755858c6de46b68bd718d1cd1fb1",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.6
+    },
+    {
+      "name": "e3_in_accel_tone_1922",
+      "media_id": 106000173,
+      "sha256": "f4197d843b6bb43063e653cc00ed91624345d16803bfbb6303d82ee9a52f7540",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.409
+    },
+    {
+      "name": "e3_in_accel_tone_2213",
+      "media_id": 106000178,
+      "sha256": "513c3125789266429e3ded2860c321e977d1c3c843f304b030587482566a9dd8",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -10.811
+    },
+    {
+      "name": "e3_in_accel_tone_2315",
+      "media_id": 106000183,
+      "sha256": "c3a7ad53c7ef237bc609337c575c60074e82c12d7c87b38bb263d4da2e4f6bcf",
+      "peak_dbfs": -2.615,
+      "rms_dbfs": -11.159
+    }
+  ]
+}

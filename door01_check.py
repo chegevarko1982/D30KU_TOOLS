@@ -980,9 +980,18 @@ def check_audition(cand_dir: Path, report: CheckReport) -> None:
         report.info.append("[HYGIENE] Zero raw MP3 files inside EngineAcousticV2/candidate/active/rollback/SDK-Dev")
 
 
-def check_bank_files(folder: Path, label: str, report: CheckReport, *, allow_gpuv4=False) -> None:
+def check_bank_files(folder: Path, label: str, report: CheckReport, *, allow_gpuv4=False, current=False) -> None:
     """Only accept complete XML/PCK pairs. A partial rebuild must fail."""
     expected = {name: PROMOTED_DOOR01_HASHES[f"Stage/{name}"] for name in ("sound.xml", PCK_NAME)}
+    title = "DOOR-01"
+    if current:
+        from wwise_current import expected as bank
+        expected = bank("All")
+        title = "MECH-03"
+    if allow_gpuv4 and all((folder/n).is_file() and sha256_file(folder/n)==v
+                           for n,v in GPUV4_PACKAGES_HASHES.items()):
+        report.info.append(f"[{label}] GPU V4 (pre-build only). {title} needs Build and Mount.")
+        return
     actual = {}
     for name in expected:
         try:
@@ -990,15 +999,13 @@ def check_bank_files(folder: Path, label: str, report: CheckReport, *, allow_gpu
         except OSError as exc:
             report.errors.append(f"[{label}] {exc}")
     if actual == expected:
-        report.info.append(f"[{label}] DOOR-01 XML/PCK verified")
-    elif actual == GPUV4_PACKAGES_HASHES and allow_gpuv4:
-        report.info.append(f"[{label}] GPU V4 (pre-build only). DOOR-01 needs Build and Mount.")
+        report.info.append(f"[{label}] {title} XML/PCK verified")
     else:
         if actual == GPUV4_PACKAGES_HASHES:
-            report.errors.append(f"[{label}] Still GPU V4, expected DOOR-01")
+            report.errors.append(f"[{label}] Still GPU V4, expected {title}")
         for name, digest in actual.items():
             if digest != expected[name]:
-                report.errors.append(f"[{label}] {name}: {digest[:12]} != DOOR-01 {expected[name][:12]}")
+                report.errors.append(f"[{label}] {name}: {digest[:12]} != {title} {expected[name][:12]}")
 
 
 def check_deployed(project: Path, vfs: Optional[Path], report: CheckReport) -> None:
@@ -1021,14 +1028,14 @@ def check_deployed(project: Path, vfs: Optional[Path], report: CheckReport) -> N
     else:
         locations.append(("VFS", vfs / COMMON, "sound", "model"))
     for label, base, sound, model in locations:
-        check_bank_files(base / sound, label, report)
+        check_bank_files(base / sound, label, report, current=True)
         try:
             if sha256_file(base / model / DEV_EXT_XML.name) != DEV_EXT_XML_SHA256:
                 report.errors.append(f"[{label}] {DEV_EXT_XML.name} hash mismatch")
         except OSError as exc:
             report.errors.append(f"[{label}] {exc}")
     if report.ok:
-        report.info.append("[DEPLOYED] DOOR-01 XML, PCK and model match in DEV, Packages and VFS. Playback untested.")
+        report.info.append("[DEPLOYED] MECH-03 XML, PCK, WAVs and model match in DEV, Packages and VFS. Playback untested.")
 
 
 def check_promoted_active(active_dir: Path, run_rebuild: bool, report: CheckReport) -> None:
@@ -1078,10 +1085,10 @@ def check_promoted_active(active_dir: Path, run_rebuild: bool, report: CheckRepo
     if prom_ok:
         report.info.append(f"[PROMOTED] All {len(PROMOTED_DOOR01_HASHES)} promoted DOOR-01 hashes verified in {active_dir.name}")
 
-    check_bank_files(DEV_AUDIO_DIR, "DEV", report)
+    check_bank_files(DEV_AUDIO_DIR, "DEV", report, current=True)
     if not DEV_EXT_XML.is_file() or sha256_file(DEV_EXT_XML) != DEV_EXT_XML_SHA256:
         report.errors.append("[DEV] TU154M_2024_ext.xml modified!")
-    check_bank_files(PACKAGES_SOUND_DIR, "Packages", report, allow_gpuv4=True)
+    check_bank_files(PACKAGES_SOUND_DIR, "Packages", report, allow_gpuv4=True, current=True)
 
     # 3. Exact 76 WAVs in Originals/SFX (all 45 ACCEL-02 hashes intact)
     wavs = sorted((active_dir / ORIG_REL).glob("*.wav"))
@@ -1286,12 +1293,14 @@ def check_promoted_active(active_dir: Path, run_rebuild: bool, report: CheckRepo
             "RESULT: PASS",
         ),
     ]
+    cmds.append(("window_check", [sys.executable, "-B", str(ROOT / "window_check.py")], "PASS WINDOW-01 A"))
     if run_rebuild:
+        from wwise_current import banks
         cmds.append(
             (
                 "wwise_current rebuild-test",
                 [sys.executable, "-B", str(WWISE_CURRENT_PY), "rebuild-test"],
-                PROMOTED_DOOR01_HASHES[f"Stage/{PCK_NAME}"],
+                banks["All"][0],
             )
         )
     for label, cmd, needle in cmds:
@@ -1310,7 +1319,7 @@ def main() -> int:
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument("--space02-only", action="store_true", help="Only verify active SPACE-02 safety invariants")
     mode.add_argument("--promoted", action="store_true", help="Verify DOOR-01 sources and rollbacks before or after SDK build")
-    mode.add_argument("--deployed", action="store_true", help="Require DOOR-01 in DEV, SDK output and VFSProjection")
+    mode.add_argument("--deployed", action="store_true", help="Require MECH-03 in DEV, SDK output and VFSProjection")
     ap.add_argument("--rebuild-test", action="store_true", help="Run deterministic rebuild check")
     ap.add_argument("--check-audition", action="store_true", help="Verify DOOR-01 audition WAVs, PNG, hygiene")
     args = ap.parse_args()

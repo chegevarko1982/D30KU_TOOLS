@@ -74,7 +74,7 @@ def main():
     args = parser.parse_args()
     report = check.CheckReport()
     check.check_bank_files(check.ACTIVE_DIR / "Stage", "Stage", report)
-    check.check_bank_files(check.DEV_AUDIO_DIR, "DEV", report)
+    check.check_bank_files(check.DEV_AUDIO_DIR, "DEV", report, current=True)
     if not report.ok:
         raise RuntimeError(report.errors)
     if args.path_walk:

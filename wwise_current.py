@@ -1,9 +1,12 @@
-"""Check the accepted active bank (DOOR-01 + SPACE-02 + ACCEL-02 + Long2x + GPU V4) and switch DEV to archived banks cleanly."""
+"""Check the accepted active bank (MECH-03 + EXT-02 + PANEL-01 + WINDOW-01 A + DOOR-01 + SPACE-02 + ACCEL-02 + Long2x + GPU V4) and switch DEV to archived banks cleanly."""
 import json, os, shutil, tempfile, sys, subprocess, time
 from pathlib import Path
 import psy01 as p
 
-active = p.root / 'Wwise03-R1B-Long2x'
+active = p.root / 'Wwise03-MECH03'
+panel = p.root / 'Wwise03-PANEL01'
+windows = p.root / 'Wwise03-WINDOW01'
+filtered = p.root / 'Wwise03-R1B-Long2x'
 history = p.root / 'Long2x-Rollback'
 XML_W3 = '15649045504fd831316d90c945e03892bec0e2d99f304007949e129b63eb9770'
 XML_V4 = 'a878738e04abb647f219b5033f3bd7b5ac0403d006e6f17c0143bd20a2a36db6'
@@ -13,6 +16,10 @@ XML_DOOR01 = '421d8fad1f6238e79a0a9ea12b4639d8b57c94b26ac69886a982e737de5875d7'
 
 projects = {
     'All': active,
+    'EXT': panel / 'EXT-02-D',
+    'PANEL': panel,
+    'WINDOW': windows,
+    'FILTER': filtered,
     'PATH': history / 'Wwise03-R1B-Long2x-DOOR01-PATH',
     'DOOR01': history / 'Wwise03-R1B-Long2x-DOOR01',
     'SPACE02': history / 'Wwise03-R1B-Long2x-SPACE02',
@@ -24,7 +31,11 @@ projects = {
     'R1B': history / 'Wwise03-R1B',
 }
 banks = {
-    'All': ('ac6b634ed484407a668e858cc25002c4c4716f5f29545b655c8225e6e23089a0', XML_DOOR01),
+    'All': ('2e38a10e462f61cd32d67684b17516b65151eac99f841b328e3e5ff6ae227092', 'a9a3783202684796adf1660b4a3bd877ee388f1075c21af1dfcea84a9ed7b7a8'),
+    'EXT': ('f3d08b7982146366daa2f8f8f3f89acff60d39a6ac3ddd3fc9ae7104e1a38b42', '8e743b683785006cd0a432a1808953d30e843a991cfecdec8cef0c98e7cd9a1c'),
+    'PANEL': ('f3d08b7982146366daa2f8f8f3f89acff60d39a6ac3ddd3fc9ae7104e1a38b42', '24e703e46a0b11a790b3eb1df02ffb831ae2546085712819c5d4d0854ded72bc'),
+    'WINDOW': ('077e572ed79716dd8f9f9f29536ffbc857c4828788e9d61927e39e2ad489f527', '6fb8b6bb8df59136d8cd68b96e53be3c8808469470e8c42f593613b27ee8fc11'),
+    'FILTER': ('ac6b634ed484407a668e858cc25002c4c4716f5f29545b655c8225e6e23089a0', XML_DOOR01),
     'PATH': ('98030a0b3ceebb3bfb790bedf42466f2eef103f29d6e90b5b26cc5561ae3e73d', XML_DOOR01),
     'DOOR01': ('58ec28ebc16eddc981a71a0d1537d3df56206ca2f035175f2bc2e6bd00b83db2', XML_DOOR01),
     'SPACE02': ('a9ea2bfc8b93aafec99280ae27475a4565a875b97663d5b270becf6b80271969', XML_SPACE02),
@@ -36,9 +47,15 @@ banks = {
     'R1B': ('c6df24d0156308756213873266cf9fe20607370ae395341b4a155d00c716767e', XML_W3),
 }
 
+BODY = {
+    "d30_e1_outside_exhaust_body_d.wav": "e813a1438c50218a1f4b63a6d3210ca2dcd6a549cf35aaffcee6348c225609c8",
+    "d30_e2_outside_exhaust_body_d.wav": "0cde884532ec9fba15c0f2b3bdb28affaece9d9d106630072b19c38d8e262152",
+    "d30_e3_outside_exhaust_body_d.wav": "6d29fece20ec2a5021fc79ab504b5a1a92cc6e2570412d0781e5071d81a88ed2"
+}
+
 def expected(label):
     pck_sha, xml_sha = banks[label]
-    return {'sound.xml': xml_sha, p.pck: pck_sha}
+    return {'sound.xml': xml_sha, p.pck: pck_sha, **(BODY if label in ('All','EXT') else {})}
 
 def identify(folder):
     for label in projects:
@@ -55,6 +72,17 @@ def switch(folder, label):
     p.guard(folder, expected(source))
     with tempfile.TemporaryDirectory(dir=folder.parent.parent) as td:
         tmp = Path(td)
+        # Install verified legacy media before enabling the XML. Older
+        # profiles leave these unreferenced files intact for a safe return.
+        if label in ('All','EXT'):
+            for name, digest in BODY.items():
+                target = folder / name
+                if target.exists():
+                    p.guard(folder, {name: digest})
+                else:
+                    shutil.copyfile(src_stage / name, tmp / name)
+                    p.guard(tmp, {name: digest})
+                    os.link(tmp / name, target)
         prev_sec = max((folder / fn).stat().st_mtime_ns // 1_000_000_000 for fn in ('sound.xml', p.pck))
         for fn in ('sound.xml', p.pck):
             shutil.copyfile(src_stage / fn, tmp / ('new_' + fn))
@@ -79,10 +107,10 @@ def test():
     for label, folder in projects.items():
         p.guard(folder / 'Stage', expected(label))
     subprocess.run([sys.executable, '-B', str(p.root / 'wwise03_check.py'), '--baseline',
-                    str(history / 'W2-sound.xml'), '--test-dir', str(active / 'Stage')], check=True)
+                    str(history / 'W2-sound.xml'), '--test-dir', str(filtered / 'Stage')], check=True)
     with tempfile.TemporaryDirectory() as td:
         folder = Path(td) / 'test/Audio'
-        shutil.copytree(active / 'Stage', folder)
+        shutil.copytree(projects['All'] / 'Stage', folder)
         steps = [step for key in projects if key != 'All' for step in (key, 'All')]
         for label in steps:
             switch(folder, label)
@@ -97,7 +125,7 @@ def rebuild_test():
         p.b.EXPECTED_EVENTS = [e.get('Name') for e in xml.findall('.//Events/Event')]
         p.b.EXPECTED_GPS = [e.get('Name') for e in xml.findall('.//GameParameters/GameParameter')]
         p.b.WWISE_PROJECT = copy
-        out = p.b.generate_bank_and_pck(76)
+        out = p.b.generate_bank_and_pck(178)
         print('rebuild', p.sha(out))
         assert p.sha(out) == banks['All'][0]
 

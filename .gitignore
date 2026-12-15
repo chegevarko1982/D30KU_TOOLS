@@ -25,3 +25,25 @@ logs.rar
 *.wsettings
 *.validationcache
 *.akd
+
+# Local analysis, test reports and unapproved listening samples
+/.astra/
+/EngineAcousticV2/*.wav
+/Исходники/Референсы/
+
+# WINDOW-01 generated outputs and Wwise local tools
+/Wwise03-WINDOW01/.cache*/
+/Wwise03-WINDOW01/GeneratedPCK/
+/Wwise03-WINDOW01/GeneratedSoundBanks/*
+!/Wwise03-WINDOW01/GeneratedSoundBanks/Windows/
+/Wwise03-WINDOW01/GeneratedSoundBanks/Windows/*
+!/Wwise03-WINDOW01/GeneratedSoundBanks/Windows/D30KU_Tu154M.xml
+/Wwise03-WINDOW01/Originals/Plugins/
+/Wwise03-WINDOW01/*.exe
+/Wwise03-WINDOW01/GenerateSoundBank.bat
+
+# PANEL-01 local Wwise audio pending redistribution review
+/Wwise03-PANEL01/
+
+# Local MECH-03 project contains private audio sources
+/Wwise03-MECH03/
