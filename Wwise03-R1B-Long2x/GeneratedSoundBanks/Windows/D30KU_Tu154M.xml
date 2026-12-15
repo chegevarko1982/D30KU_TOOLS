@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="145">
 	<SoundBanks>
-		<SoundBank Id="3291513147" Type="User" GUID="{B1E10031-304B-4154-8001-000000000031}" Language="SFX" Hash="{DCD2B78B-3E83-8F11-3996-A7A4E320940C}">
+		<SoundBank Id="3291513147" Type="User" GUID="{B1E10031-304B-4154-8001-000000000031}" Language="SFX" Hash="{51F80EA8-F1FD-2E77-0958-3108CF6744CB}">
 			<ShortName>D30KU_Tu154M</ShortName>
 			<Path>D30KU_Tu154M.bnk</Path>
 			<Media>
@@ -486,5 +486,5 @@
 			</GameParameters>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{69778E89-A399-FC22-5096-0FAEFBDF8CDA}</FileHash>
+	<FileHash>{4604C497-2ABE-F467-143A-E3B614B7E6D4}</FileHash>
 </SoundBanksInfo>

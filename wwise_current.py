@@ -13,6 +13,8 @@ XML_DOOR01 = '421d8fad1f6238e79a0a9ea12b4639d8b57c94b26ac69886a982e737de5875d7'
 
 projects = {
     'All': active,
+    'PATH': history / 'Wwise03-R1B-Long2x-DOOR01-PATH',
+    'DOOR01': history / 'Wwise03-R1B-Long2x-DOOR01',
     'SPACE02': history / 'Wwise03-R1B-Long2x-SPACE02',
     'ACCEL02': history / 'Wwise03-R1B-Long2x-ACCEL02',
     'GPUV4': history / 'Wwise03-R1B-Long2x-GPUV4',
@@ -22,7 +24,9 @@ projects = {
     'R1B': history / 'Wwise03-R1B',
 }
 banks = {
-    'All': ('58ec28ebc16eddc981a71a0d1537d3df56206ca2f035175f2bc2e6bd00b83db2', XML_DOOR01),
+    'All': ('ac6b634ed484407a668e858cc25002c4c4716f5f29545b655c8225e6e23089a0', XML_DOOR01),
+    'PATH': ('98030a0b3ceebb3bfb790bedf42466f2eef103f29d6e90b5b26cc5561ae3e73d', XML_DOOR01),
+    'DOOR01': ('58ec28ebc16eddc981a71a0d1537d3df56206ca2f035175f2bc2e6bd00b83db2', XML_DOOR01),
     'SPACE02': ('a9ea2bfc8b93aafec99280ae27475a4565a875b97663d5b270becf6b80271969', XML_SPACE02),
     'ACCEL02': ('d5e40fb93949f1a9a0e0e84e1f8cfdb3e5c1c44d8d2f85e047428f039d4fdda2', XML_ACCEL02),
     'GPUV4': ('2c3a1b89d61d1a1fc311e01dc88b194b08881ed0af0f7b1e2129e9e797e1238f', XML_V4),
@@ -79,9 +83,10 @@ def test():
     with tempfile.TemporaryDirectory() as td:
         folder = Path(td) / 'test/Audio'
         shutil.copytree(active / 'Stage', folder)
-        for label in ['SPACE02', 'All', 'ACCEL02', 'All', 'GPUV4', 'All', 'Long2xM2dB', 'All', 'Long2xOrig', 'All', 'E1', 'All', 'R1B', 'All']:
+        steps = [step for key in projects if key != 'All' for step in (key, 'All')]
+        for label in steps:
             switch(folder, label)
-        print('PASS All -> SPACE02 -> All -> ACCEL02 -> All -> GPUV4 -> All -> Long2xM2dB -> All -> Long2xOrig -> All -> E1 -> All -> R1B -> All (copy)')
+        print('PASS All -> ' + ' -> '.join(steps) + ' (copy)')
 
 def rebuild_test():
     with tempfile.TemporaryDirectory(dir=p.root) as td:

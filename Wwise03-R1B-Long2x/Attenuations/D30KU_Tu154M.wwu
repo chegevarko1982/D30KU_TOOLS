@@ -17,36 +17,84 @@
 									<PointList>
 										<Point>
 											<XPos>0</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>5</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>4</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>8</XPos>
-											<YPos>-0.8</YPos>
+											<YPos>-3.8</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>16</XPos>
-											<YPos>-1.8</YPos>
+											<YPos>-4.8</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>24</XPos>
-											<YPos>-2.8</YPos>
+											<YPos>-5.8</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>30.8</XPos>
+											<YPos>-6.5</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>30.94</XPos>
+											<YPos>-6.3710937</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.08</XPos>
+											<YPos>-6.03125</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.22</XPos>
+											<YPos>-5.5507813</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.36</XPos>
+											<YPos>-5</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.5</XPos>
+											<YPos>-4.4492188</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.64</XPos>
+											<YPos>-3.96875</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.78</XPos>
+											<YPos>-3.6289063</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.92</XPos>
 											<YPos>-3.5</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
@@ -315,14 +363,56 @@
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>31.93</XPos>
-											<YPos>14</YPos>
+											<XPos>30.94</XPos>
+											<YPos>6.105469</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.08</XPos>
+											<YPos>11.65625</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.22</XPos>
+											<YPos>19.503906</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.36</XPos>
+											<YPos>28.5</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.5</XPos>
+											<YPos>37.496094</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.64</XPos>
+											<YPos>45.34375</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.78</XPos>
+											<YPos>50.894531</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.92</XPos>
+											<YPos>53</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>45</XPos>
-											<YPos>18</YPos>
+											<YPos>53</YPos>
 											<Flags>37</Flags>
 										</Point>
 									</PointList>
@@ -433,36 +523,84 @@
 									<PointList>
 										<Point>
 											<XPos>0</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>5</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>4</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>8</XPos>
-											<YPos>-0.6</YPos>
+											<YPos>-3.6</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>16</XPos>
-											<YPos>-1.4</YPos>
+											<YPos>-4.4</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>24</XPos>
-											<YPos>-2.1</YPos>
+											<YPos>-5.1</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>30.8</XPos>
+											<YPos>-5.5</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>30.94</XPos>
+											<YPos>-5.3710937</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.08</XPos>
+											<YPos>-5.03125</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.22</XPos>
+											<YPos>-4.5507813</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.36</XPos>
+											<YPos>-4</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.5</XPos>
+											<YPos>-3.4492188</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.64</XPos>
+											<YPos>-2.96875</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.78</XPos>
+											<YPos>-2.6289063</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>31.92</XPos>
 											<YPos>-2.5</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
@@ -843,36 +981,84 @@
 									<PointList>
 										<Point>
 											<XPos>0</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>5</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>4</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>8</XPos>
-											<YPos>-0.9</YPos>
+											<YPos>-3.9</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>16</XPos>
-											<YPos>-2</YPos>
+											<YPos>-5</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>24</XPos>
-											<YPos>-3.1</YPos>
+											<YPos>-6.1</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>35.3</XPos>
+											<YPos>-7.5</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.435</XPos>
+											<YPos>-7.3710937</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.57</XPos>
+											<YPos>-7.03125</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.705</XPos>
+											<YPos>-6.5507813</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.84</XPos>
+											<YPos>-6</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.975</XPos>
+											<YPos>-5.4492187</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.11</XPos>
+											<YPos>-4.96875</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.245</XPos>
+											<YPos>-4.6289063</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.38</XPos>
 											<YPos>-4.5</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
@@ -1135,14 +1321,56 @@
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>36.39</XPos>
-											<YPos>16</YPos>
+											<XPos>35.435</XPos>
+											<YPos>7.0625</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.57</XPos>
+											<YPos>12.5</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.705</XPos>
+											<YPos>20.1875</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.84</XPos>
+											<YPos>29</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.975</XPos>
+											<YPos>37.8125</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.11</XPos>
+											<YPos>45.5</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.245</XPos>
+											<YPos>50.9375</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.38</XPos>
+											<YPos>53</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>45</XPos>
-											<YPos>18</YPos>
+											<YPos>53</YPos>
 											<Flags>37</Flags>
 										</Point>
 									</PointList>
@@ -1253,36 +1481,84 @@
 									<PointList>
 										<Point>
 											<XPos>0</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>5</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>4</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>8</XPos>
-											<YPos>-0.6</YPos>
+											<YPos>-3.6</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>16</XPos>
-											<YPos>-1.4</YPos>
+											<YPos>-4.4</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>24</XPos>
-											<YPos>-2.2</YPos>
+											<YPos>-5.2</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>35.3</XPos>
+											<YPos>-6</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.435</XPos>
+											<YPos>-5.8710937</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.57</XPos>
+											<YPos>-5.53125</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.705</XPos>
+											<YPos>-5.0507813</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.84</XPos>
+											<YPos>-4.5</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>35.975</XPos>
+											<YPos>-3.9492187</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.11</XPos>
+											<YPos>-3.46875</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.245</XPos>
+											<YPos>-3.1289063</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.38</XPos>
 											<YPos>-3</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
@@ -1663,36 +1939,84 @@
 									<PointList>
 										<Point>
 											<XPos>0</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>5</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>5</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>10</XPos>
-											<YPos>-0.8</YPos>
+											<YPos>-3.8</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>18</XPos>
-											<YPos>-2</YPos>
+											<YPos>-5</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>28</XPos>
-											<YPos>-3.4</YPos>
+											<YPos>-6.4</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>36.6</XPos>
+											<YPos>-7.5</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.73625</XPos>
+											<YPos>-7.3710938</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.8725</XPos>
+											<YPos>-7.03125</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.00875</XPos>
+											<YPos>-6.5507813</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.145</XPos>
+											<YPos>-6</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.28125</XPos>
+											<YPos>-5.4492187</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.4175</XPos>
+											<YPos>-4.96875</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.55375</XPos>
+											<YPos>-4.6289062</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.69</XPos>
 											<YPos>-4.5</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
@@ -1955,14 +2279,56 @@
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>37.7</XPos>
-											<YPos>18</YPos>
+											<XPos>36.73625</XPos>
+											<YPos>7.148438</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>36.8725</XPos>
+											<YPos>12.8125</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.00875</XPos>
+											<YPos>20.820312</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.145</XPos>
+											<YPos>30</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.28125</XPos>
+											<YPos>39.179688</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.4175</XPos>
+											<YPos>47.1875</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.55375</XPos>
+											<YPos>52.851562</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>37.69</XPos>
+											<YPos>55</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>45</XPos>
-											<YPos>22</YPos>
+											<YPos>55</YPos>
 											<Flags>37</Flags>
 										</Point>
 									</PointList>
@@ -2073,19 +2439,67 @@
 									<PointList>
 										<Point>
 											<XPos>0</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
 											<Flags>5</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>4.45</XPos>
-											<YPos>0</YPos>
+											<YPos>-3</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>4.625</XPos>
+											<YPos>-3.0921464</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>4.8</XPos>
+											<YPos>-2.9733553</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>4.975</XPos>
+											<YPos>-2.7139391</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>5.15</XPos>
+											<YPos>-2.3842105</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>5.325</XPos>
+											<YPos>-2.0544819</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>5.4</XPos>
-											<YPos>-1.2</YPos>
+											<YPos>-1.930594</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>5.5</XPos>
+											<YPos>-1.7122283</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>5.675</XPos>
+											<YPos>-1.4484715</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>5.85</XPos>
+											<YPos>-1.3956522</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
@@ -2347,26 +2761,56 @@
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>5.4</XPos>
-											<YPos>22</YPos>
+											<XPos>4.625</XPos>
+											<YPos>2.320312</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>17</XPos>
-											<YPos>30</YPos>
+											<XPos>4.8</XPos>
+											<YPos>8.4375</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>32</XPos>
-											<YPos>38</YPos>
+											<XPos>4.975</XPos>
+											<YPos>17.085938</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>5.15</XPos>
+											<YPos>27</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>5.325</XPos>
+											<YPos>36.914062</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>5.5</XPos>
+											<YPos>45.5625</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>5.675</XPos>
+											<YPos>51.679688</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
+											<XPos>5.85</XPos>
+											<YPos>54</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>45</XPos>
-											<YPos>42</YPos>
+											<YPos>54</YPos>
 											<Flags>37</Flags>
 										</Point>
 									</PointList>

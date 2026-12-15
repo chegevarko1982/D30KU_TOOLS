@@ -338,6 +338,22 @@ Live Tuning: не обещать, что LVAR автоматически умн�
 
 ## 13. Последняя точка входа для агента
 
+**15.12.2026 14:44 MSK · DOOR-01 path с фильтром закрытой двери · принято по сэмплу, VERIFIED ON DISK, NOT TESTED IN SIM.**
+
+Рабочий проект `Wwise03-R1B-Long2x` и DEV source All используют `D30KU_Tu154M.PC.PCK` SHA256 `ac6b634ed484407a668e858cc25002c4c4716f5f29545b655c8225e6e23089a0` (13 422 618 Б), XML `421d8fad…`. Закрытые ShareSet переводят LPF от локального уровня к 53 для свиста, 55 для ВСУ и 54 для РАП. Переход по расстоянию совпадает с зоной компенсации path. Риск — фактический фильтр и проекция в MSFS могут отличаться от офлайн-рендера.
+
+1. Из корня проекта проверить `python -B wwise_current.py status` (All), затем `python -B door01_check.py --promoted --rebuild-test --check-audition` и `python -B door_filter_preview.py --verify`. Последняя команда сверяет фактические кривые WWU с двумя принятыми WAV без перезаписи. Для отдельной сборки с фильтром использовать `python -B door01_path.py --filter <новый_каталог>`. Без флага собирается предыдущий path.
+2. В DevMode выполнить Build and Mount, затем VFS Projector Stop → Start и `python -B door01_check.py --deployed`. На момент записи эта проверка даёт FAIL (в Packages GPU V4, проекция отсутствует). После PASS сменить самолёт, проверить закрытие и открытие у БИ и в переднем салоне, плавность перехода у порога и неизменность двигателей и ВСУ в хвосте.
+3. Откат DEV к path без усиленного фильтра — `python -B wwise_current.py PATH`, к исходной двери — `python -B wwise_current.py DOOR01`. Возврат к фильтру — `python -B wwise_current.py All`. Переключения проверены на копии. Варианты сохранены в Long2x-Rollback. После смены повторить сборку SDK. Для исторических вариантов проверять `dev_project.py check` и VFS вручную. Режим `--deployed` ожидает только текущий All.
+
+**15.12.2026 13:51 MSK · DOOR-01 path · принято по сэмплу, VERIFIED ON DISK, NOT TESTED IN SIM.**
+
+Рабочий Wwise и DEV source All используют `D30KU_Tu154M.PC.PCK` SHA256 `98030a0b3ceebb3bfb790bedf42466f2eef103f29d6e90b5b26cc5561ae3e73d` (13 422 306 Б), прежний XML `421d8fad…`. Изменены 5 веток Open Actor-Mixer (+3 дБ) и 6 кривых VolumeDry (компенсация с ближней стороны). Закрытые ветки, LPF, Spread, 76 медиа, модель и внешние события сохранены. Повторная генерация PCK совпала. Источник прошлой версии и пара для отката хранятся в `Long2x-Rollback/Wwise03-R1B-Long2x-DOOR01`.
+
+1. Из корня проекта проверить `python -B wwise_current.py status` (All), затем `python -B door01_check.py --promoted --rebuild-test --check-audition` и `python -B door01_contrast.py --verify-path`. Проверка сэмплов сравнивает PCM с выбранным path. Команда `python -B door01_path.py <новый_каталог>` собирает отдельного кандидата из архива и общих исходников.
+2. В DevMode выполнить Build and Mount, перезапустить VFS Projector и запустить `python -B door01_check.py --deployed`. На 13:51 Packages ещё GPU V4, VFS отсутствует, ожидается FAIL. После PASS сменить самолёт и проверить три сцены и переход через дверь. Риск — локальный спад примерно 3 дБ при выходе из кабины с открытой дверью. Контрольный проход воспроизводится через `python -B door01_listen.py --path-walk`.
+3. Для отката только DEV source выполнить `python -B wwise_current.py DOOR01` (PCK `58ec28eb…`), для возврата к path — `python -B wwise_current.py All`. Обе операции проверены на копии. После смены нужна повторная сборка SDK. Режим `--deployed` проверяет именно path. Для старого банка использовать `dev_project.py check` и сверять VFS с выбранной парой вручную.
+
 **15.12.2026 13:01 MSK · DOOR-01 · двусторонний акустический барьер двери кабины пилотов (`L:T154_anim_cockpit_door` → `D30KU_COCKPIT_DOOR`, стратегия A Dual-Path Bulkhead Crossfade) продвинут в `Wwise03-R1B-Long2x` и DEV `PackageSources/Audio` (VERIFIED ON DISK, NOT TESTED IN SIM).** Пользователь одобрил DOOR-01. Все 76 WAV в `Originals/SFX`, `TU154M_2024_ext.xml` (`af3caacd…`) и `Packages/` не изменялись.
 
 1. **Активная конфигурация (`Wwise03-R1B-Long2x` и `PackageSources/Audio`, `wwise_current.py status` → `DEV source All`):**
@@ -354,7 +370,13 @@ Live Tuning: не обещать, что LVAR автоматически умн�
    - [DOOR-01-walk-through-door.wav](EngineAcousticV2/DOOR-01-walk-through-door.wav) (`92e23613…`, 29 с, −22.1 LUFS, пик −10.18 dBFS) и [DOOR-01-graph.png](EngineAcousticV2/DOOR-01-graph.png) (`0a4c07e1…`): ступенька перегородки `Z=+17.59 м` при закрытой двери vs плавный коридор при открытой.
 3. **Откат:** архив SPACE-02 сохранён в `Long2x-Rollback/Wwise03-R1B-Long2x-SPACE02` (`sound.xml` `6ba99512…`, PCK `a9ea2bfc…`). Команды: `python -B wwise_current.py SPACE02` (откат на SPACE-02), `ACCEL02`, `GPUV4`, возврат: `python -B wwise_current.py All`.
 4. **Проверки:** `wwise03_check.py --self-test` PASS (13/13), `wwise03_check.py` PASS на `GPUV4`/`ACCEL02`/`SPACE02`/`All`, `wwise_current.py test` PASS (полный цикл со `SPACE02`), `wwise_current.py rebuild-test` PASS (`58ec28eb…`), `door01_check.py` PASS.
-5. **Чек-лист применения в MSFS 2024:** Build and Mount → VFS Projector Stop → Start → `python -B Tu154M-v0.5.5-Full\SDK-Dev\dev_project.py check` → смена самолёта → проверить с места БИ (закрытая дверь = баланс SPACE-02, поворот ручки без щелчка/скачка, открытие двери впускает ВСУ и свист двигателей, РАП не меняется), затем пройти в салон за дверь (`Z=+15 м` — РАП реагирует на дверь, хвост — двигатели/ВСУ не зависят от двери кабины).
+5. **Чек-лист применения в MSFS 2024:** Build and Mount → VFS Projector Stop → Start → `python -B door01_check.py --deployed` → смена самолёта → проверить с места БИ (закрытая дверь = баланс SPACE-02, поворот ручки без щелчка/скачка, открытие двери впускает ВСУ и свист двигателей, РАП не меняется), затем пройти в салон за дверь (`Z=+15 м` — РАП реагирует на дверь, хвост — двигатели/ВСУ не зависят от двери кабины).
+
+**Проверка DOOR-01 до и после сборки · 15.12.2026 13:14 MSK.** Запускать из корня проекта. Обе команды читают DEV, без записи в Packages и VFS.
+
+- До сборки и после неё запускать `python -B door01_check.py --promoted --check-audition --rebuild-test`. Проверяются рабочий банк, DEV, архивы, демо и пересборка во временной копии. В Packages допускается только целая пара XML/PCK GPU V4 (предыдущая сборка) или DOOR-01. Смешанная пара даёт FAIL. Успех этой команды не подтверждает монтирование.
+- После Build and Mount и перезапуска VFS Projector запускать `python -B door01_check.py --deployed`. Команда включает `dev_project.py check` для manifest, layout и файлов SDK. Дополнительно сверяет SHA256 sound.xml, PCK и TU154M_2024_ext.xml в DEV, Packages и VFSProjection с эталонами DOOR-01. При старом пакете проверить выбранный DEV-проект и сборку. При расхождении только VFS проверить приоритет пакетов и обновить проекцию. Не подменять файлы вручную. Даже при PASS прослушивание и проверка LVar в симуляторе обязательны.
+- Проверено офлайн на временном макете (`python -B -m unittest -v test_door01_deployment`, 5/5). На рабочей машине DEV = DOOR-01, Packages = GPU V4, проекция недоступна. Фактический результат `--deployed` до сборки — FAIL. Откат для диагностики не требуется.
 
 **15.12.2026 07:18 MSK · SPACE-02 · 3D-пространственность кабина→салон→хвост для E1/E2/E3, ВСУ и РАП (GPU) продвинута в `Wwise03-R1B-Long2x` и DEV `PackageSources/Audio` (VERIFIED ON DISK, NOT TESTED IN SIM).** `TU154M_2024_ext.xml` (`af3caacd…`) и `Packages/` не изменялись; все 76 WAV в `Originals/SFX` побайтно неизменны относительно ACCEL-02.
 

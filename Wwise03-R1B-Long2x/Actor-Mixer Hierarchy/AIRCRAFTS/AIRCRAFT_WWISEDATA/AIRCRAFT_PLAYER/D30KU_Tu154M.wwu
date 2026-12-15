@@ -17590,6 +17590,11 @@
 										<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
 										<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
 										<Property Name="VirtualVoiceQueueBehavior" Type="int16" Value="1" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
@@ -52116,6 +52121,11 @@
 										<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
 										<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
 										<Property Name="VirtualVoiceQueueBehavior" Type="int16" Value="1" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
@@ -86642,6 +86652,11 @@
 										<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
 										<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
 										<Property Name="VirtualVoiceQueueBehavior" Type="int16" Value="1" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
@@ -105553,7 +105568,7 @@
 										<Property Name="OverridePositioning" Type="bool" Value="True" />
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
-												<Value>5</Value>
+												<Value>8</Value>
 											</ValueList>
 										</Property>
 										<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
@@ -108055,6 +108070,11 @@
 										<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
 										<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
 										<Property Name="VirtualVoiceQueueBehavior" Type="int16" Value="1" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>3</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">

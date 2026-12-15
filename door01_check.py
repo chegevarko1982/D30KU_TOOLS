@@ -7,6 +7,8 @@ Long2x-Rollback, SDK-Dev, candidate, and EngineAcousticV2 outputs.
 Usage:
   python -B door01_check.py --space02-only
   python -B door01_check.py --candidate <dir> [--rebuild-test] [--check-audition]
+  python -B door01_check.py --promoted [--rebuild-test] [--check-audition]
+  python -B door01_check.py --deployed
 """
 
 from __future__ import annotations
@@ -16,6 +18,7 @@ import copy
 import hashlib
 import json
 import math
+import os
 import struct
 import subprocess
 import sys
@@ -30,26 +33,19 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 ACTIVE_DIR = ROOT / "Wwise03-R1B-Long2x"
+ROLLBACK_DOOR01 = ROOT / "Long2x-Rollback" / "Wwise03-R1B-Long2x-DOOR01"
+ROLLBACK_PATH = ROOT / "Long2x-Rollback" / "Wwise03-R1B-Long2x-DOOR01-PATH"
 ROLLBACK_SPACE02 = ROOT / "Long2x-Rollback" / "Wwise03-R1B-Long2x-SPACE02"
 ROLLBACK_ACCEL02 = ROOT / "Long2x-Rollback" / "Wwise03-R1B-Long2x-ACCEL02"
 ROLLBACK_GPUV4 = ROOT / "Long2x-Rollback" / "Wwise03-R1B-Long2x-GPUV4"
 DEFAULT_CANDIDATE = Path(r"C:\Users\chege\.bb\thread-storage\thr_kiad35ezth\DOOR-01-candidate")
 AUDITION_DIR = ROOT / "EngineAcousticV2"
-DEV_AUDIO_DIR = ROOT / "Tu154M-v0.5.5-Full" / "SDK-Dev" / "SDKProject" / "PackageSources" / "Audio"
-DEV_EXT_XML = ROOT / "Tu154M-v0.5.5-Full" / "SDK-Dev" / "SDKProject" / "PackageSources" / "Model" / "TU154M_2024_ext.xml"
-PACKAGES_SOUND_DIR = (
-    ROOT
-    / "Tu154M-v0.5.5-Full"
-    / "SDK-Dev"
-    / "SDKProject"
-    / "Packages"
-    / "zz-tu154m-d30ku-sound-dev"
-    / "SimObjects"
-    / "Airplanes"
-    / "TU154M_NATIVE"
-    / "common"
-    / "sound"
-)
+SDK_PROJECT = ROOT / "Tu154M-v0.5.5-Full" / "SDK-Dev" / "SDKProject"
+DEV_AUDIO_DIR = SDK_PROJECT / "PackageSources" / "Audio"
+DEV_EXT_XML = SDK_PROJECT / "PackageSources" / "Model" / "TU154M_2024_ext.xml"
+COMMON = Path("SimObjects/Airplanes/TU154M_NATIVE/common")
+PACKAGE = Path("Packages/zz-tu154m-d30ku-sound-dev")
+PACKAGES_SOUND_DIR = SDK_PROJECT / PACKAGE / COMMON / "sound"
 WWISE_CURRENT_PY = ROOT / "wwise_current.py"
 WWISE03_CHECK_PY = ROOT / "wwise03_check.py"
 W2_BASELINE_XML = ROOT / "Long2x-Rollback" / "W2-sound.xml"
@@ -79,7 +75,7 @@ GPUV4_STAGE_HASHES = {
     "Stage/sound.xml": "a878738e04abb647f219b5033f3bd7b5ac0403d006e6f17c0143bd20a2a36db6",
     f"Stage/{PCK_NAME}": "2c3a1b89d61d1a1fc311e01dc88b194b08881ed0af0f7b1e2129e9e797e1238f",
 }
-PROMOTED_DOOR01_HASHES = {
+ORIGINAL_DOOR01_HASHES = {
     "Stage/sound.xml": "421d8fad1f6238e79a0a9ea12b4639d8b57c94b26ac69886a982e737de5875d7",
     f"Stage/{PCK_NAME}": "58ec28ebc16eddc981a71a0d1537d3df56206ca2f035175f2bc2e6bd00b83db2",
     f"GeneratedPCK/{PCK_NAME}": "58ec28ebc16eddc981a71a0d1537d3df56206ca2f035175f2bc2e6bd00b83db2",
@@ -90,6 +86,26 @@ PROMOTED_DOOR01_HASHES = {
     "FlightSim.mediaid": "05e80b3e6b72cbdb1efc5e400ab034d6c2694ca0e80de57e72d5be43b6fe566e",
     "DOOR-01.json": "1de44c0245d928b1dfca4043ec77a549de8cc80d7edeaf94671c99eefd43424d",
     "Stage.json": "4d940bb28400534d28578797a0efb276ffa86cec2246acdb92b855d6924ec974",
+}
+PATH_HASHES = {
+    **ORIGINAL_DOOR01_HASHES,
+    f"Stage/{PCK_NAME}": "98030a0b3ceebb3bfb790bedf42466f2eef103f29d6e90b5b26cc5561ae3e73d",
+    f"GeneratedPCK/{PCK_NAME}": "98030a0b3ceebb3bfb790bedf42466f2eef103f29d6e90b5b26cc5561ae3e73d",
+    META_REL.as_posix(): "0d344093a545b10d9f7ed10e0e11413e5e90ca3cd46b75048364f483d72fb010",
+    ATT_REL.as_posix(): "b1c8c9074fdfec25ddd507ad9757856d158ffdab8b0e8edf5c4e427428b1ab5d",
+    AM_REL.as_posix(): "9e902d78e1a1e6a8f8187254c59e3a44770364ebf8d81de6952aed4d86f4577d",
+    "DOOR-01.json": "c12fbe752115988dc7441086c93da761e23813bd488e3f30a468710fa2fbaaad",
+    "Stage.json": "ea4850a54f6bff9af50a060cacf0af278387fc0fc19e17faa2567f2add5e8f08",
+}
+FILTER_PCK_SHA = "ac6b634ed484407a668e858cc25002c4c4716f5f29545b655c8225e6e23089a0"
+PROMOTED_DOOR01_HASHES = {
+    **PATH_HASHES,
+    f"Stage/{PCK_NAME}": FILTER_PCK_SHA,
+    f"GeneratedPCK/{PCK_NAME}": FILTER_PCK_SHA,
+    META_REL.as_posix(): "42a5e1d34ef3ce83f5d28ebcecaf90995cbe56b91a29d0a6aac09dfb9349b2a0",
+    ATT_REL.as_posix(): "76cadb9ab05e02e0028175d6556a3b49e2671f6283ade9d309b2c8d0226d1c68",
+    "DOOR-01.json": "fd7bb1d5c1bc80d9434beac37e9d893688c033d945ecab73f8d6afbbbc715fe1",
+    "Stage.json": "0c4d938a1ce59ec1d1f3a42a8647ee8982a8d8c679d722ac83d1a750eb34be46",
 }
 GPUV4_PACKAGES_HASHES = {
     "sound.xml": "a878738e04abb647f219b5033f3bd7b5ac0403d006e6f17c0143bd20a2a36db6",
@@ -964,16 +980,73 @@ def check_audition(cand_dir: Path, report: CheckReport) -> None:
         report.info.append("[HYGIENE] Zero raw MP3 files inside EngineAcousticV2/candidate/active/rollback/SDK-Dev")
 
 
+def check_bank_files(folder: Path, label: str, report: CheckReport, *, allow_gpuv4=False) -> None:
+    """Only accept complete XML/PCK pairs. A partial rebuild must fail."""
+    expected = {name: PROMOTED_DOOR01_HASHES[f"Stage/{name}"] for name in ("sound.xml", PCK_NAME)}
+    actual = {}
+    for name in expected:
+        try:
+            actual[name] = sha256_file(folder / name)
+        except OSError as exc:
+            report.errors.append(f"[{label}] {exc}")
+    if actual == expected:
+        report.info.append(f"[{label}] DOOR-01 XML/PCK verified")
+    elif actual == GPUV4_PACKAGES_HASHES and allow_gpuv4:
+        report.info.append(f"[{label}] GPU V4 (pre-build only). DOOR-01 needs Build and Mount.")
+    else:
+        if actual == GPUV4_PACKAGES_HASHES:
+            report.errors.append(f"[{label}] Still GPU V4, expected DOOR-01")
+        for name, digest in actual.items():
+            if digest != expected[name]:
+                report.errors.append(f"[{label}] {name}: {digest[:12]} != DOOR-01 {expected[name][:12]}")
+
+
+def check_deployed(project: Path, vfs: Optional[Path], report: CheckReport) -> None:
+    """Read-only check of the SDK build and the three projected files used by DOOR-01."""
+    result = subprocess.run(
+        [sys.executable, "-B", str(SDK_PROJECT.parent / "dev_project.py"), "check", "--workspace", str(project)],
+        capture_output=True, text=True, errors="replace",
+    )
+    if result.returncode:
+        report.errors.append(f"[SDK] {(result.stderr or result.stdout).strip()} Run Build and Mount in DevMode.")
+    else:
+        report.info.append(f"[SDK] {result.stdout.strip()}")
+
+    locations = [
+        ("DEV", project / "PackageSources", "Audio", "Model"),
+        ("Packages", project / PACKAGE / COMMON, "sound", "model"),
+    ]
+    if vfs is None or not (vfs / COMMON).is_dir():
+        report.errors.append("[VFS] TU154M_NATIVE projection unavailable. Check mount and VFS Projector.")
+    else:
+        locations.append(("VFS", vfs / COMMON, "sound", "model"))
+    for label, base, sound, model in locations:
+        check_bank_files(base / sound, label, report)
+        try:
+            if sha256_file(base / model / DEV_EXT_XML.name) != DEV_EXT_XML_SHA256:
+                report.errors.append(f"[{label}] {DEV_EXT_XML.name} hash mismatch")
+        except OSError as exc:
+            report.errors.append(f"[{label}] {exc}")
+    if report.ok:
+        report.info.append("[DEPLOYED] DOOR-01 XML, PCK and model match in DEV, Packages and VFS. Playback untested.")
+
+
 def check_promoted_active(active_dir: Path, run_rebuild: bool, report: CheckReport) -> None:
     """Verify promoted DOOR-01 in Wwise03-R1B-Long2x, SPACE02/ACCEL02/GPUV4 rollbacks, DEV source, math & tooling."""
-    # 1. All 3 rollback archives intact
+    # 1. Rollback archives intact
     for label, folder, exp in (
+        ("PATH", ROLLBACK_PATH, PATH_HASHES),
+        ("DOOR01", ROLLBACK_DOOR01, ORIGINAL_DOOR01_HASHES),
         ("SPACE02", ROLLBACK_SPACE02, SPACE02_HASHES),
         ("ACCEL02", ROLLBACK_ACCEL02, ACCEL02_STAGE_HASHES),
         ("GPUV4", ROLLBACK_GPUV4, GPUV4_STAGE_HASHES),
     ):
         ok = True
-        for rel in ("Stage/sound.xml", f"Stage/{PCK_NAME}"):
+        files = ["Stage/sound.xml", f"Stage/{PCK_NAME}"]
+        if label in ("DOOR01", "PATH"):
+            files.extend(["DOOR-01.json", "Stage.json", AM_REL.as_posix(), ATT_REL.as_posix(),
+                          GP_REL.as_posix(), META_REL.as_posix()])
+        for rel in files:
             fp = folder / rel
             if not fp.is_file() or sha256_file(fp) != exp[rel]:
                 report.errors.append(f"[ROLLBACK] {label} {rel} missing or hash mismatch!")
@@ -1005,18 +1078,10 @@ def check_promoted_active(active_dir: Path, run_rebuild: bool, report: CheckRepo
     if prom_ok:
         report.info.append(f"[PROMOTED] All {len(PROMOTED_DOOR01_HASHES)} promoted DOOR-01 hashes verified in {active_dir.name}")
 
-    for fn, key in (("sound.xml", "Stage/sound.xml"), (PCK_NAME, f"Stage/{PCK_NAME}")):
-        fp = DEV_AUDIO_DIR / fn
-        if not fp.is_file() or sha256_file(fp) != PROMOTED_DOOR01_HASHES[key]:
-            report.errors.append(f"[DEV] DEV PackageSources/Audio/{fn} mismatch vs promoted DOOR-01!")
+    check_bank_files(DEV_AUDIO_DIR, "DEV", report)
     if not DEV_EXT_XML.is_file() or sha256_file(DEV_EXT_XML) != DEV_EXT_XML_SHA256:
         report.errors.append("[DEV] TU154M_2024_ext.xml modified!")
-    for fn, exp in GPUV4_PACKAGES_HASHES.items():
-        fp = PACKAGES_SOUND_DIR / fn
-        if not fp.is_file() or sha256_file(fp) != exp:
-            report.errors.append(f"[DEV] Packages/{fn} modified unexpectedly!")
-    if not any(e.startswith("[DEV]") for e in report.errors):
-        report.info.append("[DEV] DEV PackageSources/Audio matches DOOR-01; TU154M_2024_ext.xml & Packages/ untouched")
+    check_bank_files(PACKAGES_SOUND_DIR, "Packages", report, allow_gpuv4=True)
 
     # 3. Exact 76 WAVs in Originals/SFX (all 45 ACCEL-02 hashes intact)
     wavs = sorted((active_dir / ORIG_REL).glob("*.wav"))
@@ -1074,17 +1139,16 @@ def check_promoted_active(active_dir: Path, run_rebuild: bool, report: CheckRepo
     # Virtual voice & bulkhead self-consistency check on promoted AM + Attenuations
     am_root = ET.parse(active_dir / AM_REL).getroot()
     atts = load_attenuations(active_dir)
-    vv_cnt = 0
+    door_paths = {}
     vv_bad = []
 
     def walk_vv(el: ET.Element, inh_vv: str) -> None:
-        nonlocal vv_cnt
         cur_vv = inh_vv
         if get_prop(el, "OverrideVirtualVoice") == "True":
             cur_vv = get_prop(el, "BelowThresholdBehavior") or "0"
         door_vols = [pts for prop, gp, pts in get_direct_rtpcs(el) if prop == "Volume" and gp == DOOR_GP]
         if door_vols and any(min(y for _, y in pts) <= -100.0 for pts in door_vols):
-            vv_cnt += 1
+            door_paths[el.get("Name")] = door_vols[0]
             if cur_vv not in ("2", "3"):
                 vv_bad.append(el.get("Name"))
         for ch in el.findall("./ChildrenList/*"):
@@ -1092,12 +1156,67 @@ def check_promoted_active(active_dir: Path, run_rebuild: bool, report: CheckRepo
 
     for top in am_root.findall(".//WorkUnit/ChildrenList/*"):
         walk_vv(top, "0")
-    if vv_cnt != 10 or vv_bad:
-        report.errors.append(f"[VV] Expected 10 virtual-voice dual-path nodes, got {vv_cnt} bad={vv_bad}")
+    pairs = [name.removesuffix("_closed") for name in door_paths if name.endswith("_closed")]
+    if len(door_paths) != 10 or len(pairs) != 5 or any(f"{name}_open" not in door_paths for name in pairs) or vv_bad:
+        report.errors.append(f"[VV] Expected 5 virtual-voice pairs, got {len(door_paths)} paths, bad={vv_bad}")
     else:
         report.info.append("[VV] Promoted Virtual Voice OK: all 10 dual-path branch nodes configured (BelowThresholdBehavior=2)")
+        # Equal attenuation, phase-aligned copies. Check between RTPC knots as well as endpoints.
+        positions = np.linspace(-0.8, 1.0, 1801)
+        worst = 0.0
+        for name in pairs:
+            closed, opened = (
+                np.interp(positions, *zip(*door_paths[f"{name}_{side}"])) for side in ("closed", "open")
+            )
+            total_db = 20 * np.log10(10 ** (closed / 20) + 10 ** (opened / 20))
+            error = float(np.max(np.abs(total_db)))
+            if not np.isfinite(error) or error > 0.15:
+                report.errors.append(f"[MATH] {name}: crossfade deviation {error:.4f} dB exceeds 0.15 dB")
+            worst = max(worst, error)
+        report.info.append(f"[MATH] Coherent crossfade: 5 pairs, 1801 positions, max deviation {worst:.4f} dB")
 
-    # Quick two-sided bulkhead mathematical sanity check directly on promoted Attenuations
+    # Check closed LPF separately from the +3 dB open branch compensation.
+    baseline = load_attenuations(ROLLBACK_DOOR01)
+    path_atts = load_attenuations(ROLLBACK_PATH)
+    filtered = {
+        "d30ku_inside_eng13_air_closed_45m": (30.80, 31.92, 53),
+        "d30ku_inside_eng2_air_closed_45m": (35.30, 36.38, 53),
+        "d30ku_inside_apu_closed_45m": (36.60, 37.69, 55),
+        "d30ku_inside_gpu_closed_45m": (4.45, 5.85, 54),
+    }
+    if {key for key, att in path_atts.items() if att.lpf_pts != atts[key].lpf_pts} != set(filtered):
+        report.errors.append("[LPF] Unexpected set of changed attenuation curves")
+    for key, (start, end, target) in filtered.items():
+        grid = np.linspace(0, 45, 4501)
+        old_curve = np.interp(grid, *zip(*path_atts[key].lpf_pts))
+        new_curve = np.interp(grid, *zip(*atts[key].lpf_pts))
+        if (not np.allclose(old_curve[grid <= start], new_curve[grid <= start])
+                or not np.allclose(new_curve[grid >= end], target)
+                or np.min(np.diff(new_curve)) < -1e-6 or np.max(np.diff(new_curve)) > 0.8):
+            report.errors.append(f"[LPF] {key}: invalid near/far response or transition")
+    if not any(msg.startswith("[LPF]") for msg in report.errors):
+        report.info.append("[LPF] Four closed filters verified: engines 53, APU 55, GPU 54")
+    old_am = ET.parse(ROLLBACK_DOOR01 / AM_REL)
+    for name in pairs:
+        query = f".//*[@Name='{name}_open']"
+        trim = float(get_prop(am_root.find(query), "Volume") or 0) - float(get_prop(old_am.find(query), "Volume") or 0)
+        if trim != 3:
+            report.errors.append(f"[PATH] {name}: open trim {trim} dB")
+    for name, old in baseline.items():
+        if not name.startswith("d30ku_inside_"):
+            continue
+        current = atts[name]
+        if path_atts[name].vol_dry_pts != current.vol_dry_pts or old.spread_pts != current.spread_pts:
+            report.errors.append(f"[PATH] {name}: VolumeDry/Spread changed")
+        if "_closed_" in name:
+            if old.vol_dry_pts != current.vol_dry_pts:
+                report.errors.append(f"[PATH] {name}: closed level changed")
+            continue
+        current.vol_dry_pts = [(x, y + 3) for x, y in current.vol_dry_pts]
+        grid = np.linspace(0, 45, 4501)
+        extra = np.interp(grid, *zip(*current.vol_dry_pts)) - np.interp(grid, *zip(*old.vol_dry_pts))
+        if abs(extra[0]) > 1e-6 or abs(extra[-1]-3) > 1e-6 or np.diff(extra).min() < -1e-6 or np.diff(extra).max() > 0.05:
+            report.errors.append(f"[PATH] {name}: invalid 0..3 dB transition")
     if epos:
         d_e1_fe = dist3(POS_FE, epos["e1_inside_continuous"])
         d_e1_rc = dist3(POS_REAR_CABIN, epos["e1_inside_continuous"])
@@ -1127,12 +1246,12 @@ def check_promoted_active(active_dir: Path, run_rebuild: bool, report: CheckRepo
             atts["d30ku_inside_gpu_closed_45m"].vol_dry_pts, d_gpu_fc
         )
         if (
-            abs(e1_air_jump - 5.0) > 0.1
+            abs(e1_air_jump - 8.0) > 0.1
             or e1_rc_diff > 1e-4
-            or abs(apu_jump - 5.5) > 0.1
+            or abs(apu_jump - 8.5) > 0.1
             or apu_rc_diff > 1e-4
             or gpu_fe_diff > 1e-4
-            or abs(gpu_fc_jump - 4.3) > 0.2
+            or abs(gpu_fc_jump - 7.3) > 0.2
         ):
             report.errors.append(
                 f"[MATH] Promoted bulkhead curve check failed: e1_jump={e1_air_jump:.2f} e1_rc={e1_rc_diff:.4f} "
@@ -1188,14 +1307,22 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Independent verifier for DOOR-01")
     ap.add_argument("--active-dir", type=Path, default=ACTIVE_DIR)
     ap.add_argument("--candidate", type=Path, default=DEFAULT_CANDIDATE)
-    ap.add_argument("--space02-only", action="store_true", help="Only verify active SPACE-02 safety invariants")
-    ap.add_argument("--promoted", action="store_true", help="Verify promoted DOOR-01 in Wwise03-R1B-Long2x + rollbacks + DEV")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--space02-only", action="store_true", help="Only verify active SPACE-02 safety invariants")
+    mode.add_argument("--promoted", action="store_true", help="Verify DOOR-01 sources and rollbacks before or after SDK build")
+    mode.add_argument("--deployed", action="store_true", help="Require DOOR-01 in DEV, SDK output and VFSProjection")
     ap.add_argument("--rebuild-test", action="store_true", help="Run deterministic rebuild check")
     ap.add_argument("--check-audition", action="store_true", help="Verify DOOR-01 audition WAVs, PNG, hygiene")
     args = ap.parse_args()
 
     report = CheckReport()
-    if args.promoted:
+    if args.deployed:
+        if args.rebuild_test:
+            ap.error("--rebuild-test applies to --promoted or a candidate, not --deployed")
+        appdata = os.environ.get("APPDATA")
+        vfs = Path(appdata) / "Microsoft Flight Simulator 2024" / "VFSProjection" if appdata else None
+        check_deployed(SDK_PROJECT, vfs, report)
+    elif args.promoted:
         check_promoted_active(args.active_dir, args.rebuild_test, report)
     else:
         check_space02_untouched(args.active_dir, report)
