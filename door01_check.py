@@ -987,7 +987,7 @@ def check_bank_files(folder: Path, label: str, report: CheckReport, *, allow_gpu
     if current:
         from wwise_current import expected as bank
         expected = bank("All")
-        title = "MECH-03"
+        title = "MOTOR-04 +5 dB"
     if allow_gpuv4 and all((folder/n).is_file() and sha256_file(folder/n)==v
                            for n,v in GPUV4_PACKAGES_HASHES.items()):
         report.info.append(f"[{label}] GPU V4 (pre-build only). {title} needs Build and Mount.")
@@ -1035,7 +1035,7 @@ def check_deployed(project: Path, vfs: Optional[Path], report: CheckReport) -> N
         except OSError as exc:
             report.errors.append(f"[{label}] {exc}")
     if report.ok:
-        report.info.append("[DEPLOYED] MECH-03 XML, PCK, WAVs and model match in DEV, Packages and VFS. Playback untested.")
+        report.info.append("[DEPLOYED] MOTOR-04 +5 dB XML, PCK, WAVs and model match in DEV, Packages and VFS. Playback untested.")
 
 
 def check_promoted_active(active_dir: Path, run_rebuild: bool, report: CheckReport) -> None:
@@ -1319,7 +1319,7 @@ def main() -> int:
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument("--space02-only", action="store_true", help="Only verify active SPACE-02 safety invariants")
     mode.add_argument("--promoted", action="store_true", help="Verify DOOR-01 sources and rollbacks before or after SDK build")
-    mode.add_argument("--deployed", action="store_true", help="Require MECH-03 in DEV, SDK output and VFSProjection")
+    mode.add_argument("--deployed", action="store_true", help="Require MOTOR-04 +5 dB in DEV, SDK output and VFSProjection")
     ap.add_argument("--rebuild-test", action="store_true", help="Run deterministic rebuild check")
     ap.add_argument("--check-audition", action="store_true", help="Verify DOOR-01 audition WAVs, PNG, hygiene")
     args = ap.parse_args()

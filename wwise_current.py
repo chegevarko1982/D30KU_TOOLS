@@ -1,9 +1,10 @@
-"""Check the accepted active bank (MECH-03 + EXT-02 + PANEL-01 + WINDOW-01 A + DOOR-01 + SPACE-02 + ACCEL-02 + Long2x + GPU V4) and switch DEV to archived banks cleanly."""
+"""Check the accepted active bank (MOTOR-04 + MOTOR-03 + MOTOR-02 B/C + APU -3 dB + MOTOR-01 C + START-20 C + CABIN-02 B + WINDOW-02 D + AIR-02 B + AIR-01 C + MECH-03 + EXT-02 + PANEL-01 + WINDOW-01 A + DOOR-01 + SPACE-02 + ACCEL-02 + Long2x + GPU V4) and switch DEV to archived banks cleanly."""
 import json, os, shutil, tempfile, sys, subprocess, time
 from pathlib import Path
 import psy01 as p
 
-active = p.root / 'Wwise03-MECH03'
+active = p.root / 'Wwise03-MOTOR04'
+mech = p.root / 'Wwise03-MECH03'
 panel = p.root / 'Wwise03-PANEL01'
 windows = p.root / 'Wwise03-WINDOW01'
 filtered = p.root / 'Wwise03-R1B-Long2x'
@@ -16,6 +17,16 @@ XML_DOOR01 = '421d8fad1f6238e79a0a9ea12b4639d8b57c94b26ac69886a982e737de5875d7'
 
 projects = {
     'All': active,
+    'MOTOR03': p.root / 'Wwise03-MOTOR03',
+    'MOTOR02': p.root / 'Wwise03-MOTOR02',
+    'APU03': p.root / 'Wwise03-APU03',
+    'MOTOR01': p.root / 'Wwise03-MOTOR01',
+    'START20': p.root / 'Wwise03-START20',
+    'CABIN02': p.root / 'Wwise03-CABIN02',
+    'WINDOW02': p.root / 'Wwise03-WINDOW02',
+    'AIR02': p.root / 'Wwise03-AIR02',
+    'AIR01': mech / 'AIR-01-C',
+    'MECH': mech,
     'EXT': panel / 'EXT-02-D',
     'PANEL': panel,
     'WINDOW': windows,
@@ -31,7 +42,17 @@ projects = {
     'R1B': history / 'Wwise03-R1B',
 }
 banks = {
-    'All': ('2e38a10e462f61cd32d67684b17516b65151eac99f841b328e3e5ff6ae227092', 'a9a3783202684796adf1660b4a3bd877ee388f1075c21af1dfcea84a9ed7b7a8'),
+    'All': ('668edc894121f16038efa28b15a47e5b76b6f82bce0ad03a44b9ffc44fe072d7', '9bf6fe9c80763978f3136d1b9eb658f353a67614a8c03b0627a150cc3a65d2ba'),
+    'MOTOR03': ('96398fe7824b4a70b83696849e7ad3ad16516f04e89730bba222457da9e46535', '9bf6fe9c80763978f3136d1b9eb658f353a67614a8c03b0627a150cc3a65d2ba'),
+    'MOTOR02': ('1c893d9976dd24808b00915f8868c8ce8c611b514b2e87d9be31f106846c6e0f', '4a8ba58f7f903abbd6a1f698f66da316ce4714466e23c28f85b00d2d101bd0c9'),
+    'APU03': ('848d58db6de8ed1032efdb01c13f64726204c12311bafbb3230cb82f5189b0a2', '4a8ba58f7f903abbd6a1f698f66da316ce4714466e23c28f85b00d2d101bd0c9'),
+    'MOTOR01': ('f9c6428ac9a9adc7ffb057495c9af8c4bc914227730be571042d714027d23aa3', '834c894eba6fe4049ad13733360721399281172f2697c2031f4a55c27133ae9b'),
+    'START20': ('e469226a21717cf895194387cbfb446903dbe41c4976477853feea37c946c7c6', '77654f8c9f181249a6ce438be60877de120244dad16cc8836b40a5eb3fbd07e7'),
+    'CABIN02': ('1abf49ed87e455e3ff4c409d9c482a79db404068133eee4d4e4d6b049e975987', 'acdaf078041803c4e01f9e24215f859f42719fcbe4399c8dd8e6b9cbae830fcd'),
+    'WINDOW02': ('ef2f5759c596bbeb6aed4ba0c0f500ee5d4690eb6eb8c4ffb3971af8f6f47a83', 'acdaf078041803c4e01f9e24215f859f42719fcbe4399c8dd8e6b9cbae830fcd'),
+    'AIR02': ('1f5baf7edb000f7b82a3beebb43661e1151b62ae8887c221de63b13937861288', 'acdaf078041803c4e01f9e24215f859f42719fcbe4399c8dd8e6b9cbae830fcd'),
+    'AIR01': ('2e38a10e462f61cd32d67684b17516b65151eac99f841b328e3e5ff6ae227092', '7440dfd5f2e3ab2b0e1a960e6c404fa83ee8db777311fe9c324ddd8cb76cf599'),
+    'MECH': ('2e38a10e462f61cd32d67684b17516b65151eac99f841b328e3e5ff6ae227092', 'a9a3783202684796adf1660b4a3bd877ee388f1075c21af1dfcea84a9ed7b7a8'),
     'EXT': ('f3d08b7982146366daa2f8f8f3f89acff60d39a6ac3ddd3fc9ae7104e1a38b42', '8e743b683785006cd0a432a1808953d30e843a991cfecdec8cef0c98e7cd9a1c'),
     'PANEL': ('f3d08b7982146366daa2f8f8f3f89acff60d39a6ac3ddd3fc9ae7104e1a38b42', '24e703e46a0b11a790b3eb1df02ffb831ae2546085712819c5d4d0854ded72bc'),
     'WINDOW': ('077e572ed79716dd8f9f9f29536ffbc857c4828788e9d61927e39e2ad489f527', '6fb8b6bb8df59136d8cd68b96e53be3c8808469470e8c42f593613b27ee8fc11'),
@@ -53,9 +74,16 @@ BODY = {
     "d30_e3_outside_exhaust_body_d.wav": "6d29fece20ec2a5021fc79ab504b5a1a92cc6e2570412d0781e5071d81a88ed2"
 }
 
+AIR = {"d30_air_inside_c.wav": "4987f06be3db4b8ff3545a233a18ac8824546845f6755d114cdc24518f72c93a"}
+
+def loose_media(label):
+    if label == 'AIR01':
+        return {**BODY, **AIR}
+    return BODY if label in ('All', 'MOTOR03', 'MOTOR02', 'APU03', 'MOTOR01', 'START20', 'CABIN02', 'WINDOW02', 'AIR02', 'MECH', 'EXT') else {}
+
 def expected(label):
     pck_sha, xml_sha = banks[label]
-    return {'sound.xml': xml_sha, p.pck: pck_sha, **(BODY if label in ('All','EXT') else {})}
+    return {'sound.xml': xml_sha, p.pck: pck_sha, **loose_media(label)}
 
 def identify(folder):
     for label in projects:
@@ -74,8 +102,8 @@ def switch(folder, label):
         tmp = Path(td)
         # Install verified legacy media before enabling the XML. Older
         # profiles leave these unreferenced files intact for a safe return.
-        if label in ('All','EXT'):
-            for name, digest in BODY.items():
+        if loose_media(label):
+            for name, digest in loose_media(label).items():
                 target = folder / name
                 if target.exists():
                     p.guard(folder, {name: digest})
@@ -120,12 +148,12 @@ def rebuild_test():
     with tempfile.TemporaryDirectory(dir=p.root) as td:
         copy = Path(td) / active.name
         shutil.copytree(active, copy, ignore=shutil.ignore_patterns('.cache*', '*.prof', '*.wsettings',
-            '*.validationcache', 'GeneratedPCK', 'GeneratedSoundBanks', 'Stage', 'Stage.json'))
+            '*.validationcache', 'GeneratedPCK', 'GeneratedSoundBanks', 'Stage', 'Stage.json', 'AIR-01-C'))
         xml = p.ET.parse(active / 'GeneratedSoundBanks/Windows/D30KU_Tu154M.xml')
         p.b.EXPECTED_EVENTS = [e.get('Name') for e in xml.findall('.//Events/Event')]
         p.b.EXPECTED_GPS = [e.get('Name') for e in xml.findall('.//GameParameters/GameParameter')]
         p.b.WWISE_PROJECT = copy
-        out = p.b.generate_bank_and_pck(178)
+        out = p.b.generate_bank_and_pck(199)
         print('rebuild', p.sha(out))
         assert p.sha(out) == banks['All'][0]
 

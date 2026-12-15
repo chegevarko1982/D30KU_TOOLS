@@ -60,12 +60,33 @@ def quick():
     report = door.CheckReport()
     door.check_bank_files(door.ACTIVE_DIR / "Stage", "Stage", report)
     from wwise_current import active, projects
-    door.check_bank_files(projects["All"] / "Stage", "MECH-03", report, current=True)
+    door.check_bank_files(projects["All"] / "Stage", "MOTOR-04", report, current=True)
     door.check_bank_files(door.DEV_AUDIO_DIR, "DEV", report, current=True)
     import switch_build
     switch_build.verify(projects["PANEL"])
     import mech_build
-    mech_build.verify(active)
+    mech_build.verify(projects["MECH"])
+    import air02_build
+    air02_build.verify(projects["AIR02"])
+    import window02_build
+    window02_build.verify(projects["WINDOW02"])
+    import cabin02_build
+    cabin02_build.verify(projects["CABIN02"])
+    import start20_build
+    start20_build.verify(projects["START20"])
+    import motor_check
+    motor_check.verify(projects["MOTOR01"])
+    import apu03_build
+    apu03_build.verify(projects["APU03"])
+    import motor02_build
+    motor02_build.verify(projects["MOTOR02"])
+    import motor03_check
+    motor03_check.verify(projects["MOTOR03"])
+    import motor04_check
+    motor04_check.verify(active)
+    run("motor_start_check.py", active)
+    run("start20_check.py", active)
+    run("window02_check.py", projects["AIR02"], active)
     door.check_sound_xml(door.ROLLBACK_SPACE02, door.ACTIVE_DIR, report)
     for rel in (door.AM_REL, door.GP_REL, door.ATT_REL, door.META_REL):
         if door.sha256_file(door.ACTIVE_DIR / rel) != door.PROMOTED_DOOR01_HASHES[rel.as_posix()]:
@@ -89,9 +110,9 @@ def status():
         try:
             pair = tuple(door.sha256_file(folder / f) for f in (door.PCK_NAME, "sound.xml"))
             bank = next((name for name, hashes in current.banks.items() if hashes == pair), "UNKNOWN")
-            if bank in ("All", "EXT") and any(not (folder/n).is_file() or door.sha256_file(folder/n) != sha
-                                     for n,sha in current.BODY.items()):
-                bank = "INCOMPLETE-EXT-02"
+            if any(not (folder/n).is_file() or door.sha256_file(folder/n) != sha
+                                     for n,sha in current.loose_media(bank).items()):
+                bank = "INCOMPLETE-" + bank
             print(label, bank, "PCK", pair[0][:12], "XML", pair[1][:12])
         except OSError as exc:
             print(label, "UNAVAILABLE", exc.strerror)
@@ -113,15 +134,20 @@ def run(*args):
 
 def full():
     quick()
-    run("-m", "unittest", "-q", "test_astra", "test_astra_analysis", "test_door01_deployment", "test_window01")
+    run("-m", "unittest", "-q", "test_astra", "test_astra_analysis", "test_bank_index", "test_door01_deployment", "test_window01")
     run("test_gpu_v4_rpn.py")
     run("door01_check.py", "--promoted", "--rebuild-test", "--check-audition")
     run("door_filter_preview.py", "--verify")
-    run("exterior_check.py", door.DEV_AUDIO_DIR)
-    from wwise_current import active
+    run("motor_cont.py")
+    from wwise_current import active, projects
+    run("motor02_check.py", projects["MOTOR03"])
     with tempfile.TemporaryDirectory(dir=LOCAL) as tmp:
-        run("window_listen.py", active, Path(tmp) / "comparison")
-    run("mech_listen.py", active)
+        run("window_listen.py", projects["MOTOR01"], Path(tmp) / "comparison")
+    run("mech_listen.py", projects["MECH"])
+    run("air_check.py", projects["AIR01"] / "Stage")
+    run("air02_check.py", active)
+    run("cabin02_check.py", projects["MOTOR01"])
+    run("apu03_check.py")
 
 
 def live():
@@ -192,10 +218,14 @@ def main():
     analysis.add_argument("files", nargs="+", type=Path)
     analysis.add_argument("--spectrum", action="store_true", help="Include WAV spectral analysis")
     analysis.add_argument("--details", action="store_true", help="Expand lists such as RTPC bindings")
+    import bank_index
+    bank_index.configure(commands)
     args = parser.parse_args()
     if not __debug__:
         parser.error("Assertions required")
-    if args.command == "check":
+    if args.command == "banks":
+        bank_index.main(args)
+    elif args.command == "check":
         check(args.mode)
     elif args.command == "build":
         run("wwise_current.py", "rebuild-test")

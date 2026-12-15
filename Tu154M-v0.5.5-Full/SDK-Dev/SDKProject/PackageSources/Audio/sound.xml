@@ -4,660 +4,35 @@
     <MainPackage Name="D30KU_Tu154M" />
   </WwisePackages>
   <EngineSoundPresets>
-    <Sound WwiseData="false" WwiseEvent="NonCombustion" FileName="t154_s_new_snds_engine_howl" EngineIndex="1" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
-      <VolumeCurve LocalVar="T154SND_howl_G">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="100" />
-      </VolumeCurve>
-      <PitchCurve SimVar="AIRSPEED TRUE" Units="knots">
-        <Point SimValue="40" Output="0.6" />
-        <Point SimValue="300" Output="1.2" />
-      </PitchCurve>
+    <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="1" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
+      <WwiseRTPC LocalVar="T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
+      <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_MOTOR_AUX_TAS" Index="0" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="NonCombustion" FileName="t154_s_new_snds_engine_howl" EngineIndex="2" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
-      <VolumeCurve LocalVar="T154SND_howl_G">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="100" />
-      </VolumeCurve>
-      <PitchCurve SimVar="AIRSPEED TRUE" Units="knots">
-        <Point SimValue="40" Output="0.6" />
-        <Point SimValue="300" Output="1.2" />
-      </PitchCurve>
+    <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="2" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
+      <WwiseRTPC LocalVar="T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
+      <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_MOTOR_AUX_TAS" Index="0" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="NonCombustion" FileName="t154_s_new_snds_engine_howl" EngineIndex="3" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
-      <VolumeCurve LocalVar="T154SND_howl_G">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="100" />
-      </VolumeCurve>
-      <PitchCurve SimVar="AIRSPEED TRUE" Units="knots">
-        <Point SimValue="40" Output="0.6" />
-        <Point SimValue="300" Output="1.2" />
-      </PitchCurve>
+    <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="3" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
+      <WwiseRTPC LocalVar="T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
+      <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_MOTOR_AUX_TAS" Index="0" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_left_outside_compressor_whine_low" EngineIndex="1" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e1_left_outside_compressor_whine_low">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="29.8" Output="8.1914" />
-        <Point SimValue="41.9" Output="16.382799" />
-        <Point SimValue="49.4" Output="41.701801" />
-        <Point SimValue="68.7" Output="43.936199" />
-        <Point SimValue="75.1" Output="5.2129" />
-        <Point SimValue="80" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.975" />
-        <Point SimValue="62.5" Output="0.975" />
-        <Point SimValue="80" Output="1.5" />
-        <Point SimValue="100" Output="1.5" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_left_outside_compressor_whine_mid" EngineIndex="1" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e1_left_outside_compressor_whine_mid">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="60" Output="0" />
-        <Point SimValue="68" Output="8.9362" />
-        <Point SimValue="71.1" Output="43.936199" />
-        <Point SimValue="73.7" Output="44.681001" />
-        <Point SimValue="78.1" Output="8.1914" />
-        <Point SimValue="85" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.9" />
-        <Point SimValue="67.5" Output="0.9" />
-        <Point SimValue="85" Output="1.4" />
-        <Point SimValue="100" Output="1.4" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_left_outside_compressor_whine_high" EngineIndex="1" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="99" OutsideConeAngle="306" OutsideConeVolume="7200" CustomSuffix="d30_e1_left_outside_compressor_whine_high">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="70" Output="0.000000" />
-        <Point SimValue="72" Output="7.108182" />
-        <Point SimValue="74.4" Output="15.638000" />
-        <Point SimValue="75.9" Output="44.681001" />
-        <Point SimValue="80" Output="46.409227" />
-        <Point SimValue="86.5" Output="50.376714" />
-        <Point SimValue="88" Output="44.243992" />
-        <Point SimValue="91.8" Output="22.802487" />
-        <Point SimValue="96" Output="16.620706" />
-        <Point SimValue="100" Output="6.983418" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="75" Output="0.8" />
-        <Point SimValue="88" Output="1" />
-        <Point SimValue="100" Output="1.1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_left_outside_compressor_whine_takeoff" EngineIndex="1" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="99" OutsideConeAngle="306" OutsideConeVolume="7200" CustomSuffix="d30_e1_left_outside_compressor_whine_takeoff">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="80" Output="0" />
-        <Point SimValue="88.3002" Output="49.893617" />
-        <Point SimValue="100" Output="70" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="80" Output="0.8" />
-        <Point SimValue="94" Output="0.98" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_left_outside_exhaust_broadband_bed" EngineIndex="1" CustomSuffix="d30_e1_left_outside_exhaust_broadband_bed" Continuous="true" ViewPoint="Outside" FullScaleDistance="50" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="170" OutsideConeAngle="312" OutsideConeVolume="8200">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="23.8" Output="33.264001" />
-        <Point SimValue="72" Output="36.584727" />
-        <Point SimValue="80" Output="30.652114" />
-        <Point SimValue="88" Output="25.675883" />
-        <Point SimValue="96" Output="21.502920" />
-        <Point SimValue="99.8" Output="21.650141" />
-        <Point SimValue="100" Output="21.650141" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="1" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_left_outside_compressor_whine_low_aux" EngineIndex="1" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e1_left_outside_compressor_whine_low_aux">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="28.5" Output="8.377425" />
-        <Point SimValue="40.1766" Output="8.93617" />
-        <Point SimValue="47.9029" Output="16.196809" />
-        <Point SimValue="61.1479" Output="18.989361" />
-        <Point SimValue="71.0817" Output="6.143617" />
-        <Point SimValue="80" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.93617" />
-        <Point SimValue="39.7351" Output="0.93617" />
-        <Point SimValue="79.691" Output="1.106383" />
-        <Point SimValue="100" Output="1.106383" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_left_outside_compressor_whine_mid_aux" EngineIndex="1" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e1_left_outside_compressor_whine_mid_aux">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="50" Output="0" />
-        <Point SimValue="58.0574" Output="6.702128" />
-        <Point SimValue="63.5762" Output="20.106382" />
-        <Point SimValue="69.9779" Output="21.781915" />
-        <Point SimValue="77.5" Output="11.7285" />
-        <Point SimValue="85" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.9" />
-        <Point SimValue="50" Output="0.9" />
-        <Point SimValue="85" Output="1.2" />
-        <Point SimValue="100" Output="1.2" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_left_outside_exhaust_roar_mid" EngineIndex="1" CustomSuffix="d30_e1_left_outside_exhaust_roar_mid" Continuous="true" ViewPoint="Outside" FullScaleDistance="50" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="158" OutsideConeAngle="293" OutsideConeVolume="7800">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="55" Output="0.000000" />
-        <Point SimValue="65" Output="4.468100" />
-        <Point SimValue="71.7" Output="29.787101" />
-        <Point SimValue="72" Output="29.997854" />
-        <Point SimValue="77" Output="34.737985" />
-        <Point SimValue="80" Output="31.833247" />
-        <Point SimValue="88" Output="23.373343" />
-        <Point SimValue="96" Output="13.799110" />
-        <Point SimValue="100" Output="8.319516" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="65" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_left_outside_exhaust_roar_high" EngineIndex="1" CustomSuffix="d30_e1_left_outside_exhaust_roar_high" Continuous="true" ViewPoint="Outside" FullScaleDistance="50" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="158" OutsideConeAngle="293" OutsideConeVolume="7800">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="70" Output="0.000000" />
-        <Point SimValue="72" Output="7.947411" />
-        <Point SimValue="78.8079" Output="36.757226" />
-        <Point SimValue="80" Output="39.159364" />
-        <Point SimValue="88" Output="56.304338" />
-        <Point SimValue="96" Output="75.343631" />
-        <Point SimValue="100" Output="83.195156" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="70" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_outside_exhaust_body_d" EngineIndex="1" CustomSuffix="d30_e1_outside_exhaust_body_d" Continuous="true" ViewPoint="Outside" FullScaleDistance="74" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="112" OutsideConeAngle="176" OutsideConeVolume="0">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="72" Output="0" />
-        <Point SimValue="80" Output="8" />
-        <Point SimValue="90" Output="27" />
-        <Point SimValue="100" Output="42" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="70" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e1_left_outside_exhaust_turbulent_rasp" EngineIndex="1" CustomSuffix="d30_e1_left_outside_exhaust_turbulent_rasp" Continuous="true" ViewPoint="Outside" FullScaleDistance="35" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="151" OutsideConeAngle="272" OutsideConeVolume="7600">
-      <VolumeCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="18" Output="0.000000" />
-        <Point SimValue="35" Output="22.400000" />
-        <Point SimValue="55" Output="38.500000" />
-        <Point SimValue="72" Output="52.500000" />
-        <Point SimValue="80" Output="46.834815" />
-        <Point SimValue="85" Output="43.335174" />
-        <Point SimValue="88" Output="40.633653" />
-        <Point SimValue="96" Output="34.147557" />
-        <Point SimValue="100" Output="35.083106" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:1" Units="percent">
-        <Point SimValue="0" Output="0.82" />
-        <Point SimValue="35" Output="0.82" />
-        <Point SimValue="75" Output="0.94" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="true" WwiseEvent="Starter" EngineIndex="1" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="inside">
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+    <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="1" CustomSuffix="motor_intake" Continuous="true" ViewPoint="Outside" ConeHeading="0" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="Starter" FileName="d30_e1_left_outside_starter" EngineIndex="1" CustomSuffix="d30_e1_left_outside_starter" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7">
-      <VolumeCurve LocalVar="T154SND_eng_mix">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="68" />
-      </VolumeCurve>
+    <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="1" CustomSuffix="motor_exhaust" Continuous="true" ViewPoint="Outside" ConeHeading="180" FadeOutType="1" FadeOutTime="0.25">
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e2_center_outside_compressor_whine_low" EngineIndex="2" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e2_center_outside_compressor_whine_low">
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="29.8" Output="8.1914" />
-        <Point SimValue="41.9" Output="16.382799" />
-        <Point SimValue="49.4" Output="41.701801" />
-        <Point SimValue="68.7" Output="43.936199" />
-        <Point SimValue="75.1" Output="5.2129" />
-        <Point SimValue="80" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.975" />
-        <Point SimValue="62.5" Output="0.975" />
-        <Point SimValue="80" Output="1.5" />
-        <Point SimValue="100" Output="1.5" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e2_center_outside_compressor_whine_mid" EngineIndex="2" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e2_center_outside_compressor_whine_mid">
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="60" Output="0" />
-        <Point SimValue="68" Output="8.9362" />
-        <Point SimValue="71.1" Output="43.936199" />
-        <Point SimValue="73.7" Output="44.681001" />
-        <Point SimValue="78.1" Output="8.1914" />
-        <Point SimValue="85" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.9" />
-        <Point SimValue="67.5" Output="0.9" />
-        <Point SimValue="85" Output="1.4" />
-        <Point SimValue="100" Output="1.4" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e2_center_outside_compressor_whine_high" EngineIndex="2" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="99" OutsideConeAngle="306" OutsideConeVolume="7200" CustomSuffix="d30_e2_center_outside_compressor_whine_high">
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="70" Output="0.000000" />
-        <Point SimValue="72" Output="7.108182" />
-        <Point SimValue="74.4" Output="15.638000" />
-        <Point SimValue="75.9" Output="44.681001" />
-        <Point SimValue="80" Output="46.409227" />
-        <Point SimValue="86.5" Output="50.376714" />
-        <Point SimValue="88" Output="44.243992" />
-        <Point SimValue="91.8" Output="22.802487" />
-        <Point SimValue="96" Output="16.620706" />
-        <Point SimValue="100" Output="6.983418" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="75" Output="0.8" />
-        <Point SimValue="88" Output="1" />
-        <Point SimValue="100" Output="1.1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e2_center_outside_compressor_whine_takeoff" EngineIndex="2" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="99" OutsideConeAngle="306" OutsideConeVolume="7200" CustomSuffix="d30_e2_center_outside_compressor_whine_takeoff">
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="80" Output="0" />
-        <Point SimValue="88.3002" Output="49.893617" />
-        <Point SimValue="100" Output="70" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="80" Output="0.8" />
-        <Point SimValue="94" Output="0.98" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e2_center_outside_compressor_whine_low_aux" EngineIndex="2" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e2_center_outside_compressor_whine_low_aux">
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="28.5" Output="8.377425" />
-        <Point SimValue="40.1766" Output="8.93617" />
-        <Point SimValue="47.9029" Output="16.196809" />
-        <Point SimValue="61.1479" Output="18.989361" />
-        <Point SimValue="71.0817" Output="6.143617" />
-        <Point SimValue="80" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.93617" />
-        <Point SimValue="39.7351" Output="0.93617" />
-        <Point SimValue="79.691" Output="1.106383" />
-        <Point SimValue="100" Output="1.106383" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e2_center_outside_compressor_whine_mid_aux" EngineIndex="2" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e2_center_outside_compressor_whine_mid_aux">
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="50" Output="0" />
-        <Point SimValue="58.0574" Output="6.702128" />
-        <Point SimValue="63.5762" Output="20.106382" />
-        <Point SimValue="69.9779" Output="21.781915" />
-        <Point SimValue="77.5" Output="11.7285" />
-        <Point SimValue="85" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.9" />
-        <Point SimValue="50" Output="0.9" />
-        <Point SimValue="85" Output="1.2" />
-        <Point SimValue="100" Output="1.2" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e2_center_outside_exhaust_roar_mid" EngineIndex="2" CustomSuffix="d30_e2_center_outside_exhaust_roar_mid" Continuous="true" ViewPoint="Outside" FullScaleDistance="50" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="158" OutsideConeAngle="293" OutsideConeVolume="7800">
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="55" Output="0.000000" />
-        <Point SimValue="65" Output="4.468100" />
-        <Point SimValue="71.7" Output="29.787101" />
-        <Point SimValue="72" Output="29.997854" />
-        <Point SimValue="77" Output="34.737985" />
-        <Point SimValue="80" Output="31.833247" />
-        <Point SimValue="88" Output="23.373343" />
-        <Point SimValue="96" Output="13.799110" />
-        <Point SimValue="100" Output="8.319516" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="65" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e2_center_outside_exhaust_roar_high" EngineIndex="2" CustomSuffix="d30_e2_center_outside_exhaust_roar_high" Continuous="true" ViewPoint="Outside" FullScaleDistance="50" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="158" OutsideConeAngle="293" OutsideConeVolume="7800">
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="70" Output="0.000000" />
-        <Point SimValue="72" Output="7.947411" />
-        <Point SimValue="78.8079" Output="36.757226" />
-        <Point SimValue="80" Output="39.159364" />
-        <Point SimValue="88" Output="56.304338" />
-        <Point SimValue="96" Output="75.343631" />
-        <Point SimValue="100" Output="83.195156" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="70" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e2_outside_exhaust_body_d" EngineIndex="2" CustomSuffix="d30_e2_outside_exhaust_body_d" Continuous="true" ViewPoint="Outside" FullScaleDistance="74" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="112" OutsideConeAngle="176" OutsideConeVolume="0">
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="72" Output="0" />
-        <Point SimValue="80" Output="8" />
-        <Point SimValue="90" Output="27" />
-        <Point SimValue="100" Output="42" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="70" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e2_center_outside_exhaust_turbulent_rasp" EngineIndex="2" CustomSuffix="d30_e2_center_outside_exhaust_turbulent_rasp" Continuous="true" ViewPoint="Outside" FullScaleDistance="35" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="151" OutsideConeAngle="272" OutsideConeVolume="7600">
-      <VolumeCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="18" Output="0.000000" />
-        <Point SimValue="35" Output="22.400000" />
-        <Point SimValue="55" Output="38.500000" />
-        <Point SimValue="72" Output="52.500000" />
-        <Point SimValue="80" Output="46.834815" />
-        <Point SimValue="85" Output="43.335174" />
-        <Point SimValue="88" Output="40.633653" />
-        <Point SimValue="96" Output="34.147557" />
-        <Point SimValue="100" Output="35.083106" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:2" Units="percent">
-        <Point SimValue="0" Output="0.82" />
-        <Point SimValue="35" Output="0.82" />
-        <Point SimValue="75" Output="0.94" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="true" WwiseEvent="Starter" EngineIndex="2" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="inside">
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+    <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="2" CustomSuffix="motor_intake" Continuous="true" ViewPoint="Outside" ConeHeading="0" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="Starter" FileName="d30_e2_center_outside_starter" EngineIndex="2" CustomSuffix="d30_e2_center_outside_starter" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7">
-      <VolumeCurve LocalVar="T154SND_eng_mix">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="68" />
-      </VolumeCurve>
+    <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="2" CustomSuffix="motor_exhaust" Continuous="true" ViewPoint="Outside" ConeHeading="180" FadeOutType="1" FadeOutTime="0.25">
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_right_outside_compressor_whine_low" EngineIndex="3" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e3_right_outside_compressor_whine_low">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="29.8" Output="8.1914" />
-        <Point SimValue="41.9" Output="16.382799" />
-        <Point SimValue="49.4" Output="41.701801" />
-        <Point SimValue="68.7" Output="43.936199" />
-        <Point SimValue="75.1" Output="5.2129" />
-        <Point SimValue="80" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.975" />
-        <Point SimValue="62.5" Output="0.975" />
-        <Point SimValue="80" Output="1.5" />
-        <Point SimValue="100" Output="1.5" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_right_outside_compressor_whine_mid" EngineIndex="3" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e3_right_outside_compressor_whine_mid">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="60" Output="0" />
-        <Point SimValue="68" Output="8.9362" />
-        <Point SimValue="71.1" Output="43.936199" />
-        <Point SimValue="73.7" Output="44.681001" />
-        <Point SimValue="78.1" Output="8.1914" />
-        <Point SimValue="85" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.9" />
-        <Point SimValue="67.5" Output="0.9" />
-        <Point SimValue="85" Output="1.4" />
-        <Point SimValue="100" Output="1.4" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_right_outside_compressor_whine_high" EngineIndex="3" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="99" OutsideConeAngle="306" OutsideConeVolume="7200" CustomSuffix="d30_e3_right_outside_compressor_whine_high">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="70" Output="0.000000" />
-        <Point SimValue="72" Output="7.108182" />
-        <Point SimValue="74.4" Output="15.638000" />
-        <Point SimValue="75.9" Output="44.681001" />
-        <Point SimValue="80" Output="46.409227" />
-        <Point SimValue="86.5" Output="50.376714" />
-        <Point SimValue="88" Output="44.243992" />
-        <Point SimValue="91.8" Output="22.802487" />
-        <Point SimValue="96" Output="16.620706" />
-        <Point SimValue="100" Output="6.983418" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="75" Output="0.8" />
-        <Point SimValue="88" Output="1" />
-        <Point SimValue="100" Output="1.1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_right_outside_compressor_whine_takeoff" EngineIndex="3" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="99" OutsideConeAngle="306" OutsideConeVolume="7200" CustomSuffix="d30_e3_right_outside_compressor_whine_takeoff">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="80" Output="0" />
-        <Point SimValue="88.3002" Output="49.893617" />
-        <Point SimValue="100" Output="70" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="80" Output="0.8" />
-        <Point SimValue="94" Output="0.98" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_right_outside_exhaust_broadband_bed" EngineIndex="3" CustomSuffix="d30_e3_right_outside_exhaust_broadband_bed" Continuous="true" ViewPoint="Outside" FullScaleDistance="50" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="170" OutsideConeAngle="312" OutsideConeVolume="8200">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="23.8" Output="33.264001" />
-        <Point SimValue="72" Output="36.584727" />
-        <Point SimValue="80" Output="30.652114" />
-        <Point SimValue="88" Output="25.675883" />
-        <Point SimValue="96" Output="21.502920" />
-        <Point SimValue="99.8" Output="21.650141" />
-        <Point SimValue="100" Output="21.650141" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="1" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_right_outside_compressor_whine_low_aux" EngineIndex="3" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e3_right_outside_compressor_whine_low_aux">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="28.5" Output="8.377425" />
-        <Point SimValue="40.1766" Output="8.93617" />
-        <Point SimValue="47.9029" Output="16.196809" />
-        <Point SimValue="61.1479" Output="18.989361" />
-        <Point SimValue="71.0817" Output="6.143617" />
-        <Point SimValue="80" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.93617" />
-        <Point SimValue="39.7351" Output="0.93617" />
-        <Point SimValue="79.691" Output="1.106383" />
-        <Point SimValue="100" Output="1.106383" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_right_outside_compressor_whine_mid_aux" EngineIndex="3" Continuous="true" ViewPoint="Outside" FullScaleDistance="32" FadeOutType="1" FadeOutTime="0.25" ConeHeading="0" InsideConeAngle="118" OutsideConeAngle="268" OutsideConeVolume="7600" CustomSuffix="d30_e3_right_outside_compressor_whine_mid_aux">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="15" Output="0" />
-        <Point SimValue="50" Output="0" />
-        <Point SimValue="58.0574" Output="6.702128" />
-        <Point SimValue="63.5762" Output="20.106382" />
-        <Point SimValue="69.9779" Output="21.781915" />
-        <Point SimValue="77.5" Output="11.7285" />
-        <Point SimValue="85" Output="0" />
-        <Point SimValue="100" Output="0" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.9" />
-        <Point SimValue="50" Output="0.9" />
-        <Point SimValue="85" Output="1.2" />
-        <Point SimValue="100" Output="1.2" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_right_outside_exhaust_roar_mid" EngineIndex="3" CustomSuffix="d30_e3_right_outside_exhaust_roar_mid" Continuous="true" ViewPoint="Outside" FullScaleDistance="50" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="158" OutsideConeAngle="293" OutsideConeVolume="7800">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="55" Output="0.000000" />
-        <Point SimValue="65" Output="4.468100" />
-        <Point SimValue="71.7" Output="29.787101" />
-        <Point SimValue="72" Output="29.997854" />
-        <Point SimValue="77" Output="34.737985" />
-        <Point SimValue="80" Output="31.833247" />
-        <Point SimValue="88" Output="23.373343" />
-        <Point SimValue="96" Output="13.799110" />
-        <Point SimValue="100" Output="8.319516" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="65" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_right_outside_exhaust_roar_high" EngineIndex="3" CustomSuffix="d30_e3_right_outside_exhaust_roar_high" Continuous="true" ViewPoint="Outside" FullScaleDistance="50" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="158" OutsideConeAngle="293" OutsideConeVolume="7800">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="70" Output="0.000000" />
-        <Point SimValue="72" Output="7.947411" />
-        <Point SimValue="78.8079" Output="36.757226" />
-        <Point SimValue="80" Output="39.159364" />
-        <Point SimValue="88" Output="56.304338" />
-        <Point SimValue="96" Output="75.343631" />
-        <Point SimValue="100" Output="83.195156" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="70" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_outside_exhaust_body_d" EngineIndex="3" CustomSuffix="d30_e3_outside_exhaust_body_d" Continuous="true" ViewPoint="Outside" FullScaleDistance="74" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="112" OutsideConeAngle="176" OutsideConeVolume="0">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="72" Output="0" />
-        <Point SimValue="80" Output="8" />
-        <Point SimValue="90" Output="27" />
-        <Point SimValue="100" Output="42" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.8" />
-        <Point SimValue="70" Output="0.8" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="Combustion" FileName="d30_e3_right_outside_exhaust_turbulent_rasp" EngineIndex="3" CustomSuffix="d30_e3_right_outside_exhaust_turbulent_rasp" Continuous="true" ViewPoint="Outside" FullScaleDistance="35" FadeOutType="1" FadeOutTime="0.25" ConeHeading="180" InsideConeAngle="151" OutsideConeAngle="272" OutsideConeVolume="7600">
-      <VolumeCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.000000" />
-        <Point SimValue="15" Output="0.000000" />
-        <Point SimValue="18" Output="0.000000" />
-        <Point SimValue="35" Output="22.400000" />
-        <Point SimValue="55" Output="38.500000" />
-        <Point SimValue="72" Output="52.500000" />
-        <Point SimValue="80" Output="46.834815" />
-        <Point SimValue="85" Output="43.335174" />
-        <Point SimValue="88" Output="40.633653" />
-        <Point SimValue="96" Output="34.147557" />
-        <Point SimValue="100" Output="35.083106" />
-      </VolumeCurve>
-      <PitchCurve SimVar="TURB ENG N2:3" Units="percent">
-        <Point SimValue="0" Output="0.82" />
-        <Point SimValue="35" Output="0.82" />
-        <Point SimValue="75" Output="0.94" />
-        <Point SimValue="100" Output="1" />
-      </PitchCurve>
-    </Sound>
-    <Sound WwiseData="true" WwiseEvent="Starter" EngineIndex="3" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="inside">
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+    <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="3" CustomSuffix="motor_intake" Continuous="true" ViewPoint="Outside" ConeHeading="0" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="Starter" FileName="d30_e3_right_outside_starter" EngineIndex="3" CustomSuffix="d30_e3_right_outside_starter" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7">
-      <VolumeCurve LocalVar="T154SND_eng_mix">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="68" />
-      </VolumeCurve>
+    <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="3" CustomSuffix="motor_exhaust" Continuous="true" ViewPoint="Outside" ConeHeading="180" FadeOutType="1" FadeOutTime="0.25">
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
     </Sound>
   </EngineSoundPresets>
   <EngineSoundTransitions>
@@ -666,63 +41,48 @@
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
       <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng1_combustion_start" FileName="d30_e1_left_outside_ignition" StateFrom="Start" StateTo="On" EngineIndex="1" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="1.2" CustomSuffix="d30_e1_left_outside_ignition">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="35" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng1_combustion_start_outside" StateFrom="Start" StateTo="On" EngineIndex="1" Continuous="false" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng1_shutdown_inside" StateFrom="On" StateTo="Off" EngineIndex="1" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7">
       <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng1_shutdown" FileName="d30_e1_left_outside_shutdown" StateFrom="On" StateTo="Off" EngineIndex="1" Continuous="false" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="d30_e1_left_outside_shutdown" ViewPoint="Outside">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="85" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng1_shutdown" StateFrom="On" StateTo="Off" EngineIndex="1" Continuous="false" FadeOutType="2" FadeOutTime="0.7" ViewPoint="Outside">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng2_combustion_start_inside" StateFrom="Start" StateTo="On" EngineIndex="2" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2">
       <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
       <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng2_combustion_start" FileName="d30_e2_center_outside_ignition" StateFrom="Start" StateTo="On" EngineIndex="2" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="1.2" CustomSuffix="d30_e2_center_outside_ignition">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="35" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng2_combustion_start_outside" StateFrom="Start" StateTo="On" EngineIndex="2" Continuous="false" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng2_shutdown_inside" StateFrom="On" StateTo="Off" EngineIndex="2" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7">
       <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng2_shutdown" FileName="d30_e2_center_outside_shutdown" StateFrom="On" StateTo="Off" EngineIndex="2" Continuous="false" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="d30_e2_center_outside_shutdown" ViewPoint="Outside">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="85" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng2_shutdown" StateFrom="On" StateTo="Off" EngineIndex="2" Continuous="false" FadeOutType="2" FadeOutTime="0.7" ViewPoint="Outside">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng3_combustion_start_inside" StateFrom="Start" StateTo="On" EngineIndex="3" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2">
       <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
       <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng3_combustion_start" FileName="d30_e3_right_outside_ignition" StateFrom="Start" StateTo="On" EngineIndex="3" Continuous="false" ViewPoint="Outside" FullScaleDistance="60" FadeOutType="2" FadeOutTime="1.2" CustomSuffix="d30_e3_right_outside_ignition">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="35" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng3_combustion_start_outside" StateFrom="Start" StateTo="On" EngineIndex="3" Continuous="false" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng3_shutdown_inside" StateFrom="On" StateTo="Off" EngineIndex="3" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7">
       <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="eng3_shutdown" FileName="d30_e3_right_outside_shutdown" StateFrom="On" StateTo="Off" EngineIndex="3" Continuous="false" FullScaleDistance="60" FadeOutType="2" FadeOutTime="0.7" CustomSuffix="d30_e3_right_outside_shutdown" ViewPoint="Outside">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="85" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="eng3_shutdown" StateFrom="On" StateTo="Off" EngineIndex="3" Continuous="false" FadeOutType="2" FadeOutTime="0.7" ViewPoint="Outside">
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
   </EngineSoundTransitions>
   <WindSounds>
@@ -992,13 +352,13 @@
       <VolumeCurve LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new">
         <Point SimValue="0" Output="0" />
         <Point SimValue="3" Output="0" />
-        <Point SimValue="7" Output="10.2" />
-        <Point SimValue="18" Output="23.8" />
-        <Point SimValue="35" Output="42.5" />
-        <Point SimValue="55" Output="57.8" />
-        <Point SimValue="80" Output="74.8" />
-        <Point SimValue="98" Output="85" />
-        <Point SimValue="120" Output="85" />
+        <Point SimValue="7" Output="7.221047001" />
+        <Point SimValue="18" Output="16.84910967" />
+        <Point SimValue="35" Output="30.08769584" />
+        <Point SimValue="55" Output="40.91926634" />
+        <Point SimValue="80" Output="52.95434467" />
+        <Point SimValue="98" Output="60.17539167" />
+        <Point SimValue="120" Output="60.17539167" />
       </VolumeCurve>
       <PitchCurve LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new">
         <Point SimValue="0" Output="0.25" />
@@ -1029,19 +389,9 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_04" FileName="t154_s_engines_fan_rattle_l" LocalVar="T154SND_fan_rattle_LP" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.25">
-      <VolumeCurve LocalVar="T154SND_master_cut">
-        <Point SimValue="0" Output="100" />
-        <Point SimValue="1" Output="0" />
-      </VolumeCurve>
-      <Range LowerBound="0.5" UpperBound="1.5" />
-    </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_05" FileName="t154_s_engines_out_reverse_left" SimVar="TURB ENG REVERSE NOZZLE PERCENT:1" Units="percent" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.25">
+    <Sound WwiseData="true" WwiseEvent="eng1_reverse_outside" SimVar="TURB ENG REVERSE NOZZLE PERCENT:1" Units="percent" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.25" PositionX="-3.0" PositionY="0.5" PositionZ="-13.6">
       <Range LowerBound="10" UpperBound="101" />
-      <VolumeCurve SimVar="TURB ENG N1:1" Units="percent">
-        <Point SimValue="30" Output="30" />
-        <Point SimValue="90" Output="100" />
-      </VolumeCurve>
+      <WwiseRTPC SimVar="TURB ENG N1" Units="percent" RTPCName="D30KU_MOTOR_AUX_N1_1" Index="1" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_06" FileName="t154_s_new_snds_refuel" LocalVar="T154SND_refuel_LP" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -1050,25 +400,16 @@
       </VolumeCurve>
       <Range LowerBound="0.5" UpperBound="1.5" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_07" FileName="t154_s_engines_out_reverse_right" SimVar="TURB ENG REVERSE NOZZLE PERCENT:3" Units="percent" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.25">
+    <Sound WwiseData="true" WwiseEvent="eng3_reverse_outside" SimVar="TURB ENG REVERSE NOZZLE PERCENT:3" Units="percent" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.25" PositionX="3.0" PositionY="0.5" PositionZ="-13.6">
       <Range LowerBound="10" UpperBound="101" />
-      <VolumeCurve SimVar="TURB ENG N1:3" Units="percent">
-        <Point SimValue="30" Output="30" />
-        <Point SimValue="90" Output="100" />
-      </VolumeCurve>
+      <WwiseRTPC SimVar="TURB ENG N1" Units="percent" RTPCName="D30KU_MOTOR_AUX_N1_3" Index="3" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_08" FileName="t154_s_engines_inn_reverse" SimVar="TURB ENG REVERSE NOZZLE PERCENT:1" Units="percent" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
+    <Sound WwiseData="true" WwiseEvent="eng1_reverse_inside" SimVar="TURB ENG REVERSE NOZZLE PERCENT:1" Units="percent" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-3.0" PositionY="0.5" PositionZ="-13.6">
       <Range LowerBound="10" UpperBound="101" />
-      <VolumeCurve SimVar="TURB ENG N1:1" Units="percent">
-        <Point SimValue="30" Output="30" />
-        <Point SimValue="90" Output="100" />
-      </VolumeCurve>
+      <WwiseRTPC SimVar="TURB ENG N1" Units="percent" RTPCName="D30KU_MOTOR_AUX_N1_1" Index="1" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_12" FileName="t154_ce_out_starter_cutout_l" LocalVar="T154SND_starter_cutout_ext" Continuous="false" ViewPoint="Outside">
-      <VolumeCurve LocalVar="T154SND_eng_mix">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="100" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="starter_cutout_outside" LocalVar="T154SND_starter_cutout_ext" Continuous="false" ViewPoint="Outside" PositionX="0.0" PositionY="0.5" PositionZ="-14.5">
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_10" FileName="t154_s_new_snds_door_lock_l" LocalVar="T154SND_door_lock" Continuous="false">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -1129,11 +470,8 @@
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
       <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_12" FileName="t154_ce_inn_starter_cutout_l" LocalVar="T154SND_starter_cutout_int" Continuous="false" ViewPoint="Inside">
-      <VolumeCurve LocalVar="T154SND_eng_mix">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="1" Output="100" />
-      </VolumeCurve>
+    <Sound WwiseData="true" WwiseEvent="starter_cutout_inside" LocalVar="T154SND_starter_cutout_int" Continuous="false" ViewPoint="Inside" PositionX="0.0" PositionY="0.5" PositionZ="-14.5">
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_10" FileName="t154_s_taws_rus_terrain" LocalVar="T154SND_taws_rus_terrain" Continuous="false" ViewPoint="Inside">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -1155,18 +493,10 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_rain_sound_02" FileName="t154_s_new_snds_ambient_wind_t154_left_inn" SimVar="AIRSPEED TRUE" Units="knots" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
+    <Sound WwiseData="true" WwiseEvent="air02_inside" SimVar="AIRSPEED TRUE" Units="knots" Index="0" Continuous="true" ViewPoint="Inside" PositionX="0.0" PositionY="0.76" PositionZ="21.5" FadeOutType="1" FadeOutTime="0.25">
       <Range LowerBound="40" UpperBound="2000" />
-      <VolumeCurve SimVar="AIRSPEED TRUE" Units="knots">
-        <Point SimValue="40" Output="0" />
-        <Point SimValue="150" Output="35" />
-        <Point SimValue="300" Output="60" />
-        <Point SimValue="450" Output="75" />
-      </VolumeCurve>
-      <PitchCurve SimVar="AIRSPEED TRUE" Units="knots">
-        <Point SimValue="60" Output="0.85" />
-        <Point SimValue="450" Output="1.2" />
-      </PitchCurve>
+      <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_WINDOW_TAS" />
+      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_rain_sound_03" FileName="t154_s_new_snds_rain_outside_l" SimVar="AMBIENT PRECIP RATE" Units="millimeters of water" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -14975,6 +14305,15 @@
       </VolumeCurve>
       <Range LowerBound="825.75" UpperBound="826.25" />
     </Sound>
+    <Sound WwiseData="true" WwiseEvent="eng1_starter_inside" SimVar="GENERAL ENG STARTER" Units="Bool" Index="1" Continuous="true" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2" PositionX="-3.0" PositionY="0.5" PositionZ="-13.6">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="1">
+        <Range LowerBound="-0.5" UpperBound="0.5" />
+      </Requires>
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
+      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+    </Sound>
     <Sound WwiseData="true" WwiseEvent="e1_inside_continuous" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="-3.0" PositionY="0.5" PositionZ="-13.6" FadeOutType="1" FadeOutTime="0.5">
       <Range LowerBound="0.0005" UpperBound="10" />
       <Requires SimVar="TURB ENG N2:1" Units="percent">
@@ -14986,6 +14325,15 @@
       <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
+    <Sound WwiseData="true" WwiseEvent="eng2_starter_inside" SimVar="GENERAL ENG STARTER" Units="Bool" Index="2" Continuous="true" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2" PositionX="0.0" PositionY="0.5" PositionZ="-18.2">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="2">
+        <Range LowerBound="-0.5" UpperBound="0.5" />
+      </Requires>
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
+      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+    </Sound>
     <Sound WwiseData="true" WwiseEvent="e2_inside_continuous" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0.0" PositionY="0.5" PositionZ="-18.2" FadeOutType="1" FadeOutTime="0.5">
       <Range LowerBound="0.0005" UpperBound="10" />
       <Requires SimVar="TURB ENG N2:2" Units="percent">
@@ -14995,6 +14343,15 @@
       <WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N1_2" />
       <WwiseRTPC LocalVar="T154SND_e2_int_G" RTPCName="D30KU_T154SND_E2_INT_G" />
       <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+    </Sound>
+    <Sound WwiseData="true" WwiseEvent="eng3_starter_inside" SimVar="GENERAL ENG STARTER" Units="Bool" Index="3" Continuous="true" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2" PositionX="3.0" PositionY="0.5" PositionZ="-13.6">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="3">
+        <Range LowerBound="-0.5" UpperBound="0.5" />
+      </Requires>
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
       <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e3_inside_continuous" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="3.0" PositionY="0.5" PositionZ="-13.6" FadeOutType="1" FadeOutTime="0.5">
@@ -15099,6 +14456,27 @@
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_WINDOW_TAS" />
       <WwiseRTPC SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" RTPCName="D30KU_MECH_GEAR_PCT" />
       <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    </Sound>
+    <Sound WwiseData="true" WwiseEvent="motor_e1_outside_starter" SimVar="GENERAL ENG STARTER" Index="1" Units="Bool" Continuous="true" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2" PositionX="-3.0" PositionY="0.5" PositionZ="-13.6">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="1">
+        <Range LowerBound="-0.5" UpperBound="0.5" />
+      </Requires>
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+    </Sound>
+    <Sound WwiseData="true" WwiseEvent="motor_e2_outside_starter" SimVar="GENERAL ENG STARTER" Index="2" Units="Bool" Continuous="true" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2" PositionX="0.0" PositionY="0.5" PositionZ="-18.2">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="2">
+        <Range LowerBound="-0.5" UpperBound="0.5" />
+      </Requires>
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+    </Sound>
+    <Sound WwiseData="true" WwiseEvent="motor_e3_outside_starter" SimVar="GENERAL ENG STARTER" Index="3" Units="Bool" Continuous="true" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2" PositionX="3.0" PositionY="0.5" PositionZ="-13.6">
+      <Range LowerBound="0.5" UpperBound="1.5" />
+      <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="3">
+        <Range LowerBound="-0.5" UpperBound="0.5" />
+      </Requires>
+      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
     </Sound>
   </SimVarSounds>
 </SoundInfo>

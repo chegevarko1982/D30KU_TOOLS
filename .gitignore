@@ -47,3 +47,14 @@ logs.rar
 
 # Local MECH-03 project contains private audio sources
 /Wwise03-MECH03/
+
+# Local AIR-02 project includes private audio
+/Wwise03-AIR02/
+/Wwise03-WINDOW02/
+/Wwise03-CABIN02/
+/Wwise03-START20/
+/Wwise03-MOTOR01/
+/Wwise03-APU03/
+/Wwise03-MOTOR02/
+/Wwise03-MOTOR03/
+/Wwise03-MOTOR04/

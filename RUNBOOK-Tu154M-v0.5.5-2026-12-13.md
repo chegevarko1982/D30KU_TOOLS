@@ -338,6 +338,82 @@ Live Tuning: не обещать, что LVAR автоматически умн�
 
 ## 13. Последняя точка входа для агента
 
+### MOTOR-04 · 15.12.2026 · QUICK PASS · LIVE OPEN
+
+Выбрано +5 дБ снаружи на полном газу и плавное затухание B/C. All — Wwise03-MOTOR04 и DEV, PCK 668edc894121, XML 9bf6fe9c8076. На 21:31 МСК Packages и VFS ещё MOTOR02. FULL FAIL только на XML и PCK в Packages, остальные проверки прошли отдельно. Логи .astra/motor04/commit-{full,remaining}.log. Нужны Build and Mount, перезапуск VFS Projector, FULL, LIVE и прослушивание. Откат — `python -B astra.py rollback MOTOR03`.
+
+`motor04_build.py` меняет 26 наружных кривых N2 от 82 до 96% с выходом на +5 дБ. Дополнительная коррекция VolumeDry для шести слоёв свиста высокого режима только между 32 и 95 м, около +2,43 дБ на 60 м. `motor04_check.py` подтвердил состав изменений и совпадение 199 WEM. Повторная сборка идентична. Резерв .astra/motor04/before-5. Локальный пример `.astra/motor04/power-before-after.wav` с одинаковым фоном ветра, без шин MSFS. Рендер MOTOR02 проверяется на MOTOR03 до новой поправки.
+
+### MOTOR-03 · 15.12.2026 · QUICK PASS · LIVE OPEN
+
+По решению пользователя удалён наружный скрежет eng1_fan_rattle. All — Wwise03-MOTOR03 и DEV. PCK 96398fe7824b, XML 9bf6fe9c8076. На 21:12 МСК Packages и VFS ещё MOTOR02. После Build and Mount и перезапуска VFS Projector — FULL, LIVE и прослушивание запуска №1 снаружи. Откат — `python -B astra.py rollback MOTOR02`.
+
+`motor03_build.py` исключает событие, WAV, отдельный профиль направленности и триггер из новой сборки. `motor03_check.py` проверяет 199 неизменных хешей WEM, 65 событий, HIRC и XML относительно MOTOR02. Повторная сборка побайтно совпала. Рендер `motor02_check.py Wwise03-MOTOR03` сохранил B и C в пределах 0,001 дБ по полосам. Резерв и проверки — .astra/motor03/.
+
+### MOTOR-02 B/C · 15.12.2026 · QUICK PASS · LIVE OPEN
+
+Пользователь выбрал B для руления и C для взлёта. All — Wwise03-MOTOR02 и DEV. PCK 1c893d9976dd, XML 4a8ba58f7f90. На 20:54 МСК Packages и VFS ещё APU03. После Build and Mount и перезапуска VFS Projector проверить FULL, LIVE и звук снаружи. Откат — `python -B astra.py rollback APU03`.
+
+Сборка `motor02_build.py` из APU03. Изменены 32 наружных голоса, направленность, эквализация одного WAV высокого рёва, 200/200 медиа. Раздельные кривые N2 трёх двигателей. Поправки уровня к исходным рендерам B +0,4 и C −2,6 дБ. В области 71–88% N2 поддержан уровень компрессора спереди. События пуска, fan_rattle, кабина и ВСУ без изменений. Повторная сборка PCK побайтно идентична. На копии проверено переключение всех профилей. Резерв .astra/motor02/before-BC. `motor02_check.py` — рендер WWU при N2 55/100%, после выравнивания ошибка 0,95/1,26 шага PCM16. Подробности .astra/motor02/check/candidate.json и .astra/motor02/sweep2.txt. Фактическое звучание в MSFS не подтверждено.
+
+### APU −3 дБ · 15.12.2026 · QUICK/FULL/LIVE PASS
+
+All — Wwise03-APU03 и DEV, PCK 848d58db6de8, XML 4a8ba58f7f90. Stage = DEV = Packages = VFS, LIVE 20:11:31 МСК, FULL PASS. Видео 201055 — наружный пуск №1, с 13,83 с слышен повтор eng1_fan_rattle каждые 1,332 с. Коррекция OPEN. Откат к MOTOR-01 C через `python -B astra.py rollback MOTOR01`.
+
+В Wwise снижен на 3 дБ родитель двух ветвей двери ВСУ и оба отдельных слоя ВСУ форточек. Снаружи масштабирована только VolumeCurve ВСУ ×0,7079457844. Сравнение PCK с MOTOR01 показало изменения трёх значений Volume, все 200 WEM совпадают. `python -B apu03_check.py` подтвердил −3,00 дБ с места КВС при трёх положениях двери и через левую и правую форточки. `.astra/apu03/APU-AB.wav` — до и после. Сравнение с прежними эталонами окна и салона выполняется на MOTOR01, затем отдельно проверяется дельта ВСУ.
+
+### MOTOR-01 C · 15.12.2026 · VERIFIED ON DISK · LIVE OPEN
+
+All — Wwise03-MOTOR01 и DEV. PCK f9c6428ac9a9, XML 834c894eba6f. Резерв .astra/extstart/before-C. Откат `python -B astra.py rollback START20`. По решению пользователя все звуки Д-30КУ вести через Wwise. 200/200 медиа, 66 событий, 27 параметров. QUICK PASS, FULL не прошёл из-за прежнего профиля START20 в Packages и VFS.
+
+- Пример C — `python -B motor_preview.py` из двух локальных банков, эталон .astra/extstart/EXT-START-C.wav. Проект собирается из START20 в новый каталог командой `python -B motor_build.py`. Для новой сборки хранить текущий проект и не перезаписывать его.
+- Проверка PCK, XML, маршрутов и совпадения исходной механизации — `python -B motor_check.py`. Переход стартер → воспламенение → МГ — `python -B motor_start_check.py`. Сравнение наружного прохода с EXT-02 D — `python -B motor_cont.py`. Полная процедура — `python -B astra.py check FULL`.
+- Все звуки трёх двигателей в Wwise. Ранее использовавшиеся WAV остаются в источниках для отката. Речь экипажа, ВСУ и оборудование отдельно. Медиа не добавлять сверх бюджета. Для новых вариантов предварительно найти точные повторы либо пересмотреть состав с пользователем.
+- В DevMode Build and Mount, VFS Projector Stop → Start, `python -B astra.py check LIVE`. При необходимости сменить самолёт и вернуться. Проверить пуск №3 у входа до МГ, в кабине и сзади. Затем боковой проход на МГ и тяге, реверс, отсечку, остановку и повторный пуск.
+
+### START-20 C · 15.12.2026 · QUICK/FULL/LIVE PASS · прослушивание OPEN
+
+All — Wwise03-START20 и DEV. PCK e469226a2171, XML 77654f8c9f18. Сохранены CABIN-02 B и WINDOW-02 D. Резерв .astra/start20/before-C, откат `python -B astra.py rollback CABIN02`. Stage = DEV = Packages = VFS, LIVE 19:16:07 MSK.
+
+- В новый каталог из CABIN02 — `python -B start20_build.py`. Проверки `python -B start20_check.py` и `python -B astra.py check QUICK`. Сборка не меняет внешний Starter.
+- Внутри SimVarSounds engN_starter_inside запускается при GENERAL ENG STARTER:N = 1 и GENERAL ENG COMBUSTION:N = 0. FadeOutType=2, FadeOutTime=1.2. В WEM повтор 859200…955199 включительно. Удержание не зависит от N2. Сглаживание GP SlewRate из Init.bnk не поставляется в этом PCK, см. .astra/start20/rtpc-prototype.
+- В DevMode выполнить Build and Mount, VFS Projector Stop → Start, проверить FULL и LIVE. Перезагрузить самолёт сменой модели. На месте КВС проверить позднее воспламенение, срыв, отмену и повторный пуск. Проверить затухание и отсутствие повторного вступления после выхода на малый газ.
+
+### CABIN-02 B · 15.12.2026 · VERIFIED ON DISK · LIVE OPEN
+
+All — Wwise03-CABIN02 и DEV. PCK 1abf49ed87e4, XML acdaf0780418. Одобрен B, в офлайн-рендере ошибка 0 PCM16, КВС без изменений при обеих позициях двери. Включает WINDOW-02 D. Резерв .astra/cabin02/before-B, откат `python -B astra.py rollback WINDOW02`. FULL остановлен на старом AIR02 в Packages. После Build and Mount повторить FULL и LIVE.
+
+- Воспроизведение сборки из WINDOW02 в новый каталог — `python -B cabin02_build.py`. Эталон .astra/cabin02/CABIN-02-AB.wav, команда `python -B cabin02_check.py`.
+- Проверка в MSFS после загрузки нового банка — на стоянке, малый газ, ВСУ, внутренняя камера, форточки закрыты. Сравнить передний салон, крыло, хвост и место КВС.
+
+### WINDOW-02 D · 15.12.2026 · VERIFIED ON DISK · прослушивание OPEN
+
+All — Wwise03-WINDOW02 и DEV. PCK ef2f5759c596, XML acdaf0780418. Обе форточки, TAS до 3 узлов без ветра, 3–8 плавное нарастание, с 8 узлов −30 дБ относительно AIR02. Откат — `python -B astra.py rollback AIR02`. Резерв .astra/window02/before-D.
+
+- Сборка из AIR02 в новый каталог — `python -B window02_build.py`. Проверка кривых — `python -B window02_check.py`. Слой AIR-02 в закрытой кабине не менялся.
+- После смены банка выполнить Build and Mount, VFS Projector Stop → Start и `python -B astra.py check LIVE`. Перезагрузить самолёт сменой модели. На стоянке при РАП сравнить обе форточки в штиль и при ветре. Проверить плавность при рулении.
+
+### AIR-02 B · 15.12.2026 · принят по сэмплу · VERIFIED ON DISK
+
+- All — Wwise03-AIR02/Stage и DEV PackageSources/Audio. PCK 1f5baf7edb00, XML acdaf0780418, три WAV EXT-02 D. Сохранены 178 старых медиа и добавлены 3 PCM, всего 181/200. Внутренний legacy AIR-01 C заменён одним событием air02_inside на winds_inside_generic. d30_air_inside_c.wav остаётся для отката и при All не вызывается. Откат `python -B astra.py rollback AIR01`, возврат `python -B astra.py rollback All`. Резерв .astra/air02/before-B. Не публиковать сторонние WAV.
+- Сборка `python -B air02_build.py .astra/air02/new-B` из MECH-03 и сохранённого AIR-01 C. Проверка `python -B air02_check.py Wwise03-AIR02`, опционально --out новый.wav. Воспроизводятся полосы из PCK, применяются кривые WWU и координаты Stage. Принятый B имеет SHA-256 e0e26900084d. Сравнение без двигателей, без шин MSFS и поворота камеры. Общая нормализация, по 6 с КВС, передний салон, крыло, хвост.
+- Одновременный запуск полос с разделением 160/700 Гц. Дистанция от условной точки (0,0.76,21.5) задаёт уровни трёх полос. Ширина 100%, общие TAS и master cut. Кривая громкости — аппроксимация штатных точек при линейном усилении. Проверить в MSFS абсолютный уровень и тембр, а также плавность при перемещении и отсутствие дублей.
+- Build and Mount в Tu154M-Audio-Dev, VFS Projector Stop → Start, `python -B astra.py check LIVE`. При PASS уже загруженный Ту сменить на другой самолёт и вернуть на стоянке, состояние сбрасывается. Сначала проверить панель, дверь, GPU, затем шасси/закрылки и наружный проход. Для AIR-02 удерживать постоянные скорость и режим с закрытыми форточками, сравнить четыре места. Ниже All обозначает версию на дату соответствующей записи.
+
+### AIR-01 C · 15.12.2026 · VERIFIED ON DISK · NOT TESTED IN SIM
+
+- All — Wwise03-MECH03/AIR-01-C/Stage и DEV PackageSources/Audio. Один новый d30_air_inside_c.wav и замена FileName у custom_rain_sound_02 Inside. Банк и три WAV выхлопа сохранены. Отдельных зон салона здесь нет. Наружный WIND_SOUND и работа форточек без изменений.
+- Источники — штатный t154_s_new_snds_ambient_wind_t154_left_inn.wav (614a82c7867a) и 154wind_2.wav (7f4b31494d05) через локальный реестр. Полоса 280–3700 Гц, уровни до общего усиления −24 и −32 LUFS на первых 8 с. Итоговый цикл 473117 кадров, 48 кГц, стерео PCM16, стык 120 мс, −45,2 LUFS как у исходного фона. Сохранены кривые TAS.
+- Сборка `python -B air_build.py .astra/air01/new-C` в новую папку. Проверка `python -B air_check.py .astra/air01/new-C/Stage` по принятому C из .astra/previews/AIR-01/AIR-01-ABC.wav. Откат `python -B astra.py rollback MECH`, возврат `python -B astra.py rollback All`. Неиспользуемый WAV остаётся на диске при откате. Резерв .astra/air01/before-C. Названия All ниже исторические.
+- При доступе к симулятору Build and Mount → Projector Stop → Start → check LIVE. Сменить самолёт, сравнить MECH и All с закрытыми форточками на 40/150/300/450 узлах TAS, проверить стык, баланс с двигателями и открытие форточек. Не публиковать производный WAV без проверки прав.
+
+### Реестр исходных ZIP 46383 и 56076 · 15.12.2026
+
+- `python -B astra.py banks` показывает сводку. Поиск по имени, русским и английским тегам, пути, секции sound.cfg, ID и началу SHA-256. Все слова должны совпасть. Примеры — `python -B astra.py banks шасси выпуск`, `python -B astra.py banks двигатель снаружи --bank 56076 --unique --limit 5`, `python -B astra.py banks ветер --json`. Ключ --duplicates отбирает совпадения по содержимому, --unique оставляет один результат на SHA-256. Поле same перечисляет другие ID.
+- `python -B astra.py banks --extract 46383-370` извлекает только выбранный WAV в .astra/banks/wav с проверкой SHA-256. ID — номер банка и индекс записи ZIP, после замены архива сверять SHA-256. В 46383 учтено расхождение имени корневой папки в локальном заголовке и оглавлении. Поля path и zip_name сохраняют оба имени. Ничего из архивов не исполнять и не публиковать.
+- Локальные .astra/banks/index.json и files.csv (UTF-8, разделитель ;) создаются автоматически. Повторный поиск использует кэш. После замены ZIP с неизменными размером и временем выполнить `python -B astra.py banks --refresh` для полного чтения и проверки CRC. Нужны NumPy, SciPy, ffmpeg. Регрессия для текущей пары архивов — `python -B -m unittest -q test_bank_index`.
+- sections и cfg в JSON отражают прямые ссылки filename по папке и имени, включая параметры, без гарантии воспроизведения. unresolved содержит ссылки на отсутствующие в соответствующей папке файлы. Категории и теги поисковые, в том числе кандидаты на реверс по flags=8. Измерения peak_dbfs, rms_dbfs, dominant_hz выполняются на сигнале, длительность ADPCM по полю fact. Уникальность определяется по байтам файла. Слуховых оценок нет.
+
 ### MECH-03 · 15.12.2026 · VERIFIED ON DISK · NOT TESTED IN SIM
 
 - Профиль All — Wwise03-MECH03/Stage и DEV PackageSources/Audio. PCK 2e38a10e462f, XML a9a378320268 и три WAV EXT-02 D. Откат к предыдущей версии через `python -B astra.py rollback EXT`, возврат через `python -B astra.py rollback All`. Резерв .astra/mech01/before-MECH03. Имена All ниже относятся к состоянию на дату записи.
