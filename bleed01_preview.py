@@ -9,6 +9,7 @@ from scipy.io import wavfile
 
 import space04_media as media
 from space04_preview import gains
+from cal01_curves import outlet_gain
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / ".astra/bleed01"
@@ -143,10 +144,6 @@ def passenger(raw,z):
 
 
 MASTER = 1.6274748009864386  # Same gain as the accepted 92 s mix.
-
-
-def outlet_gain(distance):
-    return 1 / max(1., distance + .7)
 
 
 def outside():

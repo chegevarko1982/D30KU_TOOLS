@@ -8,6 +8,7 @@ from scipy import signal
 from scipy.io import wavfile
 
 import mech_listen as mech
+from cal01_curves import attenuation
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / ".astra/hydro01"
@@ -24,7 +25,7 @@ def exterior_db(eye, pos):
     # Distance to the compartment surface, not the pump shaft or aircraft datum.
     d = np.min(np.linalg.norm(SKIN-eye,axis=1))
     # Effective radiator depth 0.7 m, reference ear clearance 0.3 m.
-    loss = 20*np.log10(max(1., d+.7))
+    loss = -attenuation("outlet",d)
     # Preserve the approved far-side trim, mirrored on the right.
     opposite = np.clip(-np.sign(pos[0])*eye[0]/1.065,0,1)
     return 3 - loss - 2.085925*opposite
