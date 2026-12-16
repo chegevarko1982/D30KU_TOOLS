@@ -5,6 +5,20 @@
 **Оркестрация · 16.12.2026** — постоянный приоритет Antigravity (Hydrogen High / Neon High), затем GPT. Astra координирует и проверяет. Разовый режим AIR-03 заменён правилом AGENTS.md §3. Условия передачи данных сохранены.
 **Лимиты Antigravity** — при исчерпании обязательно сразу уведомить пользователя в чате до переключения модели (AGENTS.md §4).
 
+**Очередь · 16.12.2026 12:38 MSK** — CAL-01 (комплексная акустическая калибровка, PLANNED). MOTOR-07 после испытаний двигателей. CAL-01 сравнивает суммарный крейсерский фон и октавы, не меняет приёмку SPACE-03/04. Сборка только по прямой команде.
+
+**BLEED-01 · OFFLINE · принято с условием близкой дистанции** — bleed01_preview.py → .astra/bleed01/BLEED-01.wav (92 с, 2eae4eb65918), BLEED-01-distance.wav (20 с, 0259941e8381). Прежний уровень ТХ и продувки только вплотную к выходу под крылом. Внутренние сцены побитно сохранены. Проверки и откат в §13, ограничения в .astra/bleed01/signals.md. Телеметрия и интеграция открыты. Wwise и DEV без изменений.
+
+**HYDRO-01 · OFFLINE** — hydro01_preview.py → .astra/hydro01/HYDRO-01.wav (84 с, f7bb62a42fa3), HYDRO-01-distance.wav (52 с, 0bb068700e59). Пользователь одобрил звучание с условием максимума НС только вплотную к отсеку. Условие учтено в демо, внутренние сцены побитно сохранены. Сигналы и откат в .astra/hydro01/signals.md и §13. Работа и нагрузка НС требуют телеметрии. Wwise и DEV без изменений.
+
+**SPACE-04 / ELEC-04 · 16.12.2026 11:58 MSK · VERIFIED ON DISK · LIVE OPEN**
+
+Wwise03-DOOR02, 22 пространственных маршрута, 16 новых WAV. ВУ по бортам и структурный фон, реле двух ВУ и резерва, АКБ, ПТС, ПО, АГР и три вентилятора. AM c3440a203f75, Events 6f2c65d33baf, ATT b20544ebaabb, GP 9a93ff825b63, mediaid a086816ec202, Stage/sound.xml 126aeb66668e, TU154M_2024_ext.xml cfe797b929a7. QUICK и 29 тестов PASS. Без сборки, DEV PANEL-02 / MOTOR06. Демо .astra/space04/SPACE04-ELEC04.wav 860adac1db82, офлайн-демо принято пользователем 16.12.2026 12:01 MSK. Откат .astra/space04/before/ по §13. Следующий этап — HYDRO-01.
+
+**PANEL-06 C · 16.12.2026 11:34 MSK · VERIFIED ON DISK · LIVE OPEN**
+
+Принят C, −3,99 дБ на 2 м. Wwise03-DOOR02, 164 позиционные связи для 156 LVar и три общих маршрута. AM 0ea0d7c15c00, Events a721d61ec8e4, ATT 148770cdd0c7, Stage/sound.xml 987ba8a9d6dc, TU154M_2024_ext.xml 1754a4cf1a18. QUICK и 19 тестов PASS. DEV PANEL-02 / MOTOR06, без сборки. Откат .astra/panel06/before-C/ по §13. Следующий этап — ELEC-04, реле и контакторы.
+
 **SPACE-03 C · 16.12.2026 11:14 MSK · VERIFIED ON DISK · LIVE OPEN**
 
 Wwise03-DOOR02, Actor-Mixer D30KU_Tu154M.wwu a63edcafd424, Attenuations D30KU_Tu154M.wwu 1baf490a8c61. У задних иллюминаторов ближний канал +2,63…3,10 дБ в офлайн-проверке. Эталон .astra/space03/SPACE03-C.wav 3daf2e3f757a. Банк и мод не собирались, DEV PANEL-02. Откат .astra/space03/before-C, см. §13.

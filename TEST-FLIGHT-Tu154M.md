@@ -1,5 +1,13 @@
 # Tu154M · журнал испытаний DEV-01, LIVE-01, ВСУ и двигателей
 
+**SPACE-04 / ELEC-04 · 16.12.2026 11:58 MSK · VERIFIED ON DISK · LIVE OPEN**
+
+Wwise03-DOOR02, 22 пространственных маршрута, 16 новых WAV. ВУ по бортам и структурный фон, реле двух ВУ и резерва, АКБ, ПТС, ПО, АГР и три вентилятора. AM c3440a203f75, Events 6f2c65d33baf, ATT b20544ebaabb, GP 9a93ff825b63, mediaid a086816ec202, Stage/sound.xml 126aeb66668e, TU154M_2024_ext.xml cfe797b929a7. QUICK и 29 тестов PASS. Без сборки, DEV PANEL-02 / MOTOR06. Демо .astra/space04/SPACE04-ELEC04.wav 860adac1db82, офлайн-демо принято пользователем 16.12.2026 12:01 MSK. Откат .astra/space04/before/ по §13.
+
+**PANEL-06 C · 16.12.2026 11:34 MSK · VERIFIED ON DISK · LIVE OPEN**
+
+Принят C, −3,99 дБ на 2 м. Wwise03-DOOR02, 164 позиционные связи для 156 LVar и три общих маршрута. AM 0ea0d7c15c00, Events a721d61ec8e4, ATT 148770cdd0c7, Stage/sound.xml 987ba8a9d6dc, TU154M_2024_ext.xml 1754a4cf1a18. QUICK и 19 тестов PASS. DEV PANEL-02 / MOTOR06, без сборки. Откат .astra/panel06/before-C/ по §13.
+
 **SPACE-03 C · 16.12.2026 11:14 MSK · VERIFIED ON DISK · LIVE OPEN**
 
 Wwise03-DOOR02, Actor-Mixer D30KU_Tu154M.wwu a63edcafd424, Attenuations D30KU_Tu154M.wwu 1baf490a8c61. У задних иллюминаторов ближний канал +2,63…3,10 дБ в офлайн-проверке. Эталон .astra/space03/SPACE03-C.wav 3daf2e3f757a. Банк и мод не собирались, DEV PANEL-02. space03_author.py. Для E1/E3 родительский Volume +4 → +10 дБ с компенсацией −6 дБ на четырёх VolumeDry. До 2,65 м прирост +6 дБ, Spread −26 п.п., к 3,67 м обе поправки обнуляются. Сверены кривые через 1 мм и 141 точка прохода. PCM16 C совпадает побитово, door_c_check.py (13 точек на режим, оба WAV), PANEL05 и QUICK PASS. В MSFS проверить оба борта и проход на Z −11,5 м при открытой и закрытой двери. Откат до следующих правок — вернуть два WWU из .astra/space03/before-C/ по относительным путям, хеши eeb84ecf7734 и c76e432497df.
