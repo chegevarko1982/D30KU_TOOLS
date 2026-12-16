@@ -1,5 +1,7 @@
 # Tu154M — текущее состояние
 
+**RU03 + ВП C · 16.12.2026 21:08 МСК · VERIFIED ON DISK** — 271/271 RU, ГСШ. Установлено в F:/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-dev, Community2024 PASS. layout 0bd7d0c084a1. QUICK PASS, LIVE OPEN. voice01_ru03.py installed, откат .astra/voice01/ru03/integration/before-install. Предыдущая сборка 3181177b19a6 перенесена в previous-release.
+
 **[Community ГСШ + ВП C](.astra/gsh01/release/zz-tu154m-d30ku-sound-dev) · 16.12.2026 · VERIFIED ON DISK** — Wwise03-GSH01 на CAL-02, PCK ca9b39965374, layout 3181177b19a6, 1083 ресурса. gsh01_package.py verify PASS. FULL FAIL на старых SDK Packages, остальные проверки PASS. Не подключён. LIVE OPEN. Для отката оставить прежний мод.
 
 **[VOICE-01 · Второй пилот](.astra/voice01/fo_new/report.md) · 16.12.2026 · VERIFIED ON DISK** — утверждён C, локальный Piper Dmitri, 44/44 RU. selected/plan.json e091c4323afe, ABC.wav ad8652aefe1a, verified.json fd3b84d4c155. Повтор мастеринга и миксов PASS. В DEV PackageSources/Audio заменены 44 WAV, 88 маршрутов и QUICK PASS. Откат dev.py restore, резерв before-dev/audio.json c343eb1b97fe. Без сборки, LIVE NOT TESTED.
