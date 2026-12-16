@@ -338,6 +338,16 @@ Live Tuning: не обещать, что LVAR автоматически умн�
 
 ## 13. Последняя точка входа для агента
 
+### ГСШ-01 + VOICE-01 · 16.12.2026 21:01 МСК · локальная сборка Community
+
+Пакет [.astra/gsh01/release/zz-tu154m-d30ku-sound-dev](.astra/gsh01/release/zz-tu154m-d30ku-sound-dev) создан отдельно по пяти группам SDK. Включены 44 одобренных русских WAV ВП C, EFB, Stage и модель из Wwise03-GSH01 (CAL-02). Прежняя пара DEV All и SDK Packages не переключались. Внешний файл sha256.json (1614eea4f365) содержит хеши 1083 ресурсов. Повторная проверка — `python -B gsh01_package.py verify`. Выход только для локального использования. Не подключать одновременно со стабильным модом или второй копией DEV.
+
+Два запуска `python -B gsh01_build.py first` и `python -B gsh01_build.py repeat` в новых каталогах дали идентичные PCK ca9b39965374 и BNK e49cdeebc7c6. При первой проверке исправлен список ожидаемых параметров с учётом общего ENV_DOPPLERCENTS. Для сборки в свободном каталоге release — `python -B gsh01_package.py build`. Требуются локальный проект Wwise, файлы .astra, SDK и его прежний манифест. Сборка не меняет Packages. Для отката оставить прежнее подключение и не использовать папку release.
+
+### ГСШ-01 · 16.12.2026 · Wwise03-GSH01 и EFB DEV
+
+[ГСШ-01](.astra/gsh01/integration/report.md). Текущий авторский проект для ГСШ — Wwise03-GSH01, основа CAL-02 сохранена. Из корня выполнить python -B gsh01_author.py verify, python -B gsh01_efb.py verify, node .astra/gsh01/integration/test.cjs и QUICK. Скрипты используют .astra/gsh01/design и integration. Не запускать повторно install и promote. После обновления самолёта сверить базовый panel.cfg. До отдельной команды на сборку сохранять действующую пару PCK/XML в DEV Audio. После сборки проверить VFS, физический EFB, оба положения экрана, звук и нагрузку. Откат по отчёту, резерв в .astra/gsh01/integration/before.
+
 ### CAL-02 · 16.12.2026 14:53 MSK · Wwise03-CAL02 · VERIFIED ON DISK
 
 Отдельный проект вне Git. Из корня выполнить `python -B cal02_author.py verify` для сверки с .astra/wwise01/before.json, локальными эталонами интеграции и WwiseConsole. Для нового кандидата в свободном каталоге .astra/cal02/integration/candidate предусмотрены команды candidate и promote, существующий Wwise03-CAL02 не перезаписывать. В Wwise 2022 пустые CurveUsageInfo должны быть самозакрывающимися. Подробности и ограничения в TEST-FLIGHT. Банк и LIVE OPEN. До проверки запаса по пику оставить D30KU_CAL02_WARNING_TEST=0. Возврат — использовать Wwise03-DOOR02, DEV не переключался.

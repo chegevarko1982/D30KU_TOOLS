@@ -132,6 +132,8 @@ def check(dest):
         q=target/p.name
         if layout.get((SOUND/p.name).as_posix().lower())!=p.stat().st_size or not q.is_file() or digest(p)!=digest(q):raise ValueError(f'Built file does not match source/layout: {p.name}')
     extra_groups = [
+        (dest/'PackageSources'/'Panel', Path('SimObjects/Airplanes/TU154M_NATIVE/common/panel'), {'.cfg'}),
+        (dest/'PackageSources'/'GshMode', Path('html_ui/Pages/VCockpit/Instruments/D30KU/GshMode'), {'.html', '.js'}),
         (dest/'PackageSources'/'Model', Path('SimObjects/Airplanes/TU154M_NATIVE/common/model'), {'.xml'}),
     ]
     for src_dir, rel_out, exts in extra_groups:

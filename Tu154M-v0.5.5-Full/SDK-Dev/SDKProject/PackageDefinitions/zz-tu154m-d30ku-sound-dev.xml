@@ -42,5 +42,21 @@
       <AssetDir>PackageSources\Model\</AssetDir>
       <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\model\</OutputDir>
     </AssetGroup>
+    <AssetGroup Name="Tu154MPanelCopy">
+      <Type>Copy</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Panel\</AssetDir>
+      <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\panel\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="Tu154MGshModeCopy">
+      <Type>Copy</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\GshMode\</AssetDir>
+      <OutputDir>html_ui\Pages\VCockpit\Instruments\D30KU\GshMode\</OutputDir>
+    </AssetGroup>
   </AssetGroups>
 </AssetPackage>

@@ -1,0 +1,38 @@
+"""Build the local GSH-01 bank in a fresh, isolated working directory."""
+import sys
+import shutil
+import hashlib
+from pathlib import Path
+import xml.etree.ElementTree as ET
+import wwise02_build as b
+
+root = Path(__file__).resolve().parent
+source = root / 'Wwise03-GSH01'
+out = root / '.astra/gsh01/build'
+bank = 'D30KU_Tu154M'
+
+def digest(p):
+    with p.open('rb') as handle:
+        return hashlib.file_digest(handle, 'sha256').hexdigest()
+
+def build(tag):
+    assert __debug__ and tag in ('first','repeat')
+    work = out / tag
+    assert not work.exists()
+    shutil.copytree(source, work, ignore=shutil.ignore_patterns(
+        '.cache*','*.validationcache','*.prof','*.wsettings','GeneratedPCK','GeneratedSoundBanks'))
+    def objects(folder, key):
+        doc = ET.parse(next((work/folder).rglob(bank+'.wwu')))
+        return [e.get('Name') for e in doc.iter(key)]
+    b.EXPECTED_EVENTS = objects('Events','Event')
+    # The shared environment parameter lives outside the D30KU work unit.
+    b.EXPECTED_GPS = objects('Game Parameters','GameParameter') + ['ENV_DOPPLERCENTS']
+    assert len(b.EXPECTED_EVENTS)==284 and 'D30KU_GSH_MODE' in b.EXPECTED_GPS
+    b.WWISE_PROJECT = work
+    pck = b.generate_bank_and_pck(289)
+    binary = (work/'GeneratedSoundBanks/Windows'/ (bank+'.bnk')).read_bytes()
+    assert binary in pck.read_bytes()
+    print(tag,digest(pck))
+
+if __name__ == '__main__':
+    build(sys.argv[1])
