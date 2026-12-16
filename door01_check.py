@@ -111,7 +111,7 @@ GPUV4_PACKAGES_HASHES = {
     "sound.xml": "a878738e04abb647f219b5033f3bd7b5ac0403d006e6f17c0143bd20a2a36db6",
     PCK_NAME: "2c3a1b89d61d1a1fc311e01dc88b194b08881ed0af0f7b1e2129e9e797e1238f",
 }
-DEV_EXT_XML_SHA256 = "af3caacdfcd4c3d6b7d5ebf62c85010ae5bcba89a0b83838ba1a93233b8bbf64"
+DEV_EXT_XML_SHA256 = "c26f120d6fdbee009b15d5dbf3eb074afb3b437957185f4942c0cd5389b02e33"
 
 DOOR_LVAR = "T154_anim_cockpit_door"
 DOOR_GP = "D30KU_COCKPIT_DOOR"
@@ -987,7 +987,7 @@ def check_bank_files(folder: Path, label: str, report: CheckReport, *, allow_gpu
     if current:
         from wwise_current import expected as bank
         expected = bank("All")
-        title = "MOTOR-04 +5 dB"
+        title = "PANEL-02 / MOTOR-06 C2"
     if allow_gpuv4 and all((folder/n).is_file() and sha256_file(folder/n)==v
                            for n,v in GPUV4_PACKAGES_HASHES.items()):
         report.info.append(f"[{label}] GPU V4 (pre-build only). {title} needs Build and Mount.")
@@ -1035,7 +1035,7 @@ def check_deployed(project: Path, vfs: Optional[Path], report: CheckReport) -> N
         except OSError as exc:
             report.errors.append(f"[{label}] {exc}")
     if report.ok:
-        report.info.append("[DEPLOYED] MOTOR-04 +5 dB XML, PCK, WAVs and model match in DEV, Packages and VFS. Playback untested.")
+        report.info.append("[DEPLOYED] MOTOR-06 C2 XML, PCK, WAVs and model match in DEV, Packages and VFS. Playback untested.")
 
 
 def check_promoted_active(active_dir: Path, run_rebuild: bool, report: CheckReport) -> None:
@@ -1319,7 +1319,7 @@ def main() -> int:
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument("--space02-only", action="store_true", help="Only verify active SPACE-02 safety invariants")
     mode.add_argument("--promoted", action="store_true", help="Verify DOOR-01 sources and rollbacks before or after SDK build")
-    mode.add_argument("--deployed", action="store_true", help="Require MOTOR-04 +5 dB in DEV, SDK output and VFSProjection")
+    mode.add_argument("--deployed", action="store_true", help="Require MOTOR-06 C2 in DEV, SDK output and VFSProjection")
     ap.add_argument("--rebuild-test", action="store_true", help="Run deterministic rebuild check")
     ap.add_argument("--check-audition", action="store_true", help="Verify DOOR-01 audition WAVs, PNG, hygiene")
     args = ap.parse_args()

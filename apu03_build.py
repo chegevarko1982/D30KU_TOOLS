@@ -35,16 +35,16 @@ def author(am, xml):
     return changes
 
 
-def verify(dst):
+def verify(dst, base=BASE, count=200):
     assert __debug__
-    am = ET.parse(BASE/d.AM_REL)
-    xml = ET.parse(BASE/'Stage/sound.xml')
+    am = ET.parse(base/d.AM_REL)
+    xml = ET.parse(base/'Stage/sound.xml')
     changes = author(am, xml)
     assert ET.tostring(am.getroot()) == ET.tostring(ET.parse(dst/d.AM_REL).getroot())
     assert ET.tostring(xml.getroot()) == ET.tostring(ET.parse(dst/'Stage/sound.xml').getroot())
-    old, objects = window_check.unpack(BASE/'Stage'/d.PCK_NAME)
+    old, objects = window_check.unpack(base/'Stage'/d.PCK_NAME)
     new, result = window_check.unpack(dst/'Stage'/d.PCK_NAME)
-    assert old == new and len(old) == 200 and result.keys() == objects.keys()
+    assert old == new and len(old) == count and result.keys() == objects.keys()
     diff = {k for k in objects if objects[k] != result[k]}
     assert len(diff) == 3 and {k[1] for k in diff} == changes.keys(), diff
     for key in diff:
@@ -55,32 +55,32 @@ def verify(dst):
     for name in current.BODY:
         assert d.sha256_file(dst/'Stage'/name) == current.BODY[name]
     points = ".//Sound[@FileName='d30_apu_run_outside_rpm']/VolumeCurve/Point"
-    for x,y in zip(ET.parse(BASE/'Stage/sound.xml').findall(points),xml.findall(points),strict=True):
+    for x,y in zip(ET.parse(base/'Stage/sound.xml').findall(points),xml.findall(points),strict=True):
         a,z = (float(p.get('Output')) for p in (x,y))
         assert abs(20*math.log10(z/a)+3) < 1e-6 if a else z == 0
-    print('APU PASS: -3 dB cabin, both windows and exterior curve, 200 unchanged media')
+    print(f'APU PASS: -3 dB cabin, both windows and exterior curve, {count} unchanged media')
 
 
-def build():
-    if not __debug__ or PROJECT.exists():
-        raise ValueError('Fresh APU03 project required')
-    current.p.guard(BASE/'Stage',current.expected('MOTOR01' if 'MOTOR01' in current.projects else 'All'))
-    shutil.copytree(BASE,PROJECT,ignore=shutil.ignore_patterns('.cache*','*.prof','*.wsettings',
+def build(project=PROJECT, base=BASE, count=200, label="MOTOR01"):
+    if not __debug__ or project.exists():
+        raise ValueError('Fresh APU project required')
+    current.p.guard(base/'Stage',current.expected(label if label in current.projects else 'All'))
+    shutil.copytree(base,project,ignore=shutil.ignore_patterns('.cache*','*.prof','*.wsettings',
         '*.validationcache','GeneratedPCK','GeneratedSoundBanks','Stage.json','*.akd'))
-    am = ET.parse(BASE/d.AM_REL)
-    xml = ET.parse(BASE/'Stage/sound.xml')
+    am = ET.parse(base/d.AM_REL)
+    xml = ET.parse(base/'Stage/sound.xml')
     author(am,xml)
-    b.write_wwise_xml(PROJECT/d.AM_REL,am.getroot())
-    stage = PROJECT/'Stage'
+    b.write_wwise_xml(project/d.AM_REL,am.getroot())
+    stage = project/'Stage'
     (stage/'sound.xml').write_bytes(ET.tostring(xml.getroot(),encoding='utf-8',xml_declaration=True).replace(b'\n',b'\r\n')+b'\r\n')
-    meta = ET.parse(BASE/d.META_REL)
+    meta = ET.parse(base/d.META_REL)
     b.EXPECTED_EVENTS = [x.get('Name') for x in meta.findall('.//Events/Event')]
     b.EXPECTED_GPS = [x.get('Name') for x in meta.findall('.//GameParameters/GameParameter')]
-    b.WWISE_PROJECT = PROJECT
-    shutil.copyfile(b.generate_bank_and_pck(200),stage/d.PCK_NAME)
+    b.WWISE_PROJECT = project
+    shutil.copyfile(b.generate_bank_and_pck(count),stage/d.PCK_NAME)
     hashes = {p.name:d.sha256_file(p) for p in sorted(stage.iterdir())}
-    (PROJECT/'Stage.json').write_text(json.dumps(hashes,indent=2))
-    verify(PROJECT)
+    (project/'Stage.json').write_text(json.dumps(hashes,indent=2))
+    verify(project, base, count)
 
 
 if __name__ == '__main__':

@@ -60,7 +60,7 @@ def quick():
     report = door.CheckReport()
     door.check_bank_files(door.ACTIVE_DIR / "Stage", "Stage", report)
     from wwise_current import active, projects
-    door.check_bank_files(projects["All"] / "Stage", "MOTOR-04", report, current=True)
+    door.check_bank_files(projects["All"] / "Stage", "PANEL-02", report, current=True)
     door.check_bank_files(door.DEV_AUDIO_DIR, "DEV", report, current=True)
     import switch_build
     switch_build.verify(projects["PANEL"])
@@ -83,8 +83,16 @@ def quick():
     import motor03_check
     motor03_check.verify(projects["MOTOR03"])
     import motor04_check
-    motor04_check.verify(active)
-    run("motor_start_check.py", active)
+    motor04_check.verify(projects["MOTOR04"])
+    import apu06_build
+    apu06_build.verify(projects["APU06"])
+    import motor05_check
+    motor05_check.verify(projects["MOTOR05"])
+    import motor06_check
+    motor06_check.verify(active)
+    run("-m", "unittest", "-q", "test_panel02", "test_panel02_sources")
+    run("-m", "unittest", "-q", "test_apu_cycle")
+    run("motor_start_check.py", projects["MOTOR05"])
     run("start20_check.py", active)
     run("window02_check.py", projects["AIR02"], active)
     door.check_sound_xml(door.ROLLBACK_SPACE02, door.ACTIVE_DIR, report)

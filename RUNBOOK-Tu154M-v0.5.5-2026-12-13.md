@@ -338,6 +338,94 @@ Live Tuning: не обещать, что LVAR автоматически умн�
 
 ## 13. Последняя точка входа для агента
 
+### SPACE-03 C · 16.12.2026 11:14 MSK · VERIFIED ON DISK · LIVE OPEN
+
+Wwise03-DOOR02, Actor-Mixer D30KU_Tu154M.wwu a63edcafd424, Attenuations D30KU_Tu154M.wwu 1baf490a8c61. У задних иллюминаторов ближний канал +2,63…3,10 дБ в офлайн-проверке. Эталон .astra/space03/SPACE03-C.wav 3daf2e3f757a. Банк и мод не собирались, DEV PANEL-02. space03_author.py. Для E1/E3 родительский Volume +4 → +10 дБ с компенсацией −6 дБ на четырёх VolumeDry. До 2,65 м прирост +6 дБ, Spread −26 п.п., к 3,67 м обе поправки обнуляются. Сверены кривые через 1 мм и 141 точка прохода. PCM16 C совпадает побитово, door_c_check.py (13 точек на режим, оба WAV), PANEL05 и QUICK PASS. В MSFS проверить оба борта и проход на Z −11,5 м при открытой и закрытой двери. Откат до следующих правок — вернуть два WWU из .astra/space03/before-C/ по относительным путям, хеши eeb84ecf7734 и c76e432497df.
+
+### PANEL-05 B · 16.12.2026 11:07 MSK · VERIFIED ON DISK · LIVE OPEN
+
+Wwise03-DOOR02, только вариативность трёх текущих WAV rot_big, metal2 и plastic. По 8 вариантов, исключены два последних. AM eeb84ecf7734, Stage/sound.xml 36d846ab464f. Замены C/D не применялись. Банк и мод не собирались, DEV PANEL-02. Events a8be93393efa, FlightSim.mediaid 627a2fa0b6ba, Originals/SFX/panel05_*.wav. Изменение скорости до ±1,5/2/2,5%, уровня до ±0,6 дБ. panel05_author.py воспроизводит утверждённые параметры и проверяет PCM в порядке демо .astra/panel05/PANEL05-B.wav b576e2db4e13. QUICK, PANEL03/04, AIR03 и ELEC03 PASS. Проверить случайный порядок и баланс шины в MSFS. Откат до следующих правок — восстановить четыре файла из .astra/panel05/before-B/ по относительным путям и вывести из проекта 24 новых WAV.
+
+### PANEL-04 C · 16.12.2026 10:55 MSK · VERIFIED ON DISK · LIVE OPEN
+
+Wwise03-DOOR02, 6 белых насадок из .astra/panel03/accepted-G/sleeves.csv. D −9 дБ, 4 варианта из профилей 2 и 4. Модель f9992e1f533b, Stage/sound.xml e127e8f622fc. Один импульс clk_metal → один маршрут. Окно 35 мс от изменения raw до импульса. DEV PANEL-02, без сборки. AM 563f81767ce7, Events 680d56b85749, FlightSim.mediaid a8a775cceaf2. Добавлены Originals/SFX/panel_sleeve_c_1…4.wav, источник D hanasmusic 841396 CC0. panel04_author.py, 48 трасс RPN, два точных совпадения C, 29 тестов GPU/PANEL, QUICK и проверки PANEL03/AIR03/ELEC03/GPU06 PASS. В MSFS проверить задержку, быстрые соседние клики, master cut. Запоздалый импульс даст обычный звук, близкие события могут менять классификацию или объединяться в WASM. Откат до следующих правок — восстановить пять файлов из .astra/panel04/before-C по относительным путям, вывести четыре новых WAV из активного проекта.
+
+### PANEL-03 G · 16.12.2026 10:50 MSK · VERIFIED ON DISK · LIVE OPEN
+
+Wwise03-DOOR02, btn_small → panel_small_g, 4 нажатия G, исключены два последних. AM acdb4e1a5443, Events 744518fc4cc9, Stage/sound.xml 8a9702259246, FlightSim.mediaid 4b5c10db1fb4. Без сборки и изменений DEV. D только демо .astra/panel03/accepted-G/sleeves-ABC.wav 4554a06f904d. Карта sleeves.csv. Проверить исключение дублей clk_metal до подключения. Источник G xkeril 613919 CC0 (HQ preview), 4 WAV Originals/SFX/panel_small_g_*.wav. Проверки panel03_author.py, air03_author.py, elec03_author.py и QUICK PASS. Откат до следующих правок — восстановить четыре файла из .astra/panel03/accepted-G/before и вывести четыре новых WAV из проекта. Кандидаты по UV, геометрии 77 вершин длиной 23,8 мм и XML — fuel_level, fuel_meter_mech_on, rv5_1/2_on, vhf_1/2_on. Материал пластика предполагается по фото. panel03_sleeves.py сравнивает оригинал и подмешивание D −14/−9 дБ к позициям 1 и 4. Сценарий условный, в MSFS не проверен.
+
+### AIR-03 B · Neon High · 16.12.2026 10:28 MSK · VERIFIED ON DISK · LIVE OPEN
+
+Wwise03-DOOR02, Actor-Mixer D30KU_Tu154M.wwu 24308c61d9c9. Три кривые Volume от D30KU_WINDOW_TAS для air02_low/mid/high. Эталон .astra/air03/AIR03-B.wav f7231ad6bf2f. Банк и мод не собирались, DEV PANEL-02 / MOTOR06. Резерв .astra/air03/before-B/. Проверки python -B air03_author.py, elec03_author.py и astra.py check QUICK прошли. 33 точки, нулевая коррекция при 227,143 узла, 450 узлов −1,4/+0,85/+2,45 дБ. Мощность петли растёт в четырёх позициях. Офлайн PCM16 КВС совпадает с B побитово. air03_preview.py использует общий уровень A/B/C. В MSFS проверить разгон и переход к крейсерскому режиму. Откат до следующих правок — вернуть Actor-Mixer из резерва по тому же относительному пути (68693803aa7a).
+
+### ELEC-03 B2 · 16.12.2026 10:01 MSK · VERIFIED ON DISK · LIVE OPEN
+
+Wwise03-DOOR02, 7 дорожек АКБ/ПО/ПТС/преобразователей. Вход 2,8 с от T154SND_inverters_LP, 57 точек sin³, без повтора при зацикливании. Модель 2d418f8f474b, Stage/sound.xml 583b82b4e108. Эталон .astra/elec03/smooth/ELEC03-B2.wav 62039a2d79f0. Банк и мод не собирались, DEV PANEL-02 / MOTOR06. Проверки python -B elec03_author.py, .astra/elec03/media/verify.py (до квантования отдельных WAV микс совпадает с эталоном PCM16), 15 тестов GPU05/06 и QUICK прошли. Проверить в MSFS момент входа относительно ПО, останов и повторный пуск. Откат до следующих правок — восстановить модель, Stage/sound.xml, FlightSim.mediaid и три WWU из .astra/elec03/before-B2/ по тем же путям, вывести семь Originals/SFX/elec03_*.wav из проекта. Ничего не переносить в DEV без согласованного банка.
+
+### GPU-06 B · 16.12.2026 09:47 MSK · VERIFIED ON DISK · LIVE OPEN
+
+Wwise03-DOOR02 включает GPU-06 B, выбранный по одобрению полного цикла. Снятие нагрузки возвращает IDLE. При удалении РАП после работы — выбег 8,19 с. Модель ebb188aa6a29, Stage/sound.xml bf08ef34fc37. Резерв .astra/gpu06/before-B/. Банк и мод не собирались, DEV остаётся PANEL-02 / MOTOR06.
+
+gpu06_author.py, gpu06_logic.py, gpu06_preview.py, test_gpu06_logic.py, общий генератор gpu05_author.py. Два WAV gpu06_stop_inside (7e583942af36) и outside (fe993c37cf56), FlightSim.mediaid 1768398b994e, WWU Actor-Mixer a75821b42f16, Events 52744a4b2c71, Game Parameters 31666644a6e9. STOP_COUNT после шести отсчётов отсутствия, четыре RTPC для переходов. Для восьми разовых звуков лимит 1 на игровой объект, прерывание старого голоса при равном приоритете. Проверено 15 тестов GPU05/06, QUICK, сверка XML, gpu05_author.py и gpu06_author.py. До 3D ошибка выбега ≤0,61 LSB. Откат — вернуть шесть файлов из before-B по относительным путям, два WAV останутся без привязок. В MSFS проверить снятие нагрузки, оба флага присутствия, быстрый возврат и прерывание при удалении во время разгона.
+
+### GPU-05 B · 16.12.2026 09:35 MSK · принят · VERIFIED ON DISK · LIVE OPEN
+
+Wwise03-DOOR02 включает GPU-05 B. Начало пуска +7 дБ с возвратом к исходному уровню к 3,55 с. Нагрузка по тумблеру и лампе new2, с защитой от проверки ламп. Модель 69e4935ff26b, Stage/sound.xml f85865b83e7a. Резерв .astra/gpu05/before-B/. Банк не генерировался. DEV пока PANEL-02 / MOTOR06. Далее по команде проверить лицензию, собрать банк и синхронно перенести PCK и оба XML.
+
+В WWU Actor-Mixer f332cd809a79, Events b9acda9ad024 и FlightSim.mediaid 03b9ada24da3 добавлены gpu05_start_inside и gpu05_start_outside по D30KU_GPU_START_COUNT. В Originals/SFX новые WAV d7871d5959ae и c260bb771a64. Снаружи тот же штатный запуск без фильтра кабины, уровень подогнан к наружному IDLE, отдельного прослушивания не было. Откат — вернуть пять файлов из before-B по относительным путям, два WAV останутся без привязок. Проверки python -B gpu05_author.py (до 3D максимальное отклонение от B 0,834 LSB при общем масштабе), python -B -m unittest test_gpu05_logic (4/4), door_c_check.py и QUICK PASS. См. gpu05_logic.py, .astra/gpu05/GPU05-B.wav. В MSFS проверить первый старт после master_cut, лампы и устойчивую нагрузку.
+
+### Wwise · 16.12.2026 09:13 MSK · очистка архивов
+
+11 старых проектов выведены из работы. В архивных Originals одинаковые WAV связаны жёсткими ссылками. Не редактировать их на месте. Сохранить .astra/wwise-retired-20261216 и .astra/retire_wwise.py. QUICK и wwise_current.py test на копии прошли. Подробности в §13.
+
+Архивы AIR02, APU03, CABIN02, MECH03, MOTOR01–04, PANEL01, START20 и WINDOW02 оставлены как входы проверок и отката. Файлы проектов перенесены в локальное хранилище, 2767 повторных WAV заменены ссылками только между этими версиями. Удалено 1922 восстановимых копии из кэшей и выходов генерации, включая дубли BNK у APU06 и MOTOR05. Проверены все 4700 записей plan.json и исходные диапазоны Stage PCK. Прирост свободного места 3,12 ГиБ.
+
+При необходимости полного исторического проекта сначала закрыть Wwise и иметь не менее 4 ГиБ свободного места. Из корня python -B .astra/retire_wwise.py --restore восстанавливает все версии по локальному плану, разделяет ссылки, возвращает файлы проектов. Не запускать повторную очистку. Проверить python -B astra.py check QUICK и python -B wwise_current.py test. Полное восстановление на диске не выполнялось.
+
+### DOOR-02 C · 16.12.2026 09:05 MSK · принят · WWU VERIFIED ON DISK · LIVE OPEN
+
+Wwise03-DOOR02/Attenuations/D30KU_Tu154M.wwu c76e432497df. При открытой двери уровень растёт от БИ до хвоста во всех 141 точках для каждого из трёх режимов. Демо C совпадают побитово. DEV остаётся PANEL-02 с PCK MOTOR06. Далее по команде подготовить банк из DOOR02 и проверить в MSFS. Откат к неизменённому MOTOR06.
+
+Изменены только VolumeDry и LowPassFilter пяти открытых ветвей (двигатели и установившаяся ВСУ). Малый газ +2,01 дБ, средний +1,91 дБ, ВСУ +5,02 дБ. Воспроизведение исходников в новом каталоге — python -B door_c_author.py при профиле All PANEL-02. Проверка — python -B door_c_check.py --full, 423 измерения и 0 LSB для обеих записей .astra/door-dip/. Остальные WWU идентичны, QUICK DEV PASS. В DOOR02 скопированы XML PANEL-02, PCK не генерировался. Проект исключён из Git.
+
+### PANEL-02 · 16.12.2026 08:55 MSK · DEV VERIFIED ON DISK · LIVE OPEN
+
+В PackageSources подключены 49 пар CAP-07 C. Model/TU154M_2024_ext.xml c26f120d6fdb, Audio/sound.xml ba71bc80760e, PCK MOTOR06 12de99cd0281 без изменений. Сборка и развёртывание не выполнялись. Packages остаётся MOTOR02.
+Профиль All теперь PANEL-02. Восстановление локального Stage из MOTOR06 — python -B panel02.py. Откат DEV — python -B astra.py rollback MOTOR06, возврат — python -B astra.py rollback All. При одинаковом PCK меняются только XML. Резерв .astra/panel02/before-dev/. Перед сборкой проверить python -B astra.py status и check QUICK.
+QUICK PASS, 14 тестов PANEL-02 и 6 test_astra PASS, переход All → MOTOR06 → All проверен на копии. При первой попытке Windows запретила замену идентичного PCK, исходные XML восстановились. В wwise_current.py исключена перезапись идентичных файлов. В astra.py и door01_check.py обновлены проверки. В MSFS проверить ход, упор, быстрые клики, отсутствие дублей.
+
+### PANEL-02 · 16.12.2026 · 49 пар · OFFLINE PASS · LIVE OPEN
+
+В исходном interior XML проверены 49 двусторонних команд и соответствующие анимации (27 из 36 входов таблицы WASM и 22 дополнительные пары XML). Девять пробелов таблицы остаются. Источник общего clk_cap для каждой из 22 пар не подтверждён. См. .astra/panel02/wasm-nine.md.
+Очередь на две записи сопоставляет команды и импульсы в пределах 80 мс. Только для lights_landing_light_off_cap после совпадения с +1 подавляется ещё один свободный +1 в пределах 51 мс. Это эвристика. Общий счётчик не различает чужой клик в этом окне, события одного кадра могут слиться. Проверить в MSFS посадочные фары, электрические крышки, задержку clk_cap и диапазон swanim после разрешения на сборку.
+Проверка — python -B panel02.py, python -B test_panel02.py и python -B -m unittest test_panel02_sources. 12 + 2 теста прошли. В .astra/panel02/ SHA-256 модели c26f120d6fdb, sound.xml ba71bc80760e, PANEL-02.wav 5f41aeff6981. Откат кандидата из baseline27/. DEV и банк MOTOR06 не менялись.
+
+Проверен локальный кандидат panel02.py, test_panel02.py, .astra/panel02/. Из MOTOR06 подтверждены четыре фрагмента CAP-07 C, PCM совпал с эталоном. 27 из 36 табличных входов имеют raw и swanim. По команде начинается движение, при пересечении 0,95/0,06 запускается упор с пиком через 20 мс. Без промежуточного хода резервный таймер 380/313 мс. Неопознанный clk_cap после окна 80 мс направляется в прежний WAV. Демо PANEL-02.wav содержит обычный и замедленный цикл.
+
+
+### MOTOR-06 C2 и цикл ВСУ · 16.12.2026 · VERIFIED ON DISK
+
+Утверждён C2 с мягким началом и низкочастотным слоем до малого газа. Три комплекта starter/burn/body, C2-E1..3.wav, .astra/motor06/pcm/verification.json. ВСУ — 46383-367 VSU_Strt (6,6–33,6 с) и 46383-366 VSU_Shut (11 с), раздельные события внутри и снаружи, установившийся гул APU06. Логика в TU154M_2024_ext.xml использует RPM модели, начало после 10 отсчётов ≤1%, рост до 2%, спад ниже 95%, защита от горячей загрузки. На быстром разгоне стартовая запись уходит при 95% либо по таймеру 27 с. Проверить смену камеры и прерванный пуск в MSFS.
+Wwise03-MOTOR06 и DEV PackageSources, 210 media, 69 событий, 30 RTPC. PCK 12de99cd0281, sound.xml 7c2393a8ce54, модель 61817677b476. motor06_build.py, motor06_pcm.py, motor06_check.py, apu_cycle.py, test_apu_cycle.py. QUICK, повторная сборка, 6 тестов ВСУ, проверка GPU и временный откат PASS. SDK Packages пока MOTOR02, VFS недоступна, FULL и LIVE новой версии не выполнены.
+Личный ZIP .astra/releases/MOTOR06-0.5.9/Tu154M-MOTOR06-0.5.9-Community.zip (8a8481f81b2438f20ec299dd855d3f744e4374211a8fdccfb48a857bc9a654ad), проверены 977 записей и хеши. Держать активным один звуковой патч. Откат Community — вернуть 0.5.8. DEV — python -B astra.py rollback MOTOR05, модель до изменений хранить в .astra/motor06/TU154M_2024_ext.xml. После переключения DEV собрать и смонтировать проект.
+
+
+### MOTOR-05 D · 15.12.2026 · VERIFIED ON DISK
+
+Согласован вариант D. Внешний свист takeoff + 46383-424, сохранены кривые N2, 199 media, заменён только 129000094. Конусы 5/6 для 18 голосов, 300°/330°/−96 дБ. От оси каждого двигателя сзади ±15° подавление, от 15° до 30° переход. Вблизи границы секторов расходятся. Кабина, выхлоп, пуск и ВСУ без изменений относительно APU06. Слабый внешний пуск OPEN.
+Wwise03-MOTOR05 и DEV All, PCK 0610d83e989a, XML 77b4e295d9a3. motor05_build.py, motor05_check.py, motor05_preview.py. Проверены бинарные отличия и повторная сборка. FULL FAIL только на XML/PCK в SDK Packages (MOTOR02), оставшиеся тесты PASS отдельно. Логи .astra/motor05/{full,remaining}.log. Для DEV нужен Build and Mount, затем VFS, FULL и LIVE. Сравнение .astra/motor05/APU06-MOTOR05.wav моделирует проход через корму на 45 м, 95% N2, линейная интерполяция амплитуды. Проверка воспроизведения в MSFS OPEN.
+Локальный .astra/releases/MOTOR05-0.5.8/Tu154M-MOTOR05-0.5.8-Community.zip, SHA-256 5b934eeae14ec4710e8ca1aabd1e250f1a5ecfc723e9d9a1aa1c2b4a45b19fd1. Проверены 977 записей layout и содержимое ZIP. Для теста включить только этот патч и базовый самолёт. Откат Community — вернуть 0.5.7, DEV — python -B astra.py rollback APU06.
+
+### APU-06 · 15.12.2026 · VERIFIED ON DISK
+
+ВСУ ещё −3 дБ относительно MOTOR04, суммарно −6 дБ. Wwise03-APU06 и DEV All, PCK 56108710fb2c, XML 77b4e295d9a3. QUICK PASS, 199 исходных медиа без изменений, PCM кабины и обеих форточек −3 дБ, проверена внешняя кривая. Локальный Community ZIP .astra/releases/APU06-0.5.7/Tu154M-APU06-0.5.7-Community.zip (9dc2f8929220), 977 записей, хеши проверены. Включать только один патч. Откат DEV — python -B astra.py rollback MOTOR04, Community — вернуть 0.5.6. MSFS OPEN. Слабый внешний запуск по отзыву пользователя, B/C только демо start_ext_preview.py в .astra/apu06, выбор ожидается.
+
+### Community MOTOR-04 · 15.12.2026 · VERIFIED ON DISK
+
+Личная сборка 0.5.6 из PackageSources e8ae7de. `.astra/releases/MOTOR04-e8ae7de/Tu154M-MOTOR04-0.5.6-Community.zip` (SHA-256 f9e1491d8991). Проверен ZIP, установка и прослушивание OPEN. Не совмещать с DEV или 0.5.4. [Приватный предварительный релиз v0.5.6](https://github.com/chegevarko1982/D30KU_TOOLS/releases/tag/v0.5.6) — 4 файла, тег e8ae7de и SHA-256 ZIP сверены.
+
+Пакет zz-tu154m-d30ku-motor04 использует CUSTOM_SIMOBJECTS_PATCH и требует tu154m-fs-native (проверены файлы 0.10.0). Локальный генератор build_community.py рядом с ZIP создаёт layout автоматически, вне SDK Packages. Проверены 977 записей, 970 WAV по ссылкам и 3 WAV профиля, банк 668edc894121, sound.xml 9bf6fe9c8076, патч модели и Thumbnail. Для установки закрыть MSFS, отключить прочие звуковые патчи Ту, распаковать в Community. Откат — убрать только zz-tu154m-d30ku-motor04 и восстановить прежнее подключение. DEV и стабильная установка не менялись.
+
 ### MOTOR-04 · 15.12.2026 · QUICK PASS · LIVE OPEN
 
 Выбрано +5 дБ снаружи на полном газу и плавное затухание B/C. All — Wwise03-MOTOR04 и DEV, PCK 668edc894121, XML 9bf6fe9c8076. На 21:31 МСК Packages и VFS ещё MOTOR02. FULL FAIL только на XML и PCK в Packages, остальные проверки прошли отдельно. Логи .astra/motor04/commit-{full,remaining}.log. Нужны Build and Mount, перезапуск VFS Projector, FULL, LIVE и прослушивание. Откат — `python -B astra.py rollback MOTOR03`.

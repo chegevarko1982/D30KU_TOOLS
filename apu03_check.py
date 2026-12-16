@@ -6,10 +6,10 @@ import apu03_build as apu
 import window_listen as w
 
 
-def check():
+def check(base=apu.BASE, project=apu.PROJECT, name="apu03"):
     n,t = w.demo.make_ctrl_grid(3.)
     xyz = np.broadcast_to(w.window.CAPTAIN,(len(t),3))
-    projects = [w.WindowWwiseProject(p) for p in (apu.BASE,apu.PROJECT)]
+    projects = [w.WindowWwiseProject(p) for p in (base,project)]
     takes = [[],[]]
     for door, emitter in ((.1,'apu'),(.55,'apu'),(1.,'apu'),(.1,'left'),(.1,'right')):
         controls = w.demo.make_rtpcs(len(t),door,'idle_low')
@@ -25,7 +25,7 @@ def check():
         assert np.max(abs(a)) > 1e-7
         np.testing.assert_allclose(b,apu.GAIN*a,atol=1e-9)
         print(emitter,door,round(10*np.log10(np.sum(b*b)/np.sum(a*a)),5),'dB')
-    dest = apu.d.ROOT/'.astra/apu03'
+    dest = apu.d.ROOT/'.astra'/name
     dest.mkdir(exist_ok=True,parents=True)
     a,b = (w.demo.fade_edges(k[0]) for k in takes)
     pair = np.concatenate((a,np.zeros((w.demo.FS//2,2)),b))

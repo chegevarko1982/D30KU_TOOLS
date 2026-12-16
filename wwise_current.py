@@ -1,9 +1,9 @@
-"""Check the accepted active bank (MOTOR-04 + MOTOR-03 + MOTOR-02 B/C + APU -3 dB + MOTOR-01 C + START-20 C + CABIN-02 B + WINDOW-02 D + AIR-02 B + AIR-01 C + MECH-03 + EXT-02 + PANEL-01 + WINDOW-01 A + DOOR-01 + SPACE-02 + ACCEL-02 + Long2x + GPU V4) and switch DEV to archived banks cleanly."""
+"""Check the accepted active bank (MOTOR-06 C2 + APU cycle + MOTOR-05 D + APU-06 + MOTOR-04 + MOTOR-03 + MOTOR-02 B/C + APU -3 dB + MOTOR-01 C + START-20 C + CABIN-02 B + WINDOW-02 D + AIR-02 B + AIR-01 C + MECH-03 + EXT-02 + PANEL-01 + WINDOW-01 A + DOOR-01 + SPACE-02 + ACCEL-02 + Long2x + GPU V4) and switch DEV to archived banks cleanly."""
 import json, os, shutil, tempfile, sys, subprocess, time
 from pathlib import Path
 import psy01 as p
 
-active = p.root / 'Wwise03-MOTOR04'
+active = p.root / 'Wwise03-MOTOR06'
 mech = p.root / 'Wwise03-MECH03'
 panel = p.root / 'Wwise03-PANEL01'
 windows = p.root / 'Wwise03-WINDOW01'
@@ -16,7 +16,11 @@ XML_SPACE02 = '6ba99512c20f8468735aea8f734382bbce4a7d10cdafb8f48eb26e6bef5cc9d4'
 XML_DOOR01 = '421d8fad1f6238e79a0a9ea12b4639d8b57c94b26ac69886a982e737de5875d7'
 
 projects = {
-    'All': active,
+    'All': p.root / '.astra/panel02',
+    'MOTOR06': active,
+    'MOTOR05': p.root / 'Wwise03-MOTOR05',
+    'APU06': p.root / 'Wwise03-APU06',
+    'MOTOR04': p.root / 'Wwise03-MOTOR04',
     'MOTOR03': p.root / 'Wwise03-MOTOR03',
     'MOTOR02': p.root / 'Wwise03-MOTOR02',
     'APU03': p.root / 'Wwise03-APU03',
@@ -42,7 +46,11 @@ projects = {
     'R1B': history / 'Wwise03-R1B',
 }
 banks = {
-    'All': ('668edc894121f16038efa28b15a47e5b76b6f82bce0ad03a44b9ffc44fe072d7', '9bf6fe9c80763978f3136d1b9eb658f353a67614a8c03b0627a150cc3a65d2ba'),
+    'All': ('12de99cd02814e43c376c11d413fd20ab4e4f16776e4c250c9d96c473ea0835e', 'ba71bc80760efc2a9190840dc1c07dd86bba9ef1bd82638e1e333ce6e9bce894'),
+    'MOTOR06': ('12de99cd02814e43c376c11d413fd20ab4e4f16776e4c250c9d96c473ea0835e', '7c2393a8ce54486efd664fb312b6fe92c5745c4b51e69344766278f40e11b063'),
+    'MOTOR05': ('0610d83e989a9c5027fc3e0c7e595a4835feba68a79aed41af3300f7ef5f165e', '77b4e295d9a38b87af4f4bebcad23f528f4555ae723d14b5ca3b9384f7cde563'),
+    'APU06': ('56108710fb2c3a9bb2a5fc4d21faaeb186c089d2bee402b33a817244c36b9c0c', '77b4e295d9a38b87af4f4bebcad23f528f4555ae723d14b5ca3b9384f7cde563'),
+    'MOTOR04': ('668edc894121f16038efa28b15a47e5b76b6f82bce0ad03a44b9ffc44fe072d7', '9bf6fe9c80763978f3136d1b9eb658f353a67614a8c03b0627a150cc3a65d2ba'),
     'MOTOR03': ('96398fe7824b4a70b83696849e7ad3ad16516f04e89730bba222457da9e46535', '9bf6fe9c80763978f3136d1b9eb658f353a67614a8c03b0627a150cc3a65d2ba'),
     'MOTOR02': ('1c893d9976dd24808b00915f8868c8ce8c611b514b2e87d9be31f106846c6e0f', '4a8ba58f7f903abbd6a1f698f66da316ce4714466e23c28f85b00d2d101bd0c9'),
     'APU03': ('848d58db6de8ed1032efdb01c13f64726204c12311bafbb3230cb82f5189b0a2', '4a8ba58f7f903abbd6a1f698f66da316ce4714466e23c28f85b00d2d101bd0c9'),
@@ -79,7 +87,7 @@ AIR = {"d30_air_inside_c.wav": "4987f06be3db4b8ff3545a233a18ac8824546845f6755d11
 def loose_media(label):
     if label == 'AIR01':
         return {**BODY, **AIR}
-    return BODY if label in ('All', 'MOTOR03', 'MOTOR02', 'APU03', 'MOTOR01', 'START20', 'CABIN02', 'WINDOW02', 'AIR02', 'MECH', 'EXT') else {}
+    return BODY if label in ('All', 'MOTOR06', 'MOTOR05', 'APU06', 'MOTOR04', 'MOTOR03', 'MOTOR02', 'APU03', 'MOTOR01', 'START20', 'CABIN02', 'WINDOW02', 'AIR02', 'MECH', 'EXT') else {}
 
 def expected(label):
     pck_sha, xml_sha = banks[label]
@@ -92,6 +100,44 @@ def identify(folder):
     raise ValueError('Unrecognized XML/PCK, refusing to overwrite')
 
 def switch(folder, label):
+    # The cycle gates must travel together with the DEV audio. Archived
+    # profiles before MOTOR06 keep the pre-cycle GPU model.
+    if folder.resolve() != p.audio.resolve():
+        return _switch_audio(folder, label)
+    from motor06_build import MODEL, OLD_MODEL
+    from motor06_check import MODEL_SHA
+    model = folder.parent / 'Model' / MODEL
+    source = identify(folder)
+    from door01_check import DEV_EXT_XML_SHA256
+    def model_for(key):
+        if key == 'All':
+            return projects[key]/MODEL, DEV_EXT_XML_SHA256
+        if key == 'MOTOR06':
+            return active/MODEL, MODEL_SHA
+        return p.root/'.astra/motor06'/MODEL, OLD_MODEL
+    _, previous = model_for(source)
+    if p.sha(model) != previous:
+        raise ValueError('Unexpected DEV model, refusing to overwrite')
+    target, digest = model_for(label)
+    if previous == digest:
+        return _switch_audio(folder, label)
+    if p.sha(target) != digest:
+        raise ValueError('Invalid rollback or active model')
+    with tempfile.TemporaryDirectory(dir=folder.parent.parent) as temp:
+        backup, staged = Path(temp)/'before', Path(temp)/'after'
+        shutil.copyfile(model, backup)
+        shutil.copyfile(target, staged)
+        os.replace(staged, model)
+        try:
+            if p.sha(model) != digest:
+                raise ValueError('Model copy verification failed')
+            _switch_audio(folder, label)
+        except BaseException:
+            os.replace(backup, model)
+            raise
+
+
+def _switch_audio(folder, label):
     source = identify(folder)
     if source == label:
         return
@@ -111,21 +157,26 @@ def switch(folder, label):
                     shutil.copyfile(src_stage / name, tmp / name)
                     p.guard(tmp, {name: digest})
                     os.link(tmp / name, target)
-        prev_sec = max((folder / fn).stat().st_mtime_ns // 1_000_000_000 for fn in ('sound.xml', p.pck))
-        for fn in ('sound.xml', p.pck):
+        # An XML-only profile must leave the bank in place, even when in use.
+        changed = [fn for fn in ('sound.xml', p.pck)
+                   if expected(source)[fn] != expected(label)[fn]]
+        if not changed:
+            raise ValueError('Profiles have no distinct audio files')
+        prev_sec = max((folder / fn).stat().st_mtime_ns // 1_000_000_000 for fn in changed)
+        for fn in changed:
             shutil.copyfile(src_stage / fn, tmp / ('new_' + fn))
             shutil.copyfile(folder / fn, tmp / ('old_' + fn))
         now = time.time()
         if prev_sec and int(now) <= prev_sec:
             time.sleep(prev_sec + 1 - now + 0.02)
-        for fn in ('sound.xml', p.pck):
+        for fn in changed:
             os.utime(tmp / ('new_' + fn), None)
         try:
-            for fn in ('sound.xml', p.pck):
+            for fn in changed:
                 os.replace(tmp / ('new_' + fn), folder / fn)
             p.guard(folder, expected(label))
         except BaseException:
-            for fn in ('sound.xml', p.pck):
+            for fn in changed:
                 if (tmp / ('old_' + fn)).exists():
                     os.replace(tmp / ('old_' + fn), folder / fn)
             raise
@@ -153,7 +204,7 @@ def rebuild_test():
         p.b.EXPECTED_EVENTS = [e.get('Name') for e in xml.findall('.//Events/Event')]
         p.b.EXPECTED_GPS = [e.get('Name') for e in xml.findall('.//GameParameters/GameParameter')]
         p.b.WWISE_PROJECT = copy
-        out = p.b.generate_bank_and_pck(199)
+        out = p.b.generate_bank_and_pck(210)
         print('rebuild', p.sha(out))
         assert p.sha(out) == banks['All'][0]
 
