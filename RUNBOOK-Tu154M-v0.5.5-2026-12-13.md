@@ -338,6 +338,28 @@ Live Tuning: не обещать, что LVAR автоматически умн�
 
 ## 13. Последняя точка входа для агента
 
+### CAL-03 · 16.12.2026 22:47 МСК · VERIFIED ON DISK · LIVE OPEN
+
+[Отчёт и сравнение](.astra/cal03/report.md). Пользователь одобрил B по результатам сравнения с выключенной ГСШ. Фон кабины фиксирован, восемь внутренних кривых VolumeDry по −16 дБ в зоне экипажа на всех режимах непрерывной работы. Оба положения двери, прежняя зависимость от TAS сохранена. На малом газе расчёт с поправкой записи даёт разницу с фоном 0,4 LU у КВС и 0,8 LU у БИ. Открыта проверка баланса в крейсере. cal03.py, cal03_check.py, elec05.py, .astra/elec05/author и review, Attenuations/D30KU_Tu154M.wwu 86b74d8b336c → 2df6d6cabc89. Повтор демо d74cf5325f02, Wwise verify без новых сообщений, QUICK PASS.
+
+Из корня python -B cal03_check.py (локальный measured.wav) и python -B elec05.py. Дальнейшая сборка по отдельной команде через elec05-first и elec05-repeat по §13. Установленный RU03 без изменений. Для отката после проверки хешей вернуть из .astra/cal03/before скрипт elec05.py в корень, verified.json в .astra/elec05 и D30KU_Tu154M.wwu в Attenuations обеих копий author и review.
+
+### ELEC-05 · 16.12.2026 22:36 МСК · переключатели кабины · VERIFIED ON DISK
+
+[Отчёт](.astra/elec05/report.md). elec05.py и test_elec05.py. Предыдущий охват 70 расширен до 234 входов, включая 147 позиционных и 87 с общим резервным щелчком. Из пяти исходников изменена только TU154M_2024_ext.xml (c477d41ca982), проверены обе локальные копии. 13 тестов, Wwise verify без новых диагностик, QUICK PASS. Не установлено. LIVE OPEN. Откат к первой ELEC-05 — при неизменных хешах восстановить из .astra/elec05/before-cabin оба скрипта в корень, модель 0bd4d8b7911c в author и review, verified.json в .astra/elec05. Порядок будущей сборки прежний.
+
+### ELEC-05 · 16.12.2026 22:29 МСК · VERIFIED ON DISK · LIVE OPEN
+
+[Отчёт и демо](.astra/elec05/report.md). Исходники elec05.py, test_elec05.py, gsh01_build.py, gsh01_package.py. Производный проект .astra/elec05/author из Wwise03-GSH01 с TABLET-01. Применяется при следующей сборке к отдельным копиям. Новые XML dd18251469d7 и модель 0bd4d8b7911c. Четыре независимых фронта АКБ. Для 64 привязок оверхеда и 6 дополнительных тумблеров — резервное воспроизведение пропущенного перехода. Проверки python -B elec05.py, python -B -m unittest -q test_elec05 test_panel06_rpn и QUICK PASS. Банк и мод не собраны, установленная версия RU03 без этих изменений.
+
+После команды на сборку выполнить из корня python -B gsh01_build.py elec05-first и elec05-repeat (две отдельные команды для свободных каталогов), затем python -B gsh01_package.py build и python -B gsh01_package.py verify-elec05. Ожидается 287 событий и 289 медиа. Для новой версии используется .astra/gsh01/release-elec05. Команда verify проверяет прежний RU03. Установку новой версии выполнять отдельно с резервом и проверкой Community2024 при закрытых MSFS и Linker. Не применять старый сценарий переноса 227 WAV. До сборки для отката сохранить действующий мод, вернуть два скрипта gsh01_build.py и gsh01_package.py из .astra/elec05/before после сверки последующих изменений.
+
+### TABLET-01 · 16.12.2026 22:15 МСК · VERIFIED ON DISK · LIVE OPEN
+
+В Wwise03-GSH01/Stage/sound.xml применена привязка шести событий к T154M_ST_EFB_VOL (0…1 → 0…100). Requires по T154SND_master_cut с UpperBound 0,5. SHA f12a8d93de9e → 128fcb93bb25. CAL-02, WAV, PCK, голоса и ГСШ сохранены. Из 1083 входов будущего пакета изменён только XML. Установленный RU03 и локальный release пока используют f12a8d93de9e. Не считать проверку предыдущего пакета проверкой новой версии.
+
+Проверки из корня — python -B tablet01_volume.py, python -B gsh01_author.py verify, python -B gsh01_efb.py verify, node .astra/gsh01/integration/test.cjs, QUICK. PASS, 45 маршрутов ГСШ, новых предупреждений Wwise нет. Следующий этап по команде на сборку — сохранить текущий release, сформировать обновлённый Community с существующим PCK. После закрытия MSFS и Linker заменить DEV с резервом. Для LIVE проверить VFS, ползунок и аппаратные кнопки 100→50→0→100%, master_cut до и во время сигнала, быстрые нажатия и общий слот предупреждений. Откат исходников до следующих правок — сверить хеши и вернуть из .astra/tablet01/volume файлы sound.xml в Wwise03-GSH01/Stage, author.json в .astra/gsh01/integration, gsh01_author.py и gsh01_package.py в корень. Обратный git apply --check пройден.
+
 ### RU03 + ВП C · 16.12.2026 21:08 МСК · VERIFIED ON DISK
 
 В F:/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-dev установлен локальный Community с ГСШ и полным русским комплектом. Ссылка Community2024 сохранена. RU03 — КВС 54, БИ 47, ШТ 116, земля 10. ВП C — 44. Из 227 замен 50 используют 46383. Только для личного использования. Без перемен в PCK ca9b39965374, модели, sound.xml и EFB. Новые layout 0bd7d0c084a1, sha256.json d1ccbf0318ba. Проверка 1083 ресурсов, 271 SHA через Community2024, 542 маршрутов и QUICK PASS. Старое расхождение FULL с SDK Packages сохраняется. Воспроизведение в MSFS не проверено.

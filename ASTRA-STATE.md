@@ -1,5 +1,13 @@
 # Tu154M — текущее состояние
 
+**[CAL-03](.astra/cal03/report.md) · 16.12.2026 22:47 МСК · SOURCE ONLY** — эталон фон кабины, двигатели −16 дБ в кабине, оба положения двери. ATT 2df6d6cabc89, B одобрен пользователем, повтор, Wwise verify и QUICK PASS. Откат .astra/cal03/before. Сборка по команде через ELEC-05. LIVE OPEN.
+
+**[ELEC-05 · кабина](.astra/elec05/report.md) · 16.12.2026 22:36 МСК · SOURCE ONLY** — 234 переключателя, модель c477d41ca982. 13 тестов, Wwise verify и QUICK PASS. Резерв .astra/elec05/before-cabin. Установленный RU03 без этих изменений, LIVE OPEN.
+
+**[ELEC-05](.astra/elec05/report.md) · 16.12.2026 22:29 МСК · SOURCE ONLY** — АКБ 1–4, оверхед. .astra/elec05/author, XML dd18251469d7, модель 0bd4d8b7911c. Wwise verify, 9 тестов, QUICK PASS. Сборка только по команде, новые теги elec05-first и elec05-repeat по §13. Откат .astra/elec05/before. LIVE OPEN.
+
+**TABLET-01 · 16.12.2026 22:15 МСК · SOURCE ONLY** — Wwise03-GSH01/Stage/sound.xml 128fcb93bb25. Шесть кривых EFB, 45 маршрутов ГСШ, QUICK PASS. Резерв .astra/tablet01/volume. Установленный RU03 ещё без исправления. Сборка и LIVE OPEN.
+
 **RU03 + ВП C · 16.12.2026 21:08 МСК · VERIFIED ON DISK** — 271/271 RU, ГСШ. Установлено в F:/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-dev, Community2024 PASS. layout 0bd7d0c084a1. QUICK PASS, LIVE OPEN. voice01_ru03.py installed, откат .astra/voice01/ru03/integration/before-install. Предыдущая сборка 3181177b19a6 перенесена в previous-release.
 
 **[Community ГСШ + ВП C](.astra/gsh01/release/zz-tu154m-d30ku-sound-dev) · 16.12.2026 · VERIFIED ON DISK** — Wwise03-GSH01 на CAL-02, PCK ca9b39965374, layout 3181177b19a6, 1083 ресурса. gsh01_package.py verify PASS. FULL FAIL на старых SDK Packages, остальные проверки PASS. Не подключён. LIVE OPEN. Для отката оставить прежний мод.

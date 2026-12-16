@@ -4,6 +4,7 @@ import shutil
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from tablet01_volume import ORIGINAL, FIXED
 from gsh01_build import root, source, out, digest, bank
 
 sdk = root/'Tu154M-v0.5.5-Full/SDK-Dev/SDKProject'
@@ -15,15 +16,26 @@ model = 'TU154M_2024_ext.xml'
 sys.path.insert(0,str(sdk.parents[1]))
 from build import entry, writej, readj, references
 
-def inputs():
+def inputs(updated=False):
     assert __debug__
-    for tag in ('first','repeat'):
+    project = source
+    pair = None
+    for tag in (('elec05-first','elec05-repeat') if updated else ('first','repeat')):
         folder = out/tag
-        assert digest(folder/'GeneratedPCK'/pck)=='ca9b399653745abe874001f593edbedc83c68c71e3740215dc543aa69ddddc57'
         binary = folder/'GeneratedSoundBanks/Windows'/(bank+'.bnk')
-        assert digest(binary)=='e49cdeebc7c6c6e17c0fd6ef6b15e207cd36bb7d4cd700d6d0db5e5d7cb2a870'
+        if updated:
+            import elec05
+            elec05.verify(folder)
+            project = folder
+            actual = digest(folder/'GeneratedPCK'/pck), digest(binary)
+            assert pair is None or pair==actual
+            pair = actual
+            assert binary.read_bytes() in (folder/'GeneratedPCK'/pck).read_bytes()
+        else:
+            assert digest(folder/'GeneratedPCK'/pck)=='ca9b399653745abe874001f593edbedc83c68c71e3740215dc543aa69ddddc57'
+            assert digest(binary)=='e49cdeebc7c6c6e17c0fd6ef6b15e207cd36bb7d4cd700d6d0db5e5d7cb2a870'
         sb = ET.parse(binary.with_suffix('.xml')).find('.//SoundBank')
-        assert [len(sb.find(k)) for k in ('Media','Events','GameParameters')]==[289,284,44]
+        assert [len(sb.find(k)) for k in ('Media','Events','GameParameters')]==[289,287 if updated else 284,44]
         assert [e.get('LibName') for e in sb.iter('Plugin')]==['Wwise Parametric EQ']
         assert sb.find(".//GameParameter[@Name='D30KU_GSH_MODE']") is not None
     files = {}
@@ -40,15 +52,16 @@ def inputs():
             files[k] = f
         if base.name=='Audio':
             audio = rel
-            for f in (source/'Stage').iterdir():
+            for f in (project/'Stage').iterdir():
                 assert f.name=='sound.xml' or digest(files[rel/f.name])==digest(f)
                 files[rel/f.name]=f
-            files[rel/pck]=out/'repeat/GeneratedPCK'/pck
+            files[rel/pck]=folder/'GeneratedPCK'/pck
         if base.name=='Model':
-            files[rel/model]=source/model
+            files[rel/model]=project/model
     xml = files[audio/'sound.xml']
-    assert digest(xml).startswith('f12a8d93de9e') and digest(source/model).startswith('cfe797b929a7')
-    ET.parse(source/model)
+    if not updated:
+        assert digest(xml)==FIXED and digest(source/model).startswith('cfe797b929a7')
+    ET.parse(project/model)
     refs = references(xml.read_bytes())
     assert len(refs)==948 and all(audio/n in files for n in refs)
     # Omit the untracked AIR experiment. It is not referenced by this Stage.
@@ -81,6 +94,14 @@ def manifest(rows):
     return m
 
 def check(folder,files):
+    # Validate the previously installed RU03 release against its own pinned Stage.
+    # Staging always uses the current source, even if an old folder exists.
+    if folder.parent.name != 'staging' and digest(folder/'layout.json') == '0bd7d0c084a180f03336b89ec3dc9ad0e7b5fd57ff6af24806c6ef0a717bd19e':
+        key, = [k for k in files if k.name == 'sound.xml']
+        previous = root/'.astra/tablet01/volume/sound.xml'
+        assert digest(previous) == ORIGINAL
+        files = files | {key: previous}
+        print('Historical RU03 release without TABLET-01')
     hashes={p.as_posix():digest(f) for p,f in files.items()}
     assert {p.relative_to(folder) for p in folder.rglob('*') if p.is_file()}==set(files)|{Path('manifest.json'),Path('layout.json')}
     for k,h in hashes.items():
@@ -92,8 +113,13 @@ def check(folder,files):
     return hashes
 
 if __name__=='__main__':
-    files=inputs()
-    if sys.argv[1]=='build':
+    action, = sys.argv[1:]
+    assert action in ('build','verify','verify-elec05')
+    if action!='verify':
+        release=out.parent/'release-elec05'
+        dest=release/name
+    files=inputs(updated=action!='verify')
+    if action=='build':
         assert not release.exists()
         temp=out/'staging'/name
         temp.mkdir(parents=True)

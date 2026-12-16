@@ -1,6 +1,7 @@
 """GSH-01 authoring only. No soundbank generation or MSFS package build."""
 
 import hashlib
+from tablet01_volume import bind_volume
 import json
 import os
 import re
@@ -100,7 +101,7 @@ def route_check(p):
     effects = ET.parse(p / FX)
     names = design.read_routes((S / "Stage/sound.xml").read_bytes())
     assert (
-        design.bind_stage((S / "Stage/sound.xml").read_bytes(), names)
+        bind_volume(design.bind_stage((S / "Stage/sound.xml").read_bytes(), names))
         == (p / "Stage/sound.xml").read_bytes()
     )
     records, shared = design.audit(stage, events, actors, names)
@@ -171,6 +172,9 @@ def check(p):
     before = load(I / "base.json")
     assert listing(S) == before
     expected = before | {str(f): sha(D / n) for f, n in changes.items()}
+    expected[str(Path("Stage/sound.xml"))] = hashlib.sha256(
+        bind_volume((D / changes[Path("Stage/sound.xml")]).read_bytes())
+    ).hexdigest()
     actual = listing(p)
     assert expected == actual, [
         k for k in set(expected) | set(actual) if expected.get(k) != actual.get(k)
@@ -233,7 +237,10 @@ def main(action):
             if d.is_dir() and ".cache" not in d.parts:
                 (C / d.relative_to(S)).mkdir(exist_ok=True, parents=True)
         for f, n in changes.items():
-            shutil.copyfile(D / n, C / f)
+            if f == Path("Stage/sound.xml"):
+                (C / f).write_bytes(bind_volume((D / n).read_bytes()))
+            else:
+                shutil.copyfile(D / n, C / f)
         check(C)
     elif action == "promote":
         check(C)
