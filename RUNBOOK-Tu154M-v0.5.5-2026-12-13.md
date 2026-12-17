@@ -338,6 +338,10 @@ Live Tuning: не обещать, что LVAR автоматически умн�
 
 ## 13. Последняя точка входа для агента
 
+### [MOTOR-11 · 17.12.2026 22:48 МСК · VERIFIED ON DISK · LIVE OPEN](MOTOR-11.md)
+
+Проверка кандидата из корня проекта через python -B motor11.py verify и python -B motor11_check.py. В MSFS2024_ADDONS остаётся MOTOR-10. Отдельный SDKProject/Packages с прежним PCK 1c893d9976dd пересобран из PackageSources через fspackagetool. Профиль All совпал в трёх каталогах, FULL прошёл. Резерв .astra/motor11/before-sdk-motor02. Порядок восстановления и контрольные суммы приведены в MOTOR-11.md.
+
 ### [DOOR-02 + ГСШ-02 RC-40 · 17.12.2026 19:38 МСК · INSTALLED · LIVE OPEN](.astra/door02/report.md)
 
 DEV установлен в F:/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-dev. Community2024 и 1065 ресурсов проверены. PCK be95595c07cf, WASM 5f7c9c92010a, layout e76a54a2cfa3. Закрытая дверь −10 дБ на малом газе. Настройки → Звук → ГСШ в штатном EFB, HTML убран. Базовый RC-40 проверен через Community2024, штатный WASM 89c7c37d5a92. Из F:/D30KU_TOOLS выполнить python -B door02.py verify, python -B door02_check.py, python -B test_gsh02_efb.py и python -B gsh02_package.py installed --door02. Сборка для свободных каталогов — python -B door02.py build, затем python -B gsh02_package.py build --door02 и install --door02 при закрытых MSFS и Linker. Архивы RC-40 и контрольные проекты PANEL-07 сохранить. Откат при закрытых приложениях после проверки хешей — переместить DEV в новый резерв вне ADDONS и вернуть .astra/door02/before-native-DEV под тем же именем. Это версия для RC-38. На RC-40 при проблемах отключить DEV в Linker. Проверить VFS, вкладку Звук, голоса, тумблеры и дверь в MSFS.

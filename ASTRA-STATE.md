@@ -1,5 +1,9 @@
 # Tu154M — текущее состояние
 
+### [MOTOR-11 · 17.12.2026 22:48 МСК · VERIFIED ON DISK · LIVE OPEN](MOTOR-11.md)
+
+Кандидат MOTOR-11 собран дважды, PCK ab3c89828242. На 500 м сбоку при 100 % расчётный перевес Ту-154М над A32NX около 2 дБ с K-взвешиванием. Установлен MOTOR-10 d9901b0b502f. Старая сборка SDK Packages заменена штатной сборкой All, FULL прошёл. Воспроизведение MOTOR-11 в MSFS не проверено.
+
 ### [DOOR-02 + ГСШ-02 RC-40 · 17.12.2026 19:38 МСК · INSTALLED · LIVE OPEN](.astra/door02/report.md)
 
 DEV установлен в F:/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-dev. Community2024 и 1065 ресурсов проверены. PCK be95595c07cf, WASM 5f7c9c92010a, layout e76a54a2cfa3. Закрытая дверь −10 дБ на малом газе. Настройки → Звук → ГСШ в штатном EFB, HTML убран. Базовый RC-40 проверен через Community2024, штатный WASM 89c7c37d5a92.
