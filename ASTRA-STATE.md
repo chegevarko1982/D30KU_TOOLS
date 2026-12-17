@@ -1,5 +1,13 @@
 # Tu154M — текущее состояние
 
+### [DOOR-02 + ГСШ-02 RC-40 · 17.12.2026 19:38 МСК · INSTALLED · LIVE OPEN](.astra/door02/report.md)
+
+DEV установлен в F:/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-dev. Community2024 и 1065 ресурсов проверены. PCK be95595c07cf, WASM 5f7c9c92010a, layout e76a54a2cfa3. Закрытая дверь −10 дБ на малом газе. Настройки → Звук → ГСШ в штатном EFB, HTML убран. Базовый RC-40 проверен через Community2024, штатный WASM 89c7c37d5a92.
+
+### PANEL-07 · 17.12.2026 19:15 МСК · INSTALLED · LIVE OPEN
+
+DEV в F:/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-dev. CAL-03 B, ELEC-05, PANEL-07, RU03 + ВП C, TABLET-01, ГСШ. Две сборки PCK a1dcf96b8301, XML a131b19206a5, модель c477d41ca982, layout d15b4bd9c5cf. VERIFIED ON DISK через Community2024. Резерв RU03 в .astra/panel07/before-install-RU03. Запрошен перенос ГСШ в Звук физического EFB, текущий HTML поверх экрана временный.
+
 ### [PANEL-07 · 17.12.2026 18:58 МСК · SOURCE ONLY · LIVE OPEN](.astra/panel07/report.md)
 
 190 событий панели с радиусом 4 м. Сохранены 167 координат, локализованы 7 общих маршрутов и 16 WAV. Закрылки −4 дБ, (0, 0.969, 19.994), узлы 405/406. XML a131b19206a5, AM dc8cb13f67e1. 16 тестов и QUICK PASS. Wwise verify без новых диагностик. RU03 без изменений. Следующая сборка через panel07-first, см. §13. Откат .astra/panel07/before.

@@ -338,6 +338,14 @@ Live Tuning: не обещать, что LVAR автоматически умн�
 
 ## 13. Последняя точка входа для агента
 
+### [DOOR-02 + ГСШ-02 RC-40 · 17.12.2026 19:38 МСК · INSTALLED · LIVE OPEN](.astra/door02/report.md)
+
+DEV установлен в F:/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-dev. Community2024 и 1065 ресурсов проверены. PCK be95595c07cf, WASM 5f7c9c92010a, layout e76a54a2cfa3. Закрытая дверь −10 дБ на малом газе. Настройки → Звук → ГСШ в штатном EFB, HTML убран. Базовый RC-40 проверен через Community2024, штатный WASM 89c7c37d5a92. Из F:/D30KU_TOOLS выполнить python -B door02.py verify, python -B door02_check.py, python -B test_gsh02_efb.py и python -B gsh02_package.py installed --door02. Сборка для свободных каталогов — python -B door02.py build, затем python -B gsh02_package.py build --door02 и install --door02 при закрытых MSFS и Linker. Архивы RC-40 и контрольные проекты PANEL-07 сохранить. Откат при закрытых приложениях после проверки хешей — переместить DEV в новый резерв вне ADDONS и вернуть .astra/door02/before-native-DEV под тем же именем. Это версия для RC-38. На RC-40 при проблемах отключить DEV в Linker. Проверить VFS, вкладку Звук, голоса, тумблеры и дверь в MSFS.
+
+### PANEL-07 · 17.12.2026 19:15 МСК · INSTALLED · LIVE OPEN
+
+DEV в F:/MSFS2024_ADDONS/zz-tu154m-d30ku-sound-dev. CAL-03 B, ELEC-05, PANEL-07, RU03 + ВП C, TABLET-01, ГСШ. Две сборки PCK a1dcf96b8301, XML a131b19206a5, модель c477d41ca982, layout d15b4bd9c5cf. VERIFIED ON DISK через Community2024. Резерв RU03 в .astra/panel07/before-install-RU03. Запрошен перенос ГСШ в Звук физического EFB, текущий HTML поверх экрана временный. Из F:/D30KU_TOOLS выполнить python -B gsh01_package.py verify-panel07 для .astra/gsh01/release-panel07. Перед откатом закрыть MSFS и Linker, сверить установленную папку с release-panel07 и резерв с .astra/gsh01/release/zz-tu154m-d30ku-sound-dev. Переместить DEV в свободный резерв вне ADDONS, затем вернуть before-install-RU03 под прежним именем и проверить python -B voice01_ru03.py installed. Не запускать повторно команды сборки в занятые каталоги.
+
 ### [PANEL-07 · 17.12.2026 18:58 МСК · SOURCE ONLY · LIVE OPEN](.astra/panel07/report.md)
 
 Из корня python -B panel07.py и python -B test_panel07.py. Для следующей сборки с CAL-03, ELEC-05 и PANEL-07 по отдельной команде выполнить python -B gsh01_build.py panel07-first, затем python -B gsh01_build.py panel07-repeat, python -B gsh01_package.py build-panel07 и python -B gsh01_package.py verify-panel07. Нужны свободные выходные каталоги. Ожидаются 303 события, 305 медиа, 44 параметра, 932 WAV-ссылки. Этот путь упаковки ещё не запускался. Старые команды elec05-first и build исключают PANEL-07. Откат исходников после сверки последующих изменений — вернуть gsh01_build.py и gsh01_package.py из .astra/panel07/before, исключить panel07.py и test_panel07.py. Базовый проект Wwise03-GSH01 не менялся.
