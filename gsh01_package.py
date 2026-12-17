@@ -16,16 +16,26 @@ model = 'TU154M_2024_ext.xml'
 sys.path.insert(0,str(sdk.parents[1]))
 from build import entry, writej, readj, references
 
-def inputs(updated=False):
+def inputs(updated=False, panel=False):
     assert __debug__
     project = source
     pair = None
-    for tag in (('elec05-first','elec05-repeat') if updated else ('first','repeat')):
+    extra = 0
+    if panel:
+        import panel07 as overlay
+        updated = True
+        extra = overlay.N
+        tags = ('panel07-first','panel07-repeat')
+    elif updated:
+        import elec05 as overlay
+        tags = ('elec05-first','elec05-repeat')
+    else:
+        tags = ('first','repeat')
+    for tag in tags:
         folder = out/tag
         binary = folder/'GeneratedSoundBanks/Windows'/(bank+'.bnk')
         if updated:
-            import elec05
-            elec05.verify(folder)
+            overlay.verify(folder)
             project = folder
             actual = digest(folder/'GeneratedPCK'/pck), digest(binary)
             assert pair is None or pair==actual
@@ -35,7 +45,7 @@ def inputs(updated=False):
             assert digest(folder/'GeneratedPCK'/pck)=='ca9b399653745abe874001f593edbedc83c68c71e3740215dc543aa69ddddc57'
             assert digest(binary)=='e49cdeebc7c6c6e17c0fd6ef6b15e207cd36bb7d4cd700d6d0db5e5d7cb2a870'
         sb = ET.parse(binary.with_suffix('.xml')).find('.//SoundBank')
-        assert [len(sb.find(k)) for k in ('Media','Events','GameParameters')]==[289,287 if updated else 284,44]
+        assert [len(sb.find(k)) for k in ('Media','Events','GameParameters')]==[289+extra,287+extra if updated else 284,44]
         assert [e.get('LibName') for e in sb.iter('Plugin')]==['Wwise Parametric EQ']
         assert sb.find(".//GameParameter[@Name='D30KU_GSH_MODE']") is not None
     files = {}
@@ -63,7 +73,17 @@ def inputs(updated=False):
         assert digest(xml)==FIXED and digest(source/model).startswith('cfe797b929a7')
     ET.parse(project/model)
     refs = references(xml.read_bytes())
-    assert len(refs)==948 and all(audio/n in files for n in refs)
+    assert len(refs)==948-extra and all(audio/n in files for n in refs)
+    if panel:
+        loose = references((source/'Stage/sound.xml').read_bytes())
+        moved = set(loose)-set(refs)
+        assert len(moved)==extra
+        for n in moved:
+            assert digest(files[audio/n])==digest(project/'Originals/SFX'/n)
+            files.pop(audio/n)
+        for event in sb.findall('./Events/Event'):
+            if event.get('Name').startswith('Play_D30KU_Tu154M_panel'):
+                assert float(event.attrib['MaxAttenuation'])==4,event.attrib
     # Omit the untracked AIR experiment. It is not referenced by this Stage.
     assert 'd30_air_inside_c.wav' not in refs
     files.pop(audio/'d30_air_inside_c.wav',None)
@@ -114,14 +134,15 @@ def check(folder,files):
 
 if __name__=='__main__':
     action, = sys.argv[1:]
-    assert action in ('build','verify','verify-elec05')
+    assert action in ('build','verify','verify-elec05','build-panel07','verify-panel07')
+    panel = action.endswith('-panel07')
     if action!='verify':
-        release=out.parent/'release-elec05'
+        release=out.parent/('release-panel07' if panel else 'release-elec05')
         dest=release/name
-    files=inputs(updated=action!='verify')
-    if action=='build':
+    files=inputs(updated=action!='verify',panel=panel)
+    if action in ('build','build-panel07'):
         assert not release.exists()
-        temp=out/'staging'/name
+        temp=out/('staging-panel07' if panel else 'staging')/name
         temp.mkdir(parents=True)
         for k,f in files.items():
             (temp/k).parent.mkdir(parents=True,exist_ok=True)

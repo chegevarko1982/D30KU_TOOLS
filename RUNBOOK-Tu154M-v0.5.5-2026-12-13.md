@@ -338,6 +338,10 @@ Live Tuning: не обещать, что LVAR автоматически умн�
 
 ## 13. Последняя точка входа для агента
 
+### [PANEL-07 · 17.12.2026 18:58 МСК · SOURCE ONLY · LIVE OPEN](.astra/panel07/report.md)
+
+Из корня python -B panel07.py и python -B test_panel07.py. Для следующей сборки с CAL-03, ELEC-05 и PANEL-07 по отдельной команде выполнить python -B gsh01_build.py panel07-first, затем python -B gsh01_build.py panel07-repeat, python -B gsh01_package.py build-panel07 и python -B gsh01_package.py verify-panel07. Нужны свободные выходные каталоги. Ожидаются 303 события, 305 медиа, 44 параметра, 932 WAV-ссылки. Этот путь упаковки ещё не запускался. Старые команды elec05-first и build исключают PANEL-07. Откат исходников после сверки последующих изменений — вернуть gsh01_build.py и gsh01_package.py из .astra/panel07/before, исключить panel07.py и test_panel07.py. Базовый проект Wwise03-GSH01 не менялся.
+
 ### CAL-03 · 16.12.2026 22:47 МСК · VERIFIED ON DISK · LIVE OPEN
 
 [Отчёт и сравнение](.astra/cal03/report.md). Пользователь одобрил B по результатам сравнения с выключенной ГСШ. Фон кабины фиксирован, восемь внутренних кривых VolumeDry по −16 дБ в зоне экипажа на всех режимах непрерывной работы. Оба положения двери, прежняя зависимость от TAS сохранена. На малом газе расчёт с поправкой записи даёт разницу с фоном 0,4 LU у КВС и 0,8 LU у БИ. Открыта проверка баланса в крейсере. cal03.py, cal03_check.py, elec05.py, .astra/elec05/author и review, Attenuations/D30KU_Tu154M.wwu 86b74d8b336c → 2df6d6cabc89. Повтор демо d74cf5325f02, Wwise verify без новых сообщений, QUICK PASS.

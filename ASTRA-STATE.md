@@ -1,5 +1,9 @@
 # Tu154M — текущее состояние
 
+### [PANEL-07 · 17.12.2026 18:58 МСК · SOURCE ONLY · LIVE OPEN](.astra/panel07/report.md)
+
+190 событий панели с радиусом 4 м. Сохранены 167 координат, локализованы 7 общих маршрутов и 16 WAV. Закрылки −4 дБ, (0, 0.969, 19.994), узлы 405/406. XML a131b19206a5, AM dc8cb13f67e1. 16 тестов и QUICK PASS. Wwise verify без новых диагностик. RU03 без изменений. Следующая сборка через panel07-first, см. §13. Откат .astra/panel07/before.
+
 **[CAL-03](.astra/cal03/report.md) · 16.12.2026 22:47 МСК · SOURCE ONLY** — эталон фон кабины, двигатели −16 дБ в кабине, оба положения двери. ATT 2df6d6cabc89, B одобрен пользователем, повтор, Wwise verify и QUICK PASS. Откат .astra/cal03/before. Сборка по команде через ELEC-05. LIVE OPEN.
 
 **[ELEC-05 · кабина](.astra/elec05/report.md) · 16.12.2026 22:36 МСК · SOURCE ONLY** — 234 переключателя, модель c477d41ca982. 13 тестов, Wwise verify и QUICK PASS. Резерв .astra/elec05/before-cabin. Установленный RU03 без этих изменений, LIVE OPEN.
