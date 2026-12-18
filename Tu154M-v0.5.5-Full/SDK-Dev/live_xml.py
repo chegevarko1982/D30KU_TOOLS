@@ -41,7 +41,8 @@ def render(base):
 
 
 def baseline(project):
-    return dev.plain(project/'Baseline/sound.xml').read_bytes()
+    legacy = project/'Baseline/sound-v0.5.4.xml'
+    return dev.plain(legacy if legacy.exists() else project/'Baseline/sound.xml').read_bytes()
 
 
 def position_apu(live):
