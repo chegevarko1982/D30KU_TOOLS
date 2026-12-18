@@ -1,5 +1,7 @@
 # Tu-154М · LIVE-01
 
+[Перенос на другой компьютер](docs/PORTABLE.md). Ветка для GitHub не содержит новых WAV и PCK. Оригинальные локальные коммиты сохранены в archive/live01-before-publish.
+
 18.12.2026 МСК · `refactor/unified-project` от `cal-02` (`5301983`). Подтверждено на диске. Пользователь подтвердил работу сборки в MSFS и изменение `L:D30KU_GPU_HEARTBEAT` при изменении нагрузки.
 
 - Авторский проект `WwiseProject/FlightSim.wproj`, банк `bdd5ab7ad032`. Лицензия и WAV только локально.

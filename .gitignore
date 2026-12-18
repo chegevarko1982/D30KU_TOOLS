@@ -42,3 +42,8 @@ Long2x-Rollback/
 /WwiseProject/.cache*/
 /WwiseProject/GeneratedPCK/
 /WwiseProject/Stage/
+
+/NativeProject/
+/PORTABLE.sha256.json
+/D30KU-LIVE01-full-*.zip
+/D30KU-LIVE01-full-*.zip.sha256
