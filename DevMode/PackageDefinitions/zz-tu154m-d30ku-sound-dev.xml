@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetPackage Version="0.5.5">
+  <PackageOrderHint>CUSTOM_SIMOBJECTS_PATCH</PackageOrderHint>
+  <ItemSettings>
+    <ContentType>MISC</ContentType>
+    <Title>Tu154M Audio LIVE</Title>
+    <Manufacturer />
+    <Creator>D30KU Personal Sound Mod</Creator>
+    <Description>LIVE-01 / RC-40 / MOTOR-11 / EFB-04 / ELEC-07 / PANEL-08 / CLOCK-01</Description>
+  </ItemSettings>
+  <Flags>
+    <VisibleInStore>false</VisibleInStore>
+    <CanBeReferenced>false</CanBeReferenced>
+  </Flags>
+  <Dependencies>
+    <Dependency Version="0.1.0">
+      <Name>tu154m-fs-native</Name>
+    </Dependency>
+  </Dependencies>
+  <AssetGroups>
+    <AssetGroup Name="ContentInfo">
+      <Type>ContentInfo</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageDefinitions\zz-tu154m-d30ku-sound-dev\ContentInfo\</AssetDir>
+      <OutputDir>ContentInfo\zz-tu154m-d30ku-sound-dev\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="Tu154MAudioCopy">
+      <Type>Copy</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Audio\</AssetDir>
+      <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\sound\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="Tu154MModelCopy">
+      <Type>Copy</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Model\</AssetDir>
+      <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\model\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="Tu154MPanelCopy">
+      <Type>Copy</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\Panel\</AssetDir>
+      <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\panel\</OutputDir>
+    </AssetGroup>
+    <AssetGroup Name="Tu154MEfbCopy">
+      <Type>Copy</Type>
+      <Flags>
+        <FSXCompatibility>false</FSXCompatibility>
+      </Flags>
+      <AssetDir>PackageSources\EFB\</AssetDir>
+      <OutputDir>html_ui\TU154N\</OutputDir>
+    </AssetGroup>
+  </AssetGroups>
+</AssetPackage>

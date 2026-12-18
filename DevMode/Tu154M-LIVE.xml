@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Project Version="2" Name="Tu154M-LIVE" FolderName="Packages" MetadataFolderName="PackagesMetadata" PublishingGroupFolderName="PublishingGroupsContent" PublishingGroupMetadataFolderName="PublishingGroupsMetadata">
+  <OutputDirectory>.</OutputDirectory>
+  <TemporaryOutputDirectory>_PackageInt</TemporaryOutputDirectory>
+  <Packages>
+    <Package>PackageDefinitions\zz-tu154m-d30ku-sound-dev.xml</Package>
+  </Packages>
+  <PublishingGroups />
+</Project>

@@ -1,0 +1,371 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WwiseDocument Type="WorkUnit" ID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" SchemaVersion="110">
+	<Effects>
+		<WorkUnit Name="D30KU_GSH_EQ" ID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="D30KU_GSH_EQ" ID="{C54055FC-D7A9-56D4-87D5-D769D54FD428}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+					<PropertyList>
+						<Property Name="OnOffBand1" Type="bool" Value="True" />
+						<Property Name="FilterTypeBand1" Type="int32" Value="6" />
+						<Property Name="FrequencyBand1" Type="Real32" Value="180" />
+						<Property Name="QFactorBand1" Type="Real32" Value="1.2" />
+						<Property Name="GainBand1" Type="Real32" Value="0" />
+						<Property Name="OnOffBand2" Type="bool" Value="True" />
+						<Property Name="FilterTypeBand2" Type="int32" Value="5" />
+						<Property Name="FrequencyBand2" Type="Real32" Value="550" />
+						<Property Name="GainBand2" Type="Real32" Value="0" />
+						<Property Name="OnOffBand3" Type="bool" Value="True" />
+						<Property Name="FilterTypeBand3" Type="int32" Value="6" />
+						<Property Name="FrequencyBand3" Type="Real32" Value="2800" />
+						<Property Name="QFactorBand3" Type="Real32" Value="0.8" />
+						<Property Name="GainBand3" Type="Real32" Value="0" />
+						<Property Name="OutputLevel" Type="Real32" Value="0" />
+					</PropertyList>
+					<ObjectLists>
+						<ObjectList Name="RTPC">
+							<Reference>
+								<Local>
+									<RTPC Name="" ID="{FEC6924D-7AE6-5F84-88F7-0E6FC63DB0B9}" ShortID="142205888">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="GainBand1" />
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="D30KU_GSH_MODE" ID="{EC01D207-A5B6-511B-9305-075E53E8E264}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{77252F7A-4789-577A-BA9F-773205C7C6D6}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3" />
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>1.5</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<RTPC Name="" ID="{94F5E2A0-44A0-5EA4-8897-42F2911467CB}" ShortID="712876957">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="GainBand2" />
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="D30KU_GSH_MODE" ID="{EC01D207-A5B6-511B-9305-075E53E8E264}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{F652AB5A-607C-55AF-820F-35C03C5D4C89}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3" />
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>-15</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<RTPC Name="" ID="{8DC865B0-038B-5401-AFAC-8C6A8C8DA80F}" ShortID="865920992">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="GainBand3" />
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="D30KU_GSH_MODE" ID="{EC01D207-A5B6-511B-9305-075E53E8E264}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{2258C0DC-992D-5B86-B361-DCD562A67ABD}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3" />
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>-7</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<RTPC Name="" ID="{BD0A2A49-98EA-58FE-B0F4-38C8F52D8805}" ShortID="426140577">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="OutputLevel" />
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="D30KU_GSH_MODE" ID="{EC01D207-A5B6-511B-9305-075E53E8E264}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{222CC9C2-CCBC-5233-8222-C8B45D06B45B}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3" />
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>-4</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</Effect>
+				<Effect Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+					<PropertyList>
+						<Property Name="OnOffBand1" Type="bool" Value="True" />
+						<Property Name="OnOffBand2" Type="bool" Value="False" />
+						<Property Name="OnOffBand3" Type="bool" Value="False" />
+						<Property Name="FilterTypeBand1" Type="int32" Value="0" />
+						<Property Name="FrequencyBand1" Type="Real32" Value="4000" />
+						<Property Name="QFactorBand1" Type="Real32" Value="0.707107" />
+					</PropertyList>
+				</Effect>
+				<Effect Name="M08_path_0" ID="{2B1B5FE7-6D88-503D-AFE6-2DBFD2454818}" PluginName="Wwise Flanger" CompanyID="0" PluginID="125" PluginType="3">
+					<PropertyList>
+						<Property Name="DelayTime" Type="Real32" Value="1.48" />
+						<Property Name="DryLevel" Type="Real32" Value="0" />
+						<Property Name="FeedForwardLevel" Type="Real32" Value="1" />
+						<Property Name="FeedBackLevel" Type="Real32" Value="0" />
+						<Property Name="ModDepth" Type="Real32" Value="0" />
+						<Property Name="WetDryMix" Type="Real32" Value="100" />
+						<Property Name="EnableLFO" Type="bool" Value="False" />
+						<Property Name="ProcessCenter" Type="bool" Value="True" />
+					</PropertyList>
+					<ObjectLists>
+						<ObjectList Name="RTPC">
+							<Reference>
+								<Local>
+									<RTPC Name="" ID="{76FE3244-466A-5164-B381-F353A459CBBB}" ShortID="158080006">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="WetDryMix" />
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="ENV_GROUND_REFLECTION_DELAY" ID="{F3683D5A-3C01-43EF-8053-C6593CF57931}" WorkUnitID="{53AC294C-40DF-4FF3-A7A2-A02A6282BF91}" />
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{283129EB-725F-5434-86A6-63F8436BEACF}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="1" />
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-100</YPos>
+																<Flags>5</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>1.48</XPos>
+																<YPos>0</YPos>
+																<Flags>0</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>10</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</Effect>
+				<Effect Name="M08_path_1" ID="{DDC76199-DECF-5049-AAA9-90C25933E679}" PluginName="Wwise Flanger" CompanyID="0" PluginID="125" PluginType="3">
+					<PropertyList>
+						<Property Name="DelayTime" Type="Real32" Value="2.952" />
+						<Property Name="DryLevel" Type="Real32" Value="0" />
+						<Property Name="FeedForwardLevel" Type="Real32" Value="1" />
+						<Property Name="FeedBackLevel" Type="Real32" Value="0" />
+						<Property Name="ModDepth" Type="Real32" Value="0" />
+						<Property Name="WetDryMix" Type="Real32" Value="100" />
+						<Property Name="EnableLFO" Type="bool" Value="False" />
+						<Property Name="ProcessCenter" Type="bool" Value="True" />
+					</PropertyList>
+					<ObjectLists>
+						<ObjectList Name="RTPC">
+							<Reference>
+								<Local>
+									<RTPC Name="" ID="{A4ED5992-85F5-5E3D-A802-55E38B8AE31E}" ShortID="158080015">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="WetDryMix" />
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="ENV_GROUND_REFLECTION_DELAY" ID="{F3683D5A-3C01-43EF-8053-C6593CF57931}" WorkUnitID="{53AC294C-40DF-4FF3-A7A2-A02A6282BF91}" />
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{70848585-C5C5-5E69-9DA7-A36C8F6B0B5F}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="1" />
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-100</YPos>
+																<Flags>5</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>1.48</XPos>
+																<YPos>-100</YPos>
+																<Flags>0</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>4.432</XPos>
+																<YPos>0</YPos>
+																<Flags>0</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>10</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</Effect>
+				<Effect Name="M08_path_2" ID="{911A97CA-2C37-556B-A913-4C8DA446F563}" PluginName="Wwise Flanger" CompanyID="0" PluginID="125" PluginType="3">
+					<PropertyList>
+						<Property Name="DelayTime" Type="Real32" Value="4.771" />
+						<Property Name="DryLevel" Type="Real32" Value="0" />
+						<Property Name="FeedForwardLevel" Type="Real32" Value="1" />
+						<Property Name="FeedBackLevel" Type="Real32" Value="0" />
+						<Property Name="ModDepth" Type="Real32" Value="0" />
+						<Property Name="WetDryMix" Type="Real32" Value="100" />
+						<Property Name="EnableLFO" Type="bool" Value="False" />
+						<Property Name="ProcessCenter" Type="bool" Value="True" />
+					</PropertyList>
+					<ObjectLists>
+						<ObjectList Name="RTPC">
+							<Reference>
+								<Local>
+									<RTPC Name="" ID="{3D932B45-9995-55D7-865D-BBFBC70396BD}" ShortID="158080024">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="WetDryMix" />
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="ENV_GROUND_REFLECTION_DELAY" ID="{F3683D5A-3C01-43EF-8053-C6593CF57931}" WorkUnitID="{53AC294C-40DF-4FF3-A7A2-A02A6282BF91}" />
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{1A3405FA-1C00-5764-B67E-40C5DF5ABF15}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="1" />
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-100</YPos>
+																<Flags>5</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>4.432</XPos>
+																<YPos>-100</YPos>
+																<Flags>0</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>9.203</XPos>
+																<YPos>0</YPos>
+																<Flags>0</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>10</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+																<SegmentShape>Linear</SegmentShape>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</Effect>
+			</ChildrenList>
+		</WorkUnit>
+	</Effects>
+</WwiseDocument>

@@ -1,0 +1,7 @@
+*.log
+*.user
+PackageSources/Panel/
+PackageSources/EFB/
+PackageSources/Model/
+PackageSources/Audio/*.PCK
+PackageSources/Audio/*.pck
