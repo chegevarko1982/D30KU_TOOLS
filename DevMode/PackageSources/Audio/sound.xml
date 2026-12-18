@@ -1097,7 +1097,7 @@
       <Requires LocalVar="D30KU_E07_608BD3C7E72E"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_081" LocalVar="D30KU_E07_493CBDDB2700" Continuous="false" ViewPoint="Inside" PositionX="-0.208053" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_081" LocalVar="D30KU_E07_493CBDDB2700" Continuous="false" ViewPoint="Inside" PositionX="0.208053" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_493CBDDB2700"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
@@ -1105,7 +1105,7 @@
       <Requires LocalVar="D30KU_E07_53BE3A33A6AB"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_083" LocalVar="D30KU_E07_C48F3494B9C4" Continuous="false" ViewPoint="Inside" PositionX="-0.325104" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_083" LocalVar="D30KU_E07_C48F3494B9C4" Continuous="false" ViewPoint="Inside" PositionX="0.325104" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_C48F3494B9C4"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
@@ -1121,11 +1121,11 @@
       <Requires LocalVar="D30KU_E07_987F08F63DE7"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_087" LocalVar="D30KU_E07_6107B0254BE8" Continuous="false" ViewPoint="Inside" PositionX="0.211952" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_087" LocalVar="D30KU_E07_6107B0254BE8" Continuous="false" ViewPoint="Inside" PositionX="-0.211952" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_6107B0254BE8"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_088" LocalVar="D30KU_E07_5BFBF22221DB" Continuous="false" ViewPoint="Inside" PositionX="0.235344" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_088" LocalVar="D30KU_E07_5BFBF22221DB" Continuous="false" ViewPoint="Inside" PositionX="-0.235344" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_5BFBF22221DB"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
@@ -1137,11 +1137,11 @@
       <Requires LocalVar="D30KU_E07_40BD4CE75578"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_091" LocalVar="D30KU_E07_971AE55D4B8B" Continuous="false" ViewPoint="Inside" PositionX="-0.237198" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_091" LocalVar="D30KU_E07_971AE55D4B8B" Continuous="false" ViewPoint="Inside" PositionX="0.237198" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_971AE55D4B8B"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_092" LocalVar="D30KU_E07_F818923934C0" Continuous="false" ViewPoint="Inside" PositionX="0.328652" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_092" LocalVar="D30KU_E07_F818923934C0" Continuous="false" ViewPoint="Inside" PositionX="-0.328652" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_F818923934C0"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
@@ -1218,11 +1218,11 @@
       <Requires LocalVar="D30KU_E07_90E60B2F620E"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_114" LocalVar="D30KU_E07_87EF9BC89E3D" Continuous="false" ViewPoint="Inside" PositionX="0.305550" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_114" LocalVar="D30KU_E07_87EF9BC89E3D" Continuous="false" ViewPoint="Inside" PositionX="-0.305550" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_87EF9BC89E3D"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_115" LocalVar="D30KU_E07_B23BA1FF6B00" Continuous="false" ViewPoint="Inside" PositionX="0.282844" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_115" LocalVar="D30KU_E07_B23BA1FF6B00" Continuous="false" ViewPoint="Inside" PositionX="-0.282844" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_B23BA1FF6B00"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
@@ -1230,16 +1230,16 @@
       <Requires LocalVar="D30KU_E07_F465ADF2EEEE"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_117" LocalVar="D30KU_E07_38638E9681B5" Continuous="false" ViewPoint="Inside" PositionX="0.165444" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_117" LocalVar="D30KU_E07_38638E9681B5" Continuous="false" ViewPoint="Inside" PositionX="-0.165444" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_38638E9681B5"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_118" LocalVar="D30KU_E07_A1B3762B4DF0" Continuous="false" ViewPoint="Inside" PositionX="0.189155" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_118" LocalVar="D30KU_E07_A1B3762B4DF0" Continuous="false" ViewPoint="Inside" PositionX="-0.189155" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_A1B3762B4DF0"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_119" LocalVar="D30KU_E07_32872106FDA4" Continuous="false" ViewPoint="Inside" PositionX="0.094856" PositionY="1.138589" PositionZ="19.397283">
-      <Requires LocalVar="D30KU_E07_32872106FDA4"><Range LowerBound="1.5" /></Requires>
+      <Requires LocalVar="D30KU_PANEL06_GA_READY"><Range LowerBound="0.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_120" LocalVar="D30KU_E07_53B8C067480F" Continuous="false" ViewPoint="Inside" PositionX="0.149891" PositionY="1.041953" PositionZ="19.509315">
@@ -1262,7 +1262,7 @@
       <Requires LocalVar="D30KU_E07_57E7F8F89EC9"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_125" LocalVar="D30KU_E07_5ED1F25C5DB8" Continuous="false" ViewPoint="Inside" PositionX="-0.318588" PositionY="1.127976" PositionZ="19.446782">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_125" LocalVar="D30KU_E07_5ED1F25C5DB8" Continuous="false" ViewPoint="Inside" PositionX="0.318588" PositionY="1.127976" PositionZ="19.446782">
       <Requires LocalVar="D30KU_E07_5ED1F25C5DB8"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
@@ -1274,15 +1274,15 @@
       <Requires LocalVar="D30KU_E07_BB9C22A4E73E"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_128" LocalVar="D30KU_E07_D1B99E62C2C0" Continuous="false" ViewPoint="Inside" PositionX="-0.269852" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_128" LocalVar="D30KU_E07_D1B99E62C2C0" Continuous="false" ViewPoint="Inside" PositionX="0.269852" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_D1B99E62C2C0"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_129" LocalVar="D30KU_E07_44232046E50E" Continuous="false" ViewPoint="Inside" PositionX="-0.351501" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_129" LocalVar="D30KU_E07_44232046E50E" Continuous="false" ViewPoint="Inside" PositionX="0.351501" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_44232046E50E"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_130" LocalVar="D30KU_E07_DA797C5B18A2" Continuous="false" ViewPoint="Inside" PositionX="0.351898" PositionY="1.138589" PositionZ="19.397283">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_130" LocalVar="D30KU_E07_DA797C5B18A2" Continuous="false" ViewPoint="Inside" PositionX="-0.351898" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_DA797C5B18A2"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
@@ -1368,7 +1368,7 @@
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_148" LocalVar="D30KU_PANEL06_METAL2_54574E1D3879" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0320">
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal2_149" LocalVar="D30KU_PANEL06_METAL2_336014794DF9" Continuous="false" ViewPoint="Inside" PositionX="-0.296844" PositionY="1.138696" PositionZ="19.396933">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal2_149" LocalVar="D30KU_PANEL06_METAL2_336014794DF9" Continuous="false" ViewPoint="Inside" PositionX="0.296844" PositionY="1.138696" PositionZ="19.396933">
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_150" LocalVar="D30KU_PANEL06_METAL2_7B84F338F78A" Continuous="false" ViewPoint="Inside" PositionX="-0.122999" PositionY="1.133246" PositionZ="19.410408">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="145">
 	<SoundBanks>
-		<SoundBank Id="3291513147" Type="User" GUID="{B1E10031-304B-4154-8001-000000000031}" Language="SFX" Hash="{B69850D6-4E57-D304-86DB-8F9A689519B9}">
+		<SoundBank Id="3291513147" Type="User" GUID="{B1E10031-304B-4154-8001-000000000031}" Language="SFX" Hash="{A7320498-DF9A-6B7D-290D-031E1829CBC9}">
 			<ShortName>D30KU_Tu154M</ShortName>
 			<Path>D30KU_Tu154M.bnk</Path>
 			<Media>
@@ -5604,52 +5604,40 @@
 						<MediaRef Id="117000036"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="751007558" Name="Play_D30KU_Tu154M_panel08_switch_056" GUID="{A3B053EF-40AD-5A3B-8CD7-5C3392604EF0}" MaxAttenuation="4" DurationType="OneShot" DurationMin="0.24" DurationMax="0.24">
+				<Event Id="751007558" Name="Play_D30KU_Tu154M_panel08_switch_056" GUID="{A3B053EF-40AD-5A3B-8CD7-5C3392604EF0}" MaxAttenuation="4" DurationType="OneShot" DurationMin="0.033270832" DurationMax="0.034270834">
 					<MediaRefs>
-						<MediaRef Id="117000003"/>
-						<MediaRef Id="117000006"/>
-						<MediaRef Id="117000009"/>
-						<MediaRef Id="117000012"/>
-						<MediaRef Id="117000015"/>
-						<MediaRef Id="117000018"/>
-						<MediaRef Id="117000021"/>
-						<MediaRef Id="117000024"/>
-						<MediaRef Id="117000027"/>
-						<MediaRef Id="117000030"/>
-						<MediaRef Id="117000033"/>
-						<MediaRef Id="117000036"/>
+						<MediaRef Id="143000019"/>
+						<MediaRef Id="143000020"/>
+						<MediaRef Id="143000021"/>
+						<MediaRef Id="143000022"/>
+						<MediaRef Id="143000023"/>
+						<MediaRef Id="143000024"/>
+						<MediaRef Id="143000025"/>
+						<MediaRef Id="143000026"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="751007559" Name="Play_D30KU_Tu154M_panel08_switch_057" GUID="{612EC564-2AAA-53C0-892D-B0C715448068}" MaxAttenuation="4" DurationType="OneShot" DurationMin="0.24" DurationMax="0.24">
+				<Event Id="751007559" Name="Play_D30KU_Tu154M_panel08_switch_057" GUID="{612EC564-2AAA-53C0-892D-B0C715448068}" MaxAttenuation="4" DurationType="OneShot" DurationMin="0.033270832" DurationMax="0.034270834">
 					<MediaRefs>
-						<MediaRef Id="117000003"/>
-						<MediaRef Id="117000006"/>
-						<MediaRef Id="117000009"/>
-						<MediaRef Id="117000012"/>
-						<MediaRef Id="117000015"/>
-						<MediaRef Id="117000018"/>
-						<MediaRef Id="117000021"/>
-						<MediaRef Id="117000024"/>
-						<MediaRef Id="117000027"/>
-						<MediaRef Id="117000030"/>
-						<MediaRef Id="117000033"/>
-						<MediaRef Id="117000036"/>
+						<MediaRef Id="143000019"/>
+						<MediaRef Id="143000020"/>
+						<MediaRef Id="143000021"/>
+						<MediaRef Id="143000022"/>
+						<MediaRef Id="143000023"/>
+						<MediaRef Id="143000024"/>
+						<MediaRef Id="143000025"/>
+						<MediaRef Id="143000026"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="751007560" Name="Play_D30KU_Tu154M_panel08_switch_058" GUID="{C025D260-49A7-570A-9912-F22436ED57CF}" MaxAttenuation="4" DurationType="OneShot" DurationMin="0.24" DurationMax="0.24">
+				<Event Id="751007560" Name="Play_D30KU_Tu154M_panel08_switch_058" GUID="{C025D260-49A7-570A-9912-F22436ED57CF}" MaxAttenuation="4" DurationType="OneShot" DurationMin="0.033270832" DurationMax="0.034270834">
 					<MediaRefs>
-						<MediaRef Id="117000003"/>
-						<MediaRef Id="117000006"/>
-						<MediaRef Id="117000009"/>
-						<MediaRef Id="117000012"/>
-						<MediaRef Id="117000015"/>
-						<MediaRef Id="117000018"/>
-						<MediaRef Id="117000021"/>
-						<MediaRef Id="117000024"/>
-						<MediaRef Id="117000027"/>
-						<MediaRef Id="117000030"/>
-						<MediaRef Id="117000033"/>
-						<MediaRef Id="117000036"/>
+						<MediaRef Id="143000019"/>
+						<MediaRef Id="143000020"/>
+						<MediaRef Id="143000021"/>
+						<MediaRef Id="143000022"/>
+						<MediaRef Id="143000023"/>
+						<MediaRef Id="143000024"/>
+						<MediaRef Id="143000025"/>
+						<MediaRef Id="143000026"/>
 					</MediaRefs>
 				</Event>
 				<Event Id="751007561" Name="Play_D30KU_Tu154M_panel08_switch_059" GUID="{3E863748-5878-5094-8C37-0081A8FAE8EE}" MaxAttenuation="4" DurationType="OneShot" DurationMin="0.24" DurationMax="0.24">
@@ -6301,5 +6289,5 @@
 			</GameParameters>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{DDB9C7D3-8C82-CBA1-3C45-D417DBE78F5E}</FileHash>
+	<FileHash>{37D4C956-6DB3-1A37-01F8-36F8593FB294}</FileHash>
 </SoundBanksInfo>

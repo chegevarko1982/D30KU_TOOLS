@@ -1,0 +1,182 @@
+"""Offline PANEL-09 regression cases. Uses the same RPN interpreter as GPU tests."""
+from pathlib import Path
+import unittest
+import xml.etree.ElementTree as ET
+
+from test_gpu_v4_rpn import exec_rpn, tokenize_rpn
+
+ROOT = Path(__file__).resolve().parents[1]
+CONTROLS = {
+    56: 'T154_switchers_eng_vibro_sel_1',
+    57: 'T154_switchers_eng_vibro_sel_2',
+    58: 'T154_switchers_eng_vibro_sel_3',
+    67: 'T154_switchers_hydro_pump_2',
+    68: 'T154_switchers_hydro_pump_3',
+}
+UNKNOWN = 'D30KU_P08_UNMATCHED'
+
+
+def switch(index):
+    return f'D30KU_P08_SWITCH_{index:03d}'
+
+
+class Panel09(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        xml = ET.parse(ROOT / 'wasm/logic/D30KU_PANEL06.xml')
+        cls.tokens = tokenize_rpn(xml.findtext('.//UPDATE_CODE'))
+
+    def simulate(self, edges, clocks, extra=()):
+        env = {'L:T154_HOST_READY': 1}
+        timeline = sorted({0, *edges, *clocks, *extra, 220, 280, 350})
+        for t in timeline:
+            for k, v in edges.get(t, {}).items():
+                env['L:' + k] = v
+            env['L:T154SND_clk_metal'] = sum(t >= pulse for pulse in clocks)
+            env['E:SIMULATION TIME'] = t / 1000
+            exec_rpn(self.tokens, env)
+        return {k[2:]: v for k, v in env.items() if v and (
+            k.startswith('L:D30KU_P08_SWITCH_') or k == 'L:' + UNKNOWN)}
+
+    def test_one_click_per_control(self):
+        for i, key in CONTROLS.items():
+            for delay in (-20, 0, 17, 40, 60, 75, None):
+                with self.subTest(control=i, delay=delay):
+                    clocks = [] if delay is None else [100 + delay]
+                    self.assertEqual(self.simulate({100: {key: 1}}, clocks), {switch(i): 1})
+
+    def test_native_stereo_pair(self):
+        # RC-40 plays metal_switch_L and metal_switch_R in the same frame.
+        # Both increment clk_metal. One physical switch must produce one sound.
+        for i, key in CONTROLS.items():
+            for delay in (0, 27, 55, 75):
+                with self.subTest(control=i, delay=delay):
+                    clocks = [100 + delay] * 2
+                    self.assertEqual(self.simulate({100: {key: 1}}, clocks, [183]),
+                                     {switch(i): 1})
+
+    def test_stereo_match_is_local_and_single_use(self):
+        a, b = CONTROLS[56], CONTROLS[67]
+        self.assertEqual(self.simulate({100: {a: 1}, 125: {b: 1}}, [150, 150, 175, 175]),
+                         {switch(56): 1, switch(67): 1})
+        self.assertEqual(self.simulate({100: {a: 1}}, [127, 127, 154, 154]),
+                         {switch(56): 1, UNKNOWN: 1})
+        self.assertEqual(self.simulate({100: {b: 1}}, [180, 180]),
+                         {switch(67): 1, UNKNOWN: 1})
+        self.assertEqual(self.simulate({}, [100, 100]), {UNKNOWN: 1})
+        self.assertEqual(self.simulate({100: {a: 1}}, [127] * 3),
+                         {switch(56): 1, UNKNOWN: 1})
+
+    def test_real_edges_win_and_clock_is_consumed_once(self):
+        a, b = CONTROLS[67], CONTROLS[68]
+        self.assertEqual(self.simulate({100: {a: 1}, 120: {b: 1}}, [140, 160]),
+                         {switch(67): 1, switch(68): 1})
+        self.assertEqual(self.simulate({100: {a: 1}, 120: {a: 0}}, [140, 160]),
+                         {switch(67): 2})
+        self.assertEqual(self.simulate({100: {a: 1}, 120: {b: 1}}, [120, 140]),
+                         {switch(67): 1, switch(68): 1})
+        self.assertEqual(self.simulate({100: {a: 1}}, [140, 160]),
+                         {switch(67): 1, UNKNOWN: 1})
+
+    def test_unrelated_and_expired_pulses(self):
+        self.assertEqual(self.simulate({}, [100]), {UNKNOWN: 1})
+        for clocks in ([176], [100, 140], [80, 145]):
+            with self.subTest(clocks=clocks):
+                self.assertEqual(self.simulate({100: {CONTROLS[56]: 1}}, clocks),
+                                 {switch(56): 1, UNKNOWN: 1})
+
+    def test_master_cut_resets_the_match(self):
+        edges = {100: {CONTROLS[58]: 1}, 120: {'T154SND_master_cut': 1},
+                 140: {'T154SND_master_cut': 0}}
+        self.assertEqual(self.simulate(edges, [160]), {switch(58): 1, UNKNOWN: 1})
+
+    def test_overhead_stereo_pair(self):
+        # The metal selector uses source indices 5, 6 and 94..155 for the
+        # overhead. Every matched source must already have an audible E07 route.
+        import re
+        code = (ROOT / 'wasm/logic/D30KU_PANEL06.xml').read_text(encoding='utf8')
+        names = {int(i): key for key, i in re.findall(
+            r'\(L:(T154\w+), number\) sp4 \(L:D30KU_PANEL06_RAW_(\d+), number\)', code)}
+        metal = {int(i) for i in re.findall(
+            r'l1 0 != l8 0 == and .*?PANEL06_EDGE_(\d+), number', code)}
+        route = {int(i): var for var, i in re.findall(
+            r'\(L:(D30KU_E07_\w+), number\) 1 \+ .*?\n\(L:D30KU_PANEL06_EDGE_(\d+), number\)', code)}
+        audible = {s.get('LocalVar') for s in ET.parse(
+            ROOT / 'DevMode/PackageSources/Audio/sound.xml').iter('Sound')}
+        overhead = {i for i in metal if 'ovhd_' in names[i]}
+        self.assertEqual(overhead, metal.intersection({5, 6, *range(94, 156)}))
+        self.assertEqual(len(overhead), 58)
+        for i in sorted(overhead):
+            with self.subTest(control=names[i]):
+                self.assertIn(route[i], audible)
+                self.assertNotIn(route[i].replace('_E07_', '_PANEL06_METAL_'), audible)
+                env = {'L:T154_HOST_READY': 1}
+                for ms in (0, 100, 128, 155, 184, 260):
+                    env.update({'E:SIMULATION TIME': ms / 1000, 'L:' + names[i]: int(ms >= 100),
+                                'L:T154SND_clk_metal': 2 * int(ms >= 128)})
+                    exec_rpn(self.tokens, env)
+                    if ms == 0:
+                        before = env['L:' + route[i]]
+                self.assertEqual(env['L:' + route[i]], before + 1)
+                self.assertEqual(env.get('L:' + UNKNOWN, 0), 0)
+
+    def test_overhead_pair_requires_matching_edge(self):
+        key = 'T154_switchers_ovhd_var_right'
+        self.assertEqual(self.simulate({100: {key: 1}}, [128]), {})
+        self.assertEqual(self.simulate({100: {key: 1}}, [128, 128, 190, 190]), {UNKNOWN: 1})
+        self.assertEqual(self.simulate({100: {key: 1}}, [128] * 3), {UNKNOWN: 1})
+        self.assertEqual(self.simulate({100: {key: 1}}, [190, 190], [150]), {UNKNOWN: 1})
+
+    def test_ga_heat_first_click_and_transponder_position(self):
+        heat = 'D30KU_E07_32872106FDA4'
+        tree = ET.parse(ROOT / 'DevMode/PackageSources/Audio/sound.xml')
+        node = tree.find(".//Sound[@WwiseEvent='panel06_metal_119']")
+        self.assertEqual(node.get('LocalVar'), heat)
+        self.assertEqual(node.get('Continuous'), 'false')
+        ready = 'D30KU_PANEL06_GA_READY'
+        self.assertEqual(node.find('Requires').get('LocalVar'), ready)
+        self.assertEqual(float(node.find('Requires/Range').get('LowerBound')), 0.5)
+        self.assertIsNotNone(node.find("WwiseRTPC[@LocalVar='D30KU_SRC_T154SND_master_cut']"))
+        transponder = tree.find(".//Sound[@WwiseEvent='panel06_metal_125']")
+        self.assertEqual(transponder.get('LocalVar'), 'D30KU_E07_5ED1F25C5DB8')
+        self.assertEqual(float(transponder.get('PositionX')), 0.318588)
+        self.assertEqual(tree.find(".//Sound[@WwiseEvent='panel06_metal_116']").get('NodeName'),
+                         'cockpit_1_RUS_a0361')
+        for initial in (0, 1):
+            env = {'L:T154_HOST_READY': 1}
+            for ms, flip, mute, expected in (
+                (0, 0, 0, 0), (50, 0, 0, 0), (100, 1, 0, 1),
+                (180, 0, 0, 2), (260, 1, 0, 3), (300, 1, 1, 3),
+                (360, 0, 1, 3), (420, 0, 0, 3), (500, 1, 0, 4),
+                (1300, 0, 0, 4), (1400, 1, 0, 5),
+            ):
+                env.update({'E:SIMULATION TIME': ms / 1000, 'L:T154SND_master_cut': mute,
+                            'L:T154_switchers_ovhd_tks_heat': initial ^ flip})
+                exec_rpn(self.tokens, env)
+                self.assertEqual(env['L:' + heat], expected + 2, (initial, ms))
+                self.assertEqual(env['L:' + ready], int(ms not in (0, 420, 1300)), (initial, ms))
+
+    def test_routing(self):
+        def unit(folder):
+            return ET.parse(next((ROOT / 'WwiseProject' / folder).rglob('D30KU_Tu154M.wwu')))
+        actor, events = unit('Actor-Mixer Hierarchy'), unit('Events')
+        for i in CONTROLS:
+            event = events.find(f".//Event[@Name='Play_D30KU_Tu154M_panel08_switch_{i:03d}']")
+            target = event.find(".//Reference[@Name='Target']/ObjectRef")
+            name = 'panel09_vibro' if i < 60 else 'panel_toggle'
+            self.assertEqual(target.get('Name'), name)
+            group = actor.find(f".//RandomSequenceContainer[@Name='{name}']")
+            self.assertEqual(group.get('ID'), target.get('ID'))
+            self.assertEqual(group.find(".//Reference[@Name='Attenuation']/ObjectRef").get('Name'),
+                             'panel08_switch')
+        rotary = actor.find(".//RandomSequenceContainer[@Name='panel09_vibro']")
+        self.assertEqual({n.text for n in rotary.iter('AudioFile')},
+                         {f'panel05_rot_big_{i}.wav' for i in range(8)})
+        for sound in rotary.iter('Sound'):
+            self.assertIsNotNone(sound.find(".//ObjectRef[@Name='D30KU_T154SND_MASTER_CUT']"))
+            self.assertEqual(sound.find(".//Reference[@Name='OutputBus']/ObjectRef").get('Name'),
+                             'instrument_inside_generic')
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -1287,6 +1287,7 @@ l4 (&gt;L:D30KU_PANEL06_RAW_134, number) l0 (&gt;L:D30KU_PANEL06_EDGE_134, numbe
 l0 35.000001 + (&gt;L:D30KU_CAB_UNTIL, number)
 (L:D30KU_PANEL06_EDGE_134, number) l0 == l0 (L:D30KU_CAB_EARLY_METAL2, number) - 35.000001 &lt;= and if{ -1000000000 (&gt;L:D30KU_PANEL06_EDGE_134, number) -1000000000 (&gt;L:D30KU_CAB_EARLY_METAL2, number) }
 }
+1 (&gt;L:D30KU_PANEL06_GA_READY, number)
 (L:T154_switchers_ovhd_tks_heat, number) sp4 (L:D30KU_PANEL06_RAW_135, number) sp5
 l4 l5 != if{
 (L:D30KU_E07_32872106FDA4, number) 1 + (&gt;L:D30KU_E07_32872106FDA4, number)
@@ -1507,7 +1508,7 @@ l0 35.000001 + (&gt;L:D30KU_CAB_UNTIL, number)
 (L:D30KU_PANEL06_EDGE_156, number) l0 == l0 (L:D30KU_CAB_EARLY_METAL, number) - 35.000001 &lt;= and if{ -1000000000 (&gt;L:D30KU_PANEL06_EDGE_156, number) -1000000000 (&gt;L:D30KU_CAB_EARLY_METAL, number) }
 }
 (L:D30KU_PANEL06_METAL_FALLBACK, number) sp26
-0 sp19 0 sp21 0 sp22 0 sp23 0 sp25
+0 sp30 0 sp19 0 sp21 0 sp22 0 sp23 0 sp25
 (L:T154SND_clk_plastic, number) s4 (L:D30KU_CAB_LAST_PLASTIC, number) != if{ l0 (&gt;L:D30KU_CAB_EARLY_PLASTIC, number) l4 (&gt;L:D30KU_CAB_LAST_PLASTIC, number) }
 (L:T154_lights_azs_panel_flood_set, number) s4 (L:D30KU_CAB_RAW_0, number) != if{ l19 1 + sp19 (L:D30KU_P08_Q_0, number) 1 + (&gt;L:D30KU_P08_Q_0, number)
 l4 (&gt;L:D30KU_CAB_RAW_0, number) }
@@ -1621,11 +1622,11 @@ l4 (&gt;L:D30KU_CAB_RAW_53, number) }
 l4 (&gt;L:D30KU_CAB_RAW_54, number) }
 (L:T154_switchers_eng_tail_temp_heat, number) s4 (L:D30KU_CAB_RAW_55, number) != if{ l21 1 + sp21 (L:D30KU_P08_Q_55, number) 1 + (&gt;L:D30KU_P08_Q_55, number)
 l4 (&gt;L:D30KU_CAB_RAW_55, number) }
-(L:T154_switchers_eng_vibro_sel_1, number) s4 (L:D30KU_CAB_RAW_56, number) != if{ l21 1 + sp21 (L:D30KU_P08_Q_56, number) 1 + (&gt;L:D30KU_P08_Q_56, number)
+(L:T154_switchers_eng_vibro_sel_1, number) s4 (L:D30KU_CAB_RAW_56, number) != if{ l21 1 + sp21 1 sp30 (L:D30KU_P08_Q_56, number) 1 + (&gt;L:D30KU_P08_Q_56, number)
 l4 (&gt;L:D30KU_CAB_RAW_56, number) }
-(L:T154_switchers_eng_vibro_sel_2, number) s4 (L:D30KU_CAB_RAW_57, number) != if{ l21 1 + sp21 (L:D30KU_P08_Q_57, number) 1 + (&gt;L:D30KU_P08_Q_57, number)
+(L:T154_switchers_eng_vibro_sel_2, number) s4 (L:D30KU_CAB_RAW_57, number) != if{ l21 1 + sp21 1 sp30 (L:D30KU_P08_Q_57, number) 1 + (&gt;L:D30KU_P08_Q_57, number)
 l4 (&gt;L:D30KU_CAB_RAW_57, number) }
-(L:T154_switchers_eng_vibro_sel_3, number) s4 (L:D30KU_CAB_RAW_58, number) != if{ l21 1 + sp21 (L:D30KU_P08_Q_58, number) 1 + (&gt;L:D30KU_P08_Q_58, number)
+(L:T154_switchers_eng_vibro_sel_3, number) s4 (L:D30KU_CAB_RAW_58, number) != if{ l21 1 + sp21 1 sp30 (L:D30KU_P08_Q_58, number) 1 + (&gt;L:D30KU_P08_Q_58, number)
 l4 (&gt;L:D30KU_CAB_RAW_58, number) }
 (L:T154_switchers_eng_water_compressor_1, number) s4 (L:D30KU_CAB_RAW_59, number) != if{ l21 1 + sp21 (L:D30KU_P08_Q_59, number) 1 + (&gt;L:D30KU_P08_Q_59, number)
 l4 (&gt;L:D30KU_CAB_RAW_59, number) }
@@ -1643,9 +1644,9 @@ l4 (&gt;L:D30KU_CAB_RAW_64, number) }
 l4 (&gt;L:D30KU_CAB_RAW_65, number) }
 (L:T154_switchers_hydro_connect2to1, number) s4 (L:D30KU_CAB_RAW_66, number) != if{ l21 1 + sp21 (L:D30KU_P08_Q_66, number) 1 + (&gt;L:D30KU_P08_Q_66, number)
 l4 (&gt;L:D30KU_CAB_RAW_66, number) }
-(L:T154_switchers_hydro_pump_2, number) s4 (L:D30KU_CAB_RAW_67, number) != if{ l21 1 + sp21 (L:D30KU_P08_Q_67, number) 1 + (&gt;L:D30KU_P08_Q_67, number)
+(L:T154_switchers_hydro_pump_2, number) s4 (L:D30KU_CAB_RAW_67, number) != if{ l21 1 + sp21 1 sp30 (L:D30KU_P08_Q_67, number) 1 + (&gt;L:D30KU_P08_Q_67, number)
 l4 (&gt;L:D30KU_CAB_RAW_67, number) }
-(L:T154_switchers_hydro_pump_3, number) s4 (L:D30KU_CAB_RAW_68, number) != if{ l21 1 + sp21 (L:D30KU_P08_Q_68, number) 1 + (&gt;L:D30KU_P08_Q_68, number)
+(L:T154_switchers_hydro_pump_3, number) s4 (L:D30KU_CAB_RAW_68, number) != if{ l21 1 + sp21 1 sp30 (L:D30KU_P08_Q_68, number) 1 + (&gt;L:D30KU_P08_Q_68, number)
 l4 (&gt;L:D30KU_CAB_RAW_68, number) }
 (L:T154_switchers_nav_1_man_auto, number) s4 (L:D30KU_CAB_RAW_69, number) != if{ l19 1 + sp19 (L:D30KU_P08_Q_69, number) 1 + (&gt;L:D30KU_P08_Q_69, number)
 l4 (&gt;L:D30KU_CAB_RAW_69, number) }
@@ -2559,7 +2560,8 @@ l8 1 + sp8
 -1000000000 (&gt;L:D30KU_PANEL06_EDGE_156, number)
 }
 l1 0 != if{
-l1 1 == l8 1 == and l14 0 &gt; and if{
+l1 1 == l1 2 == l14 5 == l14 6 == or l14 94 &gt;= l14 155 &lt;= and or and or
+l8 1 == and l14 0 &gt; and if{
 l14 83 &lt; if{
 l14 38 &lt; if{
 l14 20 &lt; if{
@@ -3125,9 +3127,19 @@ l14 156 &lt; if{
 l8 0 == l21 0 == and l0 (L:D30KU_FE_EXPECT_UNTIL, number) &lt;= and if{
 -1000000000 (&gt;L:D30KU_FE_EXPECT_UNTIL, number)
 } els{
+0 sp31
+l1 1 == l1 2 == or l8 0 == and l21 0 == and l19 0 == and (L:D30KU_CAB_PENDING, number) 0 == and if{
+l31 ! l0 (L:D30KU_P09_METAL_UNTIL_0, number) &lt;= and if{ -1000000000 (&gt;L:D30KU_P09_METAL_UNTIL_0, number) 1 sp31 }
+l31 ! l0 (L:D30KU_P09_METAL_UNTIL_1, number) &lt;= and if{ -1000000000 (&gt;L:D30KU_P09_METAL_UNTIL_1, number) 1 sp31 }
+l31 ! l0 (L:D30KU_P09_METAL_UNTIL_2, number) &lt;= and if{ -1000000000 (&gt;L:D30KU_P09_METAL_UNTIL_2, number) 1 sp31 }
+l31 ! l0 (L:D30KU_P09_METAL_UNTIL_3, number) &lt;= and if{ -1000000000 (&gt;L:D30KU_P09_METAL_UNTIL_3, number) 1 sp31 }
+l31 ! l0 (L:D30KU_P09_METAL_UNTIL_4, number) &lt;= and if{ -1000000000 (&gt;L:D30KU_P09_METAL_UNTIL_4, number) 1 sp31 }
+}
+l31 ! if{
 (L:D30KU_PANEL06_METAL_FALLBACK, number) 1 + (&gt;L:D30KU_PANEL06_METAL_FALLBACK, number)
 l8 0 == if{ l0 (&gt;L:D30KU_CAB_EARLY_METAL, number) }
 1 sp25
+}
 }
 }
 }
@@ -3846,6 +3858,13 @@ l20 0 &gt; l0 (L:D30KU_CAB_SINCE, number) - 35.000001 &gt; and if{
 1 sp25 l20 1 - sp20 l0 (&gt;L:D30KU_CAB_SINCE, number) }
 l20 (&gt;L:D30KU_CAB_PENDING, number)
 l22 l23 ! and if{ l0 35.000001 + (&gt;L:D30KU_FE_EXPECT_UNTIL, number) }
+l30 l23 ! and if{
+(L:D30KU_P09_METAL_UNTIL_1, number) (&gt;L:D30KU_P09_METAL_UNTIL_0, number)
+(L:D30KU_P09_METAL_UNTIL_2, number) (&gt;L:D30KU_P09_METAL_UNTIL_1, number)
+(L:D30KU_P09_METAL_UNTIL_3, number) (&gt;L:D30KU_P09_METAL_UNTIL_2, number)
+(L:D30KU_P09_METAL_UNTIL_4, number) (&gt;L:D30KU_P09_METAL_UNTIL_3, number)
+l0 75.000001 + (&gt;L:D30KU_P09_METAL_UNTIL_4, number)
+}
 l24 l21 + sp24
 l24 0 &gt; l25 ! and if{
 (L:D30KU_PANEL06_METAL_FALLBACK, number) 1 + (&gt;L:D30KU_PANEL06_METAL_FALLBACK, number)
@@ -4618,6 +4637,11 @@ l26 (&gt;L:D30KU_P08_CLOCKS, number)
 -1000000000 (&gt;L:D30KU_CAB_EARLY_METAL2, number)
 -1000000000 (&gt;L:D30KU_CAB_UNTIL, number)
 0 (&gt;L:D30KU_FE_QUEUE, number) -1000000000 (&gt;L:D30KU_FE_EXPECT_UNTIL, number)
+-1000000000 (&gt;L:D30KU_P09_METAL_UNTIL_0, number)
+-1000000000 (&gt;L:D30KU_P09_METAL_UNTIL_1, number)
+-1000000000 (&gt;L:D30KU_P09_METAL_UNTIL_2, number)
+-1000000000 (&gt;L:D30KU_P09_METAL_UNTIL_3, number)
+-1000000000 (&gt;L:D30KU_P09_METAL_UNTIL_4, number)
 (L:D30KU_PANEL06_METAL2_1B16AA56370D, number) (&gt;L:D30KU_PANEL06_METAL2_1B16AA56370D, number)
 (L:D30KU_PANEL06_METAL2_47A338555CBE, number) (&gt;L:D30KU_PANEL06_METAL2_47A338555CBE, number)
 (L:D30KU_PANEL06_METAL2_54574E1D3879, number) (&gt;L:D30KU_PANEL06_METAL2_54574E1D3879, number)
@@ -4818,7 +4842,8 @@ l26 (&gt;L:D30KU_P08_CLOCKS, number)
 (L:D30KU_E07_F465ADF2EEEE, number) 1 max (&gt;L:D30KU_E07_F465ADF2EEEE, number)
 (L:D30KU_E07_38638E9681B5, number) 1 max (&gt;L:D30KU_E07_38638E9681B5, number)
 (L:D30KU_E07_A1B3762B4DF0, number) 1 max (&gt;L:D30KU_E07_A1B3762B4DF0, number)
-(L:D30KU_E07_32872106FDA4, number) 1 max (&gt;L:D30KU_E07_32872106FDA4, number)
+0 (&gt;L:D30KU_PANEL06_GA_READY, number)
+(L:D30KU_E07_32872106FDA4, number) 2 max (&gt;L:D30KU_E07_32872106FDA4, number)
 (L:D30KU_E07_53B8C067480F, number) 1 max (&gt;L:D30KU_E07_53B8C067480F, number)
 (L:D30KU_E07_7FD0B8D57D70, number) 1 max (&gt;L:D30KU_E07_7FD0B8D57D70, number)
 (L:D30KU_E07_511401888FE0, number) 1 max (&gt;L:D30KU_E07_511401888FE0, number)

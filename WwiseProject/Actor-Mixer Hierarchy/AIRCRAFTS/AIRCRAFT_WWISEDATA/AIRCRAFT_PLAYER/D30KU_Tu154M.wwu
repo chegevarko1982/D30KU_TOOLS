@@ -202391,6 +202391,579 @@
 								</Sound>
 							</ChildrenList>
 						</RandomSequenceContainer>
+						<RandomSequenceContainer Name="panel09_vibro" ID="{AB6D112D-F90F-5F4F-9B14-16819EA4A2C5}" ShortID="169000001">
+							<PropertyList>
+								<Property Name="RandomOrSequence" Type="int16" Value="1" />
+								<Property Name="NormalOrShuffle" Type="int16" Value="1" />
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="True" />
+								<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="2" />
+								<Property Name="3DSpatialization" Type="int16" Value="2" />
+								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="panel08_switch" ID="{FD230C9F-DC6F-58A0-9C34-D68822F66AC0}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="panel05_rot_big_0" ID="{CFC5A0E2-1C88-51DD-9E2D-0AC6C49C6037}" ShortID="169000002">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="False" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6.3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="panel05_rot_big_0" ID="{4B2AAAE6-2466-54A8-8C6E-C782A1B5BCD3}">
+											<Language>SFX</Language>
+											<AudioFile>panel05_rot_big_0.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{61B55D90-FBF5-5CFB-986D-3FC886566AB1}" ShortID="169000003">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{4383D5BB-CA2B-52C8-A042-4745B02F1B19}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="panel05_rot_big_0" ID="{4B2AAAE6-2466-54A8-8C6E-C782A1B5BCD3}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="panel05_rot_big_1" ID="{5DEFB8FD-D303-5994-BCEB-798E35D3CE6A}" ShortID="169000004">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="False" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6.3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="panel05_rot_big_1" ID="{7D013C2F-35FC-5AEA-9982-FC404EFD6412}">
+											<Language>SFX</Language>
+											<AudioFile>panel05_rot_big_1.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{AB5B7FBD-9362-5DED-B783-C3F94CA918ED}" ShortID="169000005">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{8B1CE51A-B7A5-5C24-82AF-868AEB95966C}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="panel05_rot_big_1" ID="{7D013C2F-35FC-5AEA-9982-FC404EFD6412}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="panel05_rot_big_2" ID="{326F8B38-A0B0-5C3E-A76D-4EB4C3F614EB}" ShortID="169000006">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="False" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6.3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="panel05_rot_big_2" ID="{FB808039-0B8A-55D5-8AB2-20C91187261A}">
+											<Language>SFX</Language>
+											<AudioFile>panel05_rot_big_2.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{8BC7503C-F33F-5E18-A0F0-D6DFE5A994D4}" ShortID="169000007">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B3DE9ED3-FC24-5474-9A6F-EF208836719D}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="panel05_rot_big_2" ID="{FB808039-0B8A-55D5-8AB2-20C91187261A}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="panel05_rot_big_3" ID="{120F2CA0-A7D2-50E8-9AF5-79E4E7AD58AF}" ShortID="169000008">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="False" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6.3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="panel05_rot_big_3" ID="{3D974191-7596-542E-AE6A-AEB18E6BC83B}">
+											<Language>SFX</Language>
+											<AudioFile>panel05_rot_big_3.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{BB9EA32B-F6E7-5F62-9ABC-0B88EBAF7BA8}" ShortID="169000009">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{09CB13CA-17BA-5DB1-8816-D6E62641F47D}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="panel05_rot_big_3" ID="{3D974191-7596-542E-AE6A-AEB18E6BC83B}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="panel05_rot_big_4" ID="{5E0775F1-0D8A-59B6-BC56-1F5279C63B7A}" ShortID="169000010">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="False" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6.3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="panel05_rot_big_4" ID="{B2008933-A67D-52E8-881F-7F3CC568E6E1}">
+											<Language>SFX</Language>
+											<AudioFile>panel05_rot_big_4.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{D2776117-7E6C-50E8-9530-97A98B482E42}" ShortID="169000011">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{01957BD1-3F82-5A46-84DE-7911B5FB63D8}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="panel05_rot_big_4" ID="{B2008933-A67D-52E8-881F-7F3CC568E6E1}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="panel05_rot_big_5" ID="{C7AA2D64-A39C-5286-AD9E-F8EC44CF809A}" ShortID="169000012">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="False" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6.3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="panel05_rot_big_5" ID="{5B8135DF-5EBD-5602-BA98-6023DD4EC5D6}">
+											<Language>SFX</Language>
+											<AudioFile>panel05_rot_big_5.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{E1563FA1-0952-5880-8C5A-E642EE8707C6}" ShortID="169000013">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{31836251-1F6D-5DBD-9C79-A5263B74085B}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="panel05_rot_big_5" ID="{5B8135DF-5EBD-5602-BA98-6023DD4EC5D6}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="panel05_rot_big_6" ID="{A93B8158-2E01-5165-8DD3-CAC0C04D56FC}" ShortID="169000014">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="False" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6.3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="panel05_rot_big_6" ID="{3AAB8EFF-3448-5AD4-9EA1-2260B23BFAB1}">
+											<Language>SFX</Language>
+											<AudioFile>panel05_rot_big_6.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{A57B5B4A-537A-5DA8-B55C-B9B85A531EE5}" ShortID="169000015">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{8FC11B53-7EA0-5E80-A842-4C873D6ED4C6}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="panel05_rot_big_6" ID="{3AAB8EFF-3448-5AD4-9EA1-2260B23BFAB1}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="panel05_rot_big_7" ID="{C4673F04-63FA-5ED3-A3B2-304B13049EA6}" ShortID="169000016">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="False" />
+										<Property Name="OverrideConversion" Type="bool" Value="True" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6.3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="panel05_rot_big_7" ID="{0665F21A-45DE-533D-B161-FEA2887A42A0}">
+											<Language>SFX</Language>
+											<AudioFile>panel05_rot_big_7.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{27C54A79-2B8F-53D6-B10D-E5C2222EFB15}" ShortID="169000017">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume" />
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="D30KU_T154SND_MASTER_CUT" ID="{B1E10005-304B-4154-8001-000000000005}" WorkUnitID="{B1E10001-304B-4154-8001-000000000001}" />
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{B39DCA25-F6D4-5F78-A9EE-D79DE901AF5D}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3" />
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																				<SegmentShape>Linear</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>1</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="panel05_rot_big_7" ID="{0665F21A-45DE-533D-B161-FEA2887A42A0}" Platform="Linked" />
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="panel05_metal2" ID="{B1E1D7C1-304B-4154-8001-000000000001}" ShortID="143000101">
 							<PropertyList>
 								<Property Name="RandomOrSequence" Type="int16" Value="1" />

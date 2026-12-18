@@ -6585,7 +6585,7 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="panel_toggle" ID="{B1E1E300-304B-4154-8001-000000000007}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
+									<ObjectRef Name="panel09_vibro" ID="{AB6D112D-F90F-5F4F-9B14-16819EA4A2C5}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -6601,7 +6601,7 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="panel_toggle" ID="{B1E1E300-304B-4154-8001-000000000007}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
+									<ObjectRef Name="panel09_vibro" ID="{AB6D112D-F90F-5F4F-9B14-16819EA4A2C5}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -6617,7 +6617,7 @@
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="panel_toggle" ID="{B1E1E300-304B-4154-8001-000000000007}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
+									<ObjectRef Name="panel09_vibro" ID="{AB6D112D-F90F-5F4F-9B14-16819EA4A2C5}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
 								</Reference>
 							</ReferenceList>
 						</Action>
