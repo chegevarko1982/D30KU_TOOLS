@@ -1,0 +1,269 @@
+<Component ID="D30KU_GPU_V4_LOGIC">
+			<UseTemplate Name="ASOBO_GT_Update">
+				<FREQUENCY>20</FREQUENCY>
+				<UPDATE_CODE>
+					(L:D30KU_GPU_HEARTBEAT, number) 1 + 10000 % (&gt;L:D30KU_GPU_HEARTBEAT, number)
+
+					(E:ABSOLUTE TIME, seconds) (L:D30KU_GPU_LAST_T, seconds) -
+					(L:D30KU_GPU_LAST_T, seconds) 0.5 &lt; if{ pop 0.05 }
+					0.005 max 0.2 min sp0
+					(E:ABSOLUTE TIME, seconds) (&gt;L:D30KU_GPU_LAST_T, seconds)
+
+					(L:T154M_ST_GPU, number) 0.5 &gt; (L:T154_anim_gpu_present, number) 0.5 &gt; or sp1
+					l1 sp7
+					(L:T154_HOST_READY, bool) (L:T154SND_master_cut, bool) ! and sp9
+					0 sp10 0 sp12
+					(L:D30KU_GPU_STOP_LEFT, seconds) l0 - 0 max (&gt;L:D30KU_GPU_STOP_LEFT, seconds)
+					(L:T154_HOST_READY, bool) if{
+					    l7 if{
+					        0 (&gt;L:D30KU_GPU_ABSENT_N, number)
+					        0 (&gt;L:D30KU_GPU_STOP_ARMED, bool)
+					        (L:D30KU_GPU_REMOVED, bool) if{
+					            (L:D30KU_GPU_RETURN_N, number) 1 + 6 min (&gt;L:D30KU_GPU_RETURN_N, number)
+					            (L:D30KU_GPU_RETURN_N, number) 6 &gt;= if{
+					                0 (&gt;L:D30KU_GPU_REMOVED, bool)
+					                1 (&gt;L:D30KU_GPU_PRESENT_SEEN, bool)
+					                0 (&gt;L:D30KU_GPU_STOP_LEFT, seconds)
+					            }
+					        } els{
+					            1 (&gt;L:D30KU_GPU_PRESENT_SEEN, bool)
+					        }
+					    } els{
+					        0 (&gt;L:D30KU_GPU_RETURN_N, number)
+					        (L:D30KU_GPU_PRESENT_SEEN, bool) if{
+					            (L:D30KU_GPU_ABSENT_N, number) 0 == if{
+					                (L:D30KU_GPU_STARTED, bool) (L:D30KU_GPU_AGE, seconds) 3.65 &gt;= and l9 and
+					                (&gt;L:D30KU_GPU_STOP_ARMED, bool)
+					            }
+					            l9 ! if{ 0 (&gt;L:D30KU_GPU_STOP_ARMED, bool) }
+					            (L:D30KU_GPU_ABSENT_N, number) 1 + 6 min (&gt;L:D30KU_GPU_ABSENT_N, number)
+					            (L:D30KU_GPU_ABSENT_N, number) 6 &gt;= if{
+					                0 (&gt;L:D30KU_GPU_PRESENT_SEEN, bool)
+					                1 (&gt;L:D30KU_GPU_REMOVED, bool)
+					                0 (&gt;L:D30KU_GPU_UP_TMR, number)
+					                0 (&gt;L:D30KU_GPU_DN_TMR, number)
+					                0 (&gt;L:D30KU_GPU_START_VOICE, bool)
+					                0 (&gt;L:D30KU_GPU_RAMP_UP_VOICE, bool)
+					                0 (&gt;L:D30KU_GPU_RAMP_DN_VOICE, bool)
+					                (L:D30KU_GPU_STOP_ARMED, bool) if{
+					                    8.2 (&gt;L:D30KU_GPU_STOP_LEFT, seconds)
+					                    1 (&gt;L:D30KU_GPU_STOP_GAIN, number)
+					                    (L:D30KU_GPU_STOP_COUNT, number) 1 + (&gt;L:D30KU_GPU_STOP_COUNT, number)
+					                    1 sp12
+					                }
+					                0 (&gt;L:D30KU_GPU_STOP_ARMED, bool)
+					            } els{
+					                1 sp10
+					            }
+					        }
+					    }
+					} els{
+					    0 (&gt;L:D30KU_GPU_PRESENT_SEEN, bool)
+					    0 (&gt;L:D30KU_GPU_ABSENT_N, number)
+					    0 (&gt;L:D30KU_GPU_RETURN_N, number)
+					    0 (&gt;L:D30KU_GPU_STOP_ARMED, bool)
+					    0 (&gt;L:D30KU_GPU_START_VOICE, bool)
+					    0 (&gt;L:D30KU_GPU_RAMP_UP_VOICE, bool)
+					    0 (&gt;L:D30KU_GPU_RAMP_DN_VOICE, bool)
+					    0 (&gt;L:D30KU_GPU_UP_TMR, number)
+					    0 (&gt;L:D30KU_GPU_DN_TMR, number)
+					}
+					l9 if{
+					    (L:D30KU_GPU_STOP_LEFT, seconds) 0 &lt;= if{
+					        (L:D30KU_GPU_STOP_GAIN, number) l0 0.15 / - 0 max (&gt;L:D30KU_GPU_STOP_GAIN, number)
+					    }
+					} els{
+					    0 (&gt;L:D30KU_GPU_STOP_LEFT, seconds)
+					    0 (&gt;L:D30KU_GPU_STOP_GAIN, number)
+					}
+					(L:D30KU_GPU_PRESENT_SEEN, bool) sp1
+					l10 ! if{
+					l1 ! if{
+					    0 (&gt;L:D30KU_GPU_AGE, seconds)
+					    0 (&gt;L:D30KU_GPU_CONFIRMED, bool)
+					    0 (&gt;L:D30KU_GPU_OK_T, seconds)
+					} els{
+					    (L:D30KU_GPU_STARTED, bool) (L:T154SND_master_cut, bool) ! or if{
+					        (L:D30KU_GPU_AGE, seconds) l0 + 10 min (&gt;L:D30KU_GPU_AGE, seconds)
+					    }
+					}
+					(L:D30KU_GPU_AGE, seconds) 0.3 &gt;= (L:T154SND_master_cut, bool) ! and
+					(L:D30KU_GPU_STARTED, bool) or l1 and sp6
+					l6 (L:D30KU_GPU_STARTED, bool) ! and if{
+					    1 (&gt;L:D30KU_GPU_START_VOICE, bool)
+					    (L:D30KU_GPU_START_COUNT, number) 1 + (&gt;L:D30KU_GPU_START_COUNT, number)
+					}
+					l6 (&gt;L:D30KU_GPU_STARTED, bool)
+					(L:D30KU_GPU_AGE, seconds) 3.65 &gt;= l1 and sp1
+					l1 (L:T154_switchers_eng_gpu_on, number) 0.5 &gt; and if{
+					    (L:T154_buttons_lamp_test_apu, number) 0 &gt; if{
+					        0.7 (&gt;L:D30KU_GPU_TEST_HOLD, seconds)
+					        0 (&gt;L:D30KU_GPU_OK_T, seconds)
+					    } els{
+					        (L:D30KU_GPU_TEST_HOLD, seconds) l0 - 0 max (&gt;L:D30KU_GPU_TEST_HOLD, seconds)
+					        (L:D30KU_GPU_TEST_HOLD, seconds) 0 &lt;= if{
+					            (L:T154X_sim_custom_lights_small_apu_gen_on_new2, number) 0.2 &gt; if{
+					                (L:D30KU_GPU_OK_T, seconds) l0 + 1 min (&gt;L:D30KU_GPU_OK_T, seconds)
+					                (L:D30KU_GPU_OK_T, seconds) 0.25 &gt;= if{ 1 (&gt;L:D30KU_GPU_CONFIRMED, bool) }
+					            } els{
+					                0 (&gt;L:D30KU_GPU_OK_T, seconds)
+					                (L:T154X_sim_custom_lights_small_apu_gen_on_new2, number) 0.1 &lt; if{ 0 (&gt;L:D30KU_GPU_CONFIRMED, bool) }
+					            }
+					        }
+					    }
+					} els{
+					    0 (&gt;L:D30KU_GPU_CONFIRMED, bool)
+					    0 (&gt;L:D30KU_GPU_OK_T, seconds)
+					}
+					l1 (L:D30KU_GPU_CONFIRMED, bool) and (L:D30KU_GPU_AGE, seconds) 5.5 &gt;= and sp2
+
+					(L:D30KU_GPU_UP_TMR, number) 0 &gt; if{
+						(L:D30KU_GPU_UP_TMR, number) l0 - 0 max (&gt;L:D30KU_GPU_UP_TMR, number)
+						(L:D30KU_GPU_UP_TMR, number) 0 &gt; (&gt;L:D30KU_GPU_RAMP_UP_TRIG, number)
+					} els{
+						0 (&gt;L:D30KU_GPU_RAMP_UP_TRIG, number)
+					}
+
+					(L:D30KU_GPU_DN_TMR, number) 0 &gt; if{
+						(L:D30KU_GPU_DN_TMR, number) l0 - 0 max (&gt;L:D30KU_GPU_DN_TMR, number)
+						(L:D30KU_GPU_DN_TMR, number) 0 &gt; (&gt;L:D30KU_GPU_RAMP_DN_TRIG, number)
+					} els{
+						0 (&gt;L:D30KU_GPU_RAMP_DN_TRIG, number)
+					}
+
+					l1 ! if{
+						(L:D30KU_GPU_STATE, number) 0 != if{
+							0 (&gt;L:D30KU_GPU_STATE, number)
+							0 (&gt;L:D30KU_GPU_ST_T, number)
+						}
+						(L:D30KU_GPU_FADE, number) l0 l12 ! * (L:D30KU_GPU_REMOVED, bool) if{ 0.45 } els{ 2.0 } / - 0 max (&gt;L:D30KU_GPU_FADE, number)
+						(L:D30KU_GPU_FADE, number) 0.001 &lt; if{
+							0 (&gt;L:D30KU_GPU_FADE, number)
+							0 (&gt;L:D30KU_GPU_ACTIVE, number)
+							0 (&gt;L:D30KU_GPU_IDLE_RAW, number)
+							0 (&gt;L:D30KU_GPU_RUN_RAW, number)
+						}
+					} els{
+						1 (&gt;L:D30KU_GPU_ACTIVE, number)
+						(L:D30KU_GPU_FADE, number) l0 1.5 / + 1 min (&gt;L:D30KU_GPU_FADE, number)
+						(L:D30KU_GPU_STATE, number) 0 == if{
+							1 (&gt;L:D30KU_GPU_STATE, number)
+							0 (&gt;L:D30KU_GPU_ST_T, number)
+							1 (&gt;L:D30KU_GPU_IDLE_RAW, number)
+							0 (&gt;L:D30KU_GPU_RUN_RAW, number)
+						} els{
+							(L:D30KU_GPU_ST_T, number) l0 + (&gt;L:D30KU_GPU_ST_T, number)
+							(L:D30KU_GPU_STATE, number) 1 == if{
+								l2 if{
+									2 (&gt;L:D30KU_GPU_STATE, number)
+									0 (&gt;L:D30KU_GPU_ST_T, number)
+									0.45 (&gt;L:D30KU_GPU_UP_TMR, number)
+									1 (&gt;L:D30KU_GPU_RAMP_UP_VOICE, bool)
+									1 (&gt;L:D30KU_GPU_RAMP_UP_TRIG, number)
+								} els{
+									(L:D30KU_GPU_IDLE_RAW, number) l0 0.4 / + 1 min (&gt;L:D30KU_GPU_IDLE_RAW, number)
+									(L:D30KU_GPU_RUN_RAW, number) l0 0.4 / - 0 max (&gt;L:D30KU_GPU_RUN_RAW, number)
+								}
+							} els{
+								(L:D30KU_GPU_STATE, number) 2 == if{
+									l2 ! if{
+										1 (&gt;L:D30KU_GPU_STATE, number)
+										0 (&gt;L:D30KU_GPU_ST_T, number)
+									} els{
+										(L:D30KU_GPU_ST_T, number) 4.5 &gt;= if{
+											3 (&gt;L:D30KU_GPU_STATE, number)
+											0 (&gt;L:D30KU_GPU_ST_T, number)
+											0 (&gt;L:D30KU_GPU_IDLE_RAW, number)
+											1 (&gt;L:D30KU_GPU_RUN_RAW, number)
+										} els{
+											(L:D30KU_GPU_IDLE_RAW, number) l0 0.35 / - 0 max (&gt;L:D30KU_GPU_IDLE_RAW, number)
+											(L:D30KU_GPU_ST_T, number) 4.05 &gt;= if{
+												(L:D30KU_GPU_RUN_RAW, number) l0 0.45 / + 1 min (&gt;L:D30KU_GPU_RUN_RAW, number)
+											} els{
+												(L:D30KU_GPU_RUN_RAW, number) l0 0.45 / - 0 max (&gt;L:D30KU_GPU_RUN_RAW, number)
+											}
+										}
+									}
+								} els{
+									(L:D30KU_GPU_STATE, number) 3 == if{
+										l2 ! if{
+											4 (&gt;L:D30KU_GPU_STATE, number)
+											0 (&gt;L:D30KU_GPU_ST_T, number)
+											0.45 (&gt;L:D30KU_GPU_DN_TMR, number)
+											1 (&gt;L:D30KU_GPU_RAMP_DN_VOICE, bool)
+											1 (&gt;L:D30KU_GPU_RAMP_DN_TRIG, number)
+										} els{
+											(L:D30KU_GPU_IDLE_RAW, number) l0 0.4 / - 0 max (&gt;L:D30KU_GPU_IDLE_RAW, number)
+											(L:D30KU_GPU_RUN_RAW, number) l0 0.4 / + 1 min (&gt;L:D30KU_GPU_RUN_RAW, number)
+										}
+									} els{
+										l2 if{
+											3 (&gt;L:D30KU_GPU_STATE, number)
+											0 (&gt;L:D30KU_GPU_ST_T, number)
+										} els{
+											(L:D30KU_GPU_ST_T, number) 9.0 &gt;= if{
+												1 (&gt;L:D30KU_GPU_STATE, number)
+												0 (&gt;L:D30KU_GPU_ST_T, number)
+												1 (&gt;L:D30KU_GPU_IDLE_RAW, number)
+												0 (&gt;L:D30KU_GPU_RUN_RAW, number)
+											} els{
+												(L:D30KU_GPU_RUN_RAW, number) l0 0.45 / - 0 max (&gt;L:D30KU_GPU_RUN_RAW, number)
+												(L:D30KU_GPU_ST_T, number) 8.5 &gt;= if{
+													(L:D30KU_GPU_IDLE_RAW, number) l0 0.5 / + 1 min (&gt;L:D30KU_GPU_IDLE_RAW, number)
+												} els{
+													(L:D30KU_GPU_IDLE_RAW, number) l0 0.5 / - 0 max (&gt;L:D30KU_GPU_IDLE_RAW, number)
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+
+					(L:D30KU_GPU_IDLE_RAW, number) (L:D30KU_GPU_FADE, number) * (&gt;L:D30KU_GPU_IDLE_GAIN, number)
+					(L:D30KU_GPU_RUN_RAW, number) (L:D30KU_GPU_FADE, number) * (&gt;L:D30KU_GPU_RUN_GAIN, number)
+
+					0 sp3
+					l2 (L:D30KU_GPU_STATE, number) 3 == (L:D30KU_GPU_STATE, number) 2 == or and if{
+						(L:T154X_sim_custom_lights_small_bus_connected_new, number) 0.5 &gt; 0.08 *
+						(L:T154SND_vu6_run_LP, number) 0.5 &gt; 0.22 * +
+						(L:T154SND_inverters_LP, number) 0.5 &gt; (L:T154_switchers_eng_bus27_vu1, number) 0.5 &gt; or 0.09 * +
+						(L:T154SND_inverters_res_LP, number) 0.5 &gt; (L:T154_switchers_eng_bus27_vu2, number) 0.5 &gt; or 0.09 * +
+						(L:T154SND_po_run_LP, number) 0.5 &gt; 0.14 * +
+						(L:T154SND_pts_run_LP, number) 0.5 &gt; 0.10 * +
+						(L:T154SND_tr_run_LP, number) 0.5 &gt; 0.06 * +
+						(L:T154SND_air_cond_LP, number) 0.5 &gt; 0.14 * +
+						(L:T154SND_lights_noise_LP, number) 0.5 &gt; 0.04 *
+						(L:T154_lights_landing_ext_set_L, number) 0.5 &gt; 0.03 * +
+						(L:T154_lights_landing_ext_set_R, number) 0.5 &gt; 0.03 * + 0.10 min +
+						(L:T154SND_cockpit_fan_LP, number) 0.5 &gt; 0.025 *
+						(L:T154SND_gyro_agr72_LP, number) 0.5 &gt; 0.025 * +
+						(L:T154SND_eup53_LP, number) 0.5 &gt; 0.015 * +
+						(L:T154SND_dlt_LP, number) 0.5 &gt; 0.015 * + 0.08 min +
+						(L:T154_switchers_console_buster_on_1, number) 0.5 &gt; 0.03 *
+						(L:T154_switchers_console_buster_on_2, number) 0.5 &gt; 0.03 * +
+						(L:T154_switchers_console_buster_on_3, number) 0.5 &gt; 0.03 * + 0.09 min +
+						(L:T154_switchers_eng_apu_gen_on, number) 0.5 &gt; (L:T154X_sim_custom_gauges_eng_apu_rpm_new, number) 80 &gt; and
+						(L:T154_switchers_eng_gen_1_on, number) 0.5 &gt; (A:TURB ENG N2:1, percent) 45 &gt; and +
+						(L:T154_switchers_eng_gen_2_on, number) 0.5 &gt; (A:TURB ENG N2:2, percent) 45 &gt; and +
+						(L:T154_switchers_eng_gen_3_on, number) 0.5 &gt; (A:TURB ENG N2:3, percent) 45 &gt; and + 1 + /
+						0 max 1 min sp3
+					}
+
+					l3 (L:D30KU_GPU_LOAD, number) &gt;= if{ l0 l0 0.6 + / } els{ l0 l0 1.0 + / } sp4
+					(L:D30KU_GPU_LOAD, number) l3 (L:D30KU_GPU_LOAD, number) - l4 * + (&gt;L:D30KU_GPU_LOAD, number)
+
+					(L:D30KU_GPU_LOAD_FAST, number) l3 (L:D30KU_GPU_LOAD_FAST, number) - l0 l0 0.15 + / * + (&gt;L:D30KU_GPU_LOAD_FAST, number)
+					(L:D30KU_GPU_LOAD_SLOW, number) l3 (L:D30KU_GPU_LOAD_SLOW, number) - l0 l0 0.90 + / * + (&gt;L:D30KU_GPU_LOAD_SLOW, number)
+					(L:D30KU_GPU_LOAD_SLOW, number) (L:D30KU_GPU_LOAD_FAST, number) - 3.2 * -1 max 0.5 min (&gt;L:D30KU_GPU_DIP, number)
+					}
+					1 (L:D30KU_GPU_ABSENT_N, number) 3 - 0 max 3 / -
+					(L:D30KU_GPU_PRESENT_SEEN, bool) * sp11
+					l11 (L:D30KU_GPU_START_VOICE, bool) * (&gt;L:D30KU_GPU_START_GAIN, number)
+					l11 (L:D30KU_GPU_RAMP_UP_VOICE, bool) * (&gt;L:D30KU_GPU_RAMP_UP_GAIN, number)
+					l11 (L:D30KU_GPU_RAMP_DN_VOICE, bool) * (&gt;L:D30KU_GPU_RAMP_DN_GAIN, number)
+				</UPDATE_CODE>
+			</UseTemplate>
+		</Component>
+		

@@ -1,0 +1,1383 @@
+<Component ID="D30KU_PANEL02"><UseTemplate Name="ASOBO_GT_Update"><FREQUENCY>60</FREQUENCY><UPDATE_CODE>
+(E:SIMULATION TIME, seconds) sp0
+(L:T154_HOST_READY, bool) (L:D30KU_CAP_READY, bool) and
+l0 (L:D30KU_CAP_TIME, seconds) - 0 &gt;= and
+l0 (L:D30KU_CAP_TIME, seconds) - 0.5 &lt;= and sp1
+0 sp7 0 sp12
+
+(L:T154_buttons_console_absu_arrest_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_0_RAW, number) sp3
+(L:D30KU_CAP_0_AT, seconds) sp4
+(L:D30KU_CAP_0_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_buttons_console_absu_arrest_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_0_RAW, number)
+l4 (&gt;L:D30KU_CAP_0_AT, seconds)
+l6 (&gt;L:D30KU_CAP_0_TRAVEL, bool)
+
+(L:T154_switchers_airbleed_emerg_decompress_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_1_RAW, number) sp3
+(L:D30KU_CAP_1_AT, seconds) sp4
+(L:D30KU_CAP_1_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_airbleed_emerg_decompress_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_1_RAW, number)
+l4 (&gt;L:D30KU_CAP_1_AT, seconds)
+l6 (&gt;L:D30KU_CAP_1_TRAVEL, bool)
+
+(L:T154_switchers_airbleed_heat_close_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_2_RAW, number) sp3
+(L:D30KU_CAP_2_AT, seconds) sp4
+(L:D30KU_CAP_2_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_airbleed_heat_close_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_2_RAW, number)
+l4 (&gt;L:D30KU_CAP_2_AT, seconds)
+l6 (&gt;L:D30KU_CAP_2_TRAVEL, bool)
+
+(L:T154_switchers_airbleed_psvp_left_on_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_3_RAW, number) sp3
+(L:D30KU_CAP_3_AT, seconds) sp4
+(L:D30KU_CAP_3_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_airbleed_psvp_left_on_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_3_RAW, number)
+l4 (&gt;L:D30KU_CAP_3_AT, seconds)
+l6 (&gt;L:D30KU_CAP_3_TRAVEL, bool)
+
+(L:T154_switchers_airbleed_psvp_right_on_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_4_RAW, number) sp3
+(L:D30KU_CAP_4_AT, seconds) sp4
+(L:D30KU_CAP_4_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_airbleed_psvp_right_on_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_4_RAW, number)
+l4 (&gt;L:D30KU_CAP_4_AT, seconds)
+l6 (&gt;L:D30KU_CAP_4_TRAVEL, bool)
+
+(L:T154_switchers_console_absu_smooth_on_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_5_RAW, number) sp3
+(L:D30KU_CAP_5_AT, seconds) sp4
+(L:D30KU_CAP_5_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_console_absu_smooth_on_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_5_RAW, number)
+l4 (&gt;L:D30KU_CAP_5_AT, seconds)
+l6 (&gt;L:D30KU_CAP_5_TRAVEL, bool)
+
+(L:T154_switchers_console_absu_speed_off_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_6_RAW, number) sp3
+(L:D30KU_CAP_6_AT, seconds) sp4
+(L:D30KU_CAP_6_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_console_absu_speed_off_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_6_RAW, number)
+l4 (&gt;L:D30KU_CAP_6_AT, seconds)
+l6 (&gt;L:D30KU_CAP_6_TRAVEL, bool)
+
+(L:T154_switchers_console_absu_speed_prepare_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_7_RAW, number) sp3
+(L:D30KU_CAP_7_AT, seconds) sp4
+(L:D30KU_CAP_7_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_console_absu_speed_prepare_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_7_RAW, number)
+l4 (&gt;L:D30KU_CAP_7_AT, seconds)
+l6 (&gt;L:D30KU_CAP_7_TRAVEL, bool)
+
+(L:T154_switchers_eng_fire_buzzer_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_8_RAW, number) sp3
+(L:D30KU_CAP_8_AT, seconds) sp4
+(L:D30KU_CAP_8_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_fire_buzzer_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_8_RAW, number)
+l4 (&gt;L:D30KU_CAP_8_AT, seconds)
+l6 (&gt;L:D30KU_CAP_8_TRAVEL, bool)
+
+(L:T154_switchers_eng_gauges_on_1_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_9_RAW, number) sp3
+(L:D30KU_CAP_9_AT, seconds) sp4
+(L:D30KU_CAP_9_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_gauges_on_1_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_9_RAW, number)
+l4 (&gt;L:D30KU_CAP_9_AT, seconds)
+l6 (&gt;L:D30KU_CAP_9_TRAVEL, bool)
+
+(L:T154_switchers_eng_gauges_on_2_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_10_RAW, number) sp3
+(L:D30KU_CAP_10_AT, seconds) sp4
+(L:D30KU_CAP_10_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_gauges_on_2_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_10_RAW, number)
+l4 (&gt;L:D30KU_CAP_10_AT, seconds)
+l6 (&gt;L:D30KU_CAP_10_TRAVEL, bool)
+
+(L:T154_switchers_eng_gauges_on_3_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_11_RAW, number) sp3
+(L:D30KU_CAP_11_AT, seconds) sp4
+(L:D30KU_CAP_11_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_gauges_on_3_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_11_RAW, number)
+l4 (&gt;L:D30KU_CAP_11_AT, seconds)
+l6 (&gt;L:D30KU_CAP_11_TRAVEL, bool)
+
+(L:T154_switchers_eng_hydro_circuit_auto_man_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_12_RAW, number) sp3
+(L:D30KU_CAP_12_AT, seconds) sp4
+(L:D30KU_CAP_12_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_hydro_circuit_auto_man_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_12_RAW, number)
+l4 (&gt;L:D30KU_CAP_12_AT, seconds)
+l6 (&gt;L:D30KU_CAP_12_TRAVEL, bool)
+
+(L:T154_switchers_eng_hydro_long_control_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_13_RAW, number) sp3
+(L:D30KU_CAP_13_AT, seconds) sp4
+(L:D30KU_CAP_13_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_hydro_long_control_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_13_RAW, number)
+l4 (&gt;L:D30KU_CAP_13_AT, seconds)
+l6 (&gt;L:D30KU_CAP_13_TRAVEL, bool)
+
+(L:T154_switchers_eng_sard_disable_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_14_RAW, number) sp3
+(L:D30KU_CAP_14_AT, seconds) sp4
+(L:D30KU_CAP_14_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_sard_disable_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_14_RAW, number)
+l4 (&gt;L:D30KU_CAP_14_AT, seconds)
+l6 (&gt;L:D30KU_CAP_14_TRAVEL, bool)
+
+(L:T154_switchers_fuel_fire_valve_1_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_15_RAW, number) sp3
+(L:D30KU_CAP_15_AT, seconds) sp4
+(L:D30KU_CAP_15_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_fuel_fire_valve_1_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_15_RAW, number)
+l4 (&gt;L:D30KU_CAP_15_AT, seconds)
+l6 (&gt;L:D30KU_CAP_15_TRAVEL, bool)
+
+(L:T154_switchers_fuel_fire_valve_2_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_16_RAW, number) sp3
+(L:D30KU_CAP_16_AT, seconds) sp4
+(L:D30KU_CAP_16_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_fuel_fire_valve_2_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_16_RAW, number)
+l4 (&gt;L:D30KU_CAP_16_AT, seconds)
+l6 (&gt;L:D30KU_CAP_16_TRAVEL, bool)
+
+(L:T154_switchers_fuel_fire_valve_3_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_17_RAW, number) sp3
+(L:D30KU_CAP_17_AT, seconds) sp4
+(L:D30KU_CAP_17_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_fuel_fire_valve_3_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_17_RAW, number)
+l4 (&gt;L:D30KU_CAP_17_AT, seconds)
+l6 (&gt;L:D30KU_CAP_17_TRAVEL, bool)
+
+(L:T154_switchers_fuel_fuel_flow_on_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_18_RAW, number) sp3
+(L:D30KU_CAP_18_AT, seconds) sp4
+(L:D30KU_CAP_18_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_fuel_fuel_flow_on_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_18_RAW, number)
+l4 (&gt;L:D30KU_CAP_18_AT, seconds)
+l6 (&gt;L:D30KU_CAP_18_TRAVEL, bool)
+
+(L:T154_switchers_fuel_fuel_porc_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_19_RAW, number) sp3
+(L:D30KU_CAP_19_AT, seconds) sp4
+(L:D30KU_CAP_19_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_fuel_fuel_porc_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_19_RAW, number)
+l4 (&gt;L:D30KU_CAP_19_AT, seconds)
+l6 (&gt;L:D30KU_CAP_19_TRAVEL, bool)
+
+(L:T154_switchers_fuel_fuel_trans_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_20_RAW, number) sp3
+(L:D30KU_CAP_20_AT, seconds) sp4
+(L:D30KU_CAP_20_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_fuel_fuel_trans_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_20_RAW, number)
+l4 (&gt;L:D30KU_CAP_20_AT, seconds)
+l6 (&gt;L:D30KU_CAP_20_TRAVEL, bool)
+
+(L:T154_switchers_ovhd_bkk_contr_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_21_RAW, number) sp3
+(L:D30KU_CAP_21_AT, seconds) sp4
+(L:D30KU_CAP_21_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_ovhd_bkk_contr_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_21_RAW, number)
+l4 (&gt;L:D30KU_CAP_21_AT, seconds)
+l6 (&gt;L:D30KU_CAP_21_TRAVEL, bool)
+
+(L:T154_switchers_ovhd_bkk_on_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_22_RAW, number) sp3
+(L:D30KU_CAP_22_AT, seconds) sp4
+(L:D30KU_CAP_22_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_ovhd_bkk_on_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_22_RAW, number)
+l4 (&gt;L:D30KU_CAP_22_AT, seconds)
+l6 (&gt;L:D30KU_CAP_22_TRAVEL, bool)
+
+(L:T154_switchers_ovhd_mgv_contr_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_23_RAW, number) sp3
+(L:D30KU_CAP_23_AT, seconds) sp4
+(L:D30KU_CAP_23_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_ovhd_mgv_contr_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_23_RAW, number)
+l4 (&gt;L:D30KU_CAP_23_AT, seconds)
+l6 (&gt;L:D30KU_CAP_23_TRAVEL, bool)
+
+(L:T154_switchers_ovhd_pkp_left_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_24_RAW, number) sp3
+(L:D30KU_CAP_24_AT, seconds) sp4
+(L:D30KU_CAP_24_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_ovhd_pkp_left_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_24_RAW, number)
+l4 (&gt;L:D30KU_CAP_24_AT, seconds)
+l6 (&gt;L:D30KU_CAP_24_TRAVEL, bool)
+
+(L:T154_switchers_ovhd_pkp_right_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_25_RAW, number) sp3
+(L:D30KU_CAP_25_AT, seconds) sp4
+(L:D30KU_CAP_25_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_ovhd_pkp_right_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_25_RAW, number)
+l4 (&gt;L:D30KU_CAP_25_AT, seconds)
+l6 (&gt;L:D30KU_CAP_25_TRAVEL, bool)
+
+(L:T154_switchers_ovhd_sau_stu_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_26_RAW, number) sp3
+(L:D30KU_CAP_26_AT, seconds) sp4
+(L:D30KU_CAP_26_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_ovhd_sau_stu_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_26_RAW, number)
+l4 (&gt;L:D30KU_CAP_26_AT, seconds)
+l6 (&gt;L:D30KU_CAP_26_TRAVEL, bool)
+
+(L:T154_buttons_ovhd_transponder_emerg_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_27_RAW, number) sp3
+(L:D30KU_CAP_27_AT, seconds) sp4
+(L:D30KU_CAP_27_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_buttons_ovhd_transponder_emerg_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_27_RAW, number)
+l4 (&gt;L:D30KU_CAP_27_AT, seconds)
+l6 (&gt;L:D30KU_CAP_27_TRAVEL, bool)
+
+(L:T154_switchers_console_emerg_elev_trimm_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_28_RAW, number) sp3
+(L:D30KU_CAP_28_AT, seconds) sp4
+(L:D30KU_CAP_28_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_console_emerg_elev_trimm_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_28_RAW, number)
+l4 (&gt;L:D30KU_CAP_28_AT, seconds)
+l6 (&gt;L:D30KU_CAP_28_TRAVEL, bool)
+
+(L:T154_controll_contr_force_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_29_RAW, number) sp3
+(L:D30KU_CAP_29_AT, seconds) sp4
+(L:D30KU_CAP_29_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_controll_contr_force_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_29_RAW, number)
+l4 (&gt;L:D30KU_CAP_29_AT, seconds)
+l6 (&gt;L:D30KU_CAP_29_TRAVEL, bool)
+
+(L:T154_controll_stab_man_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_30_RAW, number) sp3
+(L:D30KU_CAP_30_AT, seconds) sp4
+(L:D30KU_CAP_30_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_controll_stab_man_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_30_RAW, number)
+l4 (&gt;L:D30KU_CAP_30_AT, seconds)
+l6 (&gt;L:D30KU_CAP_30_TRAVEL, bool)
+
+(L:T154_switchers_gears_ext_3GS_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_31_RAW, number) sp3
+(L:D30KU_CAP_31_AT, seconds) sp4
+(L:D30KU_CAP_31_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_gears_ext_3GS_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_31_RAW, number)
+l4 (&gt;L:D30KU_CAP_31_AT, seconds)
+l6 (&gt;L:D30KU_CAP_31_TRAVEL, bool)
+
+(L:T154_switchers_gears_retr_lock_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_32_RAW, number) sp3
+(L:D30KU_CAP_32_AT, seconds) sp4
+(L:D30KU_CAP_32_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_gears_retr_lock_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_32_RAW, number)
+l4 (&gt;L:D30KU_CAP_32_AT, seconds)
+l6 (&gt;L:D30KU_CAP_32_TRAVEL, bool)
+
+(L:T154_switchers_flaps_sel_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_33_RAW, number) sp3
+(L:D30KU_CAP_33_AT, seconds) sp4
+(L:D30KU_CAP_33_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_flaps_sel_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_33_RAW, number)
+l4 (&gt;L:D30KU_CAP_33_AT, seconds)
+l6 (&gt;L:D30KU_CAP_33_TRAVEL, bool)
+
+(L:T154_switchers_slat_man_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_34_RAW, number) sp3
+(L:D30KU_CAP_34_AT, seconds) sp4
+(L:D30KU_CAP_34_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_slat_man_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_34_RAW, number)
+l4 (&gt;L:D30KU_CAP_34_AT, seconds)
+l6 (&gt;L:D30KU_CAP_34_TRAVEL, bool)
+
+(L:T154_switchers_nosewheel_turn_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_35_RAW, number) sp3
+(L:D30KU_CAP_35_AT, seconds) sp4
+(L:D30KU_CAP_35_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_nosewheel_turn_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_35_RAW, number)
+l4 (&gt;L:D30KU_CAP_35_AT, seconds)
+l6 (&gt;L:D30KU_CAP_35_TRAVEL, bool)
+
+(L:T154_switchers_eng_hydro_trimm_rud_1_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_36_RAW, number) sp3
+(L:D30KU_CAP_36_AT, seconds) sp4
+(L:D30KU_CAP_36_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_hydro_trimm_rud_1_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_36_RAW, number)
+l4 (&gt;L:D30KU_CAP_36_AT, seconds)
+l6 (&gt;L:D30KU_CAP_36_TRAVEL, bool)
+
+(L:T154_switchers_eng_starter_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_37_RAW, number) sp3
+(L:D30KU_CAP_37_AT, seconds) sp4
+(L:D30KU_CAP_37_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_starter_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_37_RAW, number)
+l4 (&gt;L:D30KU_CAP_37_AT, seconds)
+l6 (&gt;L:D30KU_CAP_37_TRAVEL, bool)
+
+(L:T154_switchers_airbleed_skv_faster_work_cap_eng, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_38_RAW, number) sp3
+(L:D30KU_CAP_38_AT, seconds) sp4
+(L:D30KU_CAP_38_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_airbleed_skv_faster_work_cap_eng, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_38_RAW, number)
+l4 (&gt;L:D30KU_CAP_38_AT, seconds)
+l6 (&gt;L:D30KU_CAP_38_TRAVEL, bool)
+
+(L:T154_switchers_airbleed_ground_cond_on_cap_eng, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_39_RAW, number) sp3
+(L:D30KU_CAP_39_AT, seconds) sp4
+(L:D30KU_CAP_39_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_airbleed_ground_cond_on_cap_eng, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_39_RAW, number)
+l4 (&gt;L:D30KU_CAP_39_AT, seconds)
+l6 (&gt;L:D30KU_CAP_39_TRAVEL, bool)
+
+(L:T154_switchers_hydro_connect2to1_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_40_RAW, number) sp3
+(L:D30KU_CAP_40_AT, seconds) sp4
+(L:D30KU_CAP_40_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_hydro_connect2to1_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_40_RAW, number)
+l4 (&gt;L:D30KU_CAP_40_AT, seconds)
+l6 (&gt;L:D30KU_CAP_40_TRAVEL, bool)
+
+(L:T154_switchers_eng_bus27_connect_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_41_RAW, number) sp3
+(L:D30KU_CAP_41_AT, seconds) sp4
+(L:D30KU_CAP_41_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_bus27_connect_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_41_RAW, number)
+l4 (&gt;L:D30KU_CAP_41_AT, seconds)
+l6 (&gt;L:D30KU_CAP_41_TRAVEL, bool)
+
+(L:T154_switchers_eng_pts250_on_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_42_RAW, number) sp3
+(L:D30KU_CAP_42_AT, seconds) sp4
+(L:D30KU_CAP_42_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_pts250_on_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_42_RAW, number)
+l4 (&gt;L:D30KU_CAP_42_AT, seconds)
+l6 (&gt;L:D30KU_CAP_42_TRAVEL, bool)
+
+(L:T154_switchers_eng_pts250_mode_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_43_RAW, number) sp3
+(L:D30KU_CAP_43_AT, seconds) sp4
+(L:D30KU_CAP_43_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_pts250_mode_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_43_RAW, number)
+l4 (&gt;L:D30KU_CAP_43_AT, seconds)
+l6 (&gt;L:D30KU_CAP_43_TRAVEL, bool)
+
+(L:T154_switchers_eng_emerg_inv115_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_44_RAW, number) sp3
+(L:D30KU_CAP_44_AT, seconds) sp4
+(L:D30KU_CAP_44_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_emerg_inv115_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_44_RAW, number)
+l4 (&gt;L:D30KU_CAP_44_AT, seconds)
+l6 (&gt;L:D30KU_CAP_44_TRAVEL, bool)
+
+(L:T154_switchers_eng_fuel_buzzer_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_45_RAW, number) sp3
+(L:D30KU_CAP_45_AT, seconds) sp4
+(L:D30KU_CAP_45_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_fuel_buzzer_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_45_RAW, number)
+l4 (&gt;L:D30KU_CAP_45_AT, seconds)
+l6 (&gt;L:D30KU_CAP_45_TRAVEL, bool)
+
+(L:T154_switchers_eng_srd_buzzer_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_46_RAW, number) sp3
+(L:D30KU_CAP_46_AT, seconds) sp4
+(L:D30KU_CAP_46_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_switchers_eng_srd_buzzer_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_46_RAW, number)
+l4 (&gt;L:D30KU_CAP_46_AT, seconds)
+l6 (&gt;L:D30KU_CAP_46_TRAVEL, bool)
+
+(L:T154_uns_nav_src_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_47_RAW, number) sp3
+(L:D30KU_CAP_47_AT, seconds) sp4
+(L:D30KU_CAP_47_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7  l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_uns_nav_src_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_47_RAW, number)
+l4 (&gt;L:D30KU_CAP_47_AT, seconds)
+l6 (&gt;L:D30KU_CAP_47_TRAVEL, bool)
+
+(L:T154_lights_landing_light_off_cap, number) 0.5 &gt;= sp2
+(L:D30KU_CAP_48_RAW, number) sp3
+(L:D30KU_CAP_48_AT, seconds) sp4
+(L:D30KU_CAP_48_TRAVEL, bool) sp6
+l1 ! if{ -1 sp4 0 sp6 } els{
+    l2 l3 != if{
+        l7 1 + sp7 1 sp12 l0 sp4 0 sp6
+        l2 if{ (L:D30KU_CAP_OPEN_MOTION, number) 1 + (&gt;L:D30KU_CAP_OPEN_MOTION, number) } els{ (L:D30KU_CAP_CLOSE_MOTION, number) 1 + (&gt;L:D30KU_CAP_CLOSE_MOTION, number) }
+    }
+    l4 0 &gt;= if{
+        (L:T154X_swanim_tu154b2_custom_lights_landing_light_off_cap, number) sp5
+        l5 0.04 &gt; l5 0.96 &lt; and if{ 1 sp6 }
+        l2 if{ l5 0.95 &gt;= } els{ l5 0.06 &lt;= } sp10
+        l0 l4 - sp11
+        l6 if{ l10 l11 0.08 &gt;= and } els{
+            l11 l2 if{ 0.38 } els{ 0.313333 } &gt;=
+        } if{
+            l2 if{ (L:D30KU_CAP_OPEN_STOP, number) 1 + (&gt;L:D30KU_CAP_OPEN_STOP, number) } els{ (L:D30KU_CAP_CLOSE_STOP, number) 1 + (&gt;L:D30KU_CAP_CLOSE_STOP, number) }
+            -1 sp4 0 sp6
+        }
+        l11 1.5 &gt; if{ -1 sp4 0 sp6 }
+    }
+}
+l2 (&gt;L:D30KU_CAP_48_RAW, number)
+l4 (&gt;L:D30KU_CAP_48_AT, seconds)
+l6 (&gt;L:D30KU_CAP_48_TRAVEL, bool)
+
+(L:D30KU_CAP_QUEUE1, number) sp8 (L:D30KU_CAP_QUEUE2, number) sp9
+(L:D30KU_CAP_TAG1, bool) sp14 (L:D30KU_CAP_TAG2, bool) sp15
+(L:D30KU_CAP_EXTRA, number) sp17
+l0 1 + sp13
+l1 ! if{ 0 sp8 0 sp9 0 sp14 0 sp15 0 sp17 } els{
+    l8 0 != l13 l8 0 l8 - max - 0.08 &gt; and if{ l8 0 &lt; if{ (L:D30KU_CAP_LEGACY, number) 1 + (&gt;L:D30KU_CAP_LEGACY, number) } l9 sp8 l15 sp14 0 sp9 0 sp15 }
+    l8 0 != l13 l8 0 l8 - max - 0.08 &gt; and if{ l8 0 &lt; if{ (L:D30KU_CAP_LEGACY, number) 1 + (&gt;L:D30KU_CAP_LEGACY, number) } l9 sp8 l15 sp14 0 sp9 0 sp15 }
+    l7 0 &gt; if{
+        l7 1 == l12 and sp16
+        l8 0 &lt; if{
+            l16 l14 and if{ 0 l8 - sp17 }
+            l9 sp8 l15 sp14 0 sp9 0 sp15
+        } els{ l8 0 == if{ l13 sp8 l16 sp14 } els{
+            l9 0 != if{ l8 0 &lt; if{ (L:D30KU_CAP_LEGACY, number) 1 + (&gt;L:D30KU_CAP_LEGACY, number) } l9 sp8 l15 sp14 0 sp9 0 sp15 }
+            l13 sp9 l16 sp15
+        } }
+        l7 1 - sp7
+    }
+    l7 0 &gt; if{
+        l7 1 == l12 and sp16
+        l8 0 &lt; if{
+            l16 l14 and if{ 0 l8 - sp17 }
+            l9 sp8 l15 sp14 0 sp9 0 sp15
+        } els{ l8 0 == if{ l13 sp8 l16 sp14 } els{
+            l9 0 != if{ l8 0 &lt; if{ (L:D30KU_CAP_LEGACY, number) 1 + (&gt;L:D30KU_CAP_LEGACY, number) } l9 sp8 l15 sp14 0 sp9 0 sp15 }
+            l13 sp9 l16 sp15
+        } }
+        l7 1 - sp7
+    }
+    (L:T154SND_clk_cap, number) (L:D30KU_CAP_LAST, number) - sp18
+    l18 0 != if{
+        l8 0 &gt; if{
+            l14 l18 1 == and if{ l13 sp17 }
+            l9 sp8 l15 sp14 0 sp9 0 sp15
+        } els{ l8 0 == if{ 0 l13 - sp8 l18 1 == sp14 } els{
+            l9 0 != if{ l8 0 &lt; if{ (L:D30KU_CAP_LEGACY, number) 1 + (&gt;L:D30KU_CAP_LEGACY, number) } l9 sp8 l15 sp14 0 sp9 0 sp15 }
+            0 l13 - sp9 l18 1 == sp15
+        } }
+    }
+    l17 0 &gt; l8 0 &lt; and if{
+        l14 0 l8 - l17 - 0.051 &lt;= and if{ l9 sp8 l15 sp14 0 sp9 0 sp15 }
+        0 sp17
+    }
+    l13 l17 - 0.051 &gt; if{ 0 sp17 }
+}
+l8 (&gt;L:D30KU_CAP_QUEUE1, number) l9 (&gt;L:D30KU_CAP_QUEUE2, number)
+l14 (&gt;L:D30KU_CAP_TAG1, bool) l15 (&gt;L:D30KU_CAP_TAG2, bool)
+l17 (&gt;L:D30KU_CAP_EXTRA, number)
+(L:T154SND_clk_cap, number) (&gt;L:D30KU_CAP_LAST, number)
+(L:T154_HOST_READY, bool) (&gt;L:D30KU_CAP_READY, bool)
+l0 (&gt;L:D30KU_CAP_TIME, seconds)
+</UPDATE_CODE></UseTemplate></Component>
+	

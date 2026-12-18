@@ -305,7 +305,7 @@
       <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_instrument_sound_02" FileName="t154_s_acs_tik_tik" LocalVar="T154SND_clock_tick_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" NodeName="D30KU_CLOCK_EMITTER">
+    <Sound WwiseData="false" WwiseEvent="custom_instrument_sound_02" FileName="t154_s_acs_tik_tik" LocalVar="T154SND_clock_tick_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
         <Point SimValue="0" Output="100" />
         <Point SimValue="1" Output="0" />

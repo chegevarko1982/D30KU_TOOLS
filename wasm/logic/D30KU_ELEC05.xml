@@ -1,0 +1,18 @@
+<Component ID="D30KU_ELEC05"><UseTemplate Name="ASOBO_GT_Update"><FREQUENCY>60</FREQUENCY><UPDATE_CODE>(E:SIMULATION TIME, seconds) sp0
+(L:T154_HOST_READY, bool) (L:T154SND_master_cut, bool) ! and if{
+l0 (L:D30KU_E05_TIME, number) - sp1
+(L:D30KU_E05_ACTIVE, number) l1 0 &gt;= and l1 0.5 &lt;= and sp2
+(L:T154_switchers_eng_bat1_on, number) 1 == sp3
+l2 l3 and (L:D30KU_E05_PREV_1, number) ! and if{ (L:D30KU_E05_BAT_1, number) 1 + (&gt;L:D30KU_E05_BAT_1, number) }
+l3 (&gt;L:D30KU_E05_PREV_1, number)
+(L:T154_switchers_eng_bat2_on, number) 1 == sp3
+l2 l3 and (L:D30KU_E05_PREV_2, number) ! and if{ (L:D30KU_E05_BAT_2, number) 1 + (&gt;L:D30KU_E05_BAT_2, number) }
+l3 (&gt;L:D30KU_E05_PREV_2, number)
+(L:T154_switchers_eng_bat3_on, number) 1 == sp3
+l2 l3 and (L:D30KU_E05_PREV_3, number) ! and if{ (L:D30KU_E05_BAT_3, number) 1 + (&gt;L:D30KU_E05_BAT_3, number) }
+l3 (&gt;L:D30KU_E05_PREV_3, number)
+(L:T154_switchers_eng_bat4_on, number) 1 == sp3
+l2 l3 and (L:D30KU_E05_PREV_4, number) ! and if{ (L:D30KU_E05_BAT_4, number) 1 + (&gt;L:D30KU_E05_BAT_4, number) }
+l3 (&gt;L:D30KU_E05_PREV_4, number)
+l0 (&gt;L:D30KU_E05_TIME, number) 1 (&gt;L:D30KU_E05_ACTIVE, number)
+} els{ 0 (&gt;L:D30KU_E05_ACTIVE, number) }</UPDATE_CODE></UseTemplate></Component>

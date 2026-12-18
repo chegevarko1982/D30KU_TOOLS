@@ -6,7 +6,7 @@
     <Title>Tu154M Audio LIVE</Title>
     <Manufacturer />
     <Creator>D30KU Personal Sound Mod</Creator>
-    <Description>LIVE-01 / RC-40 / MOTOR-11 / EFB-04 / ELEC-07 / PANEL-08 / CLOCK-01</Description>
+    <Description>LIVE-01 / D30KU standalone bridge / RC-40 / MOTOR-11 / EFB-04 / ELEC-07 / PANEL-08</Description>
   </ItemSettings>
   <Flags>
     <VisibleInStore>false</VisibleInStore>
@@ -34,13 +34,13 @@
       <AssetDir>PackageSources\Audio\</AssetDir>
       <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\sound\</OutputDir>
     </AssetGroup>
-    <AssetGroup Name="Tu154MModelCopy">
+    <AssetGroup Name="D30KUSoundBridge">
       <Type>Copy</Type>
       <Flags>
         <FSXCompatibility>false</FSXCompatibility>
       </Flags>
-      <AssetDir>PackageSources\Model\</AssetDir>
-      <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\model\</OutputDir>
+      <AssetDir>PackageSources\modules\</AssetDir>
+      <OutputDir>modules\</OutputDir>
     </AssetGroup>
     <AssetGroup Name="Tu154MPanelCopy">
       <Type>Copy</Type>

@@ -1,0 +1,98 @@
+<Component ID="D30KU_ELEC04">
+  <UseTemplate Name="ASOBO_GT_Update">
+    <FREQUENCY>30</FREQUENCY>
+    <UPDATE_CODE>
+      (L:T154_HOST_READY, bool) (L:T154SND_master_cut, bool) ! and if{
+      (E:SIMULATION TIME, seconds) sp0
+      l0 (L:D30KU_E04_TIME, number) - sp1
+      (L:T154SND_inverters_LP, number) s2 0.5 &gt;= l2 1.5 &lt;= and sp2
+      (L:T154SND_inverters_res_LP, number) s7 0.5 &gt;= l7 1.5 &lt;= and sp7
+      (L:T154SND_cockpit_fan_LP, number) s8 0.5 &gt;= l8 1.5 &lt;= and sp8
+      (L:T154_switchers_eng_bus27_vu1, number) 1 == sp3
+      (L:T154_switchers_eng_bus27_vu2, number) 1 == sp4
+      (L:T154_switchers_ovhd_vent_1, number) 1 == sp9
+      (L:T154_switchers_ovhd_vent_2, number) 1 == sp10
+      (L:T154_switchers_ovhd_vent_3, number) 1 == sp11
+      l2 l3 and sp5
+      l2 l4 and sp6
+      l2 if{
+      l3 l4 or if{
+      l3 (&gt;L:D30KU_E04_V1, number) l4 (&gt;L:D30KU_E04_V2, number)
+      } els{
+      (L:D30KU_E04_V1, number) (L:D30KU_E04_V2, number) or ! if{ 1 (&gt;L:D30KU_E04_V1, number) 1 (&gt;L:D30KU_E04_V2, number) }
+      }
+      } els{
+      0 (&gt;L:D30KU_E04_V1, number) 0 (&gt;L:D30KU_E04_V2, number)
+      }
+      l2 (&gt;L:D30KU_E04_LOW, number)
+      l2 if{
+      (L:D30KU_E04_V1_GAIN, number) (L:D30KU_E04_V1, number) (L:D30KU_E04_V1_GAIN, number) - l1 0 max 0.05 min 5 * s13 min 0 l13 - max + 0 max 1 min (&gt;L:D30KU_E04_V1_GAIN, number)
+      (L:D30KU_E04_V2_GAIN, number) (L:D30KU_E04_V2, number) (L:D30KU_E04_V2_GAIN, number) - l1 0 max 0.05 min 5 * s13 min 0 l13 - max + 0 max 1 min (&gt;L:D30KU_E04_V2_GAIN, number)
+      } els{
+      0 (&gt;L:D30KU_E04_V1_GAIN, number)
+      0 (&gt;L:D30KU_E04_V2_GAIN, number)
+      }
+      l8 if{
+      l9 l10 or l11 or if{
+      l9 (&gt;L:D30KU_E04_F1, number) l10 (&gt;L:D30KU_E04_F2, number) l11 (&gt;L:D30KU_E04_F3, number)
+      } els{
+      (L:D30KU_E04_F1, number) (L:D30KU_E04_F2, number) or (L:D30KU_E04_F3, number) or ! if{ 1 (&gt;L:D30KU_E04_F3, number) }
+      }
+      } els{
+      0 (&gt;L:D30KU_E04_F1, number) 0 (&gt;L:D30KU_E04_F2, number) 0 (&gt;L:D30KU_E04_F3, number)
+      }
+      l1 0 &gt; l1 0.200000001 &lt;= and
+      (L:D30KU_E04_ACTIVE, number) and (L:D30KU_E04_PAUSED, number) ! and if{
+      l5 (L:D30KU_E04_R1_RAW, number) != if{
+      l5 (&gt;L:D30KU_E04_R1_RAW, number) l0 (&gt;L:D30KU_E04_R1_SINCE, number)
+      } els{
+      l5 (L:D30KU_E04_R1_STABLE, number) != l0 (L:D30KU_E04_R1_SINCE, number) - 0.099999999 &gt;= and if{
+      l5 (&gt;L:D30KU_E04_R1_STABLE, number)
+      l5 if{ (L:D30KU_E04_R1_ON, number) 1 + (&gt;L:D30KU_E04_R1_ON, number) }
+      els{ (L:D30KU_E04_R1_OFF, number) 1 + (&gt;L:D30KU_E04_R1_OFF, number) }
+      }
+      }
+      l6 (L:D30KU_E04_R2_RAW, number) != if{
+      l6 (&gt;L:D30KU_E04_R2_RAW, number) l0 (&gt;L:D30KU_E04_R2_SINCE, number)
+      } els{
+      l6 (L:D30KU_E04_R2_STABLE, number) != l0 (L:D30KU_E04_R2_SINCE, number) - 0.099999999 &gt;= and if{
+      l6 (&gt;L:D30KU_E04_R2_STABLE, number)
+      l6 if{ (L:D30KU_E04_R2_ON, number) 1 + (&gt;L:D30KU_E04_R2_ON, number) }
+      els{ (L:D30KU_E04_R2_OFF, number) 1 + (&gt;L:D30KU_E04_R2_OFF, number) }
+      }
+      }
+      l7 (L:D30KU_E04_RR_RAW, number) != if{
+      l7 (&gt;L:D30KU_E04_RR_RAW, number) l0 (&gt;L:D30KU_E04_RR_SINCE, number)
+      } els{
+      l7 (L:D30KU_E04_RR_STABLE, number) != l0 (L:D30KU_E04_RR_SINCE, number) - 0.099999999 &gt;= and if{
+      l7 (&gt;L:D30KU_E04_RR_STABLE, number)
+      l7 if{ (L:D30KU_E04_RR_ON, number) 1 + (&gt;L:D30KU_E04_RR_ON, number) }
+      els{ (L:D30KU_E04_RR_OFF, number) 1 + (&gt;L:D30KU_E04_RR_OFF, number) }
+      }
+      }
+      } els{
+      l5 (&gt;L:D30KU_E04_R1_STABLE, number) l5 (&gt;L:D30KU_E04_R1_RAW, number)
+      l0 (&gt;L:D30KU_E04_R1_SINCE, number)
+      l6 (&gt;L:D30KU_E04_R2_STABLE, number) l6 (&gt;L:D30KU_E04_R2_RAW, number)
+      l0 (&gt;L:D30KU_E04_R2_SINCE, number)
+      l7 (&gt;L:D30KU_E04_RR_STABLE, number) l7 (&gt;L:D30KU_E04_RR_RAW, number)
+      l0 (&gt;L:D30KU_E04_RR_SINCE, number)
+      }
+      (L:D30KU_E04_ACTIVE, number) l1 0 == and (&gt;L:D30KU_E04_PAUSED, number)
+      1 (&gt;L:D30KU_E04_ACTIVE, number)
+      l0 (&gt;L:D30KU_E04_TIME, number)
+      } els{
+      0 (&gt;L:D30KU_E04_ACTIVE, number)
+      0 (&gt;L:D30KU_E04_PAUSED, number)
+      0 (&gt;L:D30KU_E04_V1, number)
+      0 (&gt;L:D30KU_E04_V2, number)
+      0 (&gt;L:D30KU_E04_LOW, number)
+      0 (&gt;L:D30KU_E04_F1, number)
+      0 (&gt;L:D30KU_E04_F2, number)
+      0 (&gt;L:D30KU_E04_F3, number)
+      0 (&gt;L:D30KU_E04_V1_GAIN, number)
+      0 (&gt;L:D30KU_E04_V2_GAIN, number)
+      }
+    </UPDATE_CODE>
+  </UseTemplate>
+</Component>

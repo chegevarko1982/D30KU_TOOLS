@@ -4,7 +4,8 @@ import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-XML_PATH = Path(r"F:\D30KU_TOOLS\Tu154M-v0.5.5-Full\SDK-Dev\SDKProject\PackageSources\Model\TU154M_2024_ext.xml")
+ROOT = Path(__file__).resolve().parents[1]
+XML_PATH = ROOT/'wasm/logic/D30KU_GPU_V4_LOGIC.xml'
 TOKEN_RE = re.compile(r"\([^)]+\)|if\{|els\{|\}|[^\s]+")
 
 
@@ -108,7 +109,7 @@ def exec_rpn(tokens, env):
 def load_update_code():
     tree = ET.parse(XML_PATH)
     root = tree.getroot()
-    comp = root.find(".//Component[@ID='D30KU_GPU_V4_LOGIC']")
+    comp = root if root.get('ID') == 'D30KU_GPU_V4_LOGIC' else None
     assert comp is not None, "Missing Component D30KU_GPU_V4_LOGIC"
     tmpl = comp.find("UseTemplate[@Name='ASOBO_GT_Update']")
     assert tmpl is not None, "Missing ASOBO_GT_Update"
@@ -119,110 +120,82 @@ def load_update_code():
     return tokenize_rpn(code)
 
 
-def run_steps(tokens, env, seconds, dt=0.05):
-    hist = []
-    for _ in range(round(seconds / dt)):
-        env["E:ABSOLUTE TIME"] = env.get("E:ABSOLUTE TIME", 1000.0) + dt
-        exec_rpn(tokens, env)
-        hist.append(dict(env))
-    return hist
-
-
-def main():
+def test_equivalence():
+    import json
+    import subprocess
     tokens = load_update_code()
-
-    # 1. Spawn directly into IDLE (no auto-off!) + full cycle
-    env = {"E:ABSOLUTE TIME": 1000.0, "L:T154M_ST_GPU": 1, "L:T154_anim_gpu_present": 1, "L:T154_switchers_eng_gpu_on": 0}
-    exec_rpn(tokens, env)
-    assert env["L:D30KU_GPU_HEARTBEAT"] == 1
-    assert env["L:D30KU_GPU_STATE"] == 1 and env["L:D30KU_GPU_ACTIVE"] == 1
-    assert env["L:D30KU_GPU_IDLE_GAIN"] == 1.0 and env["L:D30KU_GPU_RUN_GAIN"] == 0.0
-    assert env["L:D30KU_GPU_LOAD"] == 0.0
-
-    # RAP ON -> RAMP_UP (4.5s) -> RUN
-    env["L:T154_switchers_eng_gpu_on"] = 1
-    env["L:T154X_sim_custom_lights_small_bus_connected_new"] = 1
-    h_up1 = run_steps(tokens, env, 0.2)
-    assert env["L:D30KU_GPU_STATE"] == 2 and env["L:D30KU_GPU_RAMP_UP_TRIG"] == 1
-    run_steps(tokens, env, 4.6)
-    assert env["L:D30KU_GPU_STATE"] == 3 and env["L:D30KU_GPU_RAMP_UP_TRIG"] == 0
-    assert env["L:D30KU_GPU_RUN_GAIN"] > 0.99 and env["L:D30KU_GPU_IDLE_GAIN"] < 0.01
-    assert 0.06 < env["L:D30KU_GPU_LOAD"] < 0.10
-
-    # Heavy consumer load step -> negative governor dip then settles high
-    for k in ("L:T154SND_vu6_run_LP", "L:T154SND_inverters_LP", "L:T154SND_inverters_res_LP",
-              "L:T154SND_po_run_LP", "L:T154SND_air_cond_LP", "L:T154SND_lights_noise_LP",
-              "L:T154_lights_landing_ext_set_L", "L:T154_lights_landing_ext_set_R",
-              "L:T154_switchers_console_buster_on_1", "L:T154_switchers_console_buster_on_2"):
-        env[k] = 1
-    h_jump = run_steps(tokens, env, 0.4)
-    min_dip = min(h["L:D30KU_GPU_DIP"] for h in h_jump)
-    assert min_dip < -0.4, f"Expected negative dip, got {min_dip}"
-    run_steps(tokens, env, 4.5)
-    assert env["L:D30KU_GPU_LOAD"] > 0.85 and abs(env["L:D30KU_GPU_DIP"]) < 0.05
-
-    # Own generator sharing (APU gen ON @ 98% RPM halves GPU share)
-    env["L:T154_switchers_eng_apu_gen_on"] = 1
-    env["L:T154X_sim_custom_gauges_eng_apu_rpm_new"] = 98
-    run_steps(tokens, env, 5.0)
-    assert 0.40 < env["L:D30KU_GPU_LOAD"] < 0.55, env["L:D30KU_GPU_LOAD"]
-    env["L:T154_switchers_eng_apu_gen_on"] = 0
-
-    # Load drop -> positive recovery dip
-    for k in ("L:T154SND_vu6_run_LP", "L:T154SND_inverters_LP", "L:T154SND_inverters_res_LP",
-              "L:T154SND_po_run_LP", "L:T154SND_air_cond_LP", "L:T154SND_lights_noise_LP",
-              "L:T154_lights_landing_ext_set_L", "L:T154_lights_landing_ext_set_R",
-              "L:T154_switchers_console_buster_on_1", "L:T154_switchers_console_buster_on_2"):
-        env[k] = 0
-    h_drop = run_steps(tokens, env, 0.45)
-    max_dip = max(h["L:D30KU_GPU_DIP"] for h in h_drop)
-    assert max_dip > 0.15, f"Expected positive recovery dip, got {max_dip}"
-
-    # RAP OFF -> RAMP_DOWN (9.0s) -> IDLE
-    env["L:T154_switchers_eng_gpu_on"] = 0
-    run_steps(tokens, env, 0.2)
-    assert env["L:D30KU_GPU_STATE"] == 4 and env["L:D30KU_GPU_RAMP_DN_TRIG"] == 1
-    run_steps(tokens, env, 9.2)
-    assert env["L:D30KU_GPU_STATE"] == 1 and env["L:D30KU_GPU_IDLE_GAIN"] > 0.99 and env["L:D30KU_GPU_LOAD"] < 0.01
-
-    # GPU disconnect -> 2.0s fade out -> ACTIVE=0, then reconnect -> 1.5s fade in
-    env["L:T154M_ST_GPU"] = 0; env["L:T154_anim_gpu_present"] = 0
-    run_steps(tokens, env, 1.0)
-    assert env["L:D30KU_GPU_STATE"] == 0 and env["L:D30KU_GPU_ACTIVE"] == 1 and 0.4 < env["L:D30KU_GPU_IDLE_GAIN"] < 0.6
-    run_steps(tokens, env, 1.2)
-    assert env["L:D30KU_GPU_ACTIVE"] == 0 and env["L:D30KU_GPU_IDLE_GAIN"] == 0.0
-
-    env["L:T154M_ST_GPU"] = 1; env["L:T154_anim_gpu_present"] = 1
-    run_steps(tokens, env, 1.7)
-    assert env["L:D30KU_GPU_STATE"] == 1 and env["L:D30KU_GPU_ACTIVE"] == 1 and env["L:D30KU_GPU_IDLE_GAIN"] > 0.99
-
-    # 2. Spawn directly into RUN if RAP already ON
-    env2 = {"E:ABSOLUTE TIME": 2000.0, "L:T154M_ST_GPU": 1, "L:T154_switchers_eng_gpu_on": 1}
-    exec_rpn(tokens, env2)
-    assert env2["L:D30KU_GPU_STATE"] == 3 and env2["L:D30KU_GPU_ACTIVE"] == 1 and env2["L:D30KU_GPU_RUN_GAIN"] == 1.0
-
-    # 3. Interrupted transitions
-    env3 = {"E:ABSOLUTE TIME": 3000.0, "L:T154M_ST_GPU": 1, "L:T154_switchers_eng_gpu_on": 0}
-    exec_rpn(tokens, env3)
-    env3["L:T154_switchers_eng_gpu_on"] = 1
-    run_steps(tokens, env3, 1.5)
-    assert env3["L:D30KU_GPU_STATE"] == 2
-    env3["L:T154_switchers_eng_gpu_on"] = 0
-    run_steps(tokens, env3, 0.8)
-    assert env3["L:D30KU_GPU_STATE"] == 1 and env3["L:D30KU_GPU_IDLE_GAIN"] > 0.95
-
-    env3["L:T154_switchers_eng_gpu_on"] = 1
-    run_steps(tokens, env3, 4.7)
-    assert env3["L:D30KU_GPU_STATE"] == 3
-    env3["L:T154_switchers_eng_gpu_on"] = 0
-    run_steps(tokens, env3, 2.0)
-    assert env3["L:D30KU_GPU_STATE"] == 4
-    env3["L:T154_switchers_eng_gpu_on"] = 1
-    run_steps(tokens, env3, 0.8)
-    assert env3["L:D30KU_GPU_STATE"] == 3 and env3["L:D30KU_GPU_RUN_GAIN"] > 0.95
-
-    print("PASS: all MSFS RPN GPU V4 tests (stack depth == 0 every tick, spawn-IDLE/RUN, full V4 cycle, consumer load+dip, gen sharing, disconnect/reconnect, interrupted ramps)")
+    frames, states, transitions = [], set(), set()
+    for spawn in (0, 1):
+        env = {'L:T154_HOST_READY':1, 'L:T154M_ST_GPU':1, 'L:T154_anim_gpu_present':1,
+               'L:T154_switchers_eng_gpu_on':spawn, 'L:T154X_sim_custom_lights_small_apu_gen_on_new2':1,
+               'L:T154X_sim_custom_lights_small_bus_connected_new':1,
+               'L:D30KU_GPU_HEARTBEAT':9998}
+        sim, absolute = 0., 1000.
+        last = 0
+        def step(n, dt=0.05, **changes):
+            nonlocal last, sim, absolute
+            env.update({'L:'+k:v for k,v in changes.items()})
+            for _ in range(n):
+                sim += 0.05
+                absolute += dt
+                env['E:ABSOLUTE TIME'] = absolute
+                inputs = {k:v for k,v in env.items() if k.startswith('L:T154')}
+                if sim == 0.05:
+                    inputs['L:D30KU_GPU_HEARTBEAT'] = 9998
+                exec_rpn(tokens,env)
+                expected = {k:v for k,v in env.items() if k.startswith('L:D30KU_GPU_')}
+                state = env.get('L:D30KU_GPU_STATE',0)
+                states.add(state)
+                if last!=state:
+                    transitions.add((last,state))
+                last = state
+                frames.append(dict(reset=sim==0.05, times=[absolute,sim], inputs=inputs, expected=expected,
+                                   n2=[env.get(f'A:TURB ENG N2:{i}',0) for i in (1,2,3)]))
+        step(220)
+        step(210,T154_switchers_eng_gpu_on=0)
+        step(25,T154_switchers_eng_gpu_on=1)
+        step(16,T154_switchers_eng_gpu_on=0)
+        step(130,T154_switchers_eng_gpu_on=1)
+        step(32,T154SND_inverters_LP=1,T154SND_vu6_run_LP=1,T154SND_air_cond_LP=1,
+             T154_lights_landing_ext_set_L=1,T154_lights_landing_ext_set_R=1)
+        env['A:TURB ENG N2:2']=83
+        step(30,T154_switchers_eng_gen_2_on=1,T154_switchers_eng_apu_gen_on=1,
+             T154X_sim_custom_gauges_eng_apu_rpm_new=98)
+        step(14,T154_switchers_eng_gpu_on=0)
+        step(35,T154_switchers_eng_gpu_on=1)
+        step(2,T154M_ST_GPU=0,T154_anim_gpu_present=0)
+        step(10,T154M_ST_GPU=1)
+        step(202,T154M_ST_GPU=0)
+        step(200,T154M_ST_GPU=1)
+        step(6,T154_buttons_lamp_test_apu=1)
+        step(16,T154_buttons_lamp_test_apu=0)
+        for dt in (0.001, 2.5, -0.5):
+            step(2,dt)
+        step(7,T154SND_master_cut=1)
+        step(10,T154_HOST_READY=0)
+    assert states == {0,1,2,3,4}, states
+    assert {(0,1),(1,2),(2,1),(2,3),(3,4),(4,1),(4,3)} <= transitions, transitions
+    for target in (1,2,3,4):
+        # Disconnect from every active state.
+        for f in reversed(frames):
+            if f['expected'].get('L:D30KU_GPU_STATE') == target:
+                env = dict(f['expected']) | f['inputs']
+                sim,absolute = f['times']
+                last = target
+                break
+        begin = len(frames)
+        env.update({f'A:TURB ENG N2:{i}':v for i,v in enumerate(f['n2'],1)})
+        initial = dict(env)
+        step(10,T154M_ST_GPU=0,T154_anim_gpu_present=0)
+        frames[begin]['reset']=True
+        frames[begin]['inputs'].update({k:v for k,v in initial.items() if k.startswith('L:D30KU_')})
+        assert last==0, (target,last)
+    assert {(1,0),(2,0),(3,0),(4,0)} <= transitions
+    subprocess.run(['node',Path(__file__).with_name('test_bridge.js'),
+                    ROOT/'DevMode/PackageSources/modules/d30ku_sound_bridge.wasm'],
+                   input=json.dumps(frames),text=True,check=True)
+    print('GPU transitions:', sorted(transitions))
 
 
-if __name__ == "__main__":
-    main()
+if __name__ == '__main__':
+    test_equivalence()

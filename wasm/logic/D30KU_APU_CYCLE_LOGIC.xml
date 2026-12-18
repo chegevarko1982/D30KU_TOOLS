@@ -1,0 +1,81 @@
+<Component ID="D30KU_APU_CYCLE_LOGIC">
+			<UseTemplate Name="ASOBO_GT_Update">
+				<FREQUENCY>20</FREQUENCY>
+				<UPDATE_CODE>
+					(L:T154X_sim_custom_gauges_eng_apu_rpm_new, number) 0 max sp0
+					(E:SIMULATION TIME, seconds) sp8
+					l8 (L:D30KU_APU_LAST_TIME, seconds) - sp5
+					0 sp3 0 sp4 0 sp6 0 sp7 0 sp9
+					0 sp10 0 sp11
+					(L:T154_HOST_READY, bool) l5 0 &gt;= and if{
+					    (L:D30KU_APU_STATE, number) sp1
+					    (L:D30KU_APU_RPM_EXTREMUM, number) sp2
+					    l1 sp3 l2 sp4
+					    (L:D30KU_APU_START_LEFT, seconds) l5 - 0 max sp6
+					    (L:D30KU_APU_STOP_LEFT, seconds) l5 - 0 max sp7
+					    l0 1 &lt;= if{ (L:D30KU_APU_QUIET_SAMPLES, number) 1 + 10 min sp9 }
+
+					    l1 0 == l0 95 &gt;= and if{ 3 sp3 }
+
+					    l1 1 == if{
+					        l0 l2 min sp4
+					        l0 l4 - 1 &gt;= if{ 0 sp7 }
+					        l0 95 &gt;= if{ 3 sp3 } els{
+					            l0 15 &gt; if{ 0 sp3 } els{
+					                l0 2 &gt;= l0 l4 - 1 &gt;= and if{ 2 sp3 27 sp6 }
+					            }
+					        }
+					    }
+
+					    l1 2 == if{
+					        l0 l2 max sp4
+					        l0 95 &gt;= if{ 3 sp3 0 sp6 } els{
+					            l4 l0 - 1 &gt;= if{
+					                0 sp3 0 sp6
+					                l4 5 &gt;= l0 1 &gt; and if{ 4 sp3 11 sp7 }
+					            }
+					        }
+					    }
+
+					    l1 3 == if{
+					        l0 l2 max sp4
+					        l0 95 &lt; l4 l0 - 2 &gt;= and if{
+					            0 sp3
+					            l0 1 &gt; if{ 4 sp3 11 sp7 }
+					        }
+					    }
+
+					    l1 4 == if{
+					        l0 l2 min sp4
+					        l0 l4 - 1 &gt;= if{
+					            0 sp7
+					            l0 95 &gt;= if{ 3 sp3 } els{ 0 sp3 }
+					        }
+					    }
+
+					    l9 10 &gt;= if{ 1 sp3 0 sp6 }
+					    l3 l1 != if{ l0 sp4 }
+
+					    (L:D30KU_APU_START_MIX, number)
+					    l6 0 &gt; if{ l5 0.6 / + 1 min l6 min } els{ l5 0.6 / - 0 max }
+					    l6 27 == if{ pop 0 } sp10
+					    (L:D30KU_APU_STOP_MIX, number)
+					    l7 0 &gt; if{ l5 0.6 / + 1 min l7 min } els{ l5 0.6 / - 0 max }
+					    l7 11 == if{ pop 0 } sp11
+					}
+					l3 (&gt;L:D30KU_APU_STATE, number)
+					l4 (&gt;L:D30KU_APU_RPM_EXTREMUM, number)
+					l6 (&gt;L:D30KU_APU_START_LEFT, seconds)
+					l7 (&gt;L:D30KU_APU_STOP_LEFT, seconds)
+					l8 (&gt;L:D30KU_APU_LAST_TIME, seconds)
+					l9 (&gt;L:D30KU_APU_QUIET_SAMPLES, number)
+					l6 0 &gt; (&gt;L:D30KU_APU_START_TRIG, number)
+					l7 0 &gt; (&gt;L:D30KU_APU_STOP_TRIG, number)
+					l10 (&gt;L:D30KU_APU_START_MIX, number)
+					l11 (&gt;L:D30KU_APU_STOP_MIX, number)
+					l10 l11 max s12 (&gt;L:D30KU_APU_CYCLE_MIX, number)
+					l0 100 min 1 l12 l12 * 0.96 * - * (&gt;L:D30KU_APU_RUN_RPM, number)
+				</UPDATE_CODE>
+			</UseTemplate>
+		</Component>
+	

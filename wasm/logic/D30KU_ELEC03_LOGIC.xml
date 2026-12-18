@@ -1,0 +1,19 @@
+<Component ID="D30KU_ELEC03_LOGIC">
+            <UseTemplate Name="ASOBO_GT_Update">
+                <FREQUENCY>20</FREQUENCY>
+                <UPDATE_CODE>
+                    (L:T154SND_inverters_LP, number) 0.5 &gt; (L:T154SND_inverters_LP, number) 1.5 &lt; and
+                    (L:T154SND_master_cut, bool) ! and if{
+                        (L:D30KU_ELEC03_ON, bool) ! if{
+                            (E:ABSOLUTE TIME, seconds) (&gt;L:D30KU_ELEC03_START, seconds)
+                            1 (&gt;L:D30KU_ELEC03_ON, bool)
+                        }
+                        (E:ABSOLUTE TIME, seconds) (L:D30KU_ELEC03_START, seconds) - 0 max 2.8 min (&gt;L:D30KU_ELEC03_AGE, number)
+                    } els{
+                        0 (&gt;L:D30KU_ELEC03_ON, bool)
+                        (L:T154SND_master_cut, bool) if{ 0 (&gt;L:D30KU_ELEC03_AGE, number) }
+                    }
+                </UPDATE_CODE>
+            </UseTemplate>
+        </Component>
+        

@@ -4,7 +4,8 @@ import argparse, hashlib, json, os, shutil, stat, sys, uuid
 from pathlib import Path, PurePosixPath
 import xml.etree.ElementTree as ET
 HERE=Path(__file__).resolve().parent
-DEFAULT=Path(r'F:\MSFS2024_ADDONS\zz-tu154m-d30ku-sound-overhaul')
+DEFAULT=Path(os.environ['MSFS2024_ADDONS'])/'zz-tu154m-d30ku-sound-overhaul' if os.getenv('MSFS2024_ADDONS') else None
+ROOT=HERE.parents[1]
 DEV='zz-tu154m-d30ku-sound-dev'
 DEV_HINT='CUSTOM_SIMOBJECTS_PATCH'
 SOUND=Path('SimObjects/Airplanes/TU154M_NATIVE/common/sound')
@@ -64,8 +65,12 @@ def definitions(dest):
     flags=add(root,'Flags');add(flags,'VisibleInStore','false');add(flags,'CanBeReferenced','false')
     add(add(add(root,'Dependencies'),'Dependency',Version='0.1.0'),'Name','tu154m-fs-native')
     groups=add(root,'AssetGroups')
-    for name,typ,src,out in [('ContentInfo','ContentInfo',f'PackageDefinitions\\{DEV}\\ContentInfo',f'ContentInfo\\{DEV}'),('Tu154MAudioCopy','Copy','PackageSources\\Audio',str(SOUND).replace('/','\\'))]:
+    for name,typ,src,out in [('D30KUSoundBridge','Copy',r'PackageSources\modules','modules'),('ContentInfo','ContentInfo',f'PackageDefinitions\\{DEV}\\ContentInfo',f'ContentInfo\\{DEV}'),('Tu154MAudioCopy','Copy','PackageSources\\Audio',str(SOUND).replace('/','\\'))]:
         g=add(groups,'AssetGroup',Name=name);add(g,'Type',typ);add(add(g,'Flags'),'FSXCompatibility','false');add(g,'AssetDir',src+'\\');add(g,'OutputDir',out+'\\')
+    bridge=ROOT/'DevMode/PackageSources/modules/d30ku_sound_bridge.wasm'
+    modules=dest/'PackageSources/modules'
+    modules.mkdir(exist_ok=True,parents=True)
+    shutil.copy2(bridge,modules/bridge.name)
     info=dest/'PackageDefinitions'/DEV/'ContentInfo';info.mkdir(parents=True);shutil.copyfile(HERE/'thumbnail.jpg',info/'Thumbnail.jpg');xmlwrite(dest/'PackageDefinitions'/f'{DEV}.xml',root)
 
 def init(src,dest):
@@ -131,10 +136,12 @@ def check(dest):
         if not p.is_file() or p.suffix.lower() not in ('.xml','.wav','.pck'):raise ValueError(f'Unexpected source file: {p}')
         q=target/p.name
         if layout.get((SOUND/p.name).as_posix().lower())!=p.stat().st_size or not q.is_file() or digest(p)!=digest(q):raise ValueError(f'Built file does not match source/layout: {p.name}')
+    if 'modules/d30ku_sound_bridge.wasm' not in layout or any('/model/' in k for k in layout):
+        raise ValueError('Missing standalone bridge or stale model overlay')
     extra_groups = [
         (dest/'PackageSources'/'Panel', Path('SimObjects/Airplanes/TU154M_NATIVE/common/panel'), {'.cfg'}),
         (dest/'PackageSources'/'GshMode', Path('html_ui/Pages/VCockpit/Instruments/D30KU/GshMode'), {'.html', '.js'}),
-        (dest/'PackageSources'/'Model', Path('SimObjects/Airplanes/TU154M_NATIVE/common/model'), {'.xml'}),
+        (dest/'PackageSources'/'modules', Path('modules'), {'.wasm'}),
     ]
     for src_dir, rel_out, exts in extra_groups:
         if not src_dir.is_dir(): continue
@@ -148,8 +155,15 @@ def check(dest):
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('action',choices=['init','mute','restore','check']);parser.add_argument('--mod',type=Path,default=DEFAULT);parser.add_argument('--workspace',type=Path,default=HERE/'SDKProject');a=parser.parse_args()
     try:
-        if a.action=='init':init(a.mod,a.workspace)
-        elif a.action=='check':check(a.workspace)
+        if a.action=='init':
+            if not a.mod:raise ValueError('Set MSFS2024_ADDONS or supply --mod')
+            init(a.mod,a.workspace)
+        elif a.action=='check':
+            if '--workspace' in sys.argv or any(v.startswith('--workspace=') for v in sys.argv):
+                check(a.workspace)
+            else:
+                import subprocess
+                return subprocess.call([sys.executable,'-B',ROOT/'tools/dev_project.py','check'])
         else:probe(a.workspace,a.action)
     except (OSError,ValueError,KeyError,ET.ParseError) as e:print('ERROR:',e,file=sys.stderr);return 1
     return 0

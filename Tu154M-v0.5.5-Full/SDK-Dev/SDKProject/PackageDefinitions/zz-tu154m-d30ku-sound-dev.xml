@@ -34,13 +34,13 @@
       <AssetDir>PackageSources\Audio\</AssetDir>
       <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\sound\</OutputDir>
     </AssetGroup>
-    <AssetGroup Name="Tu154MModelCopy">
+    <AssetGroup Name="D30KUSoundBridge">
       <Type>Copy</Type>
       <Flags>
         <FSXCompatibility>false</FSXCompatibility>
       </Flags>
-      <AssetDir>PackageSources\Model\</AssetDir>
-      <OutputDir>SimObjects\Airplanes\TU154M_NATIVE\common\model\</OutputDir>
+      <AssetDir>PackageSources\modules\</AssetDir>
+      <OutputDir>modules\</OutputDir>
     </AssetGroup>
     <AssetGroup Name="Tu154MPanelCopy">
       <Type>Copy</Type>
