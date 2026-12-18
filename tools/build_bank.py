@@ -8,7 +8,8 @@ import subprocess
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-WW = ROOT / 'WwiseProject'
+SOURCE = ROOT / 'WwiseProject'
+WW = ROOT / '.astra' / 'wwise-build'
 BANK = 'D30KU_Tu154M'
 META = Path('GeneratedSoundBanks/Windows') / (BANK + '.xml')
 PCK = Path('GeneratedPCK') / (BANK + '.PC.PCK')
@@ -23,7 +24,7 @@ def env_path(name):
 
 def sdk_tools():
     sdk = env_path('MSFS2024_SDK')
-    exe = WW / 'MediaIDCheck.exe'
+    exe = SOURCE / 'MediaIDCheck.exe'
     if not exe.exists():
         source = sdk / 'Samples/WWise/WwiseSampleProject_MFS2024/MediaIDCheck.exe'
         if not source.is_file():
@@ -37,14 +38,14 @@ def local_project():
     ref = Path(os.environ.get('D30KU_LICENSE_PROJECT', ROOT / '.astra/live01/bank-first/FlightSim.wproj'))
     if not ref.is_file():
         raise SystemExit('Set D30KU_LICENSE_PROJECT to a local licensed Wwise project')
-    data = (WW / 'FlightSim.wproj').read_bytes()
+    data = (SOURCE / 'FlightSim.wproj').read_bytes()
     if b'LicenseKey' in data:
         raise ValueError('Remove license fields from the tracked project')
     licensed = re.search(rb'<Property Name="LicenseKey" Type="string" Value="[^"]+"/>', ref.read_bytes())
     if not licensed:
         raise ValueError('Local project has no license property')
     pos = data.index(b'<PropertyList>') + len(b'<PropertyList>')
-    project = WW / 'Local.wproj'
+    project = WW / 'FlightSim.wproj'
     project.write_bytes(data[:pos] + b'\n' + licensed[0] + data[pos:])
     return project
 
@@ -54,7 +55,21 @@ def run(cmd, bank=False):
     lines = (p.stdout + '\n' + p.stderr).splitlines()
     safe = [s for s in lines if not re.search('licen|key|token', s, re.I) and
             re.search('Warning|Error|Status:|MediaIDCheck', s, re.I)]
-    print('\n'.join(s[:260] for s in safe[:12]))
+    from collections import Counter
+    print(Counter(tuple(s.split('\t')[:3]) for s in safe if '\t' in s).most_common(8))
+    print('\n'.join(s[:250] for s in safe if 'Status:' in s)[:500])
+    errors = [s for s in safe if 'Error' in s]
+    if errors:
+        print(len(errors), 'diagnostics, first:', errors[0][:210])
+    def failed(s):
+        if 'CustomStepExecFailure' in s:
+            return not ('update-media-ids-in-single-file' in s and 'error id 2:' in s
+                        and 'Process completed with warning(s).' in p.stdout)
+        return 'OutputBusNotFound' in s or 'CustomStepExecNotFound' in s
+    if any(map(failed, lines)):
+        print([s[:270] for s in safe if any(x in s for x in ('OutputBusNotFound','CustomStepExecFailure','CustomStepExecNotFound'))][:4])
+        print([s[:270] for s in safe if 'PostPreSoundbankGenerationStepStdOut' in s][-4:])
+        raise RuntimeError('Invalid output route or missing SDK preprocessing')
     if bank:
         # Init is supplied by the simulator. Check the actual custom bank separately.
         if (not any(f'Name: {BANK} ' in s and 'Platform: Windows' in s and
@@ -74,11 +89,25 @@ def contract(path):
 
 def build():
     import leaf_bus
-    leaf_bus.check(WW, ROOT/'DevMode/PackageSources/Audio/sound.xml')
+    leaf_bus.check(SOURCE, ROOT/'DevMode/PackageSources/Audio/sound.xml')
     tools = sdk_tools()
-    if not (WW/'Originals').is_dir():
+    originals = SOURCE/'Originals'
+    if not originals.is_dir():
         raise SystemExit('Provide local WwiseProject/Originals before building')
-    before = contract(WW/META)
+    WW.mkdir(parents=True, exist_ok=True)
+    link = WW/'Originals'
+    if not link.exists():
+        subprocess.run(['powershell.exe', '-NoProfile', '-Command',
+                        'New-Item -ItemType Junction -Path $env:D30KU_LINK -Target $env:D30KU_SRC | Out-Null'],
+                       env=dict(os.environ, D30KU_LINK=str(link), D30KU_SRC=str(originals.resolve())), check=True)
+    if link.resolve() != originals.resolve():
+        raise ValueError('Wrong Originals junction in build cache')
+    for folder in SOURCE.iterdir():
+        if folder.is_dir() and folder.name not in {'Originals','GeneratedPCK','GeneratedSoundBanks','Stage'} and not folder.name.startswith('.'):
+            shutil.copytree(folder, WW/folder.name, dirs_exist_ok=True)
+    for name in ['FlightSim.mediaid','PCK_PC.wfpproj','mediaIDs.txt','structureIDs.txt','MediaIDCheck.exe']:
+        shutil.copy2(SOURCE/name, WW/name)
+    before = contract(SOURCE/META)
     project = local_project()
     try:
         run([tools/'WwiseConsole.exe', 'generate-soundbank', project,
@@ -93,6 +122,9 @@ def build():
         raise ValueError('Invalid or stale package')
     if before != contract(WW/META):
         raise ValueError('Event/RTPC/media IDs differ from authoring baseline')
+    for rel in (META, META.with_suffix('.bnk'), PCK):
+        (SOURCE/rel).parent.mkdir(exist_ok=True, parents=True)
+        shutil.copy2(WW/rel, SOURCE/rel)
     target = ROOT/'DevMode/PackageSources/Audio'/PCK.name
     tmp = target.with_suffix('.tmp')
     tmp.write_bytes(data)

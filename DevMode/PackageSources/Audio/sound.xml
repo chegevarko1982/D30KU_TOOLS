@@ -4,15 +4,15 @@
     <MainPackage Name="D30KU_Tu154M" />
   </WwisePackages>
   <EngineSoundPresets>
-    <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="1" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
+    <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="1" Continuous="true" FadeOutType="1" FadeOutTime="0.25" ViewPoint="Inside">
       <WwiseRTPC LocalVar="T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_MOTOR_AUX_TAS" Index="0" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="2" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
+    <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="2" Continuous="true" FadeOutType="1" FadeOutTime="0.25" ViewPoint="Inside">
       <WwiseRTPC LocalVar="T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_MOTOR_AUX_TAS" Index="0" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="3" Continuous="true" FadeOutType="1" FadeOutTime="0.25">
+    <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="3" Continuous="true" FadeOutType="1" FadeOutTime="0.25" ViewPoint="Inside">
       <WwiseRTPC LocalVar="T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_MOTOR_AUX_TAS" Index="0" />
     </Sound>

@@ -733,10 +733,14 @@
 										<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
 										<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
 										<Property Name="VirtualVoiceQueueBehavior" Type="int16" Value="1" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
 											<ObjectRef Name="cab02_d30ku_inside_eng13_body_closed_45m" ID="{B1E1CB02-304B-4154-8001-00000000000A}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -17757,10 +17761,14 @@
 												<Value>3</Value>
 											</ValueList>
 										</Property>
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
 											<ObjectRef Name="cab02_d30ku_inside_eng13_body_open_45m" ID="{B1E1CB02-304B-4154-8001-00000000001E}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -35699,10 +35707,14 @@
 										<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
 										<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
 										<Property Name="VirtualVoiceQueueBehavior" Type="int16" Value="1" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
 											<ObjectRef Name="cab02_d30ku_inside_eng2_body_closed_45m" ID="{B1E1CB02-304B-4154-8001-000000000032}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -52556,10 +52568,14 @@
 												<Value>3</Value>
 											</ValueList>
 										</Property>
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
 											<ObjectRef Name="cab02_d30ku_inside_eng2_body_open_45m" ID="{B1E1CB02-304B-4154-8001-000000000046}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -70331,10 +70347,14 @@
 										<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
 										<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
 										<Property Name="VirtualVoiceQueueBehavior" Type="int16" Value="1" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
 											<ObjectRef Name="cab02_d30ku_inside_eng13_body_closed_45m" ID="{B1E1CB02-304B-4154-8001-00000000000A}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -87355,10 +87375,14 @@
 												<Value>3</Value>
 											</ValueList>
 										</Property>
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
 											<ObjectRef Name="cab02_d30ku_inside_eng13_body_open_45m" ID="{B1E1CB02-304B-4154-8001-00000000001E}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -108518,10 +108542,14 @@
 										<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
 										<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
 										<Property Name="VirtualVoiceQueueBehavior" Type="int16" Value="1" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
 											<ObjectRef Name="d30ku_inside_gpu_closed_45m" ID="{B1E1A41C-304B-4154-8001-000000000001}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -108534,10 +108562,14 @@
 														<Value>6.5</Value>
 													</ValueList>
 												</Property>
+												<Property Name="OverrideOutput" Type="bool" Value="True" />
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
@@ -108641,10 +108673,14 @@
 														<Value>0</Value>
 													</ValueList>
 												</Property>
+												<Property Name="OverrideOutput" Type="bool" Value="True" />
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
@@ -108874,10 +108910,14 @@
 														<Value>0</Value>
 													</ValueList>
 												</Property>
+												<Property Name="OverrideOutput" Type="bool" Value="True" />
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
@@ -109242,10 +109282,14 @@
 												<Value>3</Value>
 											</ValueList>
 										</Property>
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Attenuation">
 											<ObjectRef Name="d30ku_inside_gpu_open_45m" ID="{B1E1A41B-304B-4154-8001-000000000001}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -109258,10 +109302,14 @@
 														<Value>6.5</Value>
 													</ValueList>
 												</Property>
+												<Property Name="OverrideOutput" Type="bool" Value="True" />
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
@@ -109365,10 +109413,14 @@
 														<Value>0</Value>
 													</ValueList>
 												</Property>
+												<Property Name="OverrideOutput" Type="bool" Value="True" />
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
@@ -109598,10 +109650,14 @@
 														<Value>0</Value>
 													</ValueList>
 												</Property>
+												<Property Name="OverrideOutput" Type="bool" Value="True" />
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
@@ -110709,10 +110765,14 @@
 												<Value>9.5</Value>
 											</ValueList>
 										</Property>
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="miscellaneous_outside" ID="{4A8B5323-F453-4DE8-BAF7-C4676658CB9F}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -110816,10 +110876,14 @@
 												<Value>0</Value>
 											</ValueList>
 										</Property>
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="miscellaneous_outside" ID="{4A8B5323-F453-4DE8-BAF7-C4676658CB9F}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -111049,10 +111113,14 @@
 												<Value>0</Value>
 											</ValueList>
 										</Property>
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="miscellaneous_outside" ID="{4A8B5323-F453-4DE8-BAF7-C4676658CB9F}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -111832,10 +111900,14 @@
 								<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
 								<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
 								<Property Name="VirtualVoiceQueueBehavior" Type="int16" Value="1" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
 									<ObjectRef Name="d30ku_cockpit_window_5m" ID="{B1E1D001-304B-4154-8001-000000000001}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="winds_inside_generic" ID="{E12DFC2F-BEFC-4750-B51A-E62015C54090}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -111855,7 +111927,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -112560,7 +112632,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -113259,7 +113331,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -113808,7 +113880,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -114291,7 +114363,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -114666,7 +114738,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -115311,7 +115383,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -115968,7 +116040,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -116433,7 +116505,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -116874,7 +116946,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -117369,7 +117441,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -118074,7 +118146,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -118773,7 +118845,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -119322,7 +119394,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -119805,7 +119877,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -120450,7 +120522,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -121107,7 +121179,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -121572,7 +121644,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -122013,7 +122085,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -122508,7 +122580,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -123213,7 +123285,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -123912,7 +123984,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -124461,7 +124533,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -124944,7 +125016,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -125319,7 +125391,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -125964,7 +126036,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -126621,7 +126693,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -127086,7 +127158,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -127527,7 +127599,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -128022,7 +128094,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -128859,7 +128931,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -129084,7 +129156,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -129435,7 +129507,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -129750,7 +129822,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="winds_inside_generic" ID="{E12DFC2F-BEFC-4750-B51A-E62015C54090}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -131305,10 +131377,14 @@
 								<Property Name="OverrideVirtualVoice" Type="bool" Value="True" />
 								<Property Name="BelowThresholdBehavior" Type="int16" Value="2" />
 								<Property Name="VirtualVoiceQueueBehavior" Type="int16" Value="1" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
 									<ObjectRef Name="d30ku_cockpit_window_5m" ID="{B1E1D001-304B-4154-8001-000000000001}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="winds_inside_generic" ID="{E12DFC2F-BEFC-4750-B51A-E62015C54090}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -131328,7 +131404,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -132033,7 +132109,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -132732,7 +132808,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -133281,7 +133357,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -133764,7 +133840,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -134139,7 +134215,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -134784,7 +134860,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -135441,7 +135517,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -135906,7 +135982,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -136347,7 +136423,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -136842,7 +136918,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -137547,7 +137623,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -138246,7 +138322,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -138795,7 +138871,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -139278,7 +139354,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -139923,7 +139999,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -140580,7 +140656,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -141045,7 +141121,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -141486,7 +141562,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -141981,7 +142057,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -142686,7 +142762,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -143385,7 +143461,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -143934,7 +144010,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -144417,7 +144493,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -144792,7 +144868,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -145437,7 +145513,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -146094,7 +146170,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -146559,7 +146635,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -147000,7 +147076,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -147495,7 +147571,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -148332,7 +148408,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -148557,7 +148633,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -148908,7 +148984,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="miscellaneous_inside_generic" ID="{893FB4F8-B5B7-4DD2-9589-F17E7FFDF1A0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -149223,7 +149299,7 @@
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 										</Reference>
 										<Reference Name="OutputBus">
-											<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+											<ObjectRef Name="winds_inside_generic" ID="{E12DFC2F-BEFC-4750-B51A-E62015C54090}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
@@ -150779,10 +150855,14 @@
 								<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="3" />
 								<Property Name="3DSpatialization" Type="int16" Value="2" />
 								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
 									<ObjectRef Name="panel08_switch" ID="{FD230C9F-DC6F-58A0-9C34-D68822F66AC0}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -150792,7 +150872,13 @@
 										<Property Name="NormalOrShuffle" Type="int16" Value="1" />
 										<Property Name="RandomAvoidRepeating" Type="bool" Value="True" />
 										<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="1" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
 									<ChildrenList>
 										<Sound Name="panel_toggle_1_1" ID="{B1E1E200-304B-4154-8001-000000000001}" ShortID="117000001">
 											<PropertyList>
@@ -150940,7 +151026,13 @@
 										<Property Name="NormalOrShuffle" Type="int16" Value="1" />
 										<Property Name="RandomAvoidRepeating" Type="bool" Value="True" />
 										<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="1" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
 									<ChildrenList>
 										<Sound Name="panel_toggle_2_1" ID="{B1E1E201-304B-4154-8001-000000000001}" ShortID="117000004">
 											<PropertyList>
@@ -151088,7 +151180,13 @@
 										<Property Name="NormalOrShuffle" Type="int16" Value="1" />
 										<Property Name="RandomAvoidRepeating" Type="bool" Value="True" />
 										<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="1" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
 									<ChildrenList>
 										<Sound Name="panel_toggle_3_1" ID="{B1E1E202-304B-4154-8001-000000000001}" ShortID="117000007">
 											<PropertyList>
@@ -151236,7 +151334,13 @@
 										<Property Name="NormalOrShuffle" Type="int16" Value="1" />
 										<Property Name="RandomAvoidRepeating" Type="bool" Value="True" />
 										<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="1" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
 									<ChildrenList>
 										<Sound Name="panel_toggle_4_1" ID="{B1E1E203-304B-4154-8001-000000000001}" ShortID="117000010">
 											<PropertyList>
@@ -151384,7 +151488,13 @@
 										<Property Name="NormalOrShuffle" Type="int16" Value="1" />
 										<Property Name="RandomAvoidRepeating" Type="bool" Value="True" />
 										<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="1" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
 									<ChildrenList>
 										<Sound Name="panel_toggle_5_1" ID="{B1E1E204-304B-4154-8001-000000000001}" ShortID="117000013">
 											<PropertyList>
@@ -151532,7 +151642,13 @@
 										<Property Name="NormalOrShuffle" Type="int16" Value="1" />
 										<Property Name="RandomAvoidRepeating" Type="bool" Value="True" />
 										<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="1" />
+										<Property Name="OverrideOutput" Type="bool" Value="True" />
 									</PropertyList>
+									<ReferenceList>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+										</Reference>
+									</ReferenceList>
 									<ChildrenList>
 										<Sound Name="panel_toggle_6_1" ID="{B1E1E205-304B-4154-8001-000000000001}" ShortID="117000016">
 											<PropertyList>
@@ -151684,10 +151800,14 @@
 								<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="2" />
 								<Property Name="3DSpatialization" Type="int16" Value="2" />
 								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
 									<ObjectRef Name="panel07_local" ID="{227ED756-5C81-53F7-821E-1D0A469257A9}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -153582,10 +153702,14 @@
 										<Value>True</Value>
 									</ValueList>
 								</Property>
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="D30KU_GSH_EQ" ID="{C54055FC-D7A9-56D4-87D5-D769D54FD428}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="winds_inside_generic" ID="{E12DFC2F-BEFC-4750-B51A-E62015C54090}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -156062,7 +156186,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -156313,7 +156437,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -156564,7 +156688,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="aircraft_wwisedata_player" ID="{F4F38FB6-3CC3-4EE9-9F11-8CD46992EA96}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -156815,7 +156939,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="engine_outside" ID="{9E47A133-6D3D-47FC-AD62-A01EB1882C55}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -156946,7 +157070,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="engine_outside" ID="{9E47A133-6D3D-47FC-AD62-A01EB1882C55}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -157083,7 +157207,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="engine_inside" ID="{4FF68712-4F96-4F57-A61C-516F710484E2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="D30KU_GSH_EQ" ID="{C54055FC-D7A9-56D4-87D5-D769D54FD428}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -157314,7 +157438,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="engine_outside" ID="{9E47A133-6D3D-47FC-AD62-A01EB1882C55}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -157478,7 +157602,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="engine_inside" ID="{4FF68712-4F96-4F57-A61C-516F710484E2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_inside_generic" ID="{5BB4ECC9-B3A0-4D98-9482-4067DE3E3006}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="D30KU_GSH_EQ" ID="{C54055FC-D7A9-56D4-87D5-D769D54FD428}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -157679,7 +157803,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="engine_outside" ID="{9E47A133-6D3D-47FC-AD62-A01EB1882C55}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -157837,7 +157961,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="engine_outside" ID="{9E47A133-6D3D-47FC-AD62-A01EB1882C55}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -157995,7 +158119,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="engine_outside" ID="{9E47A133-6D3D-47FC-AD62-A01EB1882C55}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -158162,7 +158286,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -159566,7 +159690,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -160957,7 +161081,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -162091,7 +162215,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -163188,7 +163312,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -164255,7 +164379,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -165580,7 +165704,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -166911,7 +167035,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -168014,7 +168138,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -169100,7 +169224,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -170162,7 +170286,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -171254,7 +171378,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -172663,7 +172787,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -174054,7 +174178,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -175193,7 +175317,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -176290,7 +176414,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -177615,7 +177739,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -178946,7 +179070,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -180044,7 +180168,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -181130,7 +181254,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -182197,7 +182321,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -183294,7 +183418,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -184703,7 +184827,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -186094,7 +186218,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -187233,7 +187357,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -188330,7 +188454,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -189392,7 +189516,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -190712,7 +190836,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -192038,7 +192162,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -193141,7 +193265,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -194227,7 +194351,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -195294,7 +195418,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -196386,7 +196510,7 @@
 									<ObjectRef Name="AIR02_PCM" ID="{B1E1E600-304B-4154-8001-000000000046}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -196649,7 +196773,7 @@
 									<ObjectRef Name="AIR02_PCM" ID="{B1E1E600-304B-4154-8001-000000000046}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -196912,7 +197036,7 @@
 									<ObjectRef Name="AIR02_PCM" ID="{B1E1E600-304B-4154-8001-000000000046}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -201108,10 +201232,14 @@
 								<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="2" />
 								<Property Name="3DSpatialization" Type="int16" Value="2" />
 								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
 									<ObjectRef Name="panel07_local" ID="{227ED756-5C81-53F7-821E-1D0A469257A9}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -201401,10 +201529,14 @@
 								<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="2" />
 								<Property Name="3DSpatialization" Type="int16" Value="2" />
 								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
 									<ObjectRef Name="panel08_switch" ID="{FD230C9F-DC6F-58A0-9C34-D68822F66AC0}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -201694,10 +201826,14 @@
 								<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="2" />
 								<Property Name="3DSpatialization" Type="int16" Value="2" />
 								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
 									<ObjectRef Name="panel07_local" ID="{227ED756-5C81-53F7-821E-1D0A469257A9}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -202263,10 +202399,14 @@
 								<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="2" />
 								<Property Name="3DSpatialization" Type="int16" Value="2" />
 								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
 									<ObjectRef Name="panel08_switch" ID="{FD230C9F-DC6F-58A0-9C34-D68822F66AC0}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -202832,10 +202972,14 @@
 								<Property Name="RandomAvoidRepeatingCount" Type="int32" Value="2" />
 								<Property Name="3DSpatialization" Type="int16" Value="2" />
 								<Property Name="OverridePositioning" Type="bool" Value="True" />
+								<Property Name="OverrideOutput" Type="bool" Value="True" />
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Attenuation">
 									<ObjectRef Name="panel07_local" ID="{227ED756-5C81-53F7-821E-1D0A469257A9}" WorkUnitID="{B1E1A000-304B-4154-8001-000000000001}" />
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="instrument_inside_generic" ID="{E35F9E09-060D-4E8C-871C-43C5E1191F15}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -206240,7 +206384,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="engine_inside" ID="{4FF68712-4F96-4F57-A61C-516F710484E2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_inside_generic" ID="{F900BE9D-5340-45F1-B91E-571D4C83E671}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="D30KU_GSH_EQ" ID="{C54055FC-D7A9-56D4-87D5-D769D54FD428}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -217832,7 +217976,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -219331,7 +219475,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -220817,7 +220961,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -222046,7 +222190,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -223238,7 +223382,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -224400,7 +224544,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -225820,7 +225964,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -227246,7 +227390,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -228444,7 +228588,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -229625,7 +229769,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -230782,7 +230926,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -231969,7 +232113,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -233473,7 +233617,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -234959,7 +235103,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -236193,7 +236337,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -237385,7 +237529,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -238805,7 +238949,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -240231,7 +240375,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -241424,7 +241568,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -242605,7 +242749,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -243767,7 +243911,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -244959,7 +245103,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -246463,7 +246607,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -247949,7 +248093,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -249183,7 +249327,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -250375,7 +250519,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -251532,7 +251676,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -252947,7 +253091,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="jetwhine_outside" ID="{D1C94A1D-1265-49D9-8762-8100B4B40054}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="jetwhine_outside_generic" ID="{A6C25EF3-B899-4B03-BF40-B1BAE288EFD2}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -254368,7 +254512,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -255566,7 +255710,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -256747,7 +256891,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -257909,7 +258053,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -259096,7 +259240,7 @@
 									<ObjectRef Name="AIR02_PCM" ID="{B1E1E600-304B-4154-8001-000000000046}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -259454,7 +259598,7 @@
 									<ObjectRef Name="AIR02_PCM" ID="{B1E1E600-304B-4154-8001-000000000046}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -259812,7 +259956,7 @@
 									<ObjectRef Name="AIR02_PCM" ID="{B1E1E600-304B-4154-8001-000000000046}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 								<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
 									<ObjectRef Name="M08_ground_LP4k" ID="{7B2F8994-031A-5C3A-9158-8D0AF56244BE}" WorkUnitID="{E18E2325-2F91-5CD4-ADC6-DE1433DCD9B5}" />
@@ -260174,7 +260318,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -260458,7 +260602,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
@@ -260747,7 +260891,7 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{72C899CE-308C-4CA7-87C0-8E1504B1D757}" />
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="combustion_outside" ID="{1EA04105-4B61-4FB8-AD52-C54F31277539}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
+									<ObjectRef Name="combustion_outside_generic" ID="{7FF9CAE6-1D75-4441-8E63-E1F32BD1EEC0}" WorkUnitID="{D8341C40-AF31-4D5B-9D65-E60D709F4609}" />
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>

@@ -4,13 +4,14 @@ import math
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 
+from leaf_bus import HOWL_BUS, HOWL_VIEW
+
 
 PRESETS = "EngineSoundPresets"
 TRANSITIONS = "EngineSoundTransitions"
 SIMVARS = "SimVarSounds"
-PLAYER = "aircraft_wwisedata_player"
-OUTSIDE = "engine_outside"
-INSIDE = "engine_inside"
+OUTSIDE = "combustion_outside_generic"
+INSIDE = "combustion_inside_generic"
 
 PARAMS = {
     "D30KU_MOTOR_AUX_HOWL_GAIN": (0, 1, 0),
@@ -53,7 +54,7 @@ class Layer:
 
 LAYERS = (
     *(Layer(PRESETS, f"eng{engine}_non_combustion",
-            "t154_s_new_snds_engine_howl", PLAYER, 45, engine=str(engine))
+            "t154_s_new_snds_engine_howl", HOWL_BUS, 45, HOWL_VIEW, engine=str(engine))
       for engine in range(1, 4)),
     Layer(SIMVARS, "eng1_fan_rattle", "t154_s_engines_fan_rattle_l",
           OUTSIDE, 30, "Outside", position=LEFT),
@@ -64,9 +65,9 @@ LAYERS = (
     Layer(SIMVARS, "eng1_reverse_inside", "t154_s_engines_inn_reverse",
           INSIDE, 35, "Inside", position=LEFT),
     Layer(SIMVARS, "starter_cutout_outside", "t154_ce_out_starter_cutout_l",
-          OUTSIDE, 35, "Outside", position=STARTER),
+          "jetwhine_outside_generic", 35, "Outside", position=STARTER),
     Layer(SIMVARS, "starter_cutout_inside", "t154_ce_inn_starter_cutout_l",
-          INSIDE, 35, "Inside", position=STARTER),
+          "jetwhine_inside_generic", 35, "Inside", position=STARTER),
     Layer(TRANSITIONS, "eng1_shutdown", "d30_e1_left_outside_shutdown",
           OUTSIDE, 60, "Outside", "1"),
     Layer(TRANSITIONS, "eng2_shutdown", "d30_e2_center_outside_shutdown",
@@ -134,6 +135,7 @@ def author(root, add):
         curves = _move_curves(sound)
         sound.set("WwiseData", "true")
         sound.set("WwiseEvent", layer.xml_event)
+        sound.set("ViewPoint", layer.view)
         sound.attrib.pop("FileName")
         sound.attrib.pop("CustomSuffix", None)
         sound.attrib.pop("FullScaleDistance", None)
@@ -145,10 +147,10 @@ def author(root, add):
         filename = f"{layer.shared_file or layer.legacy_file}.wav"
         add(layer.event, f"motor_aux_{layer.event}", filename, layer.bus,
             sound.get("Continuous") == "true", 0.0, curves, distance=layer.distance)
-    check(root)
+    check(root, allow_legacy_howl_view=False)
 
 
-def check(root):
+def check(root, *, allow_legacy_howl_view=True):
     """Check that the migrated entries have unique Wwise bindings and no legacy routes."""
     legacy = {layer.legacy_file for layer in LAYERS}
     for sound in root.iter("Sound"):
@@ -163,7 +165,10 @@ def check(root):
         if len(sounds) != 1:
             raise ValueError(f"{layer.event}: expected one Wwise binding, found {len(sounds)}")
         sound = sounds[0]
-        if sound.get("WwiseData") != "true" or sound.get("ViewPoint") != layer.view:
+        view = sound.get("ViewPoint")
+        # MOTOR-01 archived its NonCombustion bindings without ViewPoint.
+        legacy_view = allow_legacy_howl_view and layer.section == PRESETS and view is None
+        if sound.get("WwiseData") != "true" or (view != layer.view and not legacy_view):
             raise ValueError(f"{layer.event}: wrong WwiseData or ViewPoint")
         if sound.find("WwiseRTPC") is None or any(
             sound.find(tag) is not None for tag in ("VolumeCurve", "PitchCurve")

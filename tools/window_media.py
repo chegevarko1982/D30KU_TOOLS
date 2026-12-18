@@ -11,6 +11,7 @@ from scipy.io import wavfile
 import window01 as window
 import window_sources as sources
 import wwise02_build as b
+from leaf_bus import MIXER, MixerBuses, window_bus
 
 
 TAS = "D30KU_WINDOW_TAS"
@@ -156,12 +157,12 @@ def _wind_curves(index):
             ("Volume", WINDOW_GPS[index], list(zip(window_positions, apertures)))]
 
 
-def _sound(alloc, gps, name, prefix, volume, curves, pitch=0., lowpass=0.):
+def _sound(alloc, gps, name, prefix, volume, curves, bus, pitch=0., lowpass=0.):
     specs = [(prop if prop != "Lowpass" else "Pitch", gp, gps[gp], points)
              for prop, gp, points in curves]
     sound = b.make_sound_element(
         alloc, name, name + ".wav", b.guid_seq(prefix, 1), alloc.alloc_short_id(),
-        b.guid_seq(prefix, 2), volume, b.BUS_PLAYER, True, specs, prefix,
+        b.guid_seq(prefix, 2), volume, bus, True, specs, prefix,
         override_positioning=False, override_conversion=True,
     )
     props = sound.find("PropertyList")
@@ -184,6 +185,7 @@ def author(dst: Path, alloc: b.IdAllocator, gps: dict[str, str]) -> tuple[list[E
         raise ValueError("WINDOW-01 target must be a copy of the active project")
     manifest_path = dst / "FlightSim.mediaid"
     manifest = ET.parse(manifest_path)
+    buses = MixerBuses(ET.parse(dst / MIXER).getroot())
     sfx, = manifest.getroot().findall('.//MediaIDs/Language[@ID="393239870"][@Name="SFX"]')
     layers = _layers(engines, apu, gpu)
     wind_curves = [_wind_curves(index) for index in range(2)]
@@ -212,13 +214,14 @@ def author(dst: Path, alloc: b.IdAllocator, gps: dict[str, str]) -> tuple[list[E
             name = f"win01_{side}_{layer.wav.stem}"
             volume = layer.volume + trims[layer.key] + shade + restore
             sound = _sound(alloc, gps, name, GUID_START + len(entries), volume,
-                           layer.curves, layer.pitch, layer.lowpass)
+                           layer.curves, buses.route(window_bus(name)), layer.pitch, layer.lowpass)
             entries.append((sound, pcm))
             branches[index].append(sound)
         wind = _period(window.airflow(window.DURATION * window.FS, 12, index))
         pcm, restore = _pcm16(wind)
-        sound = _sound(alloc, gps, f"win01_{side}_wind", GUID_START + len(entries),
-                       wind_gain + restore, wind_curves[index])
+        name = f"win01_{side}_wind"
+        sound = _sound(alloc, gps, name, GUID_START + len(entries),
+                       wind_gain + restore, wind_curves[index], buses.route(window_bus(name)))
         entries.append((sound, pcm))
         branches[index].append(sound)
 

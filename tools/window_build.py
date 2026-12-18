@@ -90,6 +90,9 @@ def opening_curve():
 
 def author(dst):
     import window_media
+    from leaf_bus import MIXER, MixerBuses, WINDS, set_output_bus
+
+    wind_bus = MixerBuses(ET.parse(dst / MIXER).getroot()).route(WINDS)
     docs = {rel: ET.parse(dst/rel).getroot() for rel in WORK}
     forbidden = {x.get("ShortID") for root in docs.values() for x in root.iter()}
     for txt in ("mediaIDs.txt", "structureIDs.txt"):
@@ -112,6 +115,7 @@ def author(dst):
         db.set_property(parent, "OverridePositioning", "bool", "True")
         db.set_virtual_voice(parent)
         db.set_attenuation_ref(parent, att)
+        set_output_bus(parent, wind_bus)
         ET.SubElement(parent, "ChildrenList").extend(children)
         ol = ET.SubElement(ET.SubElement(parent, "ObjectLists"), "ObjectList", Name="RTPC")
         for j, (prop, control, pts) in enumerate((
