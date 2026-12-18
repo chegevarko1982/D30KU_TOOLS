@@ -98,7 +98,7 @@
   "SimObjects/Airplanes/TU154M_NATIVE/common/sound/d30_e3_right_outside_starter.wav": "94c664c54996d7d806e1f84df1cd6337ec2f221224674ea3bc9cd04d055f04ba",
   "SimObjects/Airplanes/TU154M_NATIVE/common/sound/d30_gear_extend_inside.wav": "81bb8851fd162e539ce0832db7b8023d18a77cb7c757699871c968b55b6c7e14",
   "SimObjects/Airplanes/TU154M_NATIVE/common/sound/d30_gear_retract_inside.wav": "baf2e6bde83ea074f811309d6d45f0824c94b7105c3467c04e4d2a636bad71a9",
-  "SimObjects/Airplanes/TU154M_NATIVE/common/sound/sound.xml": "020c291ef16141a612048027814ffba03533bd70785854580abaa2b2937d43e2",
+  "SimObjects/Airplanes/TU154M_NATIVE/common/sound/sound.xml": "d12061a6e8925fe3365a6e97005f67112ab409b7f46d6034d86e199b24af6223",
   "SimObjects/Airplanes/TU154M_NATIVE/common/sound/t154_ce_inn_starter_cutout_l.wav": "91dc27ebc0690029940df06396c0055f7e5676f0acf32ab9d49796fdb67a5a63",
   "SimObjects/Airplanes/TU154M_NATIVE/common/sound/t154_ce_out_starter_cutout_l.wav": "1cd2d1956c3a6d4fdae4edac5301d1d0e25dc9ce736ff6e34f197f9700c9880f",
   "SimObjects/Airplanes/TU154M_NATIVE/common/sound/t154_e_error.wav": "40b469d453ac5b562cb967fcf84e3dd564af7c49335208d1f571e4539d39411b",
@@ -2041,5 +2041,5 @@
   "html_ui/TU154N/x/tu154_icon11.png": "12204cedf84682bf02945053b6467ad5e360ec78dd5d0d4a325951c4f33bc640",
   "html_ui/TU154N/x/tu154_prefs.txt": "11c8ca6e8b37b9f070073a8bc437a590c56417c1007f8aa0c29082922f9d5123",
   "html_ui/TU154N/x/version.txt": "0a9512fa715a433c79f77af48d8e97e4935f5acaad440d2733ffc1f4691c4f46",
-  "modules/d30ku_sound_bridge.wasm": "4dea06d9a1d8ea918911f3be5c6b6d6749df48fedbfb844b82e6cc1163e6c954"
+  "modules/d30ku_sound_bridge.wasm": "9f7aef23b7b16ebbe11039f982f3350243be5b39bea0651a85775c2cb14ee715"
 }

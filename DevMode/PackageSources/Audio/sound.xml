@@ -5,15 +5,15 @@
   </WwisePackages>
   <EngineSoundPresets>
     <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="1" Continuous="true" FadeOutType="1" FadeOutTime="0.25" ViewPoint="Inside">
-      <WwiseRTPC LocalVar="T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_MOTOR_AUX_TAS" Index="0" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="2" Continuous="true" FadeOutType="1" FadeOutTime="0.25" ViewPoint="Inside">
-      <WwiseRTPC LocalVar="T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_MOTOR_AUX_TAS" Index="0" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="NonCombustion" EngineIndex="3" Continuous="true" FadeOutType="1" FadeOutTime="0.25" ViewPoint="Inside">
-      <WwiseRTPC LocalVar="T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_howl_G" RTPCName="D30KU_MOTOR_AUX_HOWL_GAIN" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_MOTOR_AUX_TAS" Index="0" />
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="1" CustomSuffix="motor_intake" Continuous="true" ViewPoint="Outside" ConeHeading="0" FadeOutType="1" FadeOutTime="0.25">
@@ -21,77 +21,77 @@
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="1" CustomSuffix="motor_exhaust" Continuous="true" ViewPoint="Outside" ConeHeading="180" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="2" CustomSuffix="motor_intake" Continuous="true" ViewPoint="Outside" ConeHeading="0" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="2" CustomSuffix="motor_exhaust" Continuous="true" ViewPoint="Outside" ConeHeading="180" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="3" CustomSuffix="motor_intake" Continuous="true" ViewPoint="Outside" ConeHeading="0" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="3" CustomSuffix="motor_exhaust" Continuous="true" ViewPoint="Outside" ConeHeading="180" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
   </EngineSoundPresets>
   <EngineSoundTransitions>
     <Sound WwiseData="true" WwiseEvent="eng1_combustion_start_inside" StateFrom="Start" StateTo="On" EngineIndex="1" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng1_combustion_start_outside" StateFrom="Start" StateTo="On" EngineIndex="1" Continuous="false" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng1_shutdown_inside" StateFrom="On" StateTo="Off" EngineIndex="1" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng1_shutdown" StateFrom="On" StateTo="Off" EngineIndex="1" Continuous="false" FadeOutType="2" FadeOutTime="0.7" ViewPoint="Outside">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng2_combustion_start_inside" StateFrom="Start" StateTo="On" EngineIndex="2" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng2_combustion_start_outside" StateFrom="Start" StateTo="On" EngineIndex="2" Continuous="false" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng2_shutdown_inside" StateFrom="On" StateTo="Off" EngineIndex="2" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng2_shutdown" StateFrom="On" StateTo="Off" EngineIndex="2" Continuous="false" FadeOutType="2" FadeOutTime="0.7" ViewPoint="Outside">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng3_combustion_start_inside" StateFrom="Start" StateTo="On" EngineIndex="3" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng3_combustion_start_outside" StateFrom="Start" StateTo="On" EngineIndex="3" Continuous="false" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng3_shutdown_inside" StateFrom="On" StateTo="Off" EngineIndex="3" Continuous="false" ViewPoint="Inside" FadeOutType="2" FadeOutTime="0.7">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng3_shutdown" StateFrom="On" StateTo="Off" EngineIndex="3" Continuous="false" FadeOutType="2" FadeOutTime="0.7" ViewPoint="Outside">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
   </EngineSoundTransitions>
   <WindSounds>
@@ -189,8 +189,8 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_throttle_click" LocalVar="T154SND_throttle_click" Continuous="false" ViewPoint="Inside" PositionX="0.012" PositionY="-0.194" PositionZ="19.796">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_throttle_click" LocalVar="D30KU_SRC_T154SND_throttle_click" Continuous="false" ViewPoint="Inside" PositionX="0.012" PositionY="-0.194" PositionZ="19.796">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_ground_sound_04" FileName="t154_s_new_snds_tr_run" LocalVar="T154SND_tr_run_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -199,8 +199,8 @@
       </VolumeCurve>
       <Range LowerBound="0.5" UpperBound="1.5" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_trim_click" LocalVar="T154SND_trim_click" Continuous="false" ViewPoint="Inside" PositionX="0.055" PositionY="0.721" PositionZ="20.022">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_trim_click" LocalVar="D30KU_SRC_T154SND_trim_click" Continuous="false" ViewPoint="Inside" PositionX="0.055" PositionY="0.721" PositionZ="20.022">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_ground_sound_05" FileName="t154_s_new_snds_trimm" LocalVar="T154SND_trim_motor_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -223,87 +223,87 @@
       </VolumeCurve>
       <Range LowerBound="0.5" UpperBound="1.5" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_reo_1" LocalVar="T154SND_inverters_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-0.56" PositionY="0.38" PositionZ="20.13">
+    <Sound WwiseData="true" WwiseEvent="cal02_reo_1" LocalVar="D30KU_SRC_T154SND_inverters_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-0.56" PositionY="0.38" PositionZ="20.13">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_reo_2" LocalVar="T154SND_inverters_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="0.56" PositionY="0.38" PositionZ="20.13">
+    <Sound WwiseData="true" WwiseEvent="cal02_reo_2" LocalVar="D30KU_SRC_T154SND_inverters_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="0.56" PositionY="0.38" PositionZ="20.13">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cockpit_1" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-0.92" PositionY="-0.22" PositionZ="18.95">
+    <Sound WwiseData="true" WwiseEvent="cal02_cockpit_1" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-0.92" PositionY="-0.22" PositionZ="18.95">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cockpit_2" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="0.92" PositionY="-0.22" PositionZ="18.95">
+    <Sound WwiseData="true" WwiseEvent="cal02_cockpit_2" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="0.92" PositionY="-0.22" PositionZ="18.95">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cabin_01" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-1.1" PositionY="-0.28" PositionZ="-2.5">
+    <Sound WwiseData="true" WwiseEvent="cal02_cabin_01" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-1.1" PositionY="-0.28" PositionZ="-2.5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cabin_02" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-1.28" PositionY="1.29" PositionZ="12">
+    <Sound WwiseData="true" WwiseEvent="cal02_cabin_02" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-1.28" PositionY="1.29" PositionZ="12">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cabin_03" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-1.28" PositionY="1.29" PositionZ="5">
+    <Sound WwiseData="true" WwiseEvent="cal02_cabin_03" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-1.28" PositionY="1.29" PositionZ="5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cabin_04" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-1.28" PositionY="1.29" PositionZ="-2">
+    <Sound WwiseData="true" WwiseEvent="cal02_cabin_04" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-1.28" PositionY="1.29" PositionZ="-2">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cabin_05" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-1.28" PositionY="1.29" PositionZ="-8">
+    <Sound WwiseData="true" WwiseEvent="cal02_cabin_05" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-1.28" PositionY="1.29" PositionZ="-8">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cabin_06" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="1.1" PositionY="-0.28" PositionZ="-2.5">
+    <Sound WwiseData="true" WwiseEvent="cal02_cabin_06" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="1.1" PositionY="-0.28" PositionZ="-2.5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cabin_07" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="1.28" PositionY="1.29" PositionZ="12">
+    <Sound WwiseData="true" WwiseEvent="cal02_cabin_07" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="1.28" PositionY="1.29" PositionZ="12">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cabin_08" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="1.28" PositionY="1.29" PositionZ="5">
+    <Sound WwiseData="true" WwiseEvent="cal02_cabin_08" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="1.28" PositionY="1.29" PositionZ="5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cabin_09" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="1.28" PositionY="1.29" PositionZ="-2">
+    <Sound WwiseData="true" WwiseEvent="cal02_cabin_09" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="1.28" PositionY="1.29" PositionZ="-2">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_cabin_10" LocalVar="T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="1.28" PositionY="1.29" PositionZ="-8">
+    <Sound WwiseData="true" WwiseEvent="cal02_cabin_10" LocalVar="D30KU_SRC_T154SND_air_cond_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="1.28" PositionY="1.29" PositionZ="-8">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_air_cond_G" RTPCName="D30KU_CAL02_FLOW" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_instrument_sound_02" FileName="t154_s_acs_tik_tik" LocalVar="T154SND_clock_tick_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -314,15 +314,15 @@
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_f1" LocalVar="D30KU_E04_F1" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-0.36" PositionY="0.927" PositionZ="19.799">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_f2" LocalVar="D30KU_E04_F2" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="0.378" PositionY="0.943" PositionZ="19.78">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_f3" LocalVar="D30KU_E04_F3" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="0.556" PositionY="1.119" PositionZ="18.693">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_instrument_sound_04" FileName="t154_s_new_snds_eup53_l" LocalVar="T154SND_eup53_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -331,11 +331,11 @@
       </VolumeCurve>
       <Range LowerBound="0.5" UpperBound="1.5" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_fe_light" LocalVar="T154SND_fe_light" Continuous="false" ViewPoint="Inside" PositionX="0.747" PositionY="1.012" PositionZ="17.716">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_fe_light" LocalVar="D30KU_SRC_T154SND_fe_light" Continuous="false" ViewPoint="Inside" PositionX="0.747" PositionY="1.012" PositionZ="17.716">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_flap_lever" LocalVar="T154SND_flap_lever" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.969" PositionZ="19.994">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_flap_lever" LocalVar="D30KU_SRC_T154SND_flap_lever" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.969" PositionZ="19.994">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_instrument_sound_05" FileName="t154_s_lights_noise" LocalVar="T154SND_lights_noise_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
       <Range LowerBound="0.5" UpperBound="1.5" />
@@ -344,11 +344,11 @@
         <Point SimValue="1" Output="100" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_park_off" LocalVar="T154SND_park_off" Continuous="false" ViewPoint="Inside" PositionX="-0.734" PositionY="0.119" PositionZ="20.269">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_park_off" LocalVar="D30KU_SRC_T154SND_park_off" Continuous="false" ViewPoint="Inside" PositionX="-0.734" PositionY="0.119" PositionZ="20.269">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_park_on" LocalVar="T154SND_park_on" Continuous="false" ViewPoint="Inside" PositionX="-0.734" PositionY="0.119" PositionZ="20.269">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_park_on" LocalVar="D30KU_SRC_T154SND_park_on" Continuous="false" ViewPoint="Inside" PositionX="-0.734" PositionY="0.119" PositionZ="20.269">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_instrument_sound_10" FileName="t154_s_new_snds_seat_move" LocalVar="T154SND_seat_move" Continuous="false" ViewPoint="Inside">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -357,16 +357,16 @@
       </VolumeCurve>
     </Sound>
     <Sound WwiseData="true" WwiseEvent="elec05_bat_1" LocalVar="D30KU_E05_BAT_1" Continuous="false" ViewPoint="Inside" PositionX="1.1" PositionY="-0.85" PositionZ="-11.4">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="elec05_bat_2" LocalVar="D30KU_E05_BAT_2" Continuous="false" ViewPoint="Inside" PositionX="1.1" PositionY="-0.85" PositionZ="-11.4">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="elec03_bat_click" LocalVar="D30KU_E05_BAT_3" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="-0.95" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="elec05_bat_4" LocalVar="D30KU_E05_BAT_4" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="-0.95" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_instrument_sound_06" FileName="t154_s_noise" LocalVar="T154SND_spu_noise_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -375,9 +375,9 @@
       </VolumeCurve>
       <Range LowerBound="0.5" UpperBound="1.5" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="e04_agr" LocalVar="T154SND_gyro_agr72_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-0.299" PositionY="0.555" PositionZ="20.246">
+    <Sound WwiseData="true" WwiseEvent="e04_agr" LocalVar="D30KU_SRC_T154SND_gyro_agr72_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-0.299" PositionY="0.555" PositionZ="20.246">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_instrument_sound_12" FileName="t154_s_new_snds_table" LocalVar="T154SND_table" Continuous="false" ViewPoint="Inside">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -385,8 +385,8 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_knob_squeak" LocalVar="T154SND_knob_squeak" Continuous="false" ViewPoint="Inside" PositionX="0.747" PositionY="1.012" PositionZ="17.716">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_knob_squeak" LocalVar="D30KU_SRC_T154SND_knob_squeak" Continuous="false" ViewPoint="Inside" PositionX="0.747" PositionY="1.012" PositionZ="17.716">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_instrument_sound_09" FileName="t154_s_new_snds_yoke_up" LocalVar="T154SND_yoke_move" Continuous="false" ViewPoint="Inside">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -394,8 +394,8 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_rod" LocalVar="T154SND_rod" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_rod" LocalVar="D30KU_SRC_T154SND_rod" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_instrument_sound_09" FileName="t154_s_taws_rus_glideslope" LocalVar="T154SND_taws_rus_glideslope" Continuous="false" ViewPoint="Inside">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -446,11 +446,11 @@
         <Point SimValue="1" Output="100" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="apu_inside_rpm" PositionX="0" PositionY="0" PositionZ="-19.5" LocalVar="T154SND_apu_int_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.5">
+    <Sound WwiseData="true" WwiseEvent="apu_inside_rpm" PositionX="0" PositionY="0" PositionZ="-19.5" LocalVar="D30KU_SRC_T154SND_apu_int_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new" RTPCName="D30KU_APU_RPM" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154X_sim_custom_gauges_eng_apu_rpm_new" RTPCName="D30KU_APU_RPM" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
       <WwiseRTPC LocalVar="D30KU_APU_CYCLE_MIX" RTPCName="D30KU_APU_CYCLE_MIX" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_11" FileName="t154_s_new_snds_door_unlock_l" LocalVar="T154SND_door_unlock" Continuous="false">
@@ -486,8 +486,8 @@
       <WwiseRTPC SimVar="TURB ENG N1" Units="percent" RTPCName="D30KU_MOTOR_AUX_N1_3" Index="3" />
       <WwiseRTPC SimVar="TURB ENG REVERSE NOZZLE PERCENT" RTPCName="D30KU_CAL02_REVERSE_1" Units="percent" Index="1" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="starter_cutout_outside" LocalVar="T154SND_starter_cutout_ext" Continuous="false" ViewPoint="Outside" PositionX="0.0" PositionY="0.5" PositionZ="-14.5">
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+    <Sound WwiseData="true" WwiseEvent="starter_cutout_outside" LocalVar="D30KU_SRC_T154SND_starter_cutout_ext" Continuous="false" ViewPoint="Outside" PositionX="0.0" PositionY="0.5" PositionZ="-14.5">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_10" FileName="t154_s_new_snds_door_lock_l" LocalVar="T154SND_door_lock" Continuous="false">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -515,23 +515,23 @@
       <WwiseRTPC LocalVar="D30KU_GPU_LOAD" RTPCName="D30KU_GPU_LOAD" />
       <WwiseRTPC LocalVar="D30KU_GPU_DIP" RTPCName="D30KU_GPU_DIP" />
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="gpu_v4_ramp_up_inside" LocalVar="D30KU_GPU_RAMP_UP_TRIG" Continuous="false" ViewPoint="Inside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
       <WwiseRTPC LocalVar="D30KU_GPU_RAMP_UP_GAIN" RTPCName="D30KU_GPU_RAMP_UP_GAIN" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="gpu_v4_ramp_down_inside" LocalVar="D30KU_GPU_RAMP_DN_TRIG" Continuous="false" ViewPoint="Inside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
       <WwiseRTPC LocalVar="D30KU_GPU_RAMP_DN_GAIN" RTPCName="D30KU_GPU_RAMP_DN_GAIN" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="gpu_v4_outside" LocalVar="D30KU_GPU_ACTIVE" Continuous="true" ViewPoint="Outside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22" FadeOutType="1" FadeOutTime="1.5">
@@ -541,23 +541,23 @@
       <WwiseRTPC LocalVar="D30KU_GPU_LOAD" RTPCName="D30KU_GPU_LOAD" />
       <WwiseRTPC LocalVar="D30KU_GPU_DIP" RTPCName="D30KU_GPU_DIP" />
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="gpu_v4_ramp_up_outside" LocalVar="D30KU_GPU_RAMP_UP_TRIG" Continuous="false" ViewPoint="Outside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22">
       <Range LowerBound="0.5" UpperBound="1.5" />
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_GPU_RAMP_UP_GAIN" RTPCName="D30KU_GPU_RAMP_UP_GAIN" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="gpu_v4_ramp_down_outside" LocalVar="D30KU_GPU_RAMP_DN_TRIG" Continuous="false" ViewPoint="Outside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22">
       <Range LowerBound="0.5" UpperBound="1.5" />
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_GPU_RAMP_DN_GAIN" RTPCName="D30KU_GPU_RAMP_DN_GAIN" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="starter_cutout_inside" LocalVar="T154SND_starter_cutout_int" Continuous="false" ViewPoint="Inside" PositionX="0.0" PositionY="0.5" PositionZ="-14.5">
+    <Sound WwiseData="true" WwiseEvent="starter_cutout_inside" LocalVar="D30KU_SRC_T154SND_starter_cutout_int" Continuous="false" ViewPoint="Inside" PositionX="0.0" PositionY="0.5" PositionZ="-14.5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_10" FileName="t154_s_taws_rus_terrain" LocalVar="T154SND_taws_rus_terrain" Continuous="false" ViewPoint="Inside">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -583,7 +583,7 @@
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="40" UpperBound="2000" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_WINDOW_TAS" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_rain_sound_03" FileName="t154_s_new_snds_rain_outside_l" SimVar="AMBIENT PRECIP RATE" Units="millimeters of water" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -600,14 +600,14 @@
         <Point SimValue="150" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="e04_vu_run" LocalVar="T154SND_vu6_run_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="0" PositionY="-0.85" PositionZ="18.85">
+    <Sound WwiseData="true" WwiseEvent="e04_vu_run" LocalVar="D30KU_SRC_T154SND_vu6_run_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="0" PositionY="-0.85" PositionZ="18.85">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="e04_vu_start" LocalVar="T154SND_vu6_start" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="-0.85" PositionZ="18.85">
+    <Sound WwiseData="true" WwiseEvent="e04_vu_start" LocalVar="D30KU_SRC_T154SND_vu6_start" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="-0.85" PositionZ="18.85">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_rain_sound_09" FileName="t154_s_new_snds_window_close" LocalVar="T154SND_window_close" Continuous="false">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -655,38 +655,38 @@
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_low" LocalVar="D30KU_E04_LOW" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="0" PositionY="-0.52" PositionZ="18.85">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_ELEC03_AGE" RTPCName="D30KU_ELEC03_AGE" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_v1" LocalVar="D30KU_E04_LOW" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-0.65" PositionY="-1.0" PositionZ="18.6">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_ELEC03_AGE" RTPCName="D30KU_ELEC03_AGE" />
       <WwiseRTPC LocalVar="D30KU_E04_V1_GAIN" RTPCName="D30KU_E04_V1_GAIN" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_v2" LocalVar="D30KU_E04_LOW" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="0.65" PositionY="-0.95" PositionZ="19.1">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_ELEC03_AGE" RTPCName="D30KU_ELEC03_AGE" />
       <WwiseRTPC LocalVar="D30KU_E04_V2_GAIN" RTPCName="D30KU_E04_V2_GAIN" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_r1_on" LocalVar="D30KU_E04_R1_ON" Continuous="false" ViewPoint="Inside" PositionX="-1.07" PositionY="0.106" PositionZ="19.011">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_r1_off" LocalVar="D30KU_E04_R1_OFF" Continuous="false" ViewPoint="Inside" PositionX="-1.07" PositionY="0.106" PositionZ="19.011">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_r2_on" LocalVar="D30KU_E04_R2_ON" Continuous="false" ViewPoint="Inside" PositionX="1.015" PositionY="0.106" PositionZ="19.011">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_r2_off" LocalVar="D30KU_E04_R2_OFF" Continuous="false" ViewPoint="Inside" PositionX="1.015" PositionY="0.106" PositionZ="19.011">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_rr_on" LocalVar="D30KU_E04_RR_ON" Continuous="false" ViewPoint="Inside" PositionX="-1.07" PositionY="0.14" PositionZ="18.9">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="e04_rr_off" LocalVar="D30KU_E04_RR_OFF" Continuous="false" ViewPoint="Inside" PositionX="-1.07" PositionY="0.14" PositionZ="18.9">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_rattle_sound_03" FileName="t154_s_new_snds_dlt1" LocalVar="T154SND_dlt1_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -695,31 +695,31 @@
       </VolumeCurve>
       <Range LowerBound="0.5" UpperBound="1.5" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="elec03_po_run_lp" LocalVar="T154SND_po_run_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.18" PositionX="0" PositionY="-0.55" PositionZ="15.4">
+    <Sound WwiseData="true" WwiseEvent="elec03_po_run_lp" LocalVar="D30KU_SRC_T154SND_po_run_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.18" PositionX="0" PositionY="-0.55" PositionZ="15.4">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="e04_reserve" LocalVar="T154SND_inverters_res_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-0.69" PositionY="-1.0" PositionZ="18.42">
+    <Sound WwiseData="true" WwiseEvent="e04_reserve" LocalVar="D30KU_SRC_T154SND_inverters_res_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25" PositionX="-0.69" PositionY="-1.0" PositionZ="18.42">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="elec03_pts_run_lp" LocalVar="T154SND_pts_run_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.18" PositionX="0" PositionY="-0.55" PositionZ="13.4">
+    <Sound WwiseData="true" WwiseEvent="elec03_pts_run_lp" LocalVar="D30KU_SRC_T154SND_pts_run_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.18" PositionX="0" PositionY="-0.55" PositionZ="13.4">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="elec03_po_start" LocalVar="T154SND_po_start" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="-0.55" PositionZ="15.4">
+    <Sound WwiseData="true" WwiseEvent="elec03_po_start" LocalVar="D30KU_SRC_T154SND_po_start" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="-0.55" PositionZ="15.4">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="elec03_po_stop" LocalVar="T154SND_po_stop" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="-0.55" PositionZ="15.4">
+    <Sound WwiseData="true" WwiseEvent="elec03_po_stop" LocalVar="D30KU_SRC_T154SND_po_stop" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="-0.55" PositionZ="15.4">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="elec03_pts_start" LocalVar="T154SND_pts_start" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="-0.55" PositionZ="13.4">
+    <Sound WwiseData="true" WwiseEvent="elec03_pts_start" LocalVar="D30KU_SRC_T154SND_pts_start" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="-0.55" PositionZ="13.4">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_rattle_sound_07" FileName="t154_s_taws_rus_terrain_ahead" LocalVar="T154SND_taws_rus_terrain_ahead" Continuous="false" ViewPoint="Inside">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -757,8 +757,8 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_absu_dn" LocalVar="T154SND_absu_dn" Continuous="false" ViewPoint="Inside" PositionX="-0.146" PositionY="0.012" PositionZ="19.585">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_absu_dn" LocalVar="D30KU_SRC_T154SND_absu_dn" Continuous="false" ViewPoint="Inside" PositionX="-0.146" PositionY="0.012" PositionZ="19.585">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_sound_01" FileName="t154_s_new_snds_arm406" LocalVar="T154SND_elt_arm_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
       <VolumeCurve LocalVar="T154SND_master_cut">
@@ -767,673 +767,673 @@
       </VolumeCurve>
       <Range LowerBound="0.5" UpperBound="1.5" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_absu_up" LocalVar="T154SND_absu_up" Continuous="false" ViewPoint="Inside" PositionX="-0.146" PositionY="0.012" PositionZ="19.585">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_absu_up" LocalVar="D30KU_SRC_T154SND_absu_up" Continuous="false" ViewPoint="Inside" PositionX="-0.146" PositionY="0.012" PositionZ="19.585">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_nvu_push" LocalVar="T154SND_nvu_push" Continuous="false" ViewPoint="Inside" PositionX="0.139" PositionY="0.024" PositionZ="19.626">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_nvu_push" LocalVar="D30KU_SRC_T154SND_nvu_push" Continuous="false" ViewPoint="Inside" PositionX="0.139" PositionY="0.024" PositionZ="19.626">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_btn_plastic" LocalVar="T154SND_btn_plastic" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_btn_plastic" LocalVar="D30KU_SRC_T154SND_btn_plastic" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_nvu_release" LocalVar="T154SND_nvu_release" Continuous="false" ViewPoint="Inside" PositionX="0.139" PositionY="0.024" PositionZ="19.626">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_nvu_release" LocalVar="D30KU_SRC_T154SND_nvu_release" Continuous="false" ViewPoint="Inside" PositionX="0.139" PositionY="0.024" PositionZ="19.626">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel_small_g" LocalVar="T154SND_btn_small" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel_small_g" LocalVar="D30KU_SRC_T154SND_btn_small" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel07_d30ku_cap_legacy" LocalVar="D30KU_CAP_LEGACY" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel_cap_open_motion" LocalVar="D30KU_CAP_OPEN_MOTION" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel_cap_open_stop" LocalVar="D30KU_CAP_OPEN_STOP" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel_cap_close_motion" LocalVar="D30KU_CAP_CLOSE_MOTION" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel_cap_close_stop" LocalVar="D30KU_CAP_CLOSE_STOP" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel_toggle" LocalVar="D30KU_P08_UNMATCHED" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_000" LocalVar="D30KU_E07_1BA7774736F3" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a1525">
       <Requires LocalVar="D30KU_E07_1BA7774736F3"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_001" LocalVar="D30KU_E07_D27C53504C00" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a1522">
       <Requires LocalVar="D30KU_E07_D27C53504C00"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_002" LocalVar="D30KU_PANEL06_METAL_339E67845644" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a0675">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_003" LocalVar="D30KU_PANEL06_METAL_E28FCD40580B" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2687">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_004" LocalVar="D30KU_E07_F9D84095B2FC" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a0711">
       <Requires LocalVar="D30KU_E07_F9D84095B2FC"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_005" LocalVar="D30KU_E07_4085C0C82126" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a0708">
       <Requires LocalVar="D30KU_E07_4085C0C82126"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_006" LocalVar="D30KU_PANEL06_METAL_63E27BD383D3" Continuous="false" ViewPoint="Inside" NodeName="T154G_ppn13_absu_test_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_007" LocalVar="D30KU_PANEL06_METAL_972D19233651" Continuous="false" ViewPoint="Inside" NodeName="T154G_ppn13_sbk_test_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_008" LocalVar="D30KU_PANEL06_METAL_DAED5DB9BA8B" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0605">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_009" LocalVar="D30KU_PANEL06_METAL_5DC71E7EB452" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0620">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_010" LocalVar="D30KU_E07_297C5E7F4333" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0584">
       <Requires LocalVar="D30KU_E07_297C5E7F4333"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_011" LocalVar="D30KU_PANEL06_METAL_D41B45BBBB34" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0596">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_012" LocalVar="D30KU_E07_742949DE2CB0" Continuous="false" ViewPoint="Inside" NodeName="T154G_emerg_decompress_sw">
       <Requires LocalVar="D30KU_E07_742949DE2CB0"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_013" LocalVar="D30KU_E07_A7C29BE24B98" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0692">
       <Requires LocalVar="D30KU_E07_A7C29BE24B98"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_014" LocalVar="D30KU_E07_305ABAB62F9F" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0695">
       <Requires LocalVar="D30KU_E07_305ABAB62F9F"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_015" LocalVar="D30KU_E07_8C6A73C86212" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0698">
       <Requires LocalVar="D30KU_E07_8C6A73C86212"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_016" LocalVar="D30KU_E07_7385A282C743" Continuous="false" ViewPoint="Inside" NodeName="T154G_heat_close_sw">
       <Requires LocalVar="D30KU_E07_7385A282C743"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_017" LocalVar="D30KU_PANEL06_METAL_5DBB7A50B89F" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0635">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_018" LocalVar="D30KU_E07_35441B6BC4A2" Continuous="false" ViewPoint="Inside" NodeName="T154G_psvp_left_on_sw">
       <Requires LocalVar="D30KU_E07_35441B6BC4A2"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_019" LocalVar="D30KU_E07_5B26381B05CC" Continuous="false" ViewPoint="Inside" NodeName="T154G_psvp_right_on_sw">
       <Requires LocalVar="D30KU_E07_5B26381B05CC"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_020" LocalVar="D30KU_PANEL06_METAL_6521ACE26313" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0644">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_021" LocalVar="D30KU_PANEL06_METAL_744317CCCD4A" Continuous="false" ViewPoint="Inside" NodeName="C_ce_cockpit_1_RUS_a1919">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_022" LocalVar="D30KU_PANEL06_METAL_47CA81F2C3D1" Continuous="false" ViewPoint="Inside" NodeName="C_ce_cockpit_1_RUS_a1916">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_023" LocalVar="D30KU_PANEL06_METAL_EEF2AA6661CF" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2258">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_024" LocalVar="D30KU_PANEL06_METAL_F7242209AAEA" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2285">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_025" LocalVar="D30KU_PANEL06_METAL_D4F4D6B8A67C" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2282">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_026" LocalVar="D30KU_PANEL06_METAL_4094F352F01A" Continuous="false" ViewPoint="Inside" NodeName="T154G_absu_smooth_on_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_027" LocalVar="D30KU_PANEL06_METAL_1CE5ADC820C4" Continuous="false" ViewPoint="Inside" PositionX="0.175339" PositionY="0.064161" PositionZ="19.885246">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_028" LocalVar="D30KU_PANEL06_METAL_3AC0590A5F5A" Continuous="false" ViewPoint="Inside" NodeName="C_ce_cockpit_1_RUS_a1929">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_029" LocalVar="D30KU_PANEL06_METAL_759857BB1BAA" Continuous="false" ViewPoint="Inside" NodeName="C_ce_cockpit_1_RUS_a2412">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_030" LocalVar="D30KU_PANEL06_METAL_E10D1C85FF3A" Continuous="false" ViewPoint="Inside" NodeName="C_ce_cockpit_1_RUS_a1932">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_031" LocalVar="D30KU_E07_C5D882AEADB3" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0191">
       <Requires LocalVar="D30KU_E07_C5D882AEADB3"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_032" LocalVar="D30KU_E07_05A9BB073A43" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0194">
       <Requires LocalVar="D30KU_E07_05A9BB073A43"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_033" LocalVar="D30KU_E07_4E23C59E38DC" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0197">
       <Requires LocalVar="D30KU_E07_4E23C59E38DC"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_034" LocalVar="D30KU_E07_686251774A55" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0188">
       <Requires LocalVar="D30KU_E07_686251774A55"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_035" LocalVar="D30KU_E07_CAF1BA9E3FB4" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0200">
       <Requires LocalVar="D30KU_E07_CAF1BA9E3FB4"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_036" LocalVar="D30KU_E07_F4BDA23A53BE" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0314">
       <Requires LocalVar="D30KU_E07_F4BDA23A53BE"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_037" LocalVar="D30KU_E07_C99BF614687D" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0317">
       <Requires LocalVar="D30KU_E07_C99BF614687D"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_038" LocalVar="D30KU_E07_439C7204E914" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0758">
       <Requires LocalVar="D30KU_E07_439C7204E914"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_039" LocalVar="D30KU_E07_CC3648CB67B2" Continuous="false" ViewPoint="Inside" NodeName="T154G_fire_buzzer_sw">
       <Requires LocalVar="D30KU_E07_CC3648CB67B2"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_040" LocalVar="D30KU_E07_B1A5AC1B99E4" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0162">
       <Requires LocalVar="D30KU_E07_B1A5AC1B99E4"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_041" LocalVar="D30KU_E07_466A264A81FE" Continuous="false" ViewPoint="Inside" NodeName="T154G_hydro_circuit_auto_man_sw">
       <Requires LocalVar="D30KU_E07_466A264A81FE"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_042" LocalVar="D30KU_E07_5541ACCE3E99" Continuous="false" ViewPoint="Inside" NodeName="T154G_hydro_long_control_sw">
       <Requires LocalVar="D30KU_E07_5541ACCE3E99"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_043" LocalVar="D30KU_E07_0195D6FE6593" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0118">
       <Requires LocalVar="D30KU_E07_0195D6FE6593"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_044" LocalVar="D30KU_E07_5F841E60B789" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0127">
       <Requires LocalVar="D30KU_E07_5F841E60B789"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_045" LocalVar="D30KU_E07_F7A083D178A4" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0136">
       <Requires LocalVar="D30KU_E07_F7A083D178A4"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_046" LocalVar="D30KU_E07_66657ED5B670" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0121">
       <Requires LocalVar="D30KU_E07_66657ED5B670"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_047" LocalVar="D30KU_E07_2A5293107907" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0124">
       <Requires LocalVar="D30KU_E07_2A5293107907"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_048" LocalVar="D30KU_E07_A8D32F571702" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0139">
       <Requires LocalVar="D30KU_E07_A8D32F571702"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_049" LocalVar="D30KU_E07_3CC560FE5F67" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0115">
       <Requires LocalVar="D30KU_E07_3CC560FE5F67"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_050" LocalVar="D30KU_E07_ED1466BABBF2" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0130">
       <Requires LocalVar="D30KU_E07_ED1466BABBF2"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_051" LocalVar="D30KU_E07_535F4ABC5C27" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0133">
       <Requires LocalVar="D30KU_E07_535F4ABC5C27"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_052" LocalVar="D30KU_E07_A06548AB5ED8" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0787">
       <Requires LocalVar="D30KU_E07_A06548AB5ED8"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_053" LocalVar="D30KU_E07_B1EDB1EEFDA0" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0817">
       <Requires LocalVar="D30KU_E07_B1EDB1EEFDA0"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_054" LocalVar="D30KU_E07_9E2E786640D1" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0820">
       <Requires LocalVar="D30KU_E07_9E2E786640D1"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_055" LocalVar="D30KU_E07_2FF70A9E7920" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0823">
       <Requires LocalVar="D30KU_E07_2FF70A9E7920"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_056" LocalVar="D30KU_E07_3D7950965487" Continuous="false" ViewPoint="Inside" NodeName="T154G_sard_disable_sw">
       <Requires LocalVar="D30KU_E07_3D7950965487"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_057" LocalVar="D30KU_E07_C5CFF33341C7" Continuous="false" ViewPoint="Inside" PositionX="0.770436" PositionY="0.997105" PositionZ="17.906352">
       <Requires LocalVar="D30KU_E07_C5CFF33341C7"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_058" LocalVar="D30KU_E07_E36191411C6B" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0716">
       <Requires LocalVar="D30KU_E07_E36191411C6B"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_059" LocalVar="D30KU_E07_94D2FBC6C94A" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0725">
       <Requires LocalVar="D30KU_E07_94D2FBC6C94A"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_060" LocalVar="D30KU_E07_0A3B2DF4AA2F" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0713">
       <Requires LocalVar="D30KU_E07_0A3B2DF4AA2F"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_061" LocalVar="D30KU_E07_E0F2E08A7BC9" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0779">
       <Requires LocalVar="D30KU_E07_E0F2E08A7BC9"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_062" LocalVar="D30KU_E07_4E8D9769E039" Continuous="false" ViewPoint="Inside" NodeName="T154G_fire_valve_1_sw">
       <Requires LocalVar="D30KU_E07_4E8D9769E039"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_063" LocalVar="D30KU_E07_FEF0D1C6EB11" Continuous="false" ViewPoint="Inside" NodeName="T154G_fire_valve_2_sw">
       <Requires LocalVar="D30KU_E07_FEF0D1C6EB11"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_064" LocalVar="D30KU_E07_D240F42907F1" Continuous="false" ViewPoint="Inside" NodeName="T154G_fire_valve_3_sw">
       <Requires LocalVar="D30KU_E07_D240F42907F1"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_065" LocalVar="D30KU_E07_F560D89794A4" Continuous="false" ViewPoint="Inside" PositionX="0.861900" PositionY="0.488808" PositionZ="18.169795">
       <Requires LocalVar="D30KU_E07_F560D89794A4"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_066" LocalVar="D30KU_E07_6A645A968CA3" Continuous="false" ViewPoint="Inside" NodeName="T154G_fuel_flow_on_sw">
       <Requires LocalVar="D30KU_E07_6A645A968CA3"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_069" LocalVar="D30KU_E07_F528C165626C" Continuous="false" ViewPoint="Inside" PositionX="0.861900" PositionY="0.488808" PositionZ="18.071604">
       <Requires LocalVar="D30KU_E07_F528C165626C"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_070" LocalVar="D30KU_E07_94719F9CB8EB" Continuous="false" ViewPoint="Inside" NodeName="T154G_fuel_porc_sw">
       <Requires LocalVar="D30KU_E07_94719F9CB8EB"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_071" LocalVar="D30KU_E07_43C4E84A5153" Continuous="false" ViewPoint="Inside" NodeName="T154G_fuel_trans_sw">
       <Requires LocalVar="D30KU_E07_43C4E84A5153"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_072" LocalVar="D30KU_E07_A58B2D824CB3" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0461">
       <Requires LocalVar="D30KU_E07_A58B2D824CB3"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_073" LocalVar="D30KU_E07_829D2E3743C0" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0464">
       <Requires LocalVar="D30KU_E07_829D2E3743C0"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_074" LocalVar="D30KU_E07_9C11EF1B7855" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0467">
       <Requires LocalVar="D30KU_E07_9C11EF1B7855"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_075" LocalVar="D30KU_E07_D938ABCC5606" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0470">
       <Requires LocalVar="D30KU_E07_D938ABCC5606"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_076" LocalVar="D30KU_E07_DCB042748009" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0446">
       <Requires LocalVar="D30KU_E07_DCB042748009"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_077" LocalVar="D30KU_E07_AC584516EFD5" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0449">
       <Requires LocalVar="D30KU_E07_AC584516EFD5"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_078" LocalVar="D30KU_E07_82253BCD6306" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0452">
       <Requires LocalVar="D30KU_E07_82253BCD6306"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_079" LocalVar="D30KU_E07_4FCC96C57A1F" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0455">
       <Requires LocalVar="D30KU_E07_4FCC96C57A1F"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_080" LocalVar="D30KU_E07_608BD3C7E72E" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0458">
       <Requires LocalVar="D30KU_E07_608BD3C7E72E"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_081" LocalVar="D30KU_E07_493CBDDB2700" Continuous="false" ViewPoint="Inside" PositionX="-0.208053" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_493CBDDB2700"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_082" LocalVar="D30KU_E07_53BE3A33A6AB" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2189">
       <Requires LocalVar="D30KU_E07_53BE3A33A6AB"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_083" LocalVar="D30KU_E07_C48F3494B9C4" Continuous="false" ViewPoint="Inside" PositionX="-0.325104" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_C48F3494B9C4"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_084" LocalVar="D30KU_E07_0E55BF905927" Continuous="false" ViewPoint="Inside" PositionX="-0.095331" PositionY="1.149946" PositionZ="19.409067">
       <Requires LocalVar="D30KU_E07_0E55BF905927"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_085" LocalVar="D30KU_E07_8172C99F8A16" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2104">
       <Requires LocalVar="D30KU_E07_8172C99F8A16"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_086" LocalVar="D30KU_E07_987F08F63DE7" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2107">
       <Requires LocalVar="D30KU_E07_987F08F63DE7"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_087" LocalVar="D30KU_E07_6107B0254BE8" Continuous="false" ViewPoint="Inside" PositionX="0.211952" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_6107B0254BE8"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_088" LocalVar="D30KU_E07_5BFBF22221DB" Continuous="false" ViewPoint="Inside" PositionX="0.235344" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_5BFBF22221DB"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_089" LocalVar="D30KU_E07_059FD3F28359" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2158">
       <Requires LocalVar="D30KU_E07_059FD3F28359"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_090" LocalVar="D30KU_E07_40BD4CE75578" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2155">
       <Requires LocalVar="D30KU_E07_40BD4CE75578"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_091" LocalVar="D30KU_E07_971AE55D4B8B" Continuous="false" ViewPoint="Inside" PositionX="-0.237198" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_971AE55D4B8B"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_092" LocalVar="D30KU_E07_F818923934C0" Continuous="false" ViewPoint="Inside" PositionX="0.328652" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_F818923934C0"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_093" LocalVar="D30KU_E07_A84150581CBE" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a0744">
       <Requires LocalVar="D30KU_E07_A84150581CBE"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_094" LocalVar="D30KU_E07_9BB3D20E770C" Continuous="false" ViewPoint="Inside" NodeName="T154G_mgv_contr_sw">
       <Requires LocalVar="D30KU_E07_9BB3D20E770C"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_095" LocalVar="D30KU_E07_43984CF3B2BF" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2134">
       <Requires LocalVar="D30KU_E07_43984CF3B2BF"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_096" LocalVar="D30KU_E07_6926F31F11CE" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2137">
       <Requires LocalVar="D30KU_E07_6926F31F11CE"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_097" LocalVar="D30KU_E07_D81D79E045FF" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2161">
       <Requires LocalVar="D30KU_E07_D81D79E045FF"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_098" LocalVar="D30KU_PANEL06_METAL_FE1D5BD5C637" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2179">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_099" LocalVar="D30KU_PANEL06_METAL_14C92CC20462" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2182">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_100" LocalVar="D30KU_PANEL06_METAL_94A5A53A204E" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2185">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_101" LocalVar="D30KU_E07_979C5817F4C7" Continuous="false" ViewPoint="Inside" PositionX="-0.027803" PositionY="1.149954" PositionZ="19.409060">
       <Requires LocalVar="D30KU_E07_979C5817F4C7"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_102" LocalVar="D30KU_E07_42726F73BF5A" Continuous="false" ViewPoint="Inside" PositionX="-0.004941" PositionY="1.149946" PositionZ="19.409071">
       <Requires LocalVar="D30KU_E07_42726F73BF5A"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_103" LocalVar="D30KU_E07_E5720EAB0E74" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2110">
       <Requires LocalVar="D30KU_E07_E5720EAB0E74"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_104" LocalVar="D30KU_E07_26DD66E8076C" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2113">
       <Requires LocalVar="D30KU_E07_26DD66E8076C"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_107" LocalVar="D30KU_E07_8BD4A3ADE977" Continuous="false" ViewPoint="Inside" PositionX="-0.061306" PositionY="1.149945" PositionZ="19.409070">
       <Requires LocalVar="D30KU_E07_8BD4A3ADE977"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_108" LocalVar="D30KU_E07_9ECB904005A7" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2147">
       <Requires LocalVar="D30KU_E07_9ECB904005A7"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_109" LocalVar="D30KU_E07_D0FD028BD356" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2151">
       <Requires LocalVar="D30KU_E07_D0FD028BD356"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_110" LocalVar="D30KU_E07_1463DC740F99" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2143">
       <Requires LocalVar="D30KU_E07_1463DC740F99"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_111" LocalVar="D30KU_E07_47D5D828A3D3" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2140">
       <Requires LocalVar="D30KU_E07_47D5D828A3D3"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_112" LocalVar="D30KU_E07_6ED351F8F93E" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2128">
       <Requires LocalVar="D30KU_E07_6ED351F8F93E"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_113" LocalVar="D30KU_E07_90E60B2F620E" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2131">
       <Requires LocalVar="D30KU_E07_90E60B2F620E"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_114" LocalVar="D30KU_E07_87EF9BC89E3D" Continuous="false" ViewPoint="Inside" PositionX="0.305550" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_87EF9BC89E3D"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_115" LocalVar="D30KU_E07_B23BA1FF6B00" Continuous="false" ViewPoint="Inside" PositionX="0.282844" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_B23BA1FF6B00"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_116" LocalVar="D30KU_E07_F465ADF2EEEE" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a0361">
       <Requires LocalVar="D30KU_E07_F465ADF2EEEE"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_117" LocalVar="D30KU_E07_38638E9681B5" Continuous="false" ViewPoint="Inside" PositionX="0.165444" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_38638E9681B5"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_118" LocalVar="D30KU_E07_A1B3762B4DF0" Continuous="false" ViewPoint="Inside" PositionX="0.189155" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_A1B3762B4DF0"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_119" LocalVar="D30KU_E07_32872106FDA4" Continuous="false" ViewPoint="Inside" PositionX="0.094856" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_32872106FDA4"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_120" LocalVar="D30KU_E07_53B8C067480F" Continuous="false" ViewPoint="Inside" PositionX="0.149891" PositionY="1.041953" PositionZ="19.509315">
       <Requires LocalVar="D30KU_E07_53B8C067480F"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_121" LocalVar="D30KU_E07_7FD0B8D57D70" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a1090">
       <Requires LocalVar="D30KU_E07_7FD0B8D57D70"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_122" LocalVar="D30KU_E07_511401888FE0" Continuous="false" ViewPoint="Inside" PositionX="0.218354" PositionY="1.030645" PositionZ="19.530259">
       <Requires LocalVar="D30KU_E07_511401888FE0"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_123" LocalVar="D30KU_E07_3DCB9A8551E7" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2072">
       <Requires LocalVar="D30KU_E07_3DCB9A8551E7"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_124" LocalVar="D30KU_E07_57E7F8F89EC9" Continuous="false" ViewPoint="Inside" PositionX="0.063545" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_57E7F8F89EC9"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_125" LocalVar="D30KU_E07_5ED1F25C5DB8" Continuous="false" ViewPoint="Inside" PositionX="-0.318588" PositionY="1.127976" PositionZ="19.446782">
       <Requires LocalVar="D30KU_E07_5ED1F25C5DB8"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_126" LocalVar="D30KU_E07_D79B936552AF" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2196">
       <Requires LocalVar="D30KU_E07_D79B936552AF"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_127" LocalVar="D30KU_E07_BB9C22A4E73E" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2199">
       <Requires LocalVar="D30KU_E07_BB9C22A4E73E"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_128" LocalVar="D30KU_E07_D1B99E62C2C0" Continuous="false" ViewPoint="Inside" PositionX="-0.269852" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_D1B99E62C2C0"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_129" LocalVar="D30KU_E07_44232046E50E" Continuous="false" ViewPoint="Inside" PositionX="-0.351501" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_44232046E50E"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_130" LocalVar="D30KU_E07_DA797C5B18A2" Continuous="false" ViewPoint="Inside" PositionX="0.351898" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_DA797C5B18A2"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_131" LocalVar="D30KU_E07_DAD89675F8C0" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a0415">
       <Requires LocalVar="D30KU_E07_DAD89675F8C0"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_132" LocalVar="D30KU_E07_657ADF63C581" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a0351">
       <Requires LocalVar="D30KU_E07_657ADF63C581"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_133" LocalVar="D30KU_E07_9407E89A7917" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2193">
       <Requires LocalVar="D30KU_E07_9407E89A7917"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_134" LocalVar="D30KU_E07_13863EB82870" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0100">
       <Requires LocalVar="D30KU_E07_13863EB82870"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_137" LocalVar="D30KU_E07_977EE07E3314" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2309">
       <Requires LocalVar="D30KU_E07_977EE07E3314"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_138" LocalVar="D30KU_E07_EF34ED7924A5" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2176">
       <Requires LocalVar="D30KU_E07_EF34ED7924A5"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_139" LocalVar="D30KU_E07_4B0573C884FA" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2312">
       <Requires LocalVar="D30KU_E07_4B0573C884FA"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_140" LocalVar="D30KU_PANEL06_METAL_111D8585C50F" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a0342">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel_sleeve_c" LocalVar="D30KU_E07_AAF6BE5FD8A0" Continuous="false" ViewPoint="Inside" PositionX="0.861900" PositionY="0.488808" PositionZ="18.214305">
       <Requires LocalVar="D30KU_E07_AAF6BE5FD8A0"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_068" LocalVar="D30KU_E07_597F0A165D0D" Continuous="false" ViewPoint="Inside" PositionX="0.861900" PositionY="0.488808" PositionZ="18.106150">
       <Requires LocalVar="D30KU_E07_597F0A165D0D"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_105" LocalVar="D30KU_E07_EEEDF6ED815D" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2116">
       <Requires LocalVar="D30KU_E07_EEEDF6ED815D"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_106" LocalVar="D30KU_E07_5DFC27DA30CA" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2119">
       <Requires LocalVar="D30KU_E07_5DFC27DA30CA"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_135" LocalVar="D30KU_E07_D856C2D3B9C5" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2122">
       <Requires LocalVar="D30KU_E07_D856C2D3B9C5"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_136" LocalVar="D30KU_E07_B4C5CE7B3825" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2125">
       <Requires LocalVar="D30KU_E07_B4C5CE7B3825"><Range LowerBound="1.5" /></Requires>
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel05_metal2" LocalVar="D30KU_PANEL06_METAL2_FALLBACK" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_141" LocalVar="D30KU_PANEL06_METAL2_47A338555CBE" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0686">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_142" LocalVar="D30KU_PANEL06_METAL2_1B16AA56370D" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0689">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_143" LocalVar="D30KU_PANEL06_METAL2_DAED5DB9BA8B" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0605">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_144" LocalVar="D30KU_PANEL06_METAL2_5DC71E7EB452" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0620">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_145" LocalVar="D30KU_PANEL06_METAL2_D41B45BBBB34" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0596">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_146" LocalVar="D30KU_PANEL06_METAL2_5DBB7A50B89F" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0635">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_147" LocalVar="D30KU_PANEL06_METAL2_6521ACE26313" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0644">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_148" LocalVar="D30KU_PANEL06_METAL2_54574E1D3879" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0320">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_149" LocalVar="D30KU_PANEL06_METAL2_336014794DF9" Continuous="false" ViewPoint="Inside" PositionX="-0.296844" PositionY="1.138696" PositionZ="19.396933">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_150" LocalVar="D30KU_PANEL06_METAL2_7B84F338F78A" Continuous="false" ViewPoint="Inside" PositionX="-0.122999" PositionY="1.133246" PositionZ="19.410408">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_151" LocalVar="D30KU_PANEL06_METAL2_FE1D5BD5C637" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2179">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_152" LocalVar="D30KU_PANEL06_METAL2_14C92CC20462" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2182">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_153" LocalVar="D30KU_PANEL06_METAL2_94A5A53A204E" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2185">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal2_154" LocalVar="D30KU_PANEL06_METAL2_1338DD316779" Continuous="false" ViewPoint="Inside" PositionX="0.168144" PositionY="1.031049" PositionZ="19.528657">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel05_plastic" LocalVar="T154SND_clk_plastic" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel05_plastic" LocalVar="D30KU_SRC_T154SND_clk_plastic" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel_rot" LocalVar="D30KU_PANEL06_ROT_FALLBACK" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_rot_155" LocalVar="D30KU_PANEL06_ROT_3650CB31507C" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0793">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_rot_156" LocalVar="D30KU_PANEL06_ROT_E6E637A4A03B" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0790">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_rot_157" LocalVar="D30KU_PANEL06_ROT_A4D6AF46D01A" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0799">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_rot_158" LocalVar="D30KU_PANEL06_ROT_5563C828EC6F" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0796">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_rot_159" LocalVar="D30KU_PANEL06_ROT_A4264BE7EE0F" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0808">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_rot_160" LocalVar="D30KU_PANEL06_ROT_F051CB53B0F5" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0814">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_rot_161" LocalVar="D30KU_PANEL06_ROT_8DC6D293A47F" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0811">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_rot_162" LocalVar="D30KU_PANEL06_ROT_4E7304D47FB7" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0805">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_rot_163" LocalVar="D30KU_PANEL06_ROT_789F055EAE94" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0802">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_gear_lever" LocalVar="T154SND_gear_lever" Continuous="false" ViewPoint="Inside" PositionX="0.251" PositionY="0.959" PositionZ="19.943">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_gear_lever" LocalVar="D30KU_SRC_T154SND_gear_lever" Continuous="false" ViewPoint="Inside" PositionX="0.251" PositionY="0.959" PositionZ="19.943">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel07_clk_ark" LocalVar="T154SND_clk_ark" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="1.02" PositionZ="19.55">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel07_clk_ark" LocalVar="D30KU_SRC_T154SND_clk_ark" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="1.02" PositionZ="19.55">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel05_rot_big" LocalVar="T154SND_clk_rot_big" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="panel05_rot_big" LocalVar="D30KU_SRC_T154SND_clk_rot_big" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0.75" PositionZ="19.1">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_warn_kav_alert" LocalVar="T154SND_kav_chime" Continuous="false" ViewPoint="Inside">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="cal02_warn_kav_alert" LocalVar="D30KU_SRC_T154SND_kav_chime" Continuous="false" ViewPoint="Inside">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_CAL02_WARNING_TEST" RTPCName="D30KU_CAL02_WARNING_TEST" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_warn_mrp_bell" LocalVar="T154SND_marker_gong" Continuous="false" ViewPoint="Inside">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="cal02_warn_mrp_bell" LocalVar="D30KU_SRC_T154SND_marker_gong" Continuous="false" ViewPoint="Inside">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_CAL02_WARNING_TEST" RTPCName="D30KU_CAL02_WARNING_TEST" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_warning_cockpit_sound_03" FileName="t154_s_mrp_bell2" LocalVar="T154SND_marker_gong2" Continuous="false" ViewPoint="Inside">
@@ -1442,8 +1442,8 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_warn_rv5_tone" LocalVar="T154SND_rv5_tone" Continuous="false" ViewPoint="Inside">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="cal02_warn_rv5_tone" LocalVar="D30KU_SRC_T154SND_rv5_tone" Continuous="false" ViewPoint="Inside">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_CAL02_WARNING_TEST" RTPCName="D30KU_CAL02_WARNING_TEST" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_warning_cockpit_sound_05" FileName="t154_s_long_siren" LocalVar="T154SND_siren_long_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
@@ -1453,8 +1453,8 @@
       </VolumeCurve>
       <Range LowerBound="0.5" UpperBound="1.5" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_warn_short_siren" LocalVar="T154SND_siren_short" Continuous="false" ViewPoint="Inside">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="cal02_warn_short_siren" LocalVar="D30KU_SRC_T154SND_siren_short" Continuous="false" ViewPoint="Inside">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_CAL02_WARNING_TEST" RTPCName="D30KU_CAL02_WARNING_TEST" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_warning_cockpit_sound_07" FileName="t154_s_new_snds_smoke_alarm" LocalVar="T154SND_smoke_alarm_LP" Continuous="true" ViewPoint="Inside" FadeOutType="1" FadeOutTime="0.25">
@@ -1489,8 +1489,8 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="cal02_warn_taws_rus_dont_sink" LocalVar="T154SND_taws_rus_dont_sink" Continuous="false" ViewPoint="Inside">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="cal02_warn_taws_rus_dont_sink" LocalVar="D30KU_SRC_T154SND_taws_rus_dont_sink" Continuous="false" ViewPoint="Inside">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_CAL02_WARNING_TEST" RTPCName="D30KU_CAL02_WARNING_TEST" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_warning_headset_sound_01" FileName="t154_e_error" LocalVar="T154SND_efb_error" Continuous="false" ViewPoint="Inside">
@@ -15003,11 +15003,11 @@
       <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="1">
         <Range LowerBound="-0.5" UpperBound="0.5" />
       </Requires>
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="e1_inside_continuous" LocalVar="T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="-3.0" PositionY="0.5" PositionZ="-13.6" FadeOutType="1" FadeOutTime="0.5">
+    <Sound WwiseData="true" WwiseEvent="e1_inside_continuous" LocalVar="D30KU_SRC_T154SND_e1_int_G" Continuous="true" ViewPoint="Inside" PositionX="-3.0" PositionY="0.5" PositionZ="-13.6" FadeOutType="1" FadeOutTime="0.5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.0005" UpperBound="10" />
       <Requires SimVar="TURB ENG N2:1" Units="percent">
@@ -15015,9 +15015,9 @@
       </Requires>
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
       <WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N1_1" />
-      <WwiseRTPC LocalVar="T154SND_e1_int_G" RTPCName="D30KU_T154SND_E1_INT_G" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_e1_int_G" RTPCName="D30KU_T154SND_E1_INT_G" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" RTPCName="D30KU_CAL02_TAS" Units="knots" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng2_starter_inside" SimVar="GENERAL ENG STARTER" Units="Bool" Index="2" Continuous="true" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2" PositionX="0.0" PositionY="0.5" PositionZ="-18.2">
@@ -15026,11 +15026,11 @@
       <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="2">
         <Range LowerBound="-0.5" UpperBound="0.5" />
       </Requires>
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="e2_inside_continuous" LocalVar="T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0.0" PositionY="0.5" PositionZ="-18.2" FadeOutType="1" FadeOutTime="0.5">
+    <Sound WwiseData="true" WwiseEvent="e2_inside_continuous" LocalVar="D30KU_SRC_T154SND_e2_int_G" Continuous="true" ViewPoint="Inside" PositionX="0.0" PositionY="0.5" PositionZ="-18.2" FadeOutType="1" FadeOutTime="0.5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.0005" UpperBound="10" />
       <Requires SimVar="TURB ENG N2:2" Units="percent">
@@ -15038,9 +15038,9 @@
       </Requires>
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
       <WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N1_2" />
-      <WwiseRTPC LocalVar="T154SND_e2_int_G" RTPCName="D30KU_T154SND_E2_INT_G" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_e2_int_G" RTPCName="D30KU_T154SND_E2_INT_G" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" RTPCName="D30KU_CAL02_TAS" Units="knots" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="eng3_starter_inside" SimVar="GENERAL ENG STARTER" Units="Bool" Index="3" Continuous="true" ViewPoint="Inside" FadeOutType="2" FadeOutTime="1.2" PositionX="3.0" PositionY="0.5" PositionZ="-13.6">
@@ -15049,11 +15049,11 @@
       <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="3">
         <Range LowerBound="-0.5" UpperBound="0.5" />
       </Requires>
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="e3_inside_continuous" LocalVar="T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="3.0" PositionY="0.5" PositionZ="-13.6" FadeOutType="1" FadeOutTime="0.5">
+    <Sound WwiseData="true" WwiseEvent="e3_inside_continuous" LocalVar="D30KU_SRC_T154SND_e3_int_G" Continuous="true" ViewPoint="Inside" PositionX="3.0" PositionY="0.5" PositionZ="-13.6" FadeOutType="1" FadeOutTime="0.5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.0005" UpperBound="10" />
       <Requires SimVar="TURB ENG N2:3" Units="percent">
@@ -15061,434 +15061,434 @@
       </Requires>
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
       <WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N1_3" />
-      <WwiseRTPC LocalVar="T154SND_e3_int_G" RTPCName="D30KU_T154SND_E3_INT_G" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_e3_int_G" RTPCName="D30KU_T154SND_E3_INT_G" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" RTPCName="D30KU_CAL02_TAS" Units="knots" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="window_left" LocalVar="T154_anim_cockpit_window_left" Continuous="true" ViewPoint="Inside" PositionX="-0.835" PositionY="0.725" PositionZ="19.956" FadeOutType="1" FadeOutTime="0.08">
+    <Sound WwiseData="true" WwiseEvent="window_left" LocalVar="D30KU_SRC_T154_anim_cockpit_window_left" Continuous="true" ViewPoint="Inside" PositionX="-0.835" PositionY="0.725" PositionZ="19.956" FadeOutType="1" FadeOutTime="0.08">
       <Range LowerBound="0.20" UpperBound="3.1" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_window_left" RTPCName="D30KU_WINDOW_LEFT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_window_left" RTPCName="D30KU_WINDOW_LEFT" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_WINDOW_TAS" />
       <WwiseRTPC LocalVar="D30KU_GPU_ACTIVE" RTPCName="D30KU_GPU_ACTIVE" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
-      <WwiseRTPC LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new" RTPCName="D30KU_APU_RPM" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154X_sim_custom_gauges_eng_apu_rpm_new" RTPCName="D30KU_APU_RPM" />
       <WwiseRTPC LocalVar="D30KU_GPU_IDLE_GAIN" RTPCName="D30KU_GPU_IDLE_GAIN" />
       <WwiseRTPC LocalVar="D30KU_GPU_RUN_GAIN" RTPCName="D30KU_GPU_RUN_GAIN" />
       <WwiseRTPC LocalVar="D30KU_GPU_LOAD" RTPCName="D30KU_GPU_LOAD" />
       <WwiseRTPC LocalVar="D30KU_GPU_DIP" RTPCName="D30KU_GPU_DIP" />
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_APU_CYCLE_MIX" RTPCName="D30KU_APU_CYCLE_MIX" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="window_right" LocalVar="T154_anim_cockpit_window_right" Continuous="true" ViewPoint="Inside" PositionX="0.835" PositionY="0.725" PositionZ="19.956" FadeOutType="1" FadeOutTime="0.08">
+    <Sound WwiseData="true" WwiseEvent="window_right" LocalVar="D30KU_SRC_T154_anim_cockpit_window_right" Continuous="true" ViewPoint="Inside" PositionX="0.835" PositionY="0.725" PositionZ="19.956" FadeOutType="1" FadeOutTime="0.08">
       <Range LowerBound="0.20" UpperBound="3.1" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_window_right" RTPCName="D30KU_WINDOW_RIGHT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_window_right" RTPCName="D30KU_WINDOW_RIGHT" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_WINDOW_TAS" />
       <WwiseRTPC LocalVar="D30KU_GPU_ACTIVE" RTPCName="D30KU_GPU_ACTIVE" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
-      <WwiseRTPC LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new" RTPCName="D30KU_APU_RPM" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154X_sim_custom_gauges_eng_apu_rpm_new" RTPCName="D30KU_APU_RPM" />
       <WwiseRTPC LocalVar="D30KU_GPU_IDLE_GAIN" RTPCName="D30KU_GPU_IDLE_GAIN" />
       <WwiseRTPC LocalVar="D30KU_GPU_RUN_GAIN" RTPCName="D30KU_GPU_RUN_GAIN" />
       <WwiseRTPC LocalVar="D30KU_GPU_LOAD" RTPCName="D30KU_GPU_LOAD" />
       <WwiseRTPC LocalVar="D30KU_GPU_DIP" RTPCName="D30KU_GPU_DIP" />
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_APU_CYCLE_MIX" RTPCName="D30KU_APU_CYCLE_MIX" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="mech_inside_left" ViewPoint="Inside" PositionX="-7.4" PositionY="-0.9" PositionZ="-4.8" SimVar="TRAILING EDGE FLAPS LEFT PERCENT" Units="PERCENT" Index="0" Continuous="true" FadeOutType="1" FadeOutTime="0.16" Derived="true" ContinuousStopDelay="0.08">
       <Range LowerBound="0.01" UpperBound="200" />
       <Range LowerBound="-200" UpperBound="-0.01" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="mech_inside_right" ViewPoint="Inside" PositionX="7.4" PositionY="-0.9" PositionZ="-4.8" SimVar="TRAILING EDGE FLAPS RIGHT PERCENT" Units="PERCENT" Index="0" Continuous="true" FadeOutType="1" FadeOutTime="0.16" Derived="true" ContinuousStopDelay="0.08">
       <Range LowerBound="0.01" UpperBound="200" />
       <Range LowerBound="-200" UpperBound="-0.01" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="mech_inside_down" ViewPoint="Inside" PositionX="0" PositionY="-1.7" PositionZ="-2.79" SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" Continuous="true" FadeOutType="1" FadeOutTime="0.16" Derived="true" ContinuousStopDelay="0.08">
       <Range LowerBound="0.01" UpperBound="200" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="mech_inside_up" ViewPoint="Inside" PositionX="0" PositionY="-1.7" PositionZ="-2.79" SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" Continuous="true" FadeOutType="1" FadeOutTime="0.16" Derived="true" ContinuousStopDelay="0.08">
       <Range LowerBound="-200" UpperBound="-0.01" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="mech_inside_lock" ViewPoint="Inside" PositionX="0" PositionY="-1.7" PositionZ="-2.79" LocalVar="T154SND_gear_lock" Continuous="false">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="mech_inside_lock" ViewPoint="Inside" PositionX="0" PositionY="-1.7" PositionZ="-2.79" LocalVar="D30KU_SRC_T154SND_gear_lock" Continuous="false">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="mech_inside_nose" ViewPoint="Inside" PositionX="0" PositionY="-1.6" PositionZ="15.66" LocalVar="T154SND_gear_lock" Continuous="false">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="mech_inside_nose" ViewPoint="Inside" PositionX="0" PositionY="-1.6" PositionZ="15.66" LocalVar="D30KU_SRC_T154SND_gear_lock" Continuous="false">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="mech_inside_air" ViewPoint="Inside" PositionX="0" PositionY="-2.35" PositionZ="-2.79" SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" Continuous="true" FadeOutType="1" FadeOutTime="0.16">
       <Range LowerBound="1" UpperBound="101" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_WINDOW_TAS" />
       <WwiseRTPC SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" RTPCName="D30KU_MECH_GEAR_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="mech_outside_left" ViewPoint="Outside" PositionX="-7.4" PositionY="-0.9" PositionZ="-4.8" SimVar="TRAILING EDGE FLAPS LEFT PERCENT" Units="PERCENT" Index="0" Continuous="true" FadeOutType="1" FadeOutTime="0.16" Derived="true" ContinuousStopDelay="0.08">
       <Range LowerBound="0.01" UpperBound="200" />
       <Range LowerBound="-200" UpperBound="-0.01" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="mech_outside_right" ViewPoint="Outside" PositionX="7.4" PositionY="-0.9" PositionZ="-4.8" SimVar="TRAILING EDGE FLAPS RIGHT PERCENT" Units="PERCENT" Index="0" Continuous="true" FadeOutType="1" FadeOutTime="0.16" Derived="true" ContinuousStopDelay="0.08">
       <Range LowerBound="0.01" UpperBound="200" />
       <Range LowerBound="-200" UpperBound="-0.01" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="mech_outside_down" ViewPoint="Outside" PositionX="0" PositionY="-1.7" PositionZ="-2.79" SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" Continuous="true" FadeOutType="1" FadeOutTime="0.16" Derived="true" ContinuousStopDelay="0.08">
       <Range LowerBound="0.01" UpperBound="200" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="mech_outside_up" ViewPoint="Outside" PositionX="0" PositionY="-1.7" PositionZ="-2.79" SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" Continuous="true" FadeOutType="1" FadeOutTime="0.16" Derived="true" ContinuousStopDelay="0.08">
       <Range LowerBound="-200" UpperBound="-0.01" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="mech_outside_lock" ViewPoint="Outside" PositionX="0" PositionY="-1.7" PositionZ="-2.79" LocalVar="T154SND_gear_lock" Continuous="false">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="mech_outside_lock" ViewPoint="Outside" PositionX="0" PositionY="-1.7" PositionZ="-2.79" LocalVar="D30KU_SRC_T154SND_gear_lock" Continuous="false">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="mech_outside_nose" ViewPoint="Outside" PositionX="0" PositionY="-1.6" PositionZ="15.66" LocalVar="T154SND_gear_lock" Continuous="false">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+    <Sound WwiseData="true" WwiseEvent="mech_outside_nose" ViewPoint="Outside" PositionX="0" PositionY="-1.6" PositionZ="15.66" LocalVar="D30KU_SRC_T154SND_gear_lock" Continuous="false">
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="mech_outside_air" ViewPoint="Outside" PositionX="0" PositionY="-2.35" PositionZ="-2.79" SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" Continuous="true" FadeOutType="1" FadeOutTime="0.16">
       <Range LowerBound="1" UpperBound="101" />
       <WwiseRTPC SimVar="AIRSPEED TRUE" Units="knots" RTPCName="D30KU_WINDOW_TAS" />
       <WwiseRTPC SimVar="GEAR TOTAL PCT EXTENDED" Units="PERCENT" Index="0" RTPCName="D30KU_MECH_GEAR_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="motor_e1_outside_starter" SimVar="GENERAL ENG STARTER" Index="1" Units="Bool" Continuous="true" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2" PositionX="-3.0" PositionY="0.5" PositionZ="-13.6">
       <Range LowerBound="0.5" UpperBound="1.5" />
       <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="1">
         <Range LowerBound="-0.5" UpperBound="0.5" />
       </Requires>
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="motor_e2_outside_starter" SimVar="GENERAL ENG STARTER" Index="2" Units="Bool" Continuous="true" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2" PositionX="0.0" PositionY="0.5" PositionZ="-18.2">
       <Range LowerBound="0.5" UpperBound="1.5" />
       <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="2">
         <Range LowerBound="-0.5" UpperBound="0.5" />
       </Requires>
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="motor_e3_outside_starter" SimVar="GENERAL ENG STARTER" Index="3" Units="Bool" Continuous="true" ViewPoint="Outside" FadeOutType="2" FadeOutTime="1.2" PositionX="3.0" PositionY="0.5" PositionZ="-13.6">
       <Range LowerBound="0.5" UpperBound="1.5" />
       <Requires SimVar="GENERAL ENG COMBUSTION" Units="Bool" Index="3">
         <Range LowerBound="-0.5" UpperBound="0.5" />
       </Requires>
-      <WwiseRTPC LocalVar="T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_eng_mix" RTPCName="D30KU_T154SND_ENG_MIX" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="m6_apu_start_inside" LocalVar="D30KU_APU_START_TRIG" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0" PositionZ="-19.5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
       <WwiseRTPC LocalVar="D30KU_APU_START_MIX" RTPCName="D30KU_APU_START_MIX" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="m6_apu_start_outside" LocalVar="D30KU_APU_START_TRIG" Continuous="false" ViewPoint="Outside" PositionX="0" PositionY="0" PositionZ="-13.65">
       <Range LowerBound="0.5" UpperBound="1.5" />
       <WwiseRTPC LocalVar="D30KU_APU_START_MIX" RTPCName="D30KU_APU_START_MIX" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="m6_apu_stop_inside" LocalVar="D30KU_APU_STOP_TRIG" Continuous="false" ViewPoint="Inside" PositionX="0" PositionY="0" PositionZ="-19.5">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <Range LowerBound="0.5" UpperBound="1.5" />
       <WwiseRTPC LocalVar="D30KU_APU_STOP_MIX" RTPCName="D30KU_APU_STOP_MIX" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="m6_apu_stop_outside" LocalVar="D30KU_APU_STOP_TRIG" Continuous="false" ViewPoint="Outside" PositionX="0" PositionY="0" PositionZ="-13.65">
       <Range LowerBound="0.5" UpperBound="1.5" />
       <WwiseRTPC LocalVar="D30KU_APU_STOP_MIX" RTPCName="D30KU_APU_STOP_MIX" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="gpu05_start_inside" LocalVar="D30KU_GPU_START_COUNT" Continuous="false" ViewPoint="Inside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
       <WwiseRTPC LocalVar="D30KU_GPU_START_GAIN" RTPCName="D30KU_GPU_START_GAIN" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="gpu05_start_outside" LocalVar="D30KU_GPU_START_COUNT" Continuous="false" ViewPoint="Outside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22">
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_GPU_START_GAIN" RTPCName="D30KU_GPU_START_GAIN" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="gpu06_stop_inside" LocalVar="D30KU_GPU_STOP_COUNT" Continuous="false" ViewPoint="Inside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22">
       <WwiseRTPC LocalVar="D30KU_GSH_MODE" RTPCName="D30KU_GSH_MODE" />
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
-      <WwiseRTPC LocalVar="T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154_anim_cockpit_door" RTPCName="D30KU_COCKPIT_DOOR" />
       <WwiseRTPC LocalVar="D30KU_GPU_STOP_GAIN" RTPCName="D30KU_GPU_STOP_GAIN" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="gpu06_stop_outside" LocalVar="D30KU_GPU_STOP_COUNT" Continuous="false" ViewPoint="Outside" PositionX="1.72" PositionY="-2.98" PositionZ="19.22">
       <WwiseRTPC LocalVar="D30KU_DEV_GPU_ATTEN_PCT" RTPCName="D30KU_DEV_GPU_ATTEN_PCT" />
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
       <WwiseRTPC LocalVar="D30KU_GPU_STOP_GAIN" RTPCName="D30KU_GPU_STOP_GAIN" />
     </Sound>
   <Sound WwiseData="true" WwiseEvent="panel08_switch_000" LocalVar="D30KU_P08_SWITCH_000" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0005">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_001" LocalVar="D30KU_P08_SWITCH_001" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0008">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_002" LocalVar="D30KU_P08_SWITCH_002" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0014">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_003" LocalVar="D30KU_P08_SWITCH_003" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0017">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_004" LocalVar="D30KU_P08_SWITCH_004" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0011">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_005" LocalVar="D30KU_P08_SWITCH_005" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0023">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_006" LocalVar="D30KU_P08_SWITCH_006" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a1695">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_007" LocalVar="D30KU_P08_SWITCH_007" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a1698">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_008" LocalVar="D30KU_P08_SWITCH_008" Continuous="false" ViewPoint="Inside" NodeName="T154G_landing_light_off_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_009" LocalVar="D30KU_P08_SWITCH_009" Continuous="false" ViewPoint="Inside" PositionX="-0.095853" PositionY="0.935903" PositionZ="19.964702">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_010" LocalVar="D30KU_P08_SWITCH_010" Continuous="false" ViewPoint="Inside" NodeName="sard_scales_a0051">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_011" LocalVar="D30KU_P08_SWITCH_011" Continuous="false" ViewPoint="Inside" NodeName="sard_scales_a0048">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_012" LocalVar="D30KU_P08_SWITCH_012" Continuous="false" ViewPoint="Inside" NodeName="sard_scales_a0039">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_013" LocalVar="D30KU_P08_SWITCH_013" Continuous="false" ViewPoint="Inside" NodeName="sard_scales_a0045">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_014" LocalVar="D30KU_P08_SWITCH_014" Continuous="false" ViewPoint="Inside" NodeName="sard_scales_a0042">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_015" LocalVar="D30KU_P08_SWITCH_015" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2395">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_016" LocalVar="D30KU_P08_SWITCH_016" Continuous="false" ViewPoint="Inside" NodeName="T154G_ground_cond_on_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_017" LocalVar="D30KU_P08_SWITCH_017" Continuous="false" ViewPoint="Inside" NodeName="T154G_skv_faster_work_m">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_018" LocalVar="D30KU_P08_SWITCH_018" Continuous="false" ViewPoint="Inside" NodeName="C_ce_cockpit_1_RUS_a1913">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_019" LocalVar="D30KU_P08_SWITCH_019" Continuous="false" ViewPoint="Inside" NodeName="T154G_buster_on_1_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_020" LocalVar="D30KU_P08_SWITCH_020" Continuous="false" ViewPoint="Inside" NodeName="T154G_buster_on_2_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_021" LocalVar="D30KU_P08_SWITCH_021" Continuous="false" ViewPoint="Inside" NodeName="T154G_buster_on_3_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_022" LocalVar="D30KU_P08_SWITCH_022" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2785">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_023" LocalVar="D30KU_P08_SWITCH_023" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2789">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_024" LocalVar="D30KU_P08_SWITCH_024" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2781">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_025" LocalVar="D30KU_P08_SWITCH_025" Continuous="false" ViewPoint="Inside" PositionX="0.190232" PositionY="0.494702" PositionZ="20.279245">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_026" LocalVar="D30KU_P08_SWITCH_026" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0215">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_027" LocalVar="D30KU_P08_SWITCH_027" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0302">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_028" LocalVar="D30KU_P08_SWITCH_028" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0308">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_029" LocalVar="D30KU_P08_SWITCH_029" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0305">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_030" LocalVar="D30KU_P08_SWITCH_030" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0311">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_031" LocalVar="D30KU_P08_SWITCH_031" Continuous="false" ViewPoint="Inside" NodeName="T154G_bus27_connect_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_032" LocalVar="D30KU_P08_SWITCH_032" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0296">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_033" LocalVar="D30KU_P08_SWITCH_033" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0299">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_034" LocalVar="D30KU_P08_SWITCH_034" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0254">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_035" LocalVar="D30KU_P08_SWITCH_035" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0257">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_036" LocalVar="D30KU_P08_SWITCH_036" Continuous="false" ViewPoint="Inside" PositionX="0.000223" PositionY="0.980716" PositionZ="19.954185">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_037" LocalVar="D30KU_P08_SWITCH_037" Continuous="false" ViewPoint="Inside" PositionX="1.100490" PositionY="0.511192" PositionZ="19.554383">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_038" LocalVar="D30KU_P08_SWITCH_038" Continuous="false" ViewPoint="Inside" PositionX="-0.847285" PositionY="0.598817" PositionZ="19.963182">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_039" LocalVar="D30KU_P08_SWITCH_039" Continuous="false" ViewPoint="Inside" NodeName="T154G_emerg_inv115_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_040" LocalVar="D30KU_P08_SWITCH_040" Continuous="false" ViewPoint="Inside" NodeName="T154G_fuel_buzzer_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_041" LocalVar="D30KU_P08_SWITCH_041" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0773">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_042" LocalVar="D30KU_P08_SWITCH_042" Continuous="false" ViewPoint="Inside" NodeName="T154G_gauges_on_1_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_043" LocalVar="D30KU_P08_SWITCH_043" Continuous="false" ViewPoint="Inside" NodeName="T154G_gauges_on_2_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_044" LocalVar="D30KU_P08_SWITCH_044" Continuous="false" ViewPoint="Inside" NodeName="T154G_gauges_on_3_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_045" LocalVar="D30KU_P08_SWITCH_045" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0761">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_046" LocalVar="D30KU_P08_SWITCH_046" Continuous="false" ViewPoint="Inside" PositionX="0.865394" PositionY="0.719917" PositionZ="18.667346">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_047" LocalVar="D30KU_P08_SWITCH_047" Continuous="false" ViewPoint="Inside" PositionX="0.865394" PositionY="0.719917" PositionZ="18.617953">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_048" LocalVar="D30KU_P08_SWITCH_048" Continuous="false" ViewPoint="Inside" PositionX="0.865394" PositionY="0.719917" PositionZ="18.566348">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_049" LocalVar="D30KU_P08_SWITCH_049" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0212">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_050" LocalVar="D30KU_P08_SWITCH_050" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0776">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_051" LocalVar="D30KU_P08_SWITCH_051" Continuous="false" ViewPoint="Inside" PositionX="0.874713" PositionY="0.543942" PositionZ="18.707059">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_052" LocalVar="D30KU_P08_SWITCH_052" Continuous="false" ViewPoint="Inside" PositionX="0.874706" PositionY="0.543968" PositionZ="18.729737">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_053" LocalVar="D30KU_P08_SWITCH_053" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0251">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_054" LocalVar="D30KU_P08_SWITCH_054" Continuous="false" ViewPoint="Inside" NodeName="T154G_srd_buzzer_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_055" LocalVar="D30KU_P08_SWITCH_055" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0782">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_056" LocalVar="D30KU_P08_SWITCH_056" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0397">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_057" LocalVar="D30KU_P08_SWITCH_057" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0400">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_058" LocalVar="D30KU_P08_SWITCH_058" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0403">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_059" LocalVar="D30KU_P08_SWITCH_059" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0767">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_060" LocalVar="D30KU_P08_SWITCH_060" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0770">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_061" LocalVar="D30KU_P08_SWITCH_061" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0764">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_062" LocalVar="D30KU_P08_SWITCH_062" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0755">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_063" LocalVar="D30KU_P08_SWITCH_063" Continuous="false" ViewPoint="Inside" NodeName="T154G_flaps_sel_m">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_064" LocalVar="D30KU_P08_SWITCH_064" Continuous="false" ViewPoint="Inside" NodeName="T154G_gears_ext_3GS_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_065" LocalVar="D30KU_P08_SWITCH_065" Continuous="false" ViewPoint="Inside" NodeName="T154G_gears_retr_lock_m">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_066" LocalVar="D30KU_P08_SWITCH_066" Continuous="false" ViewPoint="Inside" NodeName="T154G_connect2to1_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_067" LocalVar="D30KU_P08_SWITCH_067" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0554">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_068" LocalVar="D30KU_P08_SWITCH_068" Continuous="false" ViewPoint="Inside" NodeName="cockpit_eng_gauges_M_RUS_a0557">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_069" LocalVar="D30KU_P08_SWITCH_069" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2602">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_070" LocalVar="D30KU_P08_SWITCH_070" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2605">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_071" LocalVar="D30KU_P08_SWITCH_071" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2599">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_072" LocalVar="D30KU_P08_SWITCH_072" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2611">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_073" LocalVar="D30KU_P08_SWITCH_073" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2614">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_074" LocalVar="D30KU_P08_SWITCH_074" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2608">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_075" LocalVar="D30KU_P08_SWITCH_075" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2400">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_076" LocalVar="D30KU_P08_SWITCH_076" Continuous="false" ViewPoint="Inside" NodeName="cockpit_details_a0085">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_077" LocalVar="D30KU_P08_SWITCH_077" Continuous="false" ViewPoint="Inside" NodeName="T154G_nosewheel_turn_sw">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_078" LocalVar="D30KU_P08_SWITCH_078" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2167">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_079" LocalVar="D30KU_P08_SWITCH_079" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2173">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_080" LocalVar="D30KU_P08_SWITCH_080" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2170">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_081" LocalVar="D30KU_P08_SWITCH_081" Continuous="false" ViewPoint="Inside" PositionX="0.429837" PositionY="0.678709" PositionZ="20.774518">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_082" LocalVar="D30KU_P08_SWITCH_082" Continuous="false" ViewPoint="Inside" PositionX="0.061478" PositionY="0.682562" PositionZ="20.015068">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_083" LocalVar="D30KU_P08_SWITCH_083" Continuous="false" ViewPoint="Inside" NodeName="cockpit_1_RUS_a2164">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_084" LocalVar="D30KU_P08_SWITCH_084" Continuous="false" ViewPoint="Inside" NodeName="T154G_slat_man_m">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_085" LocalVar="D30KU_P08_SWITCH_085" Continuous="false" ViewPoint="Inside" PositionX="0.537729" PositionY="0.980122" PositionZ="18.819150">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel08_switch_086" LocalVar="D30KU_P08_SWITCH_086" Continuous="false" ViewPoint="Inside" PositionX="0.003555" PositionY="0.997136" PositionZ="19.751851">
-      <WwiseRTPC LocalVar="T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
+      <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     </SimVarSounds>
 </SoundInfo>

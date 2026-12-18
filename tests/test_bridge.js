@@ -52,6 +52,7 @@ for(const [index,frame] of frames.entries()) {
     for(const [n,x] of Object.entries(frame.inputs)) vars.set(n,x);
     times=frame.times;
     send('Tu154M for MSFS [EN cockpit]',frame.n2);
+    assert.strictEqual(vars.get('L:D30KU_SRC_T154SND_master_cut'),vars.get('L:T154SND_master_cut')??0);
     for(const [name,x] of Object.entries(frame.expected)) {
         const y=vars.get(name)??0;
         assert(Math.abs(y-x)<1e-9, 'tick '+index+' '+name+' actual '+y+' expected '+x);

@@ -15,6 +15,7 @@ enum Op : uint16_t {
 };
 struct Instruction { Op op; uint16_t arg; };
 struct Program { int first, end, rate; };
+struct Binding { int input, output; };
 #include "programs.h"
 
 constexpr int numVars = sizeof(names) / sizeof(*names);
@@ -107,7 +108,13 @@ void update(const Frame& f) {
         for (auto& t : nextTime) t = now;
         active = true;
     }
+    else if (now == previous) return;
     previous = now;
+    for (const auto& pair : bindings) {
+        double value;
+        if (fsVarsLVarGet(ids[pair.input], unit, &value) == FS_VAR_ERROR_NONE)
+            fsVarsLVarSet(ids[pair.output], unit, value);
+    }
     for (int i = 0; i < numPrograms; ++i) {
         if (now + 1e-7 < nextTime[i]) continue;
         execute(programs[i], f);

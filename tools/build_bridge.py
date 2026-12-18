@@ -79,8 +79,19 @@ def generate():
         if jumps or depth or len(code)>65535 or frequency not in (20, 30, 60):
             raise ValueError(f'Invalid update program {label}')
         programs.append((start, len(code), frequency))
-    if not aliases.keys() <= set(names) or any(not k.startswith('T154') or not v.startswith('T154')
-                                              for k,v in aliases.items()):
+    # Each stable sound-side LVar is written once per simulator frame. Only
+    # the right-hand side in aircraft_vars.json changes after a host rename.
+    audio = ET.parse(ROOT/'DevMode/PackageSources/Audio/sound.xml')
+    bindings = sorted({n.get('LocalVar') for s in audio.findall(".//Sound[@WwiseData='true']")
+                       for n in s.iter() if n.get('LocalVar','').startswith('D30KU_SRC_')})
+    pairs = []
+    for output in bindings:
+        source = output.removeprefix('D30KU_SRC_')
+        if source not in aliases:
+            raise ValueError(f'No host mapping for {output}')
+        pairs.append((names.setdefault(source,len(names)), names.setdefault(output,len(names))))
+    if not pairs or not aliases.keys() <= set(names) or any(not k.startswith('T154') or not v.startswith('T154')
+                                                           for k,v in aliases.items()):
         raise ValueError('Adapter keys and values must be aircraft inputs')
     def array(kind, name, items):
         return f'static const {kind} {name}[] = {{\n' + ',\n'.join(items) + '\n};\n'
@@ -89,7 +100,8 @@ def generate():
     header = (array('char* const', 'names', [json.dumps(aliases.get(n,n)) for n in names])
               + array('double', 'constants', map(str, constants))
               + array('Instruction', 'code', rows(code))
-              + array('Program', 'programs', rows(programs)))
+              + array('Program', 'programs', rows(programs))
+              + array('Binding', 'bindings', rows(pairs)))
     (BUILD/'programs.h').write_text(header, encoding='utf8')
     print('Compiled', len(programs), 'programs,',len(code),'instructions,',len(names),'LVars')
 
@@ -120,6 +132,10 @@ def main():
                     wasm/'WasmVersions/MSFS_WasmVersions.a'],check=True)
     OUT.parent.mkdir(exist_ok=True, parents=True)
     tmp.replace(OUT)
+    legacy = ROOT/'Tu154M-v0.5.5-Full/SDK-Dev/SDKProject/PackageSources/modules'
+    if legacy.is_dir():
+        import shutil
+        shutil.copy2(OUT, legacy/OUT.name)
     print(OUT, OUT.stat().st_size)
 
 
