@@ -1,9 +1,11 @@
-"""Check the accepted active bank (MOTOR-06 C2 + APU cycle + MOTOR-05 D + APU-06 + MOTOR-04 + MOTOR-03 + MOTOR-02 B/C + APU -3 dB + MOTOR-01 C + START-20 C + CABIN-02 B + WINDOW-02 D + AIR-02 B + AIR-01 C + MECH-03 + EXT-02 + PANEL-01 + WINDOW-01 A + DOOR-01 + SPACE-02 + ACCEL-02 + Long2x + GPU V4) and switch DEV to archived banks cleanly."""
+"""Historical SDKProject rollback pairs. LIVE-01 builds use tools/build_bank.py."""
 import json, os, shutil, tempfile, sys, subprocess, time
 from pathlib import Path
 import psy01 as p
 
-active = p.root / 'Wwise03-MOTOR06'
+# Only used to verify historical snapshots. Never use LIVE-01 as a legacy rollback source.
+active = p.root / 'WwiseProject'
+motor06 = p.root / 'Wwise03-MOTOR06'
 mech = p.root / 'Wwise03-MECH03'
 panel = p.root / 'Wwise03-PANEL01'
 windows = p.root / 'Wwise03-WINDOW01'
@@ -17,7 +19,7 @@ XML_DOOR01 = '421d8fad1f6238e79a0a9ea12b4639d8b57c94b26ac69886a982e737de5875d7'
 
 projects = {
     'All': p.root / '.astra/panel02',
-    'MOTOR06': active,
+    'MOTOR06': motor06,
     'MOTOR05': p.root / 'Wwise03-MOTOR05',
     'APU06': p.root / 'Wwise03-APU06',
     'MOTOR04': p.root / 'Wwise03-MOTOR04',
@@ -113,7 +115,7 @@ def switch(folder, label):
         if key == 'All':
             return projects[key]/MODEL, DEV_EXT_XML_SHA256
         if key == 'MOTOR06':
-            return active/MODEL, MODEL_SHA
+            return motor06/MODEL, MODEL_SHA
         return p.root/'.astra/motor06'/MODEL, OLD_MODEL
     _, previous = model_for(source)
     if p.sha(model) != previous:
@@ -196,17 +198,9 @@ def test():
         print('PASS All -> ' + ' -> '.join(steps) + ' (copy)')
 
 def rebuild_test():
-    with tempfile.TemporaryDirectory(dir=p.root) as td:
-        copy = Path(td) / active.name
-        shutil.copytree(active, copy, ignore=shutil.ignore_patterns('.cache*', '*.prof', '*.wsettings',
-            '*.validationcache', 'GeneratedPCK', 'GeneratedSoundBanks', 'Stage', 'Stage.json', 'AIR-01-C'))
-        xml = p.ET.parse(active / 'GeneratedSoundBanks/Windows/D30KU_Tu154M.xml')
-        p.b.EXPECTED_EVENTS = [e.get('Name') for e in xml.findall('.//Events/Event')]
-        p.b.EXPECTED_GPS = [e.get('Name') for e in xml.findall('.//GameParameters/GameParameter')]
-        p.b.WWISE_PROJECT = copy
-        out = p.b.generate_bank_and_pck(210)
-        print('rebuild', p.sha(out))
-        assert p.sha(out) == banks['All'][0]
+    from build_bank import build
+    build(verify_only=True)
+
 
 if __name__ == '__main__':
     if not __debug__:

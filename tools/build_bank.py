@@ -56,7 +56,8 @@ def run(cmd, bank=False):
     safe = [s for s in lines if not re.search('licen|key|token', s, re.I) and
             re.search('Warning|Error|Status:|MediaIDCheck', s, re.I)]
     from collections import Counter
-    print(Counter(tuple(s.split('\t')[:3]) for s in safe if '\t' in s).most_common(8))
+    if bank:
+        print('Wwise diagnostics:', Counter(s.split('\t')[2] for s in safe if s.count('\t') >= 2).most_common(10))
     print('\n'.join(s[:250] for s in safe if 'Status:' in s)[:500])
     errors = [s for s in safe if 'Error' in s]
     if errors:
@@ -72,6 +73,10 @@ def run(cmd, bank=False):
         raise RuntimeError('Invalid output route or missing SDK preprocessing')
     if bank:
         # Init is supplied by the simulator. Check the actual custom bank separately.
+        unexpected = [s for s in lines if '\tError\t' in s and
+                      not ("Bank 'Init'" in s and 'MissingPlugin' in s and 'Convolution Reverb' in s)]
+        if unexpected:
+            raise RuntimeError(f'{len(unexpected)} unexpected Wwise errors')
         if (not any(f'Name: {BANK} ' in s and 'Platform: Windows' in s and
                     'Status: Successful' in s for s in lines)
                 or any('SoundBankGeneration\tError' in s and '\t'+BANK in s for s in lines)
@@ -87,7 +92,7 @@ def contract(path):
                  for tag in ('Event', 'GameParameter', 'File'))
 
 
-def build():
+def build(verify_only=False):
     import leaf_bus
     leaf_bus.check(SOURCE, ROOT/'DevMode/PackageSources/Audio/sound.xml')
     tools = sdk_tools()
@@ -122,6 +127,11 @@ def build():
         raise ValueError('Invalid or stale package')
     if before != contract(WW/META):
         raise ValueError('Event/RTPC/media IDs differ from authoring baseline')
+    if verify_only:
+        if data != (SOURCE/PCK).read_bytes():
+            raise ValueError('Rebuilt PCK differs from the active package')
+        print('PASS reproducible PCK', hashlib.sha256(data).hexdigest())
+        return
     for rel in (META, META.with_suffix('.bnk'), PCK):
         (SOURCE/rel).parent.mkdir(exist_ok=True, parents=True)
         shutil.copy2(WW/rel, SOURCE/rel)
@@ -133,4 +143,7 @@ def build():
 
 
 if __name__ == '__main__':
-    build()
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--verify', action='store_true', help='Compare the rebuild without replacing the active bank')
+    build(parser.parse_args().verify)

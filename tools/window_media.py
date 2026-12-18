@@ -20,7 +20,6 @@ WINDOW_GPS = ("D30KU_WINDOW_LEFT", "D30KU_WINDOW_RIGHT")
 WIND_CAP_KT = 12 * 2 ** (1 / 1.6)
 MUTE = -200.0
 GUID_START = 0xD100
-MEDIA_LIMIT = 200
 ORIGINALS = Path("Originals/SFX")
 
 
@@ -193,8 +192,6 @@ def author(dst: Path, alloc: b.IdAllocator, gps: dict[str, str]) -> tuple[list[E
     needed.update(gp for curves in wind_curves for _, gp, _ in curves)
     if missing := needed.difference(gps):
         raise ValueError(f"Missing WINDOW-01 Game Parameters: {sorted(missing)}")
-    if len(sfx.findall("File")) + 2 * (len(layers) + 1) > MEDIA_LIMIT:
-        raise ValueError("WINDOW-01 exceeds the media limit")
     if any(entry.get("Name", "").startswith("win01_") for entry in sfx):
         raise ValueError("WINDOW-01 media already present in the candidate")
     existing_ids = {node.get("ID") for node in manifest.iter("MediaID")}

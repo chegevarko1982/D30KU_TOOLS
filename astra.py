@@ -33,7 +33,18 @@ def check(full):
     if list(map(len,contract(SOURCE/META))) != [390,45,308]:
         raise ValueError('Unexpected LIVE-01 bank contract')
     print('PASS PCK', hashlib.sha256(data).hexdigest(), flush=True)
+    import sync_base_sound as sync
+    patch = sync.parse(AUDIO/'sound.xml')
+    issues = sync.validate(patch, sync.parse(SOURCE/META), [AUDIO])
+    if issues:
+        raise ValueError(issues[:10])
+    print('PASS sound.xml', len(list(patch.iter('Sound'))), 'sounds,',
+          len(list(patch.iter('WwiseRTPC'))), 'RTPC references', flush=True)
     if full:
+        run(TOOLS/'build_bank.py', '--verify')
+        run(TOOLS/'sync_base_sound.py', sync.BASELINE)
+        run(ROOT/'tests/test_gpu_v4_rpn.py')
+        run(TOOLS/'dev_project.py', 'verify')
         for path in SOURCE.iterdir():
             if path.name not in ('Originals','GeneratedPCK','GeneratedSoundBanks') and not path.name.startswith('.') and path.is_dir():
                 for unit in path.rglob('*.wwu'):
@@ -46,10 +57,40 @@ def check(full):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=['check','status'])
-    parser.add_argument('mode', nargs='?', choices=['QUICK','FULL','LIVE'], default='QUICK')
+    if not __debug__:
+        parser.error('Assertions required')
+    if len(sys.argv)>1 and sys.argv[1] in ('banks','analyze','report','preview','rollback'):
+        # Keep the original CLI for the analysis library and old SDKProject snapshots.
+        import runpy
+        history = ROOT/'archive/iterations'
+        sys.path.append(str(history))
+        import os
+        os.environ['PYTHONPATH'] = os.pathsep.join([str(TOOLS),str(history),os.environ.get('PYTHONPATH','')])
+        runpy.run_path(str(history/'astra.py'),run_name='__main__')
+        return
+    parser.add_argument('action', choices=['check','status','build','banks','analyze','report','preview','rollback'])
+    parser.add_argument('mode', nargs='?', type=str.upper, choices=['QUICK','FULL','LIVE'], default='QUICK')
     args = parser.parse_args()
-    check(args.mode == 'FULL')
+    if args.action == 'build':
+        run(TOOLS/'build_bank.py')
+        return
+    if args.action == 'status':
+        print('LIVE-01', SOURCE, 'sound.xml', hashlib.sha256((AUDIO/'sound.xml').read_bytes()).hexdigest())
+        check(False)
+        return
+    from datetime import datetime
+    stamp = datetime.now().astimezone().isoformat(timespec='seconds')
+    report = ROOT/'.astra'/(args.mode+'.txt')
+    report.parent.mkdir(exist_ok=True)
+    report.write_text(f'{stamp} {args.mode} INCOMPLETE\n')
+    try:
+        check(args.mode == 'FULL')
+        if args.mode == 'LIVE':
+            run(TOOLS/'dev_project.py','vfs')
+    except Exception:
+        report.write_text(f'{stamp} {args.mode} FAIL\n')
+        raise
+    report.write_text(f'{stamp} {args.mode} PASS\n')
     print('PASS', args.mode)
 
 

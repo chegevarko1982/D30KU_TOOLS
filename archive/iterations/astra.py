@@ -128,6 +128,9 @@ def status():
 
 
 def run(*args):
+    if str(args[0]).endswith('.py'):
+        script = Path(args[0])
+        args = (next(d/script for d in (ROOT/'tools', ROOT/'archive/iterations', ROOT/'tests') if (d/script).is_file()), *args[1:])
     cmd = [sys.executable, "-B", *map(str, args)]
     result = subprocess.run(cmd, cwd=ROOT, capture_output=True, encoding="utf-8", errors="replace",
                             env={**os.environ, "PYTHONUTF8": "1"})
