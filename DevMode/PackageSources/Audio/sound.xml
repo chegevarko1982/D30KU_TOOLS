@@ -18,23 +18,29 @@
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="1" CustomSuffix="motor_intake" Continuous="true" ViewPoint="Outside" ConeHeading="0" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
+      <WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N1_1" />
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="1" CustomSuffix="motor_exhaust" Continuous="true" ViewPoint="Outside" ConeHeading="180" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N2_1" />
+      <WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="1" RTPCName="SIMVAR_TURB_ENG_N1_1" />
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="2" CustomSuffix="motor_intake" Continuous="true" ViewPoint="Outside" ConeHeading="0" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
+      <WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N1_2" />
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="2" CustomSuffix="motor_exhaust" Continuous="true" ViewPoint="Outside" ConeHeading="180" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N2_2" />
+      <WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="2" RTPCName="SIMVAR_TURB_ENG_N1_2" />
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="3" CustomSuffix="motor_intake" Continuous="true" ViewPoint="Outside" ConeHeading="0" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
+      <WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N1_3" />
     </Sound>
     <Sound WwiseEvent="Combustion" WwiseData="true" EngineIndex="3" CustomSuffix="motor_exhaust" Continuous="true" ViewPoint="Outside" ConeHeading="180" FadeOutType="1" FadeOutTime="0.25">
       <WwiseRTPC SimVar="TURB ENG N2" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N2_3" />
+      <WwiseRTPC SimVar="TURB ENG N1" Units="PERCENT" Index="3" RTPCName="SIMVAR_TURB_ENG_N1_3" />
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
   </EngineSoundPresets>
@@ -415,29 +421,9 @@
         <Point SimValue="1" Output="0" />
       </VolumeCurve>
     </Sound>
-    <Sound WwiseData="false" WwiseEvent="custom_misc_sound_01" FileName="d30_apu_run_outside_rpm" PositionX="0" PositionY="0" PositionZ="-13.65" LocalVar="T154SND_apu_ext_LP" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.5">
+    <Sound WwiseData="true" WwiseEvent="apu_outside_rpm" PositionX="0" PositionY="0" PositionZ="-13.65" LocalVar="T154SND_apu_ext_LP" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.5">
       <Range LowerBound="0.5" UpperBound="1.5" />
-      <VolumeCurve LocalVar="D30KU_APU_RUN_RPM">
-        <Point SimValue="0" Output="0" />
-        <Point SimValue="3" Output="0" />
-        <Point SimValue="7" Output="5.112109783" />
-        <Point SimValue="18" Output="11.92825616" />
-        <Point SimValue="35" Output="21.30045743" />
-        <Point SimValue="55" Output="28.96862211" />
-        <Point SimValue="80" Output="37.48880507" />
-        <Point SimValue="98" Output="42.60091486" />
-        <Point SimValue="120" Output="42.60091486" />
-      </VolumeCurve>
-      <PitchCurve LocalVar="T154X_sim_custom_gauges_eng_apu_rpm_new">
-        <Point SimValue="0" Output="0.25" />
-        <Point SimValue="7" Output="0.3" />
-        <Point SimValue="18" Output="0.42" />
-        <Point SimValue="35" Output="0.57" />
-        <Point SimValue="55" Output="0.73" />
-        <Point SimValue="80" Output="0.9" />
-        <Point SimValue="98" Output="1" />
-        <Point SimValue="120" Output="1.03" />
-      </PitchCurve>
+      <WwiseRTPC LocalVar="D30KU_SRC_T154X_sim_custom_gauges_eng_apu_rpm_new" RTPCName="D30KU_APU_RPM" />
     </Sound>
     <Sound WwiseData="false" WwiseEvent="custom_misc_sound_02" FileName="t154_s_new_snds_deice_out" LocalVar="T154SND_deice_air_LP" Continuous="true" ViewPoint="Outside" FadeOutType="1" FadeOutTime="0.25">
       <Range LowerBound="0.5" UpperBound="1.5" />
@@ -1238,8 +1224,8 @@
       <Requires LocalVar="D30KU_E07_A1B3762B4DF0"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_119" LocalVar="D30KU_E07_32872106FDA4" Continuous="false" ViewPoint="Inside" PositionX="0.094856" PositionY="1.138589" PositionZ="19.397283">
-      <Requires LocalVar="D30KU_PANEL06_GA_READY"><Range LowerBound="0.5" /></Requires>
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_125" LocalVar="D30KU_E07_32872106FDA4" Continuous="false" ViewPoint="Inside" PositionX="0.318588" PositionY="1.127976" PositionZ="19.446782">
+      <Requires LocalVar="D30KU_E07_32872106FDA4"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
     <Sound WwiseData="true" WwiseEvent="panel06_metal_120" LocalVar="D30KU_E07_53B8C067480F" Continuous="false" ViewPoint="Inside" PositionX="0.149891" PositionY="1.041953" PositionZ="19.509315">
@@ -1262,7 +1248,7 @@
       <Requires LocalVar="D30KU_E07_57E7F8F89EC9"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>
-    <Sound WwiseData="true" WwiseEvent="panel06_metal_125" LocalVar="D30KU_E07_5ED1F25C5DB8" Continuous="false" ViewPoint="Inside" PositionX="0.318588" PositionY="1.127976" PositionZ="19.446782">
+    <Sound WwiseData="true" WwiseEvent="panel06_metal_119" LocalVar="D30KU_E07_5ED1F25C5DB8" Continuous="false" ViewPoint="Inside" PositionX="0.094856" PositionY="1.138589" PositionZ="19.397283">
       <Requires LocalVar="D30KU_E07_5ED1F25C5DB8"><Range LowerBound="1.5" /></Requires>
       <WwiseRTPC LocalVar="D30KU_SRC_T154SND_master_cut" RTPCName="D30KU_T154SND_MASTER_CUT" />
     </Sound>

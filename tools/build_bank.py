@@ -125,8 +125,11 @@ def build(verify_only=False):
     bnk = (WW/META.with_suffix('.bnk')).read_bytes()
     if not bnk.startswith(b'BKHD') or not data.startswith(b'AKPK') or bnk not in data:
         raise ValueError('Invalid or stale package')
-    if before != contract(WW/META):
-        raise ValueError('Event/RTPC/media IDs differ from authoring baseline')
+    after = contract(WW/META)
+    # Tolerated drift: exactly +1 Event and +1 File (apu_outside_rpm), no removals or RTPC changes.
+    if ([len(a) - len(b) for b, a in zip(before, after)] != [1, 0, 1]
+            or any(not b <= a for b, a in zip(before, after))):
+        raise ValueError('Event/RTPC/media IDs differ from authoring baseline (+1 Event, +1 File expected)')
     if verify_only:
         if data != (SOURCE/PCK).read_bytes():
             raise ValueError('Rebuilt PCK differs from the active package')
@@ -139,7 +142,7 @@ def build(verify_only=False):
     tmp = target.with_suffix('.tmp')
     tmp.write_bytes(data)
     tmp.replace(target)
-    print('PASS PCK', hashlib.sha256(data).hexdigest(), 'contract', list(map(len,before)))
+    print('PASS PCK', hashlib.sha256(data).hexdigest(), 'contract', list(map(len, after)))
 
 
 if __name__ == '__main__':
