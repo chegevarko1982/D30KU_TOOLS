@@ -1287,7 +1287,6 @@ l4 (&gt;L:D30KU_PANEL06_RAW_134, number) l0 (&gt;L:D30KU_PANEL06_EDGE_134, numbe
 l0 35.000001 + (&gt;L:D30KU_CAB_UNTIL, number)
 (L:D30KU_PANEL06_EDGE_134, number) l0 == l0 (L:D30KU_CAB_EARLY_METAL2, number) - 35.000001 &lt;= and if{ -1000000000 (&gt;L:D30KU_PANEL06_EDGE_134, number) -1000000000 (&gt;L:D30KU_CAB_EARLY_METAL2, number) }
 }
-1 (&gt;L:D30KU_PANEL06_GA_READY, number)
 (L:T154_switchers_ovhd_tks_heat, number) sp4 (L:D30KU_PANEL06_RAW_135, number) sp5
 l4 l5 != if{
 (L:D30KU_E07_32872106FDA4, number) 1 + (&gt;L:D30KU_E07_32872106FDA4, number)
@@ -1297,6 +1296,10 @@ l4 l5 != if{
 l4 (&gt;L:D30KU_PANEL06_RAW_135, number) l0 (&gt;L:D30KU_PANEL06_EDGE_135, number)
 l0 35.000001 + (&gt;L:D30KU_CAB_UNTIL, number)
 (L:D30KU_PANEL06_EDGE_135, number) l0 == l0 (L:D30KU_CAB_EARLY_METAL, number) - 35.000001 &lt;= and if{ -1000000000 (&gt;L:D30KU_PANEL06_EDGE_135, number) -1000000000 (&gt;L:D30KU_CAB_EARLY_METAL, number) }
+} els{
+(L:D30KU_E07_32872106FDA4, number) 1 == l0 (L:D30KU_PANEL06_GA_PRIME_AT, number) &gt;= and if{
+2 (&gt;L:D30KU_E07_32872106FDA4, number)
+}
 }
 (L:T154_switchers_ovhd_tks_mode, number) sp4 (L:D30KU_PANEL06_RAW_136, number) sp5
 l4 l5 != if{
@@ -4842,8 +4845,8 @@ l26 (&gt;L:D30KU_P08_CLOCKS, number)
 (L:D30KU_E07_F465ADF2EEEE, number) 1 max (&gt;L:D30KU_E07_F465ADF2EEEE, number)
 (L:D30KU_E07_38638E9681B5, number) 1 max (&gt;L:D30KU_E07_38638E9681B5, number)
 (L:D30KU_E07_A1B3762B4DF0, number) 1 max (&gt;L:D30KU_E07_A1B3762B4DF0, number)
-0 (&gt;L:D30KU_PANEL06_GA_READY, number)
-(L:D30KU_E07_32872106FDA4, number) 2 max (&gt;L:D30KU_E07_32872106FDA4, number)
+(L:D30KU_E07_32872106FDA4, number) 1 max (&gt;L:D30KU_E07_32872106FDA4, number)
+(L:D30KU_E07_32872106FDA4, number) 1 == if{ l0 600 + (&gt;L:D30KU_PANEL06_GA_PRIME_AT, number) }
 (L:D30KU_E07_53B8C067480F, number) 1 max (&gt;L:D30KU_E07_53B8C067480F, number)
 (L:D30KU_E07_7FD0B8D57D70, number) 1 max (&gt;L:D30KU_E07_7FD0B8D57D70, number)
 (L:D30KU_E07_511401888FE0, number) 1 max (&gt;L:D30KU_E07_511401888FE0, number)

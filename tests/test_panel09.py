@@ -130,16 +130,18 @@ class Panel09(unittest.TestCase):
     def test_ga_heat_first_click_and_transponder_position(self):
         heat = 'D30KU_E07_32872106FDA4'
         tree = ET.parse(ROOT / 'DevMode/PackageSources/Audio/sound.xml')
-        node = tree.find(".//Sound[@WwiseEvent='panel06_metal_119']")
+        node = tree.find(".//Sound[@WwiseEvent='panel06_metal_125']")
         self.assertEqual(node.get('LocalVar'), heat)
+        self.assertEqual(tuple(float(node.get('Position' + axis)) for axis in 'XYZ'),
+                         (0.318588, 1.127976, 19.446782))
         self.assertEqual(node.get('Continuous'), 'false')
-        ready = 'D30KU_PANEL06_GA_READY'
-        self.assertEqual(node.find('Requires').get('LocalVar'), ready)
-        self.assertEqual(float(node.find('Requires/Range').get('LowerBound')), 0.5)
+        self.assertEqual(node.find('Requires').get('LocalVar'), heat)
+        self.assertEqual(float(node.find('Requires/Range').get('LowerBound')), 1.5)
         self.assertIsNotNone(node.find("WwiseRTPC[@LocalVar='D30KU_SRC_T154SND_master_cut']"))
-        transponder = tree.find(".//Sound[@WwiseEvent='panel06_metal_125']")
+        transponder = tree.find(".//Sound[@WwiseEvent='panel06_metal_119']")
         self.assertEqual(transponder.get('LocalVar'), 'D30KU_E07_5ED1F25C5DB8')
-        self.assertEqual(float(transponder.get('PositionX')), 0.318588)
+        self.assertEqual(tuple(float(transponder.get('Position' + axis)) for axis in 'XYZ'),
+                         (0.094856, 1.138589, 19.397283))
         self.assertEqual(tree.find(".//Sound[@WwiseEvent='panel06_metal_116']").get('NodeName'),
                          'cockpit_1_RUS_a0361')
         for initial in (0, 1):
@@ -153,8 +155,72 @@ class Panel09(unittest.TestCase):
                 env.update({'E:SIMULATION TIME': ms / 1000, 'L:T154SND_master_cut': mute,
                             'L:T154_switchers_ovhd_tks_heat': initial ^ flip})
                 exec_rpn(self.tokens, env)
-                self.assertEqual(env['L:' + heat], expected + 2, (initial, ms))
-                self.assertEqual(env['L:' + ready], int(ms not in (0, 420, 1300)), (initial, ms))
+                self.assertEqual(env['L:' + heat], expected + 1, (initial, ms))
+
+    def test_ga_two_stage_start_matches_tra_without_switching_aircraft(self):
+        # TRA-67 moves during aircraft startup. Only prime the GA sound counter.
+        for initial in (0, 1):
+            env = {'L:T154_HOST_READY': 1}
+            for ms, flip, expected in ((0, 0, 1), (250, 0, 1), (570, 0, 1),
+                                       (600, 0, 2), (750, 0, 2), (900, 1, 3),
+                                       (980, 0, 4), (1200, 0, 4)):
+                env.update({'E:SIMULATION TIME': ms / 1000,
+                            'L:T154_switchers_ovhd_tks_heat': initial ^ flip,
+                            'L:T154_switchers_ovhd_tra_67_on': int(ms < 600) ^ flip})
+                exec_rpn(self.tokens, env)
+                self.assertEqual(env['L:D30KU_E07_32872106FDA4'], expected)
+                self.assertEqual(env['L:D30KU_E07_5ED1F25C5DB8'], expected)
+                self.assertEqual(env['L:T154_switchers_ovhd_tks_heat'], initial ^ flip)
+                self.assertEqual(env['L:D30KU_PANEL06_RAW_135'], initial ^ flip)
+                self.assertEqual(env.get('L:' + UNKNOWN, 0), 0)
+                if ms < 900:
+                    self.assertEqual(env.get('L:D30KU_PANEL06_METAL_32872106FDA4', 0), 0)
+                    self.assertEqual(env['L:D30KU_PANEL06_EDGE_135'], -1000000000)
+
+    def test_ga_real_edge_cancels_pending_start(self):
+        for first in (100, 600):
+            env = {'L:T154_HOST_READY': 1}
+            for ms in (0, 100, 350, 600, 750, 900, 1100, 1300):
+                env.update({'E:SIMULATION TIME': ms / 1000,
+                            'L:T154_switchers_ovhd_tks_heat': int(ms >= first)})
+                exec_rpn(self.tokens, env)
+                self.assertEqual(env['L:D30KU_E07_32872106FDA4'], 1 + int(ms >= first))
+                self.assertEqual(env['L:D30KU_E07_5ED1F25C5DB8'], 1)
+
+    def test_ga_mute_and_resume_do_not_replay_start(self):
+        env = {'L:T154_HOST_READY': 1}
+        for ms, mute, expected in ((0, 0, 1), (350, 1, 1), (700, 1, 1), (800, 0, 1),
+                                   (1150, 0, 1), (1400, 0, 2), (1600, 1, 2),
+                                   (1800, 0, 2), (2200, 0, 2), (2500, 0, 2),
+                                   (3400, 0, 2), (3800, 0, 2), (4100, 0, 2)):
+            env.update({'E:SIMULATION TIME': ms / 1000, 'L:T154SND_master_cut': mute})
+            exec_rpn(self.tokens, env)
+            self.assertEqual(env['L:D30KU_E07_32872106FDA4'], expected, ms)
+
+    def test_fixed_panel_toggle(self):
+        project = ROOT / 'WwiseProject'
+        def unit(folder):
+            return ET.parse(next((project / folder).rglob('D30KU_Tu154M.wwu')))
+        actor, events = unit('Actor-Mixer Hierarchy'), unit('Events')
+        toggle = actor.find(".//Sound[@Name='panel_toggle']")
+        self.assertIsNotNone(toggle)
+        self.assertEqual([x.text for x in toggle.iter('AudioFile')], ['panel_toggle_5_1.wav'])
+        self.assertIsNotNone(toggle.find(".//ObjectRef[@Name='D30KU_T154SND_MASTER_CUT']"))
+        self.assertEqual(toggle.find("./ReferenceList/Reference[@Name='OutputBus']/ObjectRef").get('Name'),
+                         'instrument_inside_generic')
+        self.assertEqual(toggle.find("./ReferenceList/Reference[@Name='Attenuation']/ObjectRef").get('Name'),
+                         'panel08_switch')
+        routed = {ev.get('Name') for ev in events.iter('Event')
+                  if ev.find(f".//Reference[@Name='Target']/ObjectRef[@ID='{toggle.get('ID')}']") is not None}
+        self.assertEqual(len(routed), 220)
+        for i in (119, 125):
+            self.assertIn(f'Play_D30KU_Tu154M_panel06_metal_{i}', routed)
+        meta = ET.parse(project / 'GeneratedSoundBanks/Windows/D30KU_Tu154M.xml')
+        media = [f.get('Id') for f in meta.iter('File') if f.findtext('ShortName') == 'panel_toggle_5_1.wav']
+        self.assertEqual(len(media), 1)
+        bank = {ev.get('Name'): [x.get('Id') for x in ev.iter('MediaRef')]
+                for ev in meta.iter('Event') if ev.get('Name') in routed}
+        self.assertEqual(bank, dict.fromkeys(routed, media))
 
     def test_routing(self):
         def unit(folder):
@@ -165,7 +231,8 @@ class Panel09(unittest.TestCase):
             target = event.find(".//Reference[@Name='Target']/ObjectRef")
             name = 'panel09_vibro' if i < 60 else 'panel_toggle'
             self.assertEqual(target.get('Name'), name)
-            group = actor.find(f".//RandomSequenceContainer[@Name='{name}']")
+            tag = 'RandomSequenceContainer' if name == 'panel09_vibro' else 'Sound'
+            group = actor.find(f".//{tag}[@Name='{name}']")
             self.assertEqual(group.get('ID'), target.get('ID'))
             self.assertEqual(group.find(".//Reference[@Name='Attenuation']/ObjectRef").get('Name'),
                              'panel08_switch')
