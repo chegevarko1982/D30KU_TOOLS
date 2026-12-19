@@ -47,3 +47,7 @@ Long2x-Rollback/
 /PORTABLE.sha256.json
 /D30KU-LIVE01-full-*.zip
 /D30KU-LIVE01-full-*.zip.sha256
+
+# Open ENG CAL raw sources
+Open ENG CAL/raw_live/
+Open ENG CAL/fbw_src/
