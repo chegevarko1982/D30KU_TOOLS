@@ -30,7 +30,7 @@ def check(full):
     data = (SOURCE/PCK).read_bytes()
     if not data.startswith(b'AKPK') or data != (AUDIO/PCK.name).read_bytes():
         raise ValueError('PCK does not match DevMode')
-    if list(map(len,contract(SOURCE/META))) != [391,45,298]:
+    if list(map(len,contract(SOURCE/META))) != [391,48,298]:
         raise ValueError('Unexpected LIVE-01 bank contract')
     print('PASS PCK', hashlib.sha256(data).hexdigest(), flush=True)
     import sync_base_sound as sync

@@ -118,8 +118,8 @@
 				<GameParameter Name="SIMVAR_TURB_ENG_N1_1" ID="{B1E1A200-304B-4154-8001-000000000001}">
 					<Comment>TURB ENG N1:1 Percent, ACCEL-02</Comment>
 					<PropertyList>
-						<Property Name="FilterTimeDown" Value="0.42" Type="Real64" />
-						<Property Name="FilterTimeUp" Value="0.25" Type="Real64" />
+						<Property Name="FilterTimeDown" Value="0.05" Type="Real64" />
+						<Property Name="FilterTimeUp" Value="0.03" Type="Real64" />
 						<Property Name="InitialValue" Value="0" Type="Real64" />
 						<Property Name="Max" Value="120" Type="Real64" />
 						<Property Name="Min" Value="0" Type="Real64" />
@@ -129,8 +129,8 @@
 				<GameParameter Name="SIMVAR_TURB_ENG_N1_2" ID="{B1E1A200-304B-4154-8001-000000000002}">
 					<Comment>TURB ENG N1:2 Percent, ACCEL-02</Comment>
 					<PropertyList>
-						<Property Name="FilterTimeDown" Value="0.42" Type="Real64" />
-						<Property Name="FilterTimeUp" Value="0.25" Type="Real64" />
+						<Property Name="FilterTimeDown" Value="0.05" Type="Real64" />
+						<Property Name="FilterTimeUp" Value="0.03" Type="Real64" />
 						<Property Name="InitialValue" Value="0" Type="Real64" />
 						<Property Name="Max" Value="120" Type="Real64" />
 						<Property Name="Min" Value="0" Type="Real64" />
@@ -140,8 +140,8 @@
 				<GameParameter Name="SIMVAR_TURB_ENG_N1_3" ID="{B1E1A200-304B-4154-8001-000000000003}">
 					<Comment>TURB ENG N1:3 Percent, ACCEL-02</Comment>
 					<PropertyList>
-						<Property Name="FilterTimeDown" Value="0.42" Type="Real64" />
-						<Property Name="FilterTimeUp" Value="0.25" Type="Real64" />
+						<Property Name="FilterTimeDown" Value="0.05" Type="Real64" />
+						<Property Name="FilterTimeUp" Value="0.03" Type="Real64" />
 						<Property Name="InitialValue" Value="0" Type="Real64" />
 						<Property Name="Max" Value="120" Type="Real64" />
 						<Property Name="Min" Value="0" Type="Real64" />
@@ -362,6 +362,39 @@
 					</PropertyList>
 				</GameParameter>
 				
+							<GameParameter Name="SIMVAR_ENG_EGT_1" ID="{B1E1E670-304B-4154-8001-000000000001}">
+					<Comment>ENG EXHAUST GAS TEMPERATURE:1 Celsius, STAGE4B</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Min" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="900" />
+						<Property Name="RTPCRamping" Type="int16" Value="2" />
+						<Property Name="FilterTimeUp" Type="Real64" Value="0.12" />
+						<Property Name="FilterTimeDown" Type="Real64" Value="0.35" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SIMVAR_ENG_EGT_2" ID="{B1E1E670-304B-4154-8001-000000000002}">
+					<Comment>ENG EXHAUST GAS TEMPERATURE:2 Celsius, STAGE4B</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Min" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="900" />
+						<Property Name="RTPCRamping" Type="int16" Value="2" />
+						<Property Name="FilterTimeUp" Type="Real64" Value="0.12" />
+						<Property Name="FilterTimeDown" Type="Real64" Value="0.35" />
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SIMVAR_ENG_EGT_3" ID="{B1E1E670-304B-4154-8001-000000000003}">
+					<Comment>ENG EXHAUST GAS TEMPERATURE:3 Celsius, STAGE4B</Comment>
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0" />
+						<Property Name="Min" Type="Real64" Value="0" />
+						<Property Name="Max" Type="Real64" Value="900" />
+						<Property Name="RTPCRamping" Type="int16" Value="2" />
+						<Property Name="FilterTimeUp" Type="Real64" Value="0.12" />
+						<Property Name="FilterTimeDown" Type="Real64" Value="0.35" />
+					</PropertyList>
+				</GameParameter>
 			</ChildrenList>
 		</WorkUnit>
 	</GameParameters>

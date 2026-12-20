@@ -225,6 +225,18 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
+						<Action Name="" ID="{B1E17000-304B-4154-8001-000000000017}" ShortID="103000127">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1" />
+								<Property Name="FadeInCurve" Type="int16" Value="1" />
+								<Property Name="FadeTime" Type="Real64" Value="0.25" />
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="d30_apu_run_outside_intake_omni" ID="{B1E17000-304B-4154-8001-000000000018}" WorkUnitID="{B1E10010-304B-4154-8001-000000000010}" />
+								</Reference>
+							</ReferenceList>
+						</Action>
 					</ChildrenList>
 				</Event>
 				<Event Name="Play_D30KU_Tu154M_gpu_v4_inside" ID="{B1E40021-304B-4154-8001-000000000021}">

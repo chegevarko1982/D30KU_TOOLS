@@ -11,4 +11,11 @@
 - [История изменений](CHANGELOG.md)
 - [Журнал испытаний](docs/TEST-FLIGHT-Tu154M.md)
 
+## Интерактивный 360° стенд конусов, ВСУ и РУД (`Cone Studio`)
+
+Локальный WebAudio-стенд для прослушивания и подбора конусов направленности 3 двигателей Д-30КУ-154 и ВСУ ТА-6А в реальном времени поверх реальных WAV, геометрии `e1/e2/e3` и `lpf_map.json` (read-only, не меняет `WwiseProject/` и `DevMode/`):
+
+- Запуск: `Open ENG CAL\cone_studio\start_cone_studio.bat` или `python -B "Open ENG CAL\cone_studio\server.py" --port 8765` → открыть `http://127.0.0.1:8765`
+- Подробности: [Open ENG CAL/cone_studio/README.md](Open%20ENG%20CAL/cone_studio/README.md) · экспорт пресета: `Open ENG CAL\out\cone_studio_export.json`
+
 Установка в Community не выполняется автоматически.
