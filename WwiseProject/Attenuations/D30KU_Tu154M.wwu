@@ -17160,32 +17160,38 @@
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
+											<XPos>750</XPos>
+											<YPos>30</YPos>
+											<Flags>0</Flags>
+											<SegmentShape>Linear</SegmentShape>
+										</Point>
+										<Point>
 											<XPos>1000</XPos>
-											<YPos>12</YPos>
+											<YPos>47.7</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>2000</XPos>
-											<YPos>26</YPos>
+											<YPos>55.2</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>4000</XPos>
-											<YPos>42</YPos>
+											<YPos>62</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>8000</XPos>
-											<YPos>58</YPos>
+											<YPos>68</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Linear</SegmentShape>
 										</Point>
 										<Point>
 											<XPos>12000</XPos>
-											<YPos>70</YPos>
+											<YPos>72</YPos>
 											<Flags>37</Flags>
 										</Point>
 									</PointList>
