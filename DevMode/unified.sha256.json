@@ -1,9 +1,9 @@
 {
   "ContentInfo/zz-tu154m-d30ku-sound-dev/Thumbnail.jpg": "a6f61072221a92d7e454b485df8ca738e54000f8aac71732f99372700b6239fd",
   "SimObjects/Airplanes/TU154M_NATIVE/common/panel/tu154_native.wasm": "9f7470976a9a56bc73511c4fe83bfa56e7bc291aa20038ba2e9ad5f827f3426a",
-  "SimObjects/Airplanes/TU154M_NATIVE/common/sound/D30KU_Tu154M.PC.PCK": "507e9b1dc3a6d490708079d55dbc73260a15b75cef61e5748683fd489cc50b2e",
+  "SimObjects/Airplanes/TU154M_NATIVE/common/sound/D30KU_Tu154M.PC.PCK": "a695256302cc6a7cbbe85645dd6e54f516d3a95a321a5a3311a72588933ebe3d",
   "SimObjects/Airplanes/TU154M_NATIVE/common/sound/d30_apu_run_inside_rpm.wav": "ea93c3fb86a7ed6fb42f94ab693cdaedbecfbdc4abbf800e502ea41afec12340",
-  "SimObjects/Airplanes/TU154M_NATIVE/common/sound/d30_apu_run_outside_rpm.wav": "2c46ddaaa9aec2a428de1320f6598018e7be90a6ff3235f42420b877a5047714",
+  "SimObjects/Airplanes/TU154M_NATIVE/common/sound/d30_apu_run_outside_rpm.wav": "bd292951af50cd26e4727fd991763c9a6bc791323617406514061a6dbc8fd306",
   "SimObjects/Airplanes/TU154M_NATIVE/common/sound/d30_cockpit_rotary_selector.wav": "b928dd7f6e06b66cca80bc02ed510d056bf05895d0e228fa9d3a893a1e06bb82",
   "SimObjects/Airplanes/TU154M_NATIVE/common/sound/d30_cockpit_small_switch.wav": "8bfbef9c979a0c00aa548c8ad76075ce615e922857551c993e16f5a0752aece7",
   "SimObjects/Airplanes/TU154M_NATIVE/common/sound/d30_cockpit_toggle_latching.wav": "1a169fcbae46cc0055e84d8fd0f981562ae49dfd50035f027638d7d603623e5f",
