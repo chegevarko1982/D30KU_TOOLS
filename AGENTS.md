@@ -8,6 +8,7 @@
 
 ## Wwise and runtime audio
 
+- Continue from [the current audio handoff](HANDOFF.md) for bank E, VU recording steps and local recovery paths.
 - Read [the verified audio tool guide](docs/AUDIO-TOOLS.md) and [recent findings](CHANGELOG.md) before sound work. Record new tool capabilities, limitations, and measured outcomes in the journal. Keep private captures, local logs, credentials, downloaded executables and licensed projects out of Git.
 - Wwise 2022.1.13.8454 supports WAAPI. GWwise v1.4.0 works over STDIO and WAMP. Use `tools/gwwise_probe.py` with the AudioMCP Python environment for a read-only check. Verify the actual project file path before editing. Check for truncated results, read curves in small batches and verify rollback by reading values back.
 - Ask the owner to enable VFS Projector when unavailable. Compare source, package and VFS hashes separately. Do not equate projection with the sound bank loaded in memory.

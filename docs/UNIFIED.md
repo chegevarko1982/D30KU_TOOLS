@@ -12,6 +12,8 @@
 
 ## Сборка
 
+Для варианта E сначала выполните `AudioMCP\.venv\Scripts\python.exe -B tools/prepare_vu_e.py` из корня проекта. Скрипту нужны NumPy и локальные оригиналы `WwiseProject/Originals/SFX/e04_v1.wav` и `e04_v2.wav`. Он создаёт недостающие файлы в `SFX/VU-E/`, сверяет SHA-256 и останавливается при несовпадении существующих файлов. Подробнее в [передаче сессии](../HANDOFF.md).
+
 ```powershell
 python -B astra.py status
 python -B tools/build_bank.py
