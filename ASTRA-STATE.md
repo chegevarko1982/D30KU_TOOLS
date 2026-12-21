@@ -1,5 +1,7 @@
 # Tu-154М · LIVE-01
 
+21.12.2026 · [AudioMCP 1.0.0](AudioMCP/README.md) · Для работы со звуком сначала проверьте `tu154_audio` и [каталог 20 инструментов](AudioMCP/docs/TOOLS.md). На новом ПК выполните `AudioMCP\INSTALL.cmd` и `AudioMCP\DIAG.cmd`. Проверка через BB и OpenCode пройдена. Облачный анализ отключён по умолчанию.
+
 [Перенос на другой компьютер](docs/PORTABLE.md). Ветка для GitHub не содержит новых WAV и PCK. Оригинальные локальные коммиты сохранены в archive/live01-before-publish.
 
 18.12.2026 МСК · `refactor/unified-project` от `cal-02` (`5301983`). Подтверждено на диске. Пользователь подтвердил работу сборки в MSFS и изменение `L:D30KU_GPU_HEARTBEAT` при изменении нагрузки.

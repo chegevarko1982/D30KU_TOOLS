@@ -1,0 +1,22 @@
+{
+  "info": "structured",
+  "analyze": "structured",
+  "spectrogram": "structured",
+  "fft": "structured",
+  "harmonics": "structured",
+  "stereo": "structured",
+  "spatial_compare": "structured",
+  "compare": "structured",
+  "difference": "structured",
+  "process": "structured",
+  "layer": "structured",
+  "trim": "structured",
+  "export": "structured",
+  "loop": "structured",
+  "loop_validate": "structured",
+  "acoustic_transfer": "structured",
+  "cabin_simulate": "structured",
+  "provider_status": "structured",
+  "listen": "offline rejection",
+  "ai_compare": "offline rejection"
+}

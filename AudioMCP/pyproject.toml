@@ -1,0 +1,9 @@
+[project]
+name = "tu154-audio"
+version = "1.0.0"
+requires-python = ">=3.13,<3.14"
+description = "Tu-154M offline audio MCP server"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

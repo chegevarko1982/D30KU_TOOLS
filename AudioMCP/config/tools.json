@@ -1,0 +1,1215 @@
+{
+  "audio_analyze": {
+    "module": "analysis",
+    "description": "Levels, loudness, spectrum and artifacts. Seconds, zero-based channel or all.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "start": {
+          "default": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End"
+        },
+        "channel": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Channel"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_analyze",
+      "type": "object"
+    }
+  },
+  "audio_info": {
+    "module": "analysis",
+    "description": "Stream file metadata and per-channel levels. Paths relative to project or absolute.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_info",
+      "type": "object"
+    }
+  },
+  "audio_spectrogram": {
+    "module": "analysis",
+    "description": "STFT PNG. Seconds, channel 0-based, Hz, scale linear/log, overlap fraction.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "start": {
+          "default": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End"
+        },
+        "channel": {
+          "default": 0,
+          "title": "Channel",
+          "type": "integer"
+        },
+        "size": {
+          "default": 4096,
+          "title": "Size",
+          "type": "integer"
+        },
+        "overlap": {
+          "default": 0.75,
+          "title": "Overlap",
+          "type": "number"
+        },
+        "low": {
+          "default": 0,
+          "title": "Low",
+          "type": "number"
+        },
+        "high": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "High"
+        },
+        "scale": {
+          "default": "linear",
+          "title": "Scale",
+          "type": "string"
+        },
+        "dynamic_db": {
+          "default": 90,
+          "title": "Dynamic Db",
+          "type": "number"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_spectrogram",
+      "type": "object"
+    }
+  },
+  "audio_fft": {
+    "module": "spectral",
+    "description": "Amplitude FFT in dBFS, 50% hop power average or first frame. CSV + PNG.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "start": {
+          "default": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End"
+        },
+        "channel": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Channel"
+        },
+        "size": {
+          "default": 65536,
+          "title": "Size",
+          "type": "integer"
+        },
+        "window": {
+          "default": "hann",
+          "title": "Window",
+          "type": "string"
+        },
+        "low": {
+          "default": 0,
+          "title": "Low",
+          "type": "number"
+        },
+        "high": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "High"
+        },
+        "scale": {
+          "default": "log",
+          "title": "Scale",
+          "type": "string"
+        },
+        "average": {
+          "default": true,
+          "title": "Average",
+          "type": "boolean"
+        },
+        "peak_count": {
+          "default": 10,
+          "title": "Peak Count",
+          "type": "integer"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_fft",
+      "type": "object"
+    }
+  },
+  "audio_harmonics": {
+    "module": "spectral",
+    "description": "Track local peaks and candidate harmonic families. Hz, seconds, one channel.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "start": {
+          "default": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End"
+        },
+        "channel": {
+          "default": 0,
+          "title": "Channel",
+          "type": "integer"
+        },
+        "size": {
+          "default": 16384,
+          "title": "Size",
+          "type": "integer"
+        },
+        "hop_s": {
+          "default": 0.1,
+          "title": "Hop S",
+          "type": "number"
+        },
+        "low": {
+          "default": 20,
+          "title": "Low",
+          "type": "number"
+        },
+        "high": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "High"
+        },
+        "relative_floor_db": {
+          "default": 45,
+          "title": "Relative Floor Db",
+          "type": "number"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_harmonics",
+      "type": "object"
+    }
+  },
+  "audio_export": {
+    "module": "processing",
+    "description": "Export wav16, wav24, float WAV, flac or mp3 (320 kbps) without normalization.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "fmt": {
+          "default": "wav24",
+          "title": "Fmt",
+          "type": "string"
+        },
+        "sample_rate": {
+          "default": 48000,
+          "title": "Sample Rate",
+          "type": "integer"
+        },
+        "dither": {
+          "default": false,
+          "title": "Dither",
+          "type": "boolean"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_export",
+      "type": "object"
+    }
+  },
+  "audio_layer": {
+    "module": "processing",
+    "description": "Mix 1\u201316 layers with path, offset_ms, gain_db, chain, mute, invert, phase_deg and fades.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "layers": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Layers",
+          "type": "array"
+        },
+        "sample_rate": {
+          "default": 48000,
+          "title": "Sample Rate",
+          "type": "integer"
+        },
+        "headroom_db": {
+          "default": 1,
+          "title": "Headroom Db",
+          "type": "number"
+        },
+        "fmt": {
+          "default": "wav24",
+          "title": "Fmt",
+          "type": "string"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "layers"
+      ],
+      "title": "audio_layer",
+      "type": "object"
+    }
+  },
+  "audio_process": {
+    "module": "processing",
+    "description": "Render ordered steps, e.g. [{\"op\":\"gain\",\"db\":-6},{\"op\":\"highpass\",\"hz\":30}].",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "chain": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Chain",
+          "type": "array"
+        },
+        "fmt": {
+          "default": "wav24",
+          "title": "Fmt",
+          "type": "string"
+        },
+        "dither": {
+          "default": false,
+          "title": "Dither",
+          "type": "boolean"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "chain"
+      ],
+      "title": "audio_process",
+      "type": "object"
+    }
+  },
+  "audio_trim": {
+    "module": "processing",
+    "description": "Extract [start,end) in seconds, milliseconds or samples. Optionally snap \u00b15 ms.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "start": {
+          "default": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End"
+        },
+        "unit": {
+          "default": "seconds",
+          "title": "Unit",
+          "type": "string"
+        },
+        "zero_crossing": {
+          "default": false,
+          "title": "Zero Crossing",
+          "type": "boolean"
+        },
+        "fade_in_ms": {
+          "default": 0,
+          "title": "Fade In Ms",
+          "type": "number"
+        },
+        "fade_out_ms": {
+          "default": 0,
+          "title": "Fade Out Ms",
+          "type": "number"
+        },
+        "fmt": {
+          "default": "wav24",
+          "title": "Fmt",
+          "type": "string"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_trim",
+      "type": "object"
+    }
+  },
+  "audio_loop": {
+    "module": "loops",
+    "description": "Rank loop candidates. Seconds; set start/end for exact source cuts or duration for output.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "duration": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Duration"
+        },
+        "start": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Start"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End"
+        },
+        "crossfade_ms": {
+          "default": 50,
+          "title": "Crossfade Ms",
+          "type": "number"
+        },
+        "curve": {
+          "default": "linear",
+          "title": "Curve",
+          "type": "string"
+        },
+        "candidates": {
+          "default": 3,
+          "title": "Candidates",
+          "type": "integer"
+        },
+        "repeats": {
+          "default": 3,
+          "title": "Repeats",
+          "type": "integer"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_loop",
+      "type": "object"
+    }
+  },
+  "audio_loop_validate": {
+    "module": "loops",
+    "description": "Screen the full file as one period and render repeated playback. Audition required.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "repeats": {
+          "default": 3,
+          "title": "Repeats",
+          "type": "integer"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_loop_validate",
+      "type": "object"
+    }
+  },
+  "audio_compare": {
+    "module": "comparison",
+    "description": "Compare B against A over common time; positive dB means louder B.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "other": {
+          "title": "Other",
+          "type": "string"
+        },
+        "align": {
+          "default": false,
+          "title": "Align",
+          "type": "boolean"
+        },
+        "match_loudness": {
+          "default": false,
+          "title": "Match Loudness",
+          "type": "boolean"
+        },
+        "max_delay_ms": {
+          "default": 500.0,
+          "title": "Max Delay Ms",
+          "type": "number"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "other"
+      ],
+      "title": "audio_compare",
+      "type": "object"
+    }
+  },
+  "audio_difference": {
+    "module": "comparison",
+    "description": "Export B-A spectra and a float residual only under reliable alignment.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "other": {
+          "title": "Other",
+          "type": "string"
+        },
+        "align": {
+          "default": true,
+          "title": "Align",
+          "type": "boolean"
+        },
+        "match_loudness": {
+          "default": false,
+          "title": "Match Loudness",
+          "type": "boolean"
+        },
+        "max_delay_ms": {
+          "default": 500.0,
+          "title": "Max Delay Ms",
+          "type": "number"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "other"
+      ],
+      "title": "audio_difference",
+      "type": "object"
+    }
+  },
+  "audio_spatial_compare": {
+    "module": "spatial",
+    "description": "Compare two stereo perspectives; export independent channel trajectories.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "other": {
+          "title": "Other",
+          "type": "string"
+        },
+        "window_s": {
+          "default": 1.0,
+          "title": "Window S",
+          "type": "number"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "other"
+      ],
+      "title": "audio_spatial_compare",
+      "type": "object"
+    }
+  },
+  "audio_stereo": {
+    "module": "spatial",
+    "description": "Measure L/R, mid/side, mono fold and candidate right lag. No position inference.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "start": {
+          "default": 0.0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End"
+        },
+        "max_delay_ms": {
+          "default": 5.0,
+          "title": "Max Delay Ms",
+          "type": "number"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_stereo",
+      "type": "object"
+    }
+  },
+  "audio_acoustic_transfer": {
+    "module": "acoustics",
+    "description": "Relative pressure response. See ACOUSTICS.md for geometry, reflection and loss curves.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "distance_m": {
+          "default": 2.0,
+          "title": "Distance M",
+          "type": "number"
+        },
+        "reference_m": {
+          "default": 1.0,
+          "title": "Reference M",
+          "type": "number"
+        },
+        "frequencies_hz": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Frequencies Hz"
+        },
+        "model": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "title": "audio_acoustic_transfer",
+      "type": "object"
+    }
+  },
+  "audio_cabin_simulate": {
+    "module": "acoustics",
+    "description": "Render a configured cabin or a GPU V3 seat approximation. No normalization.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "distance_m": {
+          "default": 1.0,
+          "title": "Distance M",
+          "type": "number"
+        },
+        "reference_m": {
+          "default": 1.0,
+          "title": "Reference M",
+          "type": "number"
+        },
+        "model": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model"
+        },
+        "ir_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ir Path"
+        },
+        "gpu_v3": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gpu V3"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "audio_cabin_simulate",
+      "type": "object"
+    }
+  },
+  "audio_ai_compare": {
+    "module": "providers",
+    "description": "Compare 2\u20136 compatible clips with local metrics and explicitly authorized cloud listening.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "paths": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Paths",
+          "type": "array"
+        },
+        "objective": {
+          "title": "Objective",
+          "type": "string"
+        },
+        "provider": {
+          "default": "gemini",
+          "title": "Provider",
+          "type": "string"
+        },
+        "model": {
+          "default": "",
+          "title": "Model",
+          "type": "string"
+        },
+        "start": {
+          "default": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End"
+        },
+        "channel": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Channel"
+        },
+        "context": {
+          "default": "",
+          "title": "Context",
+          "type": "string"
+        },
+        "max_tokens": {
+          "default": 1536,
+          "title": "Max Tokens",
+          "type": "integer"
+        },
+        "authorize_upload": {
+          "default": false,
+          "title": "Authorize Upload",
+          "type": "boolean"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "paths",
+        "objective"
+      ],
+      "title": "audio_ai_compare",
+      "type": "object"
+    }
+  },
+  "audio_listen": {
+    "module": "providers",
+    "description": "Upload a selected excerpt for AI listening only with explicit user consent. Channel is zero-based.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "objective": {
+          "title": "Objective",
+          "type": "string"
+        },
+        "provider": {
+          "default": "gemini",
+          "title": "Provider",
+          "type": "string"
+        },
+        "model": {
+          "default": "",
+          "title": "Model",
+          "type": "string"
+        },
+        "start": {
+          "default": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "End"
+        },
+        "channel": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Channel"
+        },
+        "context": {
+          "default": "",
+          "title": "Context",
+          "type": "string"
+        },
+        "max_tokens": {
+          "default": 1024,
+          "title": "Max Tokens",
+          "type": "integer"
+        },
+        "authorize_upload": {
+          "default": false,
+          "title": "Authorize Upload",
+          "type": "boolean"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "objective"
+      ],
+      "title": "audio_listen",
+      "type": "object"
+    }
+  },
+  "audio_provider_status": {
+    "module": "providers",
+    "description": "Offline by default. Refresh public OpenRouter metadata or explicitly run a billable synthetic probe.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "refresh": {
+          "default": false,
+          "title": "Refresh",
+          "type": "boolean"
+        },
+        "probe_provider": {
+          "default": "",
+          "title": "Probe Provider",
+          "type": "string"
+        },
+        "model": {
+          "default": "",
+          "title": "Model",
+          "type": "string"
+        },
+        "authorize_probe": {
+          "default": false,
+          "title": "Authorize Probe",
+          "type": "boolean"
+        },
+        "output_mode": {
+          "default": "summary",
+          "enum": [
+            "summary",
+            "detailed",
+            "artifact_only"
+          ],
+          "title": "Output Mode",
+          "type": "string"
+        }
+      },
+      "title": "audio_provider_status",
+      "type": "object"
+    }
+  }
+}

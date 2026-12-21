@@ -1,0 +1,30 @@
+{
+  "protocol": "2025-11-25",
+  "version": "1.0.0",
+  "tools": [
+    "audio_analyze",
+    "audio_info",
+    "audio_spectrogram",
+    "audio_fft",
+    "audio_harmonics",
+    "audio_export",
+    "audio_layer",
+    "audio_process",
+    "audio_trim",
+    "audio_loop",
+    "audio_loop_validate",
+    "audio_compare",
+    "audio_difference",
+    "audio_spatial_compare",
+    "audio_stereo",
+    "audio_acoustic_transfer",
+    "audio_cabin_simulate",
+    "audio_ai_compare",
+    "audio_listen",
+    "audio_provider_status"
+  ],
+  "structured": true,
+  "errors": true,
+  "shutdown": true,
+  "python": "3.13.15"
+}
