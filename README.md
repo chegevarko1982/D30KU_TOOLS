@@ -11,6 +11,8 @@
 - [История изменений](CHANGELOG.md)
 - [Журнал испытаний](docs/TEST-FLIGHT-Tu154M.md)
 
+[Инструменты для агентов](docs/AUDIO-TOOLS.md) · Wwise WAAPI, GWwise MCP, запись SimConnect и WASAPI, сравнение запусков и границы облачного прослушивания.
+
 ## AudioMCP · `tu154_audio`
 
 [Локальный MCP-сервер](AudioMCP/README.md) предоставляет [20 инструментов](AudioMCP/docs/TOOLS.md) для анализа, обработки, создания петель и акустического моделирования. На новом ПК с Python 3.13 запустите из корня `AudioMCP\INSTALL.cmd`, затем `AudioMCP\DIAG.cmd`. Установщик зарегистрирует сервер в OpenCode 2 для этого проекта.

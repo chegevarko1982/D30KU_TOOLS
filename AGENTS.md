@@ -6,6 +6,12 @@
 - Do not run `check FULL` unless explicitly requested.
 - Output concise facts: changed paths, SHA-256 prefixes, and PASS/FAIL. For multi-subsystem design or Wwise ID/contract changes, use a capable free cloud model first. Get explicit approval for paid models.
 
+## Wwise and runtime audio
+
+- Read [the verified audio tool guide](docs/AUDIO-TOOLS.md) and [recent findings](CHANGELOG.md) before sound work. Record new tool capabilities, limitations, and measured outcomes in the journal. Keep private captures, local logs, credentials, downloaded executables and licensed projects out of Git.
+- Wwise 2022.1.13.8454 supports WAAPI. GWwise v1.4.0 works over STDIO and WAMP. Use `tools/gwwise_probe.py` with the AudioMCP Python environment for a read-only check. Verify the actual project file path before editing. Check for truncated results, read curves in small batches and verify rollback by reading values back.
+- Ask the owner to enable VFS Projector when unavailable. Compare source, package and VFS hashes separately. Do not equate projection with the sound bank loaded in memory.
+
 ## Audio MCP · tu154_audio
 
 For audio work, discover the project STDIO server `tu154_audio` before writing custom DSP scripts. Start with `audio_info`, use short intervals and keep source recordings unchanged. See [tool arguments and examples](AudioMCP/docs/TOOLS.md) and [input schemas](AudioMCP/config/tools.json).
